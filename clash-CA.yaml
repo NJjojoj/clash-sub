@@ -1,0 +1,208 @@
+# 按国家拆分 · 🇨🇦 · 11 节点 · 2026-12-12 01:12
+
+'port': 7890
+'socks-port': 7891
+'allow-lan': false
+'mode': 'rule'
+'log-level': 'info'
+'ipv6': false
+'proxies':
+- 'name': '🇨🇦 CA Toronto 56ms #08'
+  'server': '137.184.174.93'
+  'port': 8080
+  'type': 'ss'
+  'cipher': 'rc4-md5'
+  'password': '14fFPrbezE3HDZzsMOr6'
+  'udp': true
+- 'name': '🇨🇦 CA Beauharnois 86ms #50'
+  'server': '192.99.151.230'
+  'port': 8388
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'itzvpn@321'
+  'udp': true
+- 'name': '🇨🇦 CA Beauharnois 100ms #74'
+  'server': '51.222.12.127'
+  'port': 445
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'zDNVedRFPQexG9v'
+  'udp': true
+- 'name': '🇨🇦 CA Montreal 101ms #79'
+  'server': '134.195.198.163'
+  'port': 443
+  'type': 'ss'
+  'cipher': 'chacha20-ietf-poly1305'
+  'password': 'PmCqK98WqhSC'
+  'udp': true
+- 'name': '🇨🇦 CA Montreal 107ms #86'
+  'server': '51.222.136.236'
+  'port': 8882
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'kDWvXYZoTBcGkC4'
+  'udp': true
+- 'name': '🇨🇦 CA Montreal 119ms #99'
+  'server': '51.222.141.125'
+  'port': 445
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'zDNVedRFPQexG9v'
+  'udp': true
+- 'client-fingerprint': 'edge'
+  'name': '🇨🇦 CA Montreal 123ms #104'
+  'network': 'tcp'
+  'port': 2053
+  'reality-opts':
+    'public-key': 'M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU'
+    'short-id': 'd9706edfd06bbdd1'
+  'server': '66.70.179.198'
+  'servername': 'www.google.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '54e63e71-e69e-4955-ad51-20b8dcb23587'
+- 'client-fingerprint': 'random'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇨🇦 CA Toronto 126ms #105'
+  'network': 'raw'
+  'port': 443
+  'reality-opts':
+    'public-key': 'uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk'
+    'short-id': 'f98843107912e782'
+  'server': '209.200.246.148'
+  'servername': 'www.cloudflare.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': 'ca52e2b6-fb9f-4dac-b6dc-49da9923f251'
+- 'name': '🇨🇦 CA Beauharnois 196ms #140'
+  'server': '51.79.85.185'
+  'port': 8118
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'cdBIDV42DCwnfIN'
+  'udp': true
+- 'name': '🇨🇦 CA Montreal 233ms #158'
+  'server': 'd3o03cukaajh88.cloudfront.net'
+  'port': 443
+  'type': 'vless'
+  'uuid': '2647a7d7-a909-44b4-a670-684620df1c3a'
+  'tls': true
+  'alpn':
+  - 'http/1.1'
+  'servername': 'd3o03cukaajh88.cloudfront.net'
+  'client-fingerprint': 'chrome'
+  'network': 'ws'
+  'ws-opts':
+    'path': '/'
+    'headers':
+      'Host': 'd3o03cukaajh88.cloudfront.net'
+  'udp': true
+- 'name': '🇨🇦 CA Montreal 250ms #205'
+  'server': 'assets.lvregina.top'
+  'port': 443
+  'type': 'vless'
+  'uuid': 'a0aaa8cc-2245-4d35-bd40-89496774779d'
+  'tls': true
+  'servername': 'assets.lvregina.top'
+  'client-fingerprint': 'chrome'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/static/c2d9821bac0bfc60'
+    'host': 'assets.lvregina.top'
+    'mode': 'packet-up'
+  'udp': true
+'proxy-groups':
+- 'name': '🚀 节点选择'
+  'type': 'select'
+  'proxies':
+  - '♻️ 自动选择'
+  - '🔒 加密节点'
+  - '⚠️ 明文代理'
+  - 'DIRECT'
+  - '🇨🇦 CA Toronto 56ms #08'
+  - '🇨🇦 CA Beauharnois 86ms #50'
+  - '🇨🇦 CA Beauharnois 100ms #74'
+  - '🇨🇦 CA Montreal 101ms #79'
+  - '🇨🇦 CA Montreal 107ms #86'
+  - '🇨🇦 CA Montreal 119ms #99'
+  - '🇨🇦 CA Montreal 123ms #104'
+  - '🇨🇦 CA Toronto 126ms #105'
+  - '🇨🇦 CA Beauharnois 196ms #140'
+  - '🇨🇦 CA Montreal 233ms #158'
+  - '🇨🇦 CA Montreal 250ms #205'
+- 'name': '♻️ 自动选择'
+  'type': 'url-test'
+  'proxies': &id001
+  - '🇨🇦 CA Toronto 56ms #08'
+  - '🇨🇦 CA Beauharnois 86ms #50'
+  - '🇨🇦 CA Beauharnois 100ms #74'
+  - '🇨🇦 CA Montreal 101ms #79'
+  - '🇨🇦 CA Montreal 107ms #86'
+  - '🇨🇦 CA Montreal 119ms #99'
+  - '🇨🇦 CA Montreal 123ms #104'
+  - '🇨🇦 CA Toronto 126ms #105'
+  - '🇨🇦 CA Beauharnois 196ms #140'
+  - '🇨🇦 CA Montreal 233ms #158'
+  - '🇨🇦 CA Montreal 250ms #205'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 300
+  'tolerance': 60
+- 'name': '🔒 加密节点'
+  'type': 'select'
+  'proxies':
+  - '♻️ 自动选择'
+  - '🇨🇦 CA Toronto 56ms #08'
+  - '🇨🇦 CA Beauharnois 86ms #50'
+  - '🇨🇦 CA Beauharnois 100ms #74'
+  - '🇨🇦 CA Montreal 101ms #79'
+  - '🇨🇦 CA Montreal 107ms #86'
+  - '🇨🇦 CA Montreal 119ms #99'
+  - '🇨🇦 CA Montreal 123ms #104'
+  - '🇨🇦 CA Toronto 126ms #105'
+  - '🇨🇦 CA Beauharnois 196ms #140'
+  - '🇨🇦 CA Montreal 233ms #158'
+  - '🇨🇦 CA Montreal 250ms #205'
+- 'name': '⚠️ 明文代理'
+  'type': 'select'
+  'proxies':
+  - 'DIRECT'
+- 'name': '🤖 AI 服务'
+  'type': 'url-test'
+  'proxies': *id001
+  'url': 'https://www.openai.com/cdn-cgi/trace'
+  'interval': 300
+- 'name': '🌍 国外媒体'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - '♻️ 自动选择'
+  - 'DIRECT'
+- 'name': '📲 电报消息'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - '♻️ 自动选择'
+  - 'DIRECT'
+- 'name': '🐟 漏网之鱼'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - 'DIRECT'
+'rules':
+- 'DOMAIN-SUFFIX,openai.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-KEYWORD,telegram,📲 电报消息'
+- 'DOMAIN-SUFFIX,t.me,📲 电报消息'
+- 'DOMAIN-SUFFIX,youtube.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,googlevideo.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'GEOIP,LAN,DIRECT,no-resolve'
+- 'GEOIP,CN,DIRECT'
+- 'MATCH,🐟 漏网之鱼'

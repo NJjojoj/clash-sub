@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇪🇸 · 2 节点 · 2026-12-12 09:07
+# 按国家拆分 · 🇪🇸 · 3 节点 · 2026-12-12 01:12
 
 'port': 7890
 'socks-port': 7891
@@ -7,40 +7,27 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'type': 'vless'
-  'name': '🇪🇸 ES Chamartin 990ms #57'
-  'server': '217.154.185.87'
-  'port': 443
-  'uuid': '92e8d9dc-8e3b-4f81-a278-d18c6bf1b962'
+- 'name': '🇪🇸 ES Madrid 228ms #151'
+  'server': '5.188.181.201'
+  'port': 9037
+  'type': 'ss'
+  'cipher': 'aes-256-cfb'
+  'password': 'TN2YqghxeFDKZfLU'
   'udp': true
-  'tls': true
-  'servername': 'app-base-njw3ky.pages.dev'
-  'sni': 'app-base-njw3ky.pages.dev'
-  'skip-cert-verify': false
-  'alpn':
-  - 'http/1.1'
-  'client-fingerprint': 'chrome'
-  'network': 'ws'
-  'ws-opts':
-    'path': '/ws?ip=217.154.185.87:443'
-    'headers':
-      'Host': 'app-base-njw3ky.pages.dev'
-- 'type': 'vless'
-  'name': '🇪🇸 ES Chamartin 1059ms #59'
-  'server': '172.233.116.56'
-  'port': 2053
-  'uuid': '0c492b73-98de-4ad2-bbe9-eb25661d17ac'
+- 'name': '🇪🇸 ES Madrid 248ms #196'
+  'server': '5.188.181.201'
+  'port': 9019
+  'type': 'ss'
+  'cipher': 'aes-256-cfb'
+  'password': 'GA9KzeEgvfxNrgmM'
   'udp': true
-  'tls': true
-  'servername': 'byyzz.pages.dev'
-  'sni': 'byyzz.pages.dev'
-  'skip-cert-verify': false
-  'client-fingerprint': 'chrome'
-  'network': 'ws'
-  'ws-opts':
-    'path': '/?proxyip=proxyip.oracle.cmliussss.net'
-    'headers':
-      'Host': 'byyzz.pages.dev'
+- 'name': '🇪🇸 ES Madrid 249ms #201'
+  'server': '5.188.181.201'
+  'port': 9029
+  'type': 'ss'
+  'cipher': 'aes-256-cfb'
+  'password': 'dU3DSNS8wYPXzEKw'
+  'udp': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -49,13 +36,15 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇪🇸 ES Chamartin 990ms #57'
-  - '🇪🇸 ES Chamartin 1059ms #59'
+  - '🇪🇸 ES Madrid 228ms #151'
+  - '🇪🇸 ES Madrid 248ms #196'
+  - '🇪🇸 ES Madrid 249ms #201'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇪🇸 ES Chamartin 990ms #57'
-  - '🇪🇸 ES Chamartin 1059ms #59'
+  - '🇪🇸 ES Madrid 228ms #151'
+  - '🇪🇸 ES Madrid 248ms #196'
+  - '🇪🇸 ES Madrid 249ms #201'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 300
   'tolerance': 60
@@ -63,8 +52,9 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇪🇸 ES Chamartin 990ms #57'
-  - '🇪🇸 ES Chamartin 1059ms #59'
+  - '🇪🇸 ES Madrid 228ms #151'
+  - '🇪🇸 ES Madrid 248ms #196'
+  - '🇪🇸 ES Madrid 249ms #201'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':

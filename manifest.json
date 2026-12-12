@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-12 09:07:15",
-  "total": 121,
-  "encrypted": 87,
-  "plaintext": 34,
+  "updated_at": "2026-12-12 01:12:35",
+  "total": 218,
+  "encrypted": 212,
+  "plaintext": 6,
   "sources": {
     "rad_all": 1126,
     "zhuhaiuk": 29,
@@ -19,48 +19,26 @@
     "free18": 111
   },
   "by_country": {
-    "US": 39,
-    "NL": 23,
-    "DE": 13,
-    "IT": 10,
-    "TW": 4,
-    "FR": 4,
-    "HK": 3,
-    "SG": 3,
-    "JP": 2,
-    "KR": 2,
-    "FI": 2,
-    "LT": 2,
-    "ES": 2,
-    "SE": 2,
-    "CA": 1,
-    "DO": 1,
-    "BE": 1,
-    "IL": 1,
-    "CN": 1,
-    "RO": 1,
-    "RS": 1,
+    "US": 135,
+    "NL": 43,
+    "CA": 11,
+    "GB": 11,
+    "DE": 11,
+    "ES": 3,
+    "CH": 2,
     "PH": 1,
-    "EE": 1,
-    "PL": 1
+    "RS": 1
   },
   "files": {
     "main": "clash-verified.yaml",
     "by_country": {
-      "JP": "clash-JP.yaml",
-      "TW": "clash-TW.yaml",
-      "KR": "clash-KR.yaml",
-      "HK": "clash-HK.yaml",
       "US": "clash-US.yaml",
-      "IT": "clash-IT.yaml",
-      "DE": "clash-DE.yaml",
+      "CA": "clash-CA.yaml",
       "NL": "clash-NL.yaml",
-      "FI": "clash-FI.yaml",
-      "FR": "clash-FR.yaml",
-      "SG": "clash-SG.yaml",
-      "LT": "clash-LT.yaml",
+      "GB": "clash-GB.yaml",
+      "DE": "clash-DE.yaml",
       "ES": "clash-ES.yaml",
-      "SE": "clash-SE.yaml"
+      "CH": "clash-CH.yaml"
     }
   },
   "address": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-verified.yaml"
