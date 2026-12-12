@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇨🇳台 · 4 节点 · 2026-12-12 09:07
+# 按国家拆分 · 🇨🇳台 · 7 节点 · 2026-12-12 07:59
 
 'port': 7890
 'socks-port': 7891
@@ -7,33 +7,50 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'client-fingerprint': 'chrome'
-  'name': '🇨🇳台 TW Hsinchu 197ms #02'
-  'password': '0324fbc29561'
+- 'client-fingerprint': 'firefox'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇨🇳台 TW Chang-hua 455ms #158'
+  'network': 'tcp'
   'port': 443
-  'server': 'mfjh645drfj1dr6j5.df6h451rh.xin'
-  'skip-cert-verify': true
-  'sni': 'px.ads.linkedin.com'
-  'type': 'anytls'
+  'reality-opts':
+    'public-key': '5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I'
+    'short-id': '67e88077ab331caa'
+  'server': '154.9.247.40'
+  'servername': 'www.cloudflare.com'
+  'tls': true
+  'type': 'vless'
   'udp': true
-- 'name': '🇨🇳台 TW Taichung 203ms #03'
-  'password': '2902c46c8493'
+  'uuid': '3963f2bd-4aea-4461-b8e5-d485c76de9ce'
+- 'name': '🇨🇳台 TW Taipei 520ms #184'
+  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
   'port': 443
+  'server': '160.187.100.109'
+  'skip-cert-verify': true
+  'sni': 'vpn-tw-002.fastervpn.world'
+  'type': 'hysteria2'
+- 'name': '🇨🇳台 TW Taipei 520ms #185'
+  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+  'port': 443
+  'server': '103.115.109.49'
+  'skip-cert-verify': true
+  'sni': 't.me'
+  'type': 'hysteria2'
+- 'name': '🇨🇳台 TW Taipei 567ms #201'
+  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+  'port': 443
+  'server': 'vpn-tw-002.fastervpn.world'
+  'skip-cert-verify': true
+  'sni': 'whatsapp.com'
+  'type': 'hysteria2'
+- 'name': '🇨🇳台 TW Yuanlin 774ms #232'
   'server': 'er8u54dh.df6h451rh.xin'
-  'skip-cert-verify': true
-  'sni': 'px.ads.linkedin.com'
-  'type': 'anytls'
-  'udp': true
-- 'client-fingerprint': 'chrome'
-  'name': '🇨🇳台 TW SanchongDistrict 260ms #04'
-  'password': '0324fbc29561'
   'port': 443
-  'server': 'a54ge.df6h451rh.xin'
-  'skip-cert-verify': true
-  'sni': 'docs.microsoft.com'
   'type': 'anytls'
+  'password': '2902c46c8493'
   'udp': true
-- 'name': '🇨🇳台 TW Taichung 554ms #12'
+  'sni': 'px.ads.linkedin.com'
+  'skip-cert-verify': true
+- 'name': '🇨🇳台 TW Changhua 850ms #239'
   'server': 'rtifgjdr.df6h451rh.xin'
   'port': 443
   'type': 'anytls'
@@ -41,59 +58,103 @@
   'udp': true
   'sni': 'docs.microsoft.com'
   'skip-cert-verify': true
+- 'name': '🇨🇳台 TW Changhua 3361ms #301'
+  'server': 'mfjh645drfj1dr6j5.df6h451rh.xin'
+  'port': 443
+  'type': 'anytls'
+  'password': '0324fbc29561'
+  'client-fingerprint': 'chrome'
+  'udp': true
+  'sni': 'px.ads.linkedin.com'
+  'skip-cert-verify': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
+  - '⚡ 低延迟'
   - '🔒 加密节点'
   - '⚠️ 明文代理'
+  - '🇨🇳 台湾池'
   - 'DIRECT'
-  - '🇨🇳台 TW Hsinchu 197ms #02'
-  - '🇨🇳台 TW Taichung 203ms #03'
-  - '🇨🇳台 TW SanchongDistrict 260ms #04'
-  - '🇨🇳台 TW Taichung 554ms #12'
+  - '🇨🇳台 TW Chang-hua 455ms #158'
+  - '🇨🇳台 TW Taipei 520ms #184'
+  - '🇨🇳台 TW Taipei 520ms #185'
+  - '🇨🇳台 TW Taipei 567ms #201'
+  - '🇨🇳台 TW Yuanlin 774ms #232'
+  - '🇨🇳台 TW Changhua 850ms #239'
+  - '🇨🇳台 TW Changhua 3361ms #301'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW Hsinchu 197ms #02'
-  - '🇨🇳台 TW Taichung 203ms #03'
-  - '🇨🇳台 TW SanchongDistrict 260ms #04'
-  - '🇨🇳台 TW Taichung 554ms #12'
+  - '🇨🇳台 TW Chang-hua 455ms #158'
+  - '🇨🇳台 TW Taipei 520ms #184'
+  - '🇨🇳台 TW Taipei 520ms #185'
+  - '🇨🇳台 TW Taipei 567ms #201'
+  - '🇨🇳台 TW Yuanlin 774ms #232'
+  - '🇨🇳台 TW Changhua 850ms #239'
+  - '🇨🇳台 TW Changhua 3361ms #301'
   'url': 'http://www.gstatic.com/generate_204'
-  'interval': 300
-  'tolerance': 60
+  'interval': 90
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '⚡ 低延迟'
+  'type': 'url-test'
+  'proxies':
+  - '🇨🇳台 TW Chang-hua 455ms #158'
+  - '🇨🇳台 TW Taipei 520ms #184'
+  - '🇨🇳台 TW Taipei 520ms #185'
+  - '🇨🇳台 TW Taipei 567ms #201'
+  - '🇨🇳台 TW Yuanlin 774ms #232'
+  - '🇨🇳台 TW Changhua 850ms #239'
+  - '🇨🇳台 TW Changhua 3361ms #301'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 60
+  'tolerance': 30
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '🇨🇳 台湾池'
+  'type': 'url-test'
+  'proxies':
+  - '🇨🇳台 TW Chang-hua 455ms #158'
+  - '🇨🇳台 TW Taipei 520ms #184'
+  - '🇨🇳台 TW Taipei 520ms #185'
+  - '🇨🇳台 TW Taipei 567ms #201'
+  - '🇨🇳台 TW Yuanlin 774ms #232'
+  - '🇨🇳台 TW Changhua 850ms #239'
+  - '🇨🇳台 TW Changhua 3361ms #301'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 120
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
 - 'name': '🔒 加密节点'
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇨🇳台 TW Hsinchu 197ms #02'
-  - '🇨🇳台 TW Taichung 203ms #03'
-  - '🇨🇳台 TW SanchongDistrict 260ms #04'
-  - '🇨🇳台 TW Taichung 554ms #12'
-- 'name': '⚠️ 明文代理'
-  'type': 'select'
-  'proxies':
-  - 'DIRECT'
-- 'name': '🇨🇳 台湾池'
-  'type': 'url-test'
-  'proxies':
-  - '🇨🇳台 TW Hsinchu 197ms #02'
-  - '🇨🇳台 TW Taichung 203ms #03'
-  - '🇨🇳台 TW SanchongDistrict 260ms #04'
-  - '🇨🇳台 TW Taichung 554ms #12'
-  'url': 'http://www.gstatic.com/generate_204'
-  'interval': 300
-  'tolerance': 60
+  - '🇨🇳台 TW Chang-hua 455ms #158'
+  - '🇨🇳台 TW Taipei 520ms #184'
+  - '🇨🇳台 TW Taipei 520ms #185'
+  - '🇨🇳台 TW Taipei 567ms #201'
+  - '🇨🇳台 TW Yuanlin 774ms #232'
+  - '🇨🇳台 TW Changhua 850ms #239'
+  - '🇨🇳台 TW Changhua 3361ms #301'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW Hsinchu 197ms #02'
-  - '🇨🇳台 TW Taichung 203ms #03'
-  - '🇨🇳台 TW SanchongDistrict 260ms #04'
-  - '🇨🇳台 TW Taichung 554ms #12'
+  - '🇨🇳台 TW Chang-hua 455ms #158'
+  - '🇨🇳台 TW Taipei 520ms #184'
+  - '🇨🇳台 TW Taipei 520ms #185'
+  - '🇨🇳台 TW Taipei 567ms #201'
+  - '🇨🇳台 TW Yuanlin 774ms #232'
+  - '🇨🇳台 TW Changhua 850ms #239'
+  - '🇨🇳台 TW Changhua 3361ms #301'
   'url': 'https://www.openai.com/cdn-cgi/trace'
-  'interval': 300
+  'interval': 180
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
 - 'name': '🌍 国外媒体'
   'type': 'select'
   'proxies':

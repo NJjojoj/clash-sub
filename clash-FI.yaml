@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇫🇮 · 2 节点 · 2026-12-12 09:07
+# 按国家拆分 · 🇫🇮 · 5 节点 · 2026-12-12 07:59
 
 'port': 7890
 'socks-port': 7891
@@ -7,24 +7,26 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'client-fingerprint': 'qq'
-  'grpc-opts':
-    'grpc-mode': 'gun'
-    'grpc-service-name': 'lqf494l6wg00q71y'
-  'name': '🇫🇮 FI Helsinki 688ms #24'
-  'network': 'grpc'
+- 'type': 'vless'
+  'name': '🇫🇮 FI Helsinki 389ms #133'
+  'server': '178.214.125.6'
   'port': 443
-  'server': '187.55.160.179'
-  'servername': 'alder-fen.cdn.cachefleet.com'
-  'tls': true
-  'type': 'vless'
+  'uuid': 'bf225196-3a09-4611-ac57-195e4aeb5804'
+  'flow': 'xtls-rprx-vision'
   'udp': true
-  'uuid': '7335723e-8a3e-450e-a192-8c6164c10b97'
-- 'name': '🇫🇮 FI Helsinki 807ms #36'
+  'tls': true
+  'servername': '7k2mx9qvwp.mail.ru'
+  'sni': '7k2mx9qvwp.mail.ru'
+  'skip-cert-verify': false
+  'client-fingerprint': 'firefox'
+  'reality-opts':
+    'public-key': 'ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY'
+    'short-id': '6172ba9cffe9c22f'
+- 'name': '🇫🇮 FI Helsinki 453ms #157'
   'server': 'swe4.mlbaz.ir'
   'port': 8880
   'type': 'vless'
-  'uuid': '719b9ff5-1b25-47a1-8ff1-8d8109246c7c'
+  'uuid': '237563d5-7a43-4b10-b8c3-e456e974cc31'
   'tls': false
   'encryption': 'mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4'
   'network': 'http'
@@ -36,39 +38,100 @@
       'Host':
       - 'ajax.googleapis.com'
   'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇫🇮 FI Helsinki 585ms #204'
+  'password': 'DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY='
+  'port': 40647
+  'server': '213.176.92.148'
+  'type': 'ss'
+- 'name': '🇫🇮 FI Helsinki 621ms #215'
+  'server': '201.24.125.191'
+  'port': 25570
+  'type': 'vless'
+  'uuid': '740b9c33-3f1a-4269-bd09-a9fa7e4a80c1'
+  'tls': true
+  'packet-encoding': 'xudp'
+  'flow': 'xtls-rprx-vision'
+  'reality-opts':
+    'public-key': 'qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA'
+    'short-id': '43dcff53849b81e6'
+  'servername': 'kookas.fi'
+  'client-fingerprint': 'firefox'
+  'network': 'tcp'
+  'udp': true
+- 'encryption': 'mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4'
+  'http-opts':
+    'headers':
+      'Host':
+      - 'ajax.googleapis.com'
+    'method': 'GET'
+    'path':
+    - '/'
+  'name': '🇫🇮 FI Helsinki 2004ms #286'
+  'network': 'http'
+  'port': 8880
+  'server': 'swe4.mlbaz.ir'
+  'tls': false
+  'type': 'vless'
+  'udp': true
+  'uuid': '719b9ff5-1b25-47a1-8ff1-8d8109246c7c'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
+  - '⚡ 低延迟'
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇫🇮 FI Helsinki 688ms #24'
-  - '🇫🇮 FI Helsinki 807ms #36'
+  - '🇫🇮 FI Helsinki 389ms #133'
+  - '🇫🇮 FI Helsinki 453ms #157'
+  - '🇫🇮 FI Helsinki 585ms #204'
+  - '🇫🇮 FI Helsinki 621ms #215'
+  - '🇫🇮 FI Helsinki 2004ms #286'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇫🇮 FI Helsinki 688ms #24'
-  - '🇫🇮 FI Helsinki 807ms #36'
+  - '🇫🇮 FI Helsinki 389ms #133'
+  - '🇫🇮 FI Helsinki 453ms #157'
+  - '🇫🇮 FI Helsinki 585ms #204'
+  - '🇫🇮 FI Helsinki 621ms #215'
+  - '🇫🇮 FI Helsinki 2004ms #286'
   'url': 'http://www.gstatic.com/generate_204'
-  'interval': 300
-  'tolerance': 60
+  'interval': 90
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '⚡ 低延迟'
+  'type': 'url-test'
+  'proxies':
+  - '🇫🇮 FI Helsinki 389ms #133'
+  - '🇫🇮 FI Helsinki 453ms #157'
+  - '🇫🇮 FI Helsinki 585ms #204'
+  - '🇫🇮 FI Helsinki 621ms #215'
+  - '🇫🇮 FI Helsinki 2004ms #286'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 60
+  'tolerance': 30
+  'lazy': false
+  'max-failed-times': 3
 - 'name': '🔒 加密节点'
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇫🇮 FI Helsinki 688ms #24'
-  - '🇫🇮 FI Helsinki 807ms #36'
-- 'name': '⚠️ 明文代理'
-  'type': 'select'
-  'proxies':
-  - 'DIRECT'
+  - '🇫🇮 FI Helsinki 389ms #133'
+  - '🇫🇮 FI Helsinki 453ms #157'
+  - '🇫🇮 FI Helsinki 585ms #204'
+  - '🇫🇮 FI Helsinki 621ms #215'
+  - '🇫🇮 FI Helsinki 2004ms #286'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
   'url': 'https://www.openai.com/cdn-cgi/trace'
-  'interval': 300
+  'interval': 180
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
 - 'name': '🌍 国外媒体'
   'type': 'select'
   'proxies':

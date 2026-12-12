@@ -1,0 +1,100 @@
+# 按国家拆分 · ZA · 2 节点 · 2026-12-12 07:59
+
+'port': 7890
+'socks-port': 7891
+'allow-lan': false
+'mode': 'rule'
+'log-level': 'info'
+'ipv6': false
+'proxies':
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🏴 ZA Johannesburg 500ms #178'
+  'password': 'aduB9HGxQHjA2SBMRjkHX6'
+  'port': 443
+  'server': '102.37.156.224'
+  'type': 'ss'
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🏴 ZA Johannesburg 505ms #180'
+  'password': 'Xsy8Ox4yOV3xLlpxtjzs3X'
+  'port': 16233
+  'server': '102.133.165.160'
+  'type': 'ss'
+  'udp': true
+'proxy-groups':
+- 'name': '🚀 节点选择'
+  'type': 'select'
+  'proxies':
+  - '♻️ 自动选择'
+  - '⚡ 低延迟'
+  - '🔒 加密节点'
+  - '⚠️ 明文代理'
+  - 'DIRECT'
+  - '🏴 ZA Johannesburg 500ms #178'
+  - '🏴 ZA Johannesburg 505ms #180'
+- 'name': '♻️ 自动选择'
+  'type': 'url-test'
+  'proxies': &id001
+  - '🏴 ZA Johannesburg 500ms #178'
+  - '🏴 ZA Johannesburg 505ms #180'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 90
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '⚡ 低延迟'
+  'type': 'url-test'
+  'proxies':
+  - '🏴 ZA Johannesburg 500ms #178'
+  - '🏴 ZA Johannesburg 505ms #180'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 60
+  'tolerance': 30
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '🔒 加密节点'
+  'type': 'select'
+  'proxies':
+  - '♻️ 自动选择'
+  - '🏴 ZA Johannesburg 500ms #178'
+  - '🏴 ZA Johannesburg 505ms #180'
+- 'name': '🤖 AI 服务'
+  'type': 'url-test'
+  'proxies': *id001
+  'url': 'https://www.openai.com/cdn-cgi/trace'
+  'interval': 180
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '🌍 国外媒体'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - '♻️ 自动选择'
+  - 'DIRECT'
+- 'name': '📲 电报消息'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - '♻️ 自动选择'
+  - 'DIRECT'
+- 'name': '🐟 漏网之鱼'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - 'DIRECT'
+'rules':
+- 'DOMAIN-SUFFIX,openai.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-KEYWORD,telegram,📲 电报消息'
+- 'DOMAIN-SUFFIX,t.me,📲 电报消息'
+- 'DOMAIN-SUFFIX,youtube.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,googlevideo.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'GEOIP,LAN,DIRECT,no-resolve'
+- 'GEOIP,CN,DIRECT'
+- 'MATCH,🐟 漏网之鱼'

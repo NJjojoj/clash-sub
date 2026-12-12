@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇪🇸 · 3 节点 · 2026-12-12 01:12
+# 按国家拆分 · 🇪🇸 · 5 节点 · 2026-12-12 07:59
 
 'port': 7890
 'socks-port': 7891
@@ -7,63 +7,97 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇪🇸 ES Madrid 228ms #151'
-  'server': '5.188.181.201'
-  'port': 9037
-  'type': 'ss'
-  'cipher': 'aes-256-cfb'
-  'password': 'TN2YqghxeFDKZfLU'
-  'udp': true
-- 'name': '🇪🇸 ES Madrid 248ms #196'
-  'server': '5.188.181.201'
-  'port': 9019
-  'type': 'ss'
-  'cipher': 'aes-256-cfb'
-  'password': 'GA9KzeEgvfxNrgmM'
-  'udp': true
-- 'name': '🇪🇸 ES Madrid 249ms #201'
-  'server': '5.188.181.201'
-  'port': 9029
-  'type': 'ss'
-  'cipher': 'aes-256-cfb'
+- 'cipher': 'aes-256-cfb'
+  'name': '🇪🇸 ES Madrid 215ms #34'
   'password': 'dU3DSNS8wYPXzEKw'
+  'port': 9029
+  'server': '5.188.181.201'
+  'type': 'ss'
   'udp': true
+- 'cipher': 'aes-256-cfb'
+  'name': '🇪🇸 ES Madrid 216ms #35'
+  'password': 'BwcAUZk8hUFAkDGN'
+  'port': 9031
+  'server': '5.188.181.201'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-cfb'
+  'name': '🇪🇸 ES Madrid 256ms #70'
+  'password': 'M3t2ZEQcMGRWBjRa'
+  'port': 9011
+  'server': '5.188.181.201'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-cfb'
+  'name': '🇪🇸 ES Madrid 267ms #84'
+  'password': 'EXN3S3eQpjE7EJu8'
+  'port': 9027
+  'server': '5.188.181.201'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇪🇸 ES Barcelona 276ms #94'
+  'password': 'qItG8SueYQcP'
+  'port': 443
+  'server': '108.181.121.170'
+  'type': 'ss'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
+  - '⚡ 低延迟'
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇪🇸 ES Madrid 228ms #151'
-  - '🇪🇸 ES Madrid 248ms #196'
-  - '🇪🇸 ES Madrid 249ms #201'
+  - '🇪🇸 ES Madrid 215ms #34'
+  - '🇪🇸 ES Madrid 216ms #35'
+  - '🇪🇸 ES Madrid 256ms #70'
+  - '🇪🇸 ES Madrid 267ms #84'
+  - '🇪🇸 ES Barcelona 276ms #94'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇪🇸 ES Madrid 228ms #151'
-  - '🇪🇸 ES Madrid 248ms #196'
-  - '🇪🇸 ES Madrid 249ms #201'
+  - '🇪🇸 ES Madrid 215ms #34'
+  - '🇪🇸 ES Madrid 216ms #35'
+  - '🇪🇸 ES Madrid 256ms #70'
+  - '🇪🇸 ES Madrid 267ms #84'
+  - '🇪🇸 ES Barcelona 276ms #94'
   'url': 'http://www.gstatic.com/generate_204'
-  'interval': 300
-  'tolerance': 60
+  'interval': 90
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '⚡ 低延迟'
+  'type': 'url-test'
+  'proxies':
+  - '🇪🇸 ES Madrid 215ms #34'
+  - '🇪🇸 ES Madrid 216ms #35'
+  - '🇪🇸 ES Madrid 256ms #70'
+  - '🇪🇸 ES Madrid 267ms #84'
+  - '🇪🇸 ES Barcelona 276ms #94'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 60
+  'tolerance': 30
+  'lazy': false
+  'max-failed-times': 3
 - 'name': '🔒 加密节点'
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇪🇸 ES Madrid 228ms #151'
-  - '🇪🇸 ES Madrid 248ms #196'
-  - '🇪🇸 ES Madrid 249ms #201'
-- 'name': '⚠️ 明文代理'
-  'type': 'select'
-  'proxies':
-  - 'DIRECT'
+  - '🇪🇸 ES Madrid 215ms #34'
+  - '🇪🇸 ES Madrid 216ms #35'
+  - '🇪🇸 ES Madrid 256ms #70'
+  - '🇪🇸 ES Madrid 267ms #84'
+  - '🇪🇸 ES Barcelona 276ms #94'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
   'url': 'https://www.openai.com/cdn-cgi/trace'
-  'interval': 300
+  'interval': 180
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
 - 'name': '🌍 国外媒体'
   'type': 'select'
   'proxies':

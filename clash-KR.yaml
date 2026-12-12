@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇰🇷 · 2 节点 · 2026-12-12 09:07
+# 按国家拆分 · 🇰🇷 · 6 节点 · 2026-12-12 07:59
 
 'port': 7890
 'socks-port': 7891
@@ -7,40 +7,111 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇰🇷 KR Suwon 293ms #05'
-  'type': 'socks5'
-  'server': '121.169.46.116'
-  'port': 1090
-- 'name': '🇰🇷 KR UljinCounty 307ms #07'
-  'type': 'socks5'
-  'server': '183.106.215.208'
-  'port': 1080
+- 'name': '🇰🇷 KR Seoul 560ms #199'
+  'password': 'maintell'
+  'port': 2053
+  'server': '152.70.237.123'
+  'skip-cert-verify': true
+  'sni': '152.70.237.123'
+  'type': 'hysteria2'
+- 'name': '🇰🇷 KR Seoul 567ms #202'
+  'password': '1671a252e2a97dc2bda4e515475931da'
+  'port': 50160
+  'server': '132.226.226.189'
+  'skip-cert-verify': true
+  'sni': 'www.bing.com'
+  'type': 'hysteria2'
+- 'cipher': 'aes-256-cfb'
+  'name': '🇰🇷 KR Gwangmyeong 627ms #217'
+  'password': '1234!@#$'
+  'port': 1774
+  'server': '49.254.204.134'
+  'type': 'ss'
+  'udp': true
+- 'name': '🇰🇷 KR Chuncheon 705ms #227'
+  'password': '3d7634af8cb2c6cb4bac1c0efad8b43d'
+  'port': 50160
+  'server': '152.67.200.82'
+  'skip-cert-verify': true
+  'sni': '152-67-200-82.liao.kdns.fr'
+  'type': 'hysteria2'
+- 'name': '🇰🇷 KR Chuncheon 777ms #233'
+  'password': '1beb216e3f60aea9555dae60d219a5ca'
+  'port': 50160
+  'server': '152-69-231-175.liao.kdns.fr'
+  'skip-cert-verify': true
+  'sni': '152-69-231-175.liao.kdns.fr'
+  'type': 'hysteria2'
+- 'name': '🇰🇷 KR Chuncheon 1602ms #275'
+  'network': 'ws'
+  'port': 25555
+  'server': '152.69.226.63'
+  'tls': false
+  'type': 'vless'
+  'uuid': '27c5483f-17f4-48ae-9a04-def53d88440d'
+  'ws-opts':
+    'path': '/'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
+  - '⚡ 低延迟'
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
+  - '🇰🇷 KR Seoul 560ms #199'
+  - '🇰🇷 KR Seoul 567ms #202'
+  - '🇰🇷 KR Gwangmyeong 627ms #217'
+  - '🇰🇷 KR Chuncheon 705ms #227'
+  - '🇰🇷 KR Chuncheon 777ms #233'
+  - '🇰🇷 KR Chuncheon 1602ms #275'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
-  'proxies':
-  - '🇰🇷 KR Suwon 293ms #05'
-  - '🇰🇷 KR UljinCounty 307ms #07'
+  'proxies': &id001
+  - '🇰🇷 KR Seoul 560ms #199'
+  - '🇰🇷 KR Seoul 567ms #202'
+  - '🇰🇷 KR Gwangmyeong 627ms #217'
+  - '🇰🇷 KR Chuncheon 705ms #227'
+  - '🇰🇷 KR Chuncheon 777ms #233'
+  - '🇰🇷 KR Chuncheon 1602ms #275'
   'url': 'http://www.gstatic.com/generate_204'
-  'interval': 300
-  'tolerance': 60
+  'interval': 90
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '⚡ 低延迟'
+  'type': 'url-test'
+  'proxies':
+  - '🇰🇷 KR Seoul 560ms #199'
+  - '🇰🇷 KR Seoul 567ms #202'
+  - '🇰🇷 KR Gwangmyeong 627ms #217'
+  - '🇰🇷 KR Chuncheon 705ms #227'
+  - '🇰🇷 KR Chuncheon 777ms #233'
+  - '🇰🇷 KR Chuncheon 1602ms #275'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 60
+  'tolerance': 30
+  'lazy': false
+  'max-failed-times': 3
 - 'name': '🔒 加密节点'
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-- 'name': '⚠️ 明文代理'
-  'type': 'select'
-  'proxies':
-  - 'DIRECT'
-  - '🇰🇷 KR Suwon 293ms #05'
-  - '🇰🇷 KR UljinCounty 307ms #07'
+  - '🇰🇷 KR Seoul 560ms #199'
+  - '🇰🇷 KR Seoul 567ms #202'
+  - '🇰🇷 KR Gwangmyeong 627ms #217'
+  - '🇰🇷 KR Chuncheon 705ms #227'
+  - '🇰🇷 KR Chuncheon 777ms #233'
+  - '🇰🇷 KR Chuncheon 1602ms #275'
+- 'name': '🤖 AI 服务'
+  'type': 'url-test'
+  'proxies': *id001
+  'url': 'https://www.openai.com/cdn-cgi/trace'
+  'interval': 180
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
 - 'name': '🌍 国外媒体'
   'type': 'select'
   'proxies':

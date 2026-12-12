@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇫🇷 · 4 节点 · 2026-12-12 09:07
+# 按国家拆分 · 🇫🇷 · 11 节点 · 2026-12-12 07:59
 
 'port': 7890
 'socks-port': 7891
@@ -7,32 +7,65 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇫🇷 FR Gravelines 882ms #39'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇫🇷 FR Paris 248ms #55'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '167.17.64.27'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇫🇷 FR Paris 267ms #85'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '23.162.152.22'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇫🇷 FR Paris 267ms #86'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '167.17.64.22'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇫🇷 FR Paris 272ms #88'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '167.17.64.175'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇫🇷 FR Paris 273ms #90'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '172.99.189.142'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇫🇷 FR Paris 337ms #122'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '38.109.228.110'
+  'type': 'ss'
+- 'name': '🇫🇷 FR Paris 384ms #131'
+  'password': 'github.com/Alvin9999-newpac/fanqiang'
+  'port': 43115
+  'server': '62.210.147.2'
+  'skip-cert-verify': true
+  'sni': 'www.microsoft.com'
+  'type': 'hysteria2'
+- 'name': '🇫🇷 FR Paris 419ms #145'
+  'password': 'dongtaiwang.com'
+  'port': 22000
+  'server': '62.210.124.146'
+  'skip-cert-verify': true
+  'sni': 'www.microsoft.com'
+  'tls': false
+  'type': 'hysteria2'
+- 'name': '🇫🇷 FR Gravelines 472ms #167'
   'port': 6103
   'server': '87.98.174.157'
   'skip-cert-verify': true
   'tls': true
   'type': 'http'
   'udp': true
-- 'type': 'vless'
-  'name': '🇫🇷 FR Aulnay-sous-Bois 933ms #45'
-  'server': '194.76.146.25'
-  'port': 443
-  'uuid': '92e8d9dc-8e3b-4f81-a278-d18c6bf1b962'
-  'udp': true
-  'tls': true
-  'servername': 'app-base-njw3ky.pages.dev'
-  'sni': 'app-base-njw3ky.pages.dev'
-  'skip-cert-verify': false
-  'alpn':
-  - 'http/1.1'
-  'client-fingerprint': 'chrome'
-  'network': 'ws'
-  'ws-opts':
-    'path': '/ws?ip=194.76.146.25:443fp=chrome'
-    'headers':
-      'Host': 'app-base-njw3ky.pages.dev'
-- 'name': '🇫🇷 FR LaBazoge 951ms #49'
+- 'name': '🇫🇷 FR LaBazoge 552ms #194'
   'type': 'http'
   'server': '80.15.99.54'
   'port': 8090
@@ -43,7 +76,7 @@
   - 'h3'
   'auth-str': 'dongtaiwang.com'
   'down': '55 Mbps'
-  'name': '🇫🇷 FR Paris 1965ms #101'
+  'name': '🇫🇷 FR Paris 1860ms #283'
   'port': 24667
   'protocol': 'udp'
   'server': '62.210.70.191'
@@ -56,36 +89,80 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
+  - '⚡ 低延迟'
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇫🇷 FR Aulnay-sous-Bois 933ms #45'
-  - '🇫🇷 FR Paris 1965ms #101'
+  - '🇫🇷 FR Paris 248ms #55'
+  - '🇫🇷 FR Paris 267ms #85'
+  - '🇫🇷 FR Paris 267ms #86'
+  - '🇫🇷 FR Paris 272ms #88'
+  - '🇫🇷 FR Paris 273ms #90'
+  - '🇫🇷 FR Paris 337ms #122'
+  - '🇫🇷 FR Paris 384ms #131'
+  - '🇫🇷 FR Paris 419ms #145'
+  - '🇫🇷 FR Paris 1860ms #283'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇫🇷 FR Aulnay-sous-Bois 933ms #45'
-  - '🇫🇷 FR Paris 1965ms #101'
+  - '🇫🇷 FR Paris 248ms #55'
+  - '🇫🇷 FR Paris 267ms #85'
+  - '🇫🇷 FR Paris 267ms #86'
+  - '🇫🇷 FR Paris 272ms #88'
+  - '🇫🇷 FR Paris 273ms #90'
+  - '🇫🇷 FR Paris 337ms #122'
+  - '🇫🇷 FR Paris 384ms #131'
+  - '🇫🇷 FR Paris 419ms #145'
+  - '🇫🇷 FR Paris 1860ms #283'
   'url': 'http://www.gstatic.com/generate_204'
-  'interval': 300
-  'tolerance': 60
+  'interval': 90
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '⚡ 低延迟'
+  'type': 'url-test'
+  'proxies':
+  - '🇫🇷 FR Paris 248ms #55'
+  - '🇫🇷 FR Paris 267ms #85'
+  - '🇫🇷 FR Paris 267ms #86'
+  - '🇫🇷 FR Paris 272ms #88'
+  - '🇫🇷 FR Paris 273ms #90'
+  - '🇫🇷 FR Paris 337ms #122'
+  - '🇫🇷 FR Paris 384ms #131'
+  - '🇫🇷 FR Paris 419ms #145'
+  - '🇫🇷 FR Paris 1860ms #283'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 60
+  'tolerance': 30
+  'lazy': false
+  'max-failed-times': 3
 - 'name': '🔒 加密节点'
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇫🇷 FR Aulnay-sous-Bois 933ms #45'
-  - '🇫🇷 FR Paris 1965ms #101'
+  - '🇫🇷 FR Paris 248ms #55'
+  - '🇫🇷 FR Paris 267ms #85'
+  - '🇫🇷 FR Paris 267ms #86'
+  - '🇫🇷 FR Paris 272ms #88'
+  - '🇫🇷 FR Paris 273ms #90'
+  - '🇫🇷 FR Paris 337ms #122'
+  - '🇫🇷 FR Paris 384ms #131'
+  - '🇫🇷 FR Paris 419ms #145'
+  - '🇫🇷 FR Paris 1860ms #283'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇫🇷 FR Gravelines 882ms #39'
-  - '🇫🇷 FR LaBazoge 951ms #49'
+  - '🇫🇷 FR Gravelines 472ms #167'
+  - '🇫🇷 FR LaBazoge 552ms #194'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
   'url': 'https://www.openai.com/cdn-cgi/trace'
-  'interval': 300
+  'interval': 180
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
 - 'name': '🌍 国外媒体'
   'type': 'select'
   'proxies':
