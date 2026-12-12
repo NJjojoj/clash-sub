@@ -36,7 +36,9 @@ Clash Verge → 订阅 → 粘贴 → 启用即可。AI 服务（ChatGPT / Claud
 - 本机全量刷新：`python refresh.py`（跑完自动 push）。
 - 仓库私有后 CI 不受影响（GitHub Actions 用自带 GITHUB_TOKEN），订阅 URL 带 token 照常拉取。
 
-## 当前状态（2026-12-12）
+## 当前状态（2026-12-12 22:15）
 
-- 产物 218 节点 / 2996 行；实测 chatgpt / claude / gemini 经 AI 分流秒级可达，国内直连不受影响。
+- 本机全量刷新产物 71 节点（加密 40 / 明文 31）；15 源入池 2239、探测池封顶 1000、连通 92、复验通过 71。
+- 源调整：踢出 kooker（实测仅 1 节点且抓取失败）；新增 myfree=my-free-nodes（86KB/102 节点）、subspeed=sub-speedtest（50KB/26 节点）。
+- 实测 chatgpt / claude / gemini 经 AI 分流可达，国内直连不受影响（此前验证口径）。
 - 本机另有优化 pipeline（`D:\AI\scripts\clash_pipeline.py`）与 15 天定时优化任务。
