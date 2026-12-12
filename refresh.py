@@ -270,8 +270,17 @@ def build_groups(enc_names, plain_names, cc_names):
 
 
 def validate(fn):
-    """生成后自校验：mihomo -t 语法检查 + 关键结构检查。"""
-    r = subprocess.run([MIHOMO, "-t", "-d", os.path.dirname(fn), "-f", fn],
+    """生成后自校验：mihomo -t 语法检查 + 关键结构检查。
+    -t 遇到 GEOIP 规则会找 geoip.metadb，找不到就联网下载（会超时），
+    所以显式指定一个已有 geoip.metadb 的数据目录。
+    """
+    # 校验需要 GEOIP 数据库：本机在 run/，Actions 里脚本 checkout 到仓库根目录（geoip.metadb 已提交）
+    data_dir = HERE
+    for cand in (os.path.join(HERE, "run"), os.path.join(HERE, "_work")):
+        if os.path.exists(os.path.join(cand, "geoip.metadb")):
+            data_dir = cand
+            break
+    r = subprocess.run([MIHOMO, "-t", "-d", data_dir, "-f", fn],
                        capture_output=True, text=True, timeout=120)
     if r.returncode != 0:
         return False, (r.stderr or r.stdout or "")[-500:]
