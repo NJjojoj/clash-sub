@@ -3,7 +3,7 @@ name: Refresh Clash Subscription
 on:
   schedule:
     # 每 6 小时刷新一次（免费额度内，Pawdroid 同款节奏）
-    - cron: "0 */6 * * *"
+    - cron: "0 */3 * * *"
   workflow_dispatch:  # 支持手动触发
 
 permissions:

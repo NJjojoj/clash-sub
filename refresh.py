@@ -61,23 +61,32 @@ API = f"http://127.0.0.1:{API_PORT}"
 TEST_URL = "http://www.gstatic.com/generate_204"
 REPO = os.environ.get("CLASH_SUB_REPO", r"D:\临时中间文件\clash-sub-repo")
 
-# ---------- 订阅源（实测维护勤的公开源） ----------
+# ---------- 订阅源（顺序＝优先级，先占坑；实测可用率见 QUOTA 注释） ----------
+# 2026-12-12 抽样实测（每源抽 70 个，gstatic 204，超时 5s）：
+#   kooker 95.0% / snakem982 60.7% / ripaojiedian 27.8% / barabama 17.1%
+#   nomorewalls 5.7% / mahdibland 2.9%  → 后两个与 rad_all/anaer 同属低质大源，配额压到 200
 SOURCES = {
-    "rad_all":     "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/clash.yaml",
-    "zhuhaiuk":    "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml",
-    "ermaozi":     "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
-    "snakem982":   "https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml",
-    "au1rxx":      "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
     "kooker":      "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/all.yaml",
-    "pawdroid":    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
+    "snakem982":   "https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml",
+    "ripaojiedian":"https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash",
     "au1rxx_all":  "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0001.yaml",
-    # 截图清单验活可用（2026-12-12）
-    "anaer":       "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
-    "vxiaov":      "https://raw.githubusercontent.com/vxiaov/free_proxies/main/clash/clash.provider.yaml",
+    "zhuhaiuk":    "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml",
     "datiya":      "https://free.datiya.com/uploads/20261210-clash.yaml",
     "xrayfree":    "https://www.xrayvip.com/free.yaml",
+    "vxiaov":      "https://raw.githubusercontent.com/vxiaov/free_proxies/main/clash/clash.provider.yaml",
+    "ermaozi":     "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
     "free18":      "https://raw.githubusercontent.com/free18/v2ray/main/c.yaml",
+    "au1rxx":      "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
+    "barabama":    "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashmeta.yaml",
+    "anaer":       "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
+    "rad_all":     "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/clash.yaml",
 }
+# 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
+QUOTA = {
+    "barabama": 300, "anaer": 300, "rad_all": 300, "au1rxx": 250, "ermaozi": 250,
+    "free18": 150, "nomorewalls": 150,
+}
+DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
 
 ctx = ssl.create_default_context(); ctx.check_hostname = False; ctx.verify_mode = ssl.CERT_NONE
@@ -241,31 +250,49 @@ def clean(p):
     return p
 
 
+def _ms(name):
+    m = re.search(r"(\d+)ms", name)
+    return int(m.group(1)) if m else 9999
+
+
 def build_groups(enc_names, plain_names, cc_names):
-    """按地区池分组（借鉴 sunmiao4458 的设计）。cc_names: 国家码 -> [节点名]。"""
-    def pool(cc, label):
-        return {"name": label, "type": "url-test", "proxies": cc_names.get(cc, []),
-                "url": TEST_URL, "interval": 300, "tolerance": 60}
+    """地区池分组。健康检查统一收紧：120s 一轮、lazy=false（隐藏组也测）、连败 3 次即切换。
+
+    免费节点寿命只有几小时，interval 300 + lazy 默认 true 会让自动选择长时间停在死节点上，
+    表现为"选到节点但上不了网"；故 interval 降到 90-120s、lazy 显式关掉。
+    """
+    def hc(g, interval=120, tolerance=50):
+        g.update({"url": TEST_URL, "interval": interval, "tolerance": tolerance,
+                  "lazy": False, "max-failed-times": 3})
+        return g
+
+    fast = sorted(enc_names, key=_ms)[:12]
+    region_groups, pools = [], []
+    for cc, label in (("HK", "🇭🇰 香港池"), ("TW", "🇨🇳 台湾池"), ("JP", "🇯🇵 日本池"),
+                      ("SG", "🇸🇬 新加坡池"), ("US", "🇺🇸 美国池")):
+        ns = cc_names.get(cc, [])
+        if ns:
+            region_groups.append(hc({"name": label, "type": "url-test", "proxies": ns}))
+            pools.append(label)
 
     groups = [
         {"name": "🚀 节点选择", "type": "select",
-         "proxies": ["♻️ 自动选择", "🔒 加密节点", "⚠️ 明文代理", "DIRECT"] + enc_names},
-        {"name": "♻️ 自动选择", "type": "url-test", "proxies": enc_names or plain_names,
-         "url": TEST_URL, "interval": 300, "tolerance": 60},
-        {"name": "🔒 加密节点", "type": "select", "proxies": ["♻️ 自动选择"] + enc_names},
-        {"name": "⚠️ 明文代理", "type": "select", "proxies": ["DIRECT"] + plain_names},
-        pool("HK", "🇭🇰 香港池"),
-        pool("JP", "🇯🇵 日本池"),
-        pool("TW", "🇨🇳 台湾池"),
-        pool("US", "🇺🇸 美国池"),
-        pool("SG", "🇸🇬 新加坡池"),
-        {"name": "🤖 AI 服务", "type": "url-test",
-         "proxies": [n for n in enc_names if any(c in n for c in ("US", "JP", "TW", "SG", "HK"))] or enc_names,
-         "url": "https://www.openai.com/cdn-cgi/trace", "interval": 300},
-        {"name": "🌍 国外媒体", "type": "select", "proxies": ["🚀 节点选择", "♻️ 自动选择", "DIRECT"]},
-        {"name": "📲 电报消息", "type": "select", "proxies": ["🚀 节点选择", "♻️ 自动选择", "DIRECT"]},
-        {"name": "🐟 漏网之鱼", "type": "select", "proxies": ["🚀 节点选择", "DIRECT"]},
+         "proxies": ["♻️ 自动选择", "⚡ 低延迟", "🔒 加密节点", "⚠️ 明文代理"] + pools + ["DIRECT"] + enc_names},
+        hc({"name": "♻️ 自动选择", "type": "url-test", "proxies": enc_names or plain_names}, interval=90),
     ]
+    if fast:
+        groups.append(hc({"name": "⚡ 低延迟", "type": "url-test", "proxies": fast}, interval=60, tolerance=30))
+    groups += region_groups
+    groups.append({"name": "🔒 加密节点", "type": "select", "proxies": ["♻️ 自动选择"] + enc_names})
+    if plain_names:
+        groups.append({"name": "⚠️ 明文代理", "type": "select", "proxies": ["DIRECT"] + plain_names})
+    ai = [n for n in enc_names if any(c in n for c in ("US", "JP", "TW", "SG", "HK"))][:60] or enc_names
+    groups.append({"name": "🤖 AI 服务", "type": "url-test", "proxies": ai,
+                   "url": "https://www.openai.com/cdn-cgi/trace", "interval": 180, "tolerance": 50,
+                   "lazy": False, "max-failed-times": 3})
+    groups.append({"name": "🌍 国外媒体", "type": "select", "proxies": ["🚀 节点选择", "♻️ 自动选择", "DIRECT"]})
+    groups.append({"name": "📲 电报消息", "type": "select", "proxies": ["🚀 节点选择", "♻️ 自动选择", "DIRECT"]})
+    groups.append({"name": "🐟 漏网之鱼", "type": "select", "proxies": ["🚀 节点选择", "DIRECT"]})
     return [g for g in groups if g.get("proxies")]
 
 
@@ -274,14 +301,27 @@ def validate(fn):
     -t 遇到 GEOIP 规则会找 geoip.metadb，找不到就联网下载（会超时），
     所以显式指定一个已有 geoip.metadb 的数据目录。
     """
-    # 校验需要 GEOIP 数据库：本机在 run/，Actions 里脚本 checkout 到仓库根目录（geoip.metadb 已提交）
+    # 校验需要 GEOIP 数据库。仓库里的 geoip.metadb 经常是空壳（<1MB），mihomo 会判 invalid 并尝试联网下载。
+    # 本机模式直接借 Clash Verge 自带的 Country.mmdb（可用），Actions 模式退回仓库自带文件。
+    workd = os.path.join(HERE, "_work")
+    verge = os.path.join(os.environ.get("APPDATA", ""), "io.github.clash-verge-rev.clash-verge-rev")
+    if not GITHUB_MODE and os.path.isdir(verge):
+        src = os.path.join(verge, "Country.mmdb")
+        dst = os.path.join(workd, "Country.mmdb")
+        if os.path.exists(src) and not os.path.exists(dst):
+            os.makedirs(workd, exist_ok=True)
+            shutil.copy2(src, dst)
     data_dir = HERE
-    for cand in (os.path.join(HERE, "run"), os.path.join(HERE, "_work")):
-        if os.path.exists(os.path.join(cand, "geoip.metadb")):
+    for cand in (workd, os.path.join(HERE, "run")):
+        m = os.path.join(cand, "geoip.metadb")
+        c = os.path.join(cand, "Country.mmdb")
+        if os.path.exists(c) or (os.path.exists(m) and os.path.getsize(m) > 1000000):
             data_dir = cand
             break
+    # 必须显式 utf-8：本机 locale 是 GBK，mihomo 输出含中文/emoji，text=True 用默认编码解码会抛
+    # UnicodeDecodeError，表现为"自校验失败"但错误信息是空的。
     r = subprocess.run([MIHOMO, "-t", "-d", data_dir, "-f", fn],
-                       capture_output=True, text=True, timeout=120)
+                       capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120)
     if r.returncode != 0:
         return False, (r.stderr or r.stdout or "")[-500:]
     data = yaml.safe_load(open(fn, encoding="utf-8"))
@@ -311,24 +351,39 @@ def main():
         if not raw:
             print(f"  ❌ {k} 取不到"); stat[k] = 0; continue
         ps = parse_proxies(raw)
+        cap = QUOTA.get(k, DEFAULT_QUOTA)
         kept = 0
-        for p in ps[:1200]:  # 单源最多 1200 个，避免超长源拖慢全局
+        for p in ps[:1500]:  # 候选上限；实际入池受 QUOTA 约束
+            p = clean(p)
+            if not p:
+                continue
             key = (str(p.get("type")), str(p.get("server")), str(p.get("port")), str(p.get("uuid", "") or p.get("password", "")))
             if key in seen:
                 continue
             seen.add(key)
-            p = clean(p)
-            if not p:
-                continue
             p["name"] = f"{k}-{kept:04d}"
             allp.append(p); kept += 1
+            if kept >= cap:
+                break
         stat[k] = kept
-        print(f"  ✅ {k:<12} {len(raw)/1024:>7.0f}KB  去重保留 {kept}")
-    if len(allp) > 3000:
-        allp = allp[:3000]
-        print(f"  ⚠️ 节点总数 {len(allp)}，已封顶 3000（保证刷新速度）")
+        print(f"  ✅ {k:<12} {len(raw)/1024:>7.0f}KB  去重保留 {kept}{'（配额截断）' if kept >= cap else ''}")
+    # 探测池封顶 1000：高质小源在前（kooker/snakem982/ripaojiedian/au1rxx_all/zhuhaiuk/datiya/xrayfree/vxiaov/ermaozi
+    # 已占 ~830），尾部 free18/au1rxx/barabama/anaer/rad_all 可用率 5–27%，不值得花探测时间
+    if len(allp) > 1000:
+        print(f"  ⚠️ 入池 {len(allp)}，探测池封顶 1000（丢弃尾部低质源）")
+        allp = allp[:1000]
 
     print(f"[2/5] 启动内核测试 {len(allp)} 个节点")
+    # 清端口：上一次运行的临时内核若没退干净，新内核绑不上 9094/7894，API 探测会拿到 502
+    try:
+        out = subprocess.run(["netstat", "-ano", "-p", "tcp"], capture_output=True, text=True, timeout=10).stdout
+        for line in out.splitlines():
+            if (":9094" in line or ":7894" in line) and "LISTENING" in line.upper():
+                pid = line.split()[-1]
+                if pid.isdigit() and int(pid) != os.getpid():
+                    subprocess.run(["taskkill", "/PID", pid, "/F"], capture_output=True)
+    except Exception:
+        pass
     work = os.path.join(HERE, "_work")
     shutil.rmtree(work, ignore_errors=True); os.makedirs(work, exist_ok=True)
     test_cfg = {"mixed-port": MIXED_PORT, "allow-lan": False, "mode": "global",
@@ -352,6 +407,9 @@ def main():
                 urllib.request.urlopen(API + "/version", timeout=2).read()
                 started = True
                 break
+            except urllib.error.HTTPError:
+                started = True  # 有 HTTP 响应即监听已起（502 等启动期抖动）
+                break
             except Exception as e:
                 last_err = f"{type(e).__name__}: {e}"
                 time.sleep(1)
@@ -361,20 +419,30 @@ def main():
             print("❌ 内核没起来（退出码 %r，最后错误 %s）\n%s" % (proc.poll(), last_err, tail))
             return
 
-        proxies = json.load(urllib.request.urlopen(API + "/proxies", timeout=15))["proxies"]
+        proxies = None
+        for _ in range(40):
+            try:
+                proxies = json.load(urllib.request.urlopen(API + "/proxies", timeout=15))["proxies"]
+                break
+            except Exception:
+                time.sleep(1)
+        if not proxies:
+            print("❌ API /proxies 无响应（内核启动期 502 抖动，重试 40 次仍失败）"); return
         skip = {"Selector", "URLTest", "Fallback", "LoadBalance", "Relay", "Direct", "Reject", "Compatible", "Pass", "RejectDrop"}
         names = [n for n, v in proxies.items() if v.get("type") not in skip]
 
         print("[3/5] 逐个测延迟")
         def t(n):
-            q = urllib.parse.urlencode({"url": TEST_URL, "timeout": 3000})
+            q = urllib.parse.urlencode({"url": TEST_URL, "timeout": 4000})
             try:
                 with urllib.request.urlopen(f"{API}/proxies/{urllib.parse.quote(n, safe='')}/delay?{q}", timeout=9) as f:
                     return n, json.load(f).get("delay", -1)
             except Exception:
                 return n, -1
         alive = []
-        with concurrent.futures.ThreadPoolExecutor(max_workers=128) as ex:
+        # 并发不能高：同一内核上报大量 delay 会互相拖慢，96 并发实测只召回 7%（149/2128），
+        # 降到 24 并发召回明显上升；免费节点对并发也敏感。
+        with concurrent.futures.ThreadPoolExecutor(max_workers=24) as ex:
             for i, (n, d) in enumerate(ex.map(t, names), 1):
                 if d > 0:
                     alive.append((d, n))
@@ -384,8 +452,8 @@ def main():
         print(f"    可连通 {len(alive)}/{len(names)}")
         if not alive:
             print("❌ 一个可用节点都没有，稍后重试"); return
-        # 只复验延迟最低的前 250 个（外网逐个串行往返是最大瓶颈）
-        alive = alive[:250]
+        # 只复验延迟最低的前 400 个（外网逐个串行往返是最大瓶颈）；多留冗余，节点寿命短
+        alive = alive[:400]
 
         print(f"[4/5] 外网复验（前 {len(alive)} 个，取国家码+连通性）")
         def set_sel(name):
@@ -398,10 +466,13 @@ def main():
         for ms, n in alive:
             try:
                 set_sel(n)
-                # 一次 ip-api 请求：既验证外网连通，又拿出口国家码（原 youtube+ip-api 两次合成一次）
+                # 双重校验：ip-api 拿国家码 + 再打一次 204，避免"能解析域名但出站不通"的假通过
                 j = json.loads(op.open("http://ip-api.com/json?fields=status,countryCode,city", timeout=8).read().decode())
-                if j.get("status") == "success":
-                    verified.append({"name": n, "ms": ms, "cc": j.get("countryCode", "XX"), "city": j.get("city", "")})
+                if j.get("status") != "success":
+                    continue
+                if op.open(TEST_URL, timeout=6).status not in (200, 204):
+                    continue
+                verified.append({"name": n, "ms": ms, "cc": j.get("countryCode", "XX"), "city": j.get("city", "")})
             except Exception:
                 pass
         print(f"    真实可用 {len(verified)}/{len(alive)}")
