@@ -66,7 +66,6 @@ REPO = os.environ.get("CLASH_SUB_REPO", r"D:\临时中间文件\clash-sub-repo")
 #   kooker 95.0% / snakem982 60.7% / ripaojiedian 27.8% / barabama 17.1%
 #   nomorewalls 5.7% / mahdibland 2.9%  → 后两个与 rad_all/anaer 同属低质大源，配额压到 200
 SOURCES = {
-    "kooker":      "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/all.yaml",
     "snakem982":   "https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml",
     "ripaojiedian":"https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash",
     "au1rxx_all":  "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0001.yaml",
@@ -80,11 +79,14 @@ SOURCES = {
     "barabama":    "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashmeta.yaml",
     "anaer":       "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
     "rad_all":     "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/clash.yaml",
+    # 2026-12-12 20:35 新增：myfree=my-free-nodes（6h 更新，高质）；subspeed=sub-speedtest front.yaml（vless ws，带延迟名）
+    "myfree":      "https://raw.githubusercontent.com/yugezhang27-bit/my-free-nodes/main/clash.yaml",
+    "subspeed":    "https://raw.githubusercontent.com/evangrubb/sub-speedtest/main/front.yaml",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
     "barabama": 300, "anaer": 300, "rad_all": 300, "au1rxx": 250, "ermaozi": 250,
-    "free18": 150, "nomorewalls": 150,
+    "free18": 150, "myfree": 200, "subspeed": 150,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]

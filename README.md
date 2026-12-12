@@ -4,7 +4,7 @@
 
 ## 工作流程
 
-1. **抓取**：14 个源（kooker / snakem982 / ripaojiedian 在前，低产源 nomorewalls / mahdibland 已踢出；barabama / aer / rad_all 配额 300）
+1. **抓取**：15 个源（snakem982 / ripaojiedian 在前；2026-12-12 踢出 kooker——实测只剩 1 节点且抓取失败；新增 myfree=my-free-nodes、subspeed=sub-speedtest；barabama / anaer / rad_all 配额 300）
 2. **测活**：临时 mihomo 实例并发 24、超时 4s，探测池封顶 1000
 3. **复验**：外网目标二次 204 确认真实可达
 4. **输出**：`clash-verified.yaml`（全量主订阅）+ `clash-<国家码>.yaml`（按国家拆分）+ `manifest.json`（各源存留率统计）

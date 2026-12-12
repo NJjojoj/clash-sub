@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇫🇷 · 11 节点 · 2026-12-12 07:59
+# 按国家拆分 · 🇫🇷 · 4 节点 · 2026-12-12 22:16
 
 'port': 7890
 'socks-port': 7891
@@ -7,76 +7,32 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 248ms #55'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '167.17.64.27'
-  'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 267ms #85'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '23.162.152.22'
-  'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 267ms #86'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '167.17.64.22'
-  'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 272ms #88'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '167.17.64.175'
-  'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 273ms #90'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '172.99.189.142'
-  'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 337ms #122'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '38.109.228.110'
-  'type': 'ss'
-- 'name': '🇫🇷 FR Paris 384ms #131'
-  'password': 'github.com/Alvin9999-newpac/fanqiang'
-  'port': 43115
-  'server': '62.210.147.2'
+- 'name': '🇫🇷 FR Gravelines 997ms #23'
+  'type': 'http'
+  'server': '87.98.174.157'
+  'port': 6103
+  'username': 'null'
+  'password': 'null'
+  'tls': true
   'skip-cert-verify': true
-  'sni': 'www.microsoft.com'
-  'type': 'hysteria2'
-- 'name': '🇫🇷 FR Paris 419ms #145'
-  'password': 'dongtaiwang.com'
-  'port': 22000
-  'server': '62.210.124.146'
-  'skip-cert-verify': true
-  'sni': 'www.microsoft.com'
-  'tls': false
-  'type': 'hysteria2'
-- 'name': '🇫🇷 FR Gravelines 472ms #167'
+- 'name': '🇫🇷 FR Gravelines 1705ms #40'
   'port': 6103
   'server': '87.98.174.157'
   'skip-cert-verify': true
   'tls': true
   'type': 'http'
   'udp': true
-- 'name': '🇫🇷 FR LaBazoge 552ms #194'
+- 'name': '🇫🇷 FR Angers 1877ms #44'
   'type': 'http'
-  'server': '80.15.99.54'
+  'server': '80.124.109.22'
   'port': 8090
   'tls': true
-  'sni': '80.15.99.54'
   'skip-cert-verify': true
 - 'alpn':
   - 'h3'
   'auth-str': 'dongtaiwang.com'
   'down': '55 Mbps'
-  'name': '🇫🇷 FR Paris 1860ms #283'
+  'name': '🇫🇷 FR Paris 3418ms #67'
   'port': 24667
   'protocol': 'udp'
   'server': '62.210.70.191'
@@ -93,27 +49,11 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇫🇷 FR Paris 248ms #55'
-  - '🇫🇷 FR Paris 267ms #85'
-  - '🇫🇷 FR Paris 267ms #86'
-  - '🇫🇷 FR Paris 272ms #88'
-  - '🇫🇷 FR Paris 273ms #90'
-  - '🇫🇷 FR Paris 337ms #122'
-  - '🇫🇷 FR Paris 384ms #131'
-  - '🇫🇷 FR Paris 419ms #145'
-  - '🇫🇷 FR Paris 1860ms #283'
+  - '🇫🇷 FR Paris 3418ms #67'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇫🇷 FR Paris 248ms #55'
-  - '🇫🇷 FR Paris 267ms #85'
-  - '🇫🇷 FR Paris 267ms #86'
-  - '🇫🇷 FR Paris 272ms #88'
-  - '🇫🇷 FR Paris 273ms #90'
-  - '🇫🇷 FR Paris 337ms #122'
-  - '🇫🇷 FR Paris 384ms #131'
-  - '🇫🇷 FR Paris 419ms #145'
-  - '🇫🇷 FR Paris 1860ms #283'
+  - '🇫🇷 FR Paris 3418ms #67'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -122,15 +62,7 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇫🇷 FR Paris 248ms #55'
-  - '🇫🇷 FR Paris 267ms #85'
-  - '🇫🇷 FR Paris 267ms #86'
-  - '🇫🇷 FR Paris 272ms #88'
-  - '🇫🇷 FR Paris 273ms #90'
-  - '🇫🇷 FR Paris 337ms #122'
-  - '🇫🇷 FR Paris 384ms #131'
-  - '🇫🇷 FR Paris 419ms #145'
-  - '🇫🇷 FR Paris 1860ms #283'
+  - '🇫🇷 FR Paris 3418ms #67'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -140,21 +72,14 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇫🇷 FR Paris 248ms #55'
-  - '🇫🇷 FR Paris 267ms #85'
-  - '🇫🇷 FR Paris 267ms #86'
-  - '🇫🇷 FR Paris 272ms #88'
-  - '🇫🇷 FR Paris 273ms #90'
-  - '🇫🇷 FR Paris 337ms #122'
-  - '🇫🇷 FR Paris 384ms #131'
-  - '🇫🇷 FR Paris 419ms #145'
-  - '🇫🇷 FR Paris 1860ms #283'
+  - '🇫🇷 FR Paris 3418ms #67'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇫🇷 FR Gravelines 472ms #167'
-  - '🇫🇷 FR LaBazoge 552ms #194'
+  - '🇫🇷 FR Gravelines 997ms #23'
+  - '🇫🇷 FR Gravelines 1705ms #40'
+  - '🇫🇷 FR Angers 1877ms #44'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
