@@ -1,0 +1,42 @@
+# clash-sub — Clash 订阅自动刷新
+
+自动从多个免费节点源抓取 → mihomo 实测存活 → 外网复验 → 按国家拆分 → 合并成一份可直接导入 Clash Verge 的订阅文件。GitHub Actions 每 3 小时跑一次，产物自动提交。
+
+## 工作流程
+
+1. **抓取**：14 个源（kooker / snakem982 / ripaojiedian 在前，低产源 nomorewalls / mahdibland 已踢出；barabama / aer / rad_all 配额 300）
+2. **测活**：临时 mihomo 实例并发 24、超时 4s，探测池封顶 1000
+3. **复验**：外网目标二次 204 确认真实可达
+4. **输出**：`clash-verified.yaml`（全量主订阅）+ `clash-<国家码>.yaml`（按国家拆分）+ `manifest.json`（各源存留率统计）
+
+## 使用
+
+订阅 URL（仓库私有，需带 token）：
+
+```
+https://NJjojoj:<token>@raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-verified.yaml
+```
+
+Clash Verge → 订阅 → 粘贴 → 启用即可。AI 服务（ChatGPT / Claude / Gemini）分流由 Verge 的 override 层维护，不在本仓库产物里。
+
+## 文件说明
+
+| 文件 | 作用 |
+| --- | --- |
+| `refresh.py` | 刷新脚本，本机（Windows，用 Verge 内核）与 Actions（Linux mihomo）双模式 |
+| `.github/workflows/refresh.yml` | CI：cron 每 3 小时 + 手动 dispatch |
+| `clash-verified.yaml` | 主订阅（加密 + 明文节点） |
+| `clash-<国家码>.yaml` | 按国家拆分（US/NL/JP/SG/TW…） |
+| `manifest.json` | 元数据：更新时间、各源存留、各国节点数 |
+| `geoip.metadb` | mihomo 测活用的 GeoIP 数据库 |
+
+## 维护
+
+- 免费节点寿命以小时计，订阅里节点名的延迟是抓取那刻的值，导入后以 Verge 实测为准。
+- 本机全量刷新：`python refresh.py`（跑完自动 push）。
+- 仓库私有后 CI 不受影响（GitHub Actions 用自带 GITHUB_TOKEN），订阅 URL 带 token 照常拉取。
+
+## 当前状态（2026-12-12）
+
+- 产物 218 节点 / 2996 行；实测 chatgpt / claude / gemini 经 AI 分流秒级可达，国内直连不受影响。
+- 本机另有优化 pipeline（`D:\AI\scripts\clash_pipeline.py`）与 15 天定时优化任务。
