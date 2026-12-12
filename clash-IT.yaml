@@ -1,0 +1,169 @@
+# 按国家拆分 · 🇮🇹 · 10 节点 · 2026-12-12 09:07
+
+'port': 7890
+'socks-port': 7891
+'allow-lan': false
+'mode': 'rule'
+'log-level': 'info'
+'ipv6': false
+'proxies':
+- 'name': '🇮🇹 IT Milan 541ms #11'
+  'server': '202.50.253.27'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 556ms #13'
+  'server': '202.50.253.45'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 566ms #14'
+  'server': '202.50.253.90'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 572ms #15'
+  'server': '202.50.253.63'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 585ms #16'
+  'server': '202.50.253.18'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 592ms #17'
+  'server': '202.50.253.54'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 614ms #18'
+  'server': '202.50.253.72'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 617ms #19'
+  'server': '202.50.253.36'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 1522ms #81'
+  'server': '202.50.253.81'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 1892ms #97'
+  'server': '202.50.253.99'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+'proxy-groups':
+- 'name': '🚀 节点选择'
+  'type': 'select'
+  'proxies':
+  - '♻️ 自动选择'
+  - '🔒 加密节点'
+  - '⚠️ 明文代理'
+  - 'DIRECT'
+  - '🇮🇹 IT Milan 541ms #11'
+  - '🇮🇹 IT Milan 556ms #13'
+  - '🇮🇹 IT Milan 566ms #14'
+  - '🇮🇹 IT Milan 572ms #15'
+  - '🇮🇹 IT Milan 585ms #16'
+  - '🇮🇹 IT Milan 592ms #17'
+  - '🇮🇹 IT Milan 614ms #18'
+  - '🇮🇹 IT Milan 617ms #19'
+  - '🇮🇹 IT Milan 1522ms #81'
+  - '🇮🇹 IT Milan 1892ms #97'
+- 'name': '♻️ 自动选择'
+  'type': 'url-test'
+  'proxies': &id001
+  - '🇮🇹 IT Milan 541ms #11'
+  - '🇮🇹 IT Milan 556ms #13'
+  - '🇮🇹 IT Milan 566ms #14'
+  - '🇮🇹 IT Milan 572ms #15'
+  - '🇮🇹 IT Milan 585ms #16'
+  - '🇮🇹 IT Milan 592ms #17'
+  - '🇮🇹 IT Milan 614ms #18'
+  - '🇮🇹 IT Milan 617ms #19'
+  - '🇮🇹 IT Milan 1522ms #81'
+  - '🇮🇹 IT Milan 1892ms #97'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 300
+  'tolerance': 60
+- 'name': '🔒 加密节点'
+  'type': 'select'
+  'proxies':
+  - '♻️ 自动选择'
+  - '🇮🇹 IT Milan 541ms #11'
+  - '🇮🇹 IT Milan 556ms #13'
+  - '🇮🇹 IT Milan 566ms #14'
+  - '🇮🇹 IT Milan 572ms #15'
+  - '🇮🇹 IT Milan 585ms #16'
+  - '🇮🇹 IT Milan 592ms #17'
+  - '🇮🇹 IT Milan 614ms #18'
+  - '🇮🇹 IT Milan 617ms #19'
+  - '🇮🇹 IT Milan 1522ms #81'
+  - '🇮🇹 IT Milan 1892ms #97'
+- 'name': '⚠️ 明文代理'
+  'type': 'select'
+  'proxies':
+  - 'DIRECT'
+- 'name': '🤖 AI 服务'
+  'type': 'url-test'
+  'proxies': *id001
+  'url': 'https://www.openai.com/cdn-cgi/trace'
+  'interval': 300
+- 'name': '🌍 国外媒体'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - '♻️ 自动选择'
+  - 'DIRECT'
+- 'name': '📲 电报消息'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - '♻️ 自动选择'
+  - 'DIRECT'
+- 'name': '🐟 漏网之鱼'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - 'DIRECT'
+'rules':
+- 'DOMAIN-SUFFIX,openai.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-KEYWORD,telegram,📲 电报消息'
+- 'DOMAIN-SUFFIX,t.me,📲 电报消息'
+- 'DOMAIN-SUFFIX,youtube.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,googlevideo.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'GEOIP,LAN,DIRECT,no-resolve'
+- 'GEOIP,CN,DIRECT'
+- 'MATCH,🐟 漏网之鱼'

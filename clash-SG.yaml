@@ -1,0 +1,125 @@
+# 按国家拆分 · 🇸🇬 · 3 节点 · 2026-12-12 09:07
+
+'port': 7890
+'socks-port': 7891
+'allow-lan': false
+'mode': 'rule'
+'log-level': 'info'
+'ipv6': false
+'proxies':
+- 'type': 'vless'
+  'name': '🇸🇬 SG Singapore 921ms #43'
+  'server': '188.164.248.110'
+  'port': 443
+  'uuid': '13134515-adc7-404b-8d2a-f9ad99e8dcbd'
+  'udp': true
+  'tls': true
+  'servername': 'imanvipreserved.pages.dev'
+  'sni': 'imanvipreserved.pages.dev'
+  'skip-cert-verify': false
+  'network': 'ws'
+  'ws-opts':
+    'path': '/'
+    'headers':
+      'Host': 'imanvipreserved.pages.dev'
+- 'name': '🇸🇬 SG Singapore 2199ms #106'
+  'type': 'http'
+  'server': '66.42.49.247'
+  'port': 8443
+  'tls': true
+  'sni': '66.42.49.247'
+  'skip-cert-verify': true
+- 'type': 'vless'
+  'name': '🇸🇬 SG Singapore 2298ms #108'
+  'server': '46.250.231.61'
+  'port': 443
+  'uuid': '0c492b73-98de-4ad2-bbe9-eb25661d17ac'
+  'udp': true
+  'tls': true
+  'servername': 'byyzz.pages.dev'
+  'sni': 'byyzz.pages.dev'
+  'skip-cert-verify': false
+  'client-fingerprint': 'chrome'
+  'network': 'ws'
+  'ws-opts':
+    'path': '/?proxyip=proxyip.oracle.cmliussss.net'
+    'headers':
+      'Host': 'byyzz.pages.dev'
+'proxy-groups':
+- 'name': '🚀 节点选择'
+  'type': 'select'
+  'proxies':
+  - '♻️ 自动选择'
+  - '🔒 加密节点'
+  - '⚠️ 明文代理'
+  - 'DIRECT'
+  - '🇸🇬 SG Singapore 921ms #43'
+  - '🇸🇬 SG Singapore 2298ms #108'
+- 'name': '♻️ 自动选择'
+  'type': 'url-test'
+  'proxies':
+  - '🇸🇬 SG Singapore 921ms #43'
+  - '🇸🇬 SG Singapore 2298ms #108'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 300
+  'tolerance': 60
+- 'name': '🔒 加密节点'
+  'type': 'select'
+  'proxies':
+  - '♻️ 自动选择'
+  - '🇸🇬 SG Singapore 921ms #43'
+  - '🇸🇬 SG Singapore 2298ms #108'
+- 'name': '⚠️ 明文代理'
+  'type': 'select'
+  'proxies':
+  - 'DIRECT'
+  - '🇸🇬 SG Singapore 2199ms #106'
+- 'name': '🇸🇬 新加坡池'
+  'type': 'url-test'
+  'proxies':
+  - '🇸🇬 SG Singapore 921ms #43'
+  - '🇸🇬 SG Singapore 2199ms #106'
+  - '🇸🇬 SG Singapore 2298ms #108'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 300
+  'tolerance': 60
+- 'name': '🤖 AI 服务'
+  'type': 'url-test'
+  'proxies':
+  - '🇸🇬 SG Singapore 921ms #43'
+  - '🇸🇬 SG Singapore 2298ms #108'
+  'url': 'https://www.openai.com/cdn-cgi/trace'
+  'interval': 300
+- 'name': '🌍 国外媒体'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - '♻️ 自动选择'
+  - 'DIRECT'
+- 'name': '📲 电报消息'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - '♻️ 自动选择'
+  - 'DIRECT'
+- 'name': '🐟 漏网之鱼'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - 'DIRECT'
+'rules':
+- 'DOMAIN-SUFFIX,openai.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-KEYWORD,telegram,📲 电报消息'
+- 'DOMAIN-SUFFIX,t.me,📲 电报消息'
+- 'DOMAIN-SUFFIX,youtube.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,googlevideo.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'GEOIP,LAN,DIRECT,no-resolve'
+- 'GEOIP,CN,DIRECT'
+- 'MATCH,🐟 漏网之鱼'

@@ -1,0 +1,68 @@
+name: Refresh Clash Subscription
+
+on:
+  schedule:
+    # 每 6 小时刷新一次（免费额度内，Pawdroid 同款节奏）
+    - cron: "0 */6 * * *"
+  workflow_dispatch:  # 支持手动触发
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-clash-sub
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pyyaml
+
+      - name: Generate subscription
+        env:
+          CLASH_SUB_REPO: ${{ github.workspace }}
+        run: python refresh.py --github
+
+      - name: Validate output
+        run: |
+          test -s clash-verified.yaml
+          python - <<'PY'
+          import yaml, json
+          data = yaml.safe_load(open("clash-verified.yaml", encoding="utf-8"))
+          for key in ("proxies", "proxy-groups", "rules"):
+              if not data.get(key):
+                  raise SystemExit(f"missing key: {key}")
+          names = [p["name"] for p in data["proxies"]]
+          if len(names) != len(set(names)):
+              raise SystemExit("duplicate proxy names")
+          groups = {g["name"]: g for g in data["proxy-groups"]}
+          for name in ("🚀 节点选择", "♻️ 自动选择", "🔒 加密节点", "🤖 AI 服务"):
+              if name not in groups:
+                  raise SystemExit(f"missing group: {name}")
+          m = json.load(open("manifest.json", encoding="utf-8"))
+          print(f"OK: {m['total']} nodes, {m['encrypted']} encrypted, "
+                f"{len(m['by_country'])} countries, updated {m['updated_at']}")
+          PY
+
+      - name: Commit output
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add clash-verified.yaml clash-*.yaml manifest.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "auto refresh $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git push
+          fi

@@ -1,0 +1,799 @@
+# 按国家拆分 · 🇺🇸 · 39 节点 · 2026-12-12 09:07
+
+'port': 7890
+'socks-port': 7891
+'allow-lan': false
+'mode': 'rule'
+'log-level': 'info'
+'ipv6': false
+'proxies':
+- 'alterId': 0
+  'cipher': 'auto'
+  'http-opts':
+    'headers':
+      'Host':
+      - 'down-cdn.dingtalk.com'
+    'method': 'GET'
+    'path':
+    - '/x'
+  'name': '🇺🇸 US Buffalo 525ms #09'
+  'network': 'http'
+  'port': 52080
+  'server': '172.245.106.236'
+  'skip-cert-verify': true
+  'tls': false
+  'type': 'vmess'
+  'udp': true
+  'uuid': '069b590d-895b-4707-bf71-7c204c3f6e77'
+- 'name': '🇺🇸 US Buffalo 538ms #10'
+  'server': '172.245.106.236'
+  'port': 23567
+  'type': 'vmess'
+  'uuid': '94b804fa-f7f0-4105-9544-ec667c876bee'
+  'alterId': 0
+  'cipher': 'auto'
+  'tls': false
+  'alpn':
+  - ''
+  'skip-cert-verify': true
+  'network': 'http'
+  'http-opts':
+    'method': 'GET'
+    'path':
+    - '/x'
+    'headers':
+      'Host':
+      - 'down-cdn.dingtalk.com'
+  'udp': true
+- 'type': 'vless'
+  'name': '🇺🇸 US EastLosAngeles 696ms #25'
+  'server': '144.202.123.69'
+  'port': 443
+  'uuid': '0c492b73-98de-4ad2-bbe9-eb25661d17ac'
+  'udp': true
+  'tls': true
+  'servername': 'byyzz.pages.dev'
+  'sni': 'byyzz.pages.dev'
+  'skip-cert-verify': false
+  'client-fingerprint': 'chrome'
+  'network': 'ws'
+  'ws-opts':
+    'path': '/?proxyip=proxyip.oracle.cmliussss.net'
+    'headers':
+      'Host': 'byyzz.pages.dev'
+- 'type': 'vless'
+  'name': '🇺🇸 US SanJose 796ms #33'
+  'server': '172.66.0.118'
+  'port': 8443
+  'uuid': 'b69cf773-da16-486e-afce-a45b94f998b3'
+  'udp': true
+  'tls': true
+  'servername': 'senflarelink-node-m3bfbn.pages.dev'
+  'sni': 'senflarelink-node-m3bfbn.pages.dev'
+  'skip-cert-verify': false
+  'client-fingerprint': 'chrome'
+  'network': 'ws'
+  'ws-opts':
+    'path': '/flow='
+    'headers':
+      'Host': 'senflarelink-node-m3bfbn.pages.dev'
+- 'name': '🇺🇸 US SanJose 834ms #38'
+  'type': 'http'
+  'server': '38.28.185.166'
+  'port': 443
+  'tls': true
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 948ms #48'
+  'type': 'http'
+  'server': '138.199.35.202'
+  'port': 9002
+  'username': 'null'
+  'password': 'null'
+  'tls': true
+  'sni': '138.199.35.202'
+  'skip-cert-verify': true
+- 'alpn':
+  - 'h3'
+  'client-fingerprint': 'unsafe'
+  'encryption': 'none'
+  'name': '🇺🇸 US NewYork 958ms #50'
+  'network': 'xhttp'
+  'port': 443
+  'server': '188.114.98.0'
+  'servername': 'y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '03e379c4-3598-4741-a67f-3736b5c394d0'
+  'xhttp-opts':
+    'host': 'y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc'
+    'mode': 'auto'
+    'path': '/8cmzT1ynu031eIgNw'
+  'xudp': true
+- 'name': '🇺🇸 US LosAngeles 972ms #52'
+  'type': 'http'
+  'server': '138.199.35.205'
+  'port': 9002
+  'tls': true
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 978ms #53'
+  'server': '72.249.200.68'
+  'port': 8443
+  'type': 'anytls'
+  'password': 'afacef5b14b6e315f63a996d'
+  'udp': true
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US Richardson 1084ms #62'
+  'type': 'vless'
+  'server': '8cc3e3t.us12.safetunn.shop'
+  'port': 443
+  'uuid': '45e66283-51ea-4184-8104-bef27b73b989'
+  'flow': 'xtls-rprx-vision'
+  'udp': true
+  'tls': true
+  'client-fingerprint': 'firefox'
+  'servername': '8cc3e3t.us12.safetunn.shop'
+  'reality-opts':
+    'public-key': '7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI'
+    'short-id': '0fce982486ad9e62'
+- 'type': 'vless'
+  'name': '🇺🇸 US EastLosAngeles 1099ms #65'
+  'server': '185.18.250.252'
+  'port': 443
+  'uuid': 'f77299ea-e13d-417d-8cdc-ce5566dfc94b'
+  'udp': true
+  'tls': true
+  'servername': 'edu.ruangguru.com.r3xxe.eu.cc'
+  'sni': 'edu.ruangguru.com.r3xxe.eu.cc'
+  'skip-cert-verify': false
+  'client-fingerprint': 'chrome'
+  'network': 'ws'
+  'ws-opts':
+    'path': '/nl-tw'
+    'headers':
+      'Host': 'edu.ruangguru.com.r3xxe.eu.cc'
+- 'name': '🇺🇸 US Buffalo 1170ms #68'
+  'server': 'h2.1xu.ccwu.cc'
+  'port': 443
+  'type': 'vless'
+  'uuid': 'ca1c6afd-ec5c-4784-a1c8-9730b9b8d745'
+  'tls': true
+  'alpn':
+  - 'h2'
+  'servername': 'h2.1xu.ccwu.cc'
+  'client-fingerprint': 'chrome'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/fI7TY8M4lXR0IYNj2zxFS6'
+    'host': 'h2.1xu.ccwu.cc'
+    'mode': 'auto'
+  'udp': true
+- 'name': '🇺🇸 US Secaucus 1234ms #71'
+  'server': '153.56.230.6'
+  'port': 443
+  'type': 'vless'
+  'uuid': 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
+  'tls': true
+  'reality-opts':
+    'public-key': 'cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk'
+    'short-id': 'bd8f712209a9c283'
+  'servername': '0592efg.us8.h1clayd.click'
+  'client-fingerprint': 'edge'
+  'network': 'grpc'
+  'grpc-opts':
+    'grpc-mode': 'gun'
+    'grpc-service-name': '99f2107b03f8'
+  'udp': true
+- 'name': '🇺🇸 US Carlstadt 1333ms #74'
+  'server': 'xray-fqer2v7f-workspace-v5kuc1.cloady.io'
+  'port': 443
+  'type': 'vless'
+  'uuid': '04716e85-9051-f320-8d18-a6e4396b80ac'
+  'udp': true
+  'tls': true
+  'servername': 'xray-fqer2v7f-workspace-v5kuc1.cloady.io'
+  'client-fingerprint': 'chrome'
+  'network': 'ws'
+  'ws-opts':
+    'path': '/ffeb22b7540ede98'
+    'headers':
+      'Host': 'xray-fqer2v7f-workspace-v5kuc1.cloady.io'
+- 'name': '🇺🇸 US SantaClara 1391ms #76'
+  'type': 'vmess'
+  'server': '204.12.225.226'
+  'port': 443
+  'uuid': 'ee716238-0808-4db5-a6be-145dab475114'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'avgobeat.org'
+  'network': 'ws'
+  'ws-opts':
+    'path': '/linkvws'
+    'headers':
+      'Host': 'avgobeat.org'
+- 'name': '🇺🇸 US NewYork 1403ms #77'
+  'server': 's3.taiwan-3.ccwu.cc'
+  'port': 443
+  'type': 'vless'
+  'uuid': '0f82ba4b-3a55-468d-bb89-ec2e25e21699'
+  'tls': true
+  'alpn':
+  - 'http/1.1'
+  'servername': 's3.taiwan-3.ccwu.cc'
+  'client-fingerprint': 'android'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/n62obVJjMAsZQoBeO7w'
+    'host': 's3.taiwan-3.ccwu.cc'
+    'mode': 'auto'
+  'udp': true
+- 'name': '🇺🇸 US Buffalo 1420ms #78'
+  'server': 'u1.iran.kz.ci'
+  'port': 443
+  'type': 'vless'
+  'uuid': 'cb08b754-0f7b-40ed-9be0-c4ef00e814eb'
+  'tls': true
+  'alpn':
+  - 'http/1.1'
+  'servername': 'u1.iran.kz.ci'
+  'client-fingerprint': 'android'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/dHDYcThDj41G04x5009'
+    'host': 'u1.iran.kz.ci'
+    'mode': 'auto'
+  'udp': true
+- 'name': '🇺🇸 US Buffalo 1497ms #80'
+  'server': 'k7.huangshang.hidns.co'
+  'port': 443
+  'type': 'vless'
+  'uuid': 'cb08b754-0f7b-40ed-9be0-c4ef00e814eb'
+  'tls': true
+  'alpn':
+  - 'http/1.1'
+  'servername': 'k7.huangshang.hidns.co'
+  'client-fingerprint': 'android'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/dHDYcThDj41G04x5009'
+    'host': 'k7.huangshang.hidns.co'
+    'mode': 'auto'
+  'udp': true
+- 'name': '🇺🇸 US Buffalo 1523ms #82'
+  'server': 'k0.huangshang.hidns.co'
+  'port': 443
+  'type': 'vless'
+  'uuid': 'cb08b754-0f7b-40ed-9be0-c4ef00e814eb'
+  'tls': true
+  'alpn':
+  - 'http/1.1'
+  'servername': 'k0.huangshang.hidns.co'
+  'client-fingerprint': 'android'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/dHDYcThDj41G04x5009'
+    'host': 'k0.huangshang.hidns.co'
+    'mode': 'auto'
+  'udp': true
+- 'name': '🇺🇸 US Buffalo 1560ms #84'
+  'server': 'k5.huangshang.hidns.co'
+  'port': 443
+  'type': 'vless'
+  'uuid': 'cb08b754-0f7b-40ed-9be0-c4ef00e814eb'
+  'tls': true
+  'alpn':
+  - 'http/1.1'
+  'servername': 'k5.huangshang.hidns.co'
+  'client-fingerprint': 'android'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/dHDYcThDj41G04x5009'
+    'host': 'k5.huangshang.hidns.co'
+    'mode': 'auto'
+  'udp': true
+- 'name': '🇺🇸 US LosAngeles 1563ms #85'
+  'type': 'http'
+  'server': '38.28.193.1'
+  'port': 443
+  'tls': true
+  'sni': '38.28.193.1'
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US Buffalo 1577ms #86'
+  'server': 'u5.iran.kz.ci'
+  'port': 443
+  'type': 'vless'
+  'uuid': 'cb08b754-0f7b-40ed-9be0-c4ef00e814eb'
+  'tls': true
+  'alpn':
+  - 'http/1.1'
+  'servername': 'u5.iran.kz.ci'
+  'client-fingerprint': 'android'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/dHDYcThDj41G04x5009'
+    'host': 'u5.iran.kz.ci'
+    'mode': 'auto'
+  'udp': true
+- 'name': '🇺🇸 US NewYork 1649ms #87'
+  'server': 's0.taiwan-3.ccwu.cc'
+  'port': 443
+  'type': 'vless'
+  'uuid': '7f7170aa-567b-49d6-af23-9b9eec82a0bb'
+  'tls': true
+  'alpn':
+  - 'http/1.1'
+  'servername': 's0.taiwan-3.ccwu.cc'
+  'client-fingerprint': 'android'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/n62obVJjMAsZQoBeO7w'
+    'host': 's0.taiwan-3.ccwu.cc'
+    'mode': 'auto'
+  'udp': true
+- 'name': '🇺🇸 US SanJose 1653ms #89'
+  'server': '38.6.222.132'
+  'port': 11008
+  'type': 'hysteria'
+  'auth_str': 'dongtaiwang.com'
+  'auth-str': 'dongtaiwang.com'
+  'up': 11
+  'down': 55
+  'protocol': 'udp'
+  'sni': 'bing.com'
+  'skip-cert-verify': true
+  'alpn':
+  - 'h3'
+  'udp': true
+- 'name': '🇺🇸 US Buffalo 1676ms #91'
+  'server': 'k4.huangshang.hidns.co'
+  'port': 443
+  'type': 'vless'
+  'uuid': 'cb08b754-0f7b-40ed-9be0-c4ef00e814eb'
+  'tls': true
+  'alpn':
+  - 'http/1.1'
+  'servername': 'k4.huangshang.hidns.co'
+  'client-fingerprint': 'android'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/dHDYcThDj41G04x5009'
+    'host': 'k4.huangshang.hidns.co'
+    'mode': 'auto'
+  'udp': true
+- 'name': '🇺🇸 US Buffalo 1710ms #92'
+  'server': 'u0.iran.kz.ci'
+  'port': 443
+  'type': 'vless'
+  'uuid': 'cb08b754-0f7b-40ed-9be0-c4ef00e814eb'
+  'tls': true
+  'alpn':
+  - 'http/1.1'
+  'servername': 'u0.iran.kz.ci'
+  'client-fingerprint': 'android'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/dHDYcThDj41G04x5009'
+    'host': 'u0.iran.kz.ci'
+    'mode': 'auto'
+  'udp': true
+- 'name': '🇺🇸 US Buffalo 1768ms #93'
+  'server': 'u2.iran.kz.ci'
+  'port': 443
+  'type': 'vless'
+  'uuid': 'cb08b754-0f7b-40ed-9be0-c4ef00e814eb'
+  'tls': true
+  'alpn':
+  - 'http/1.1'
+  'servername': 'u2.iran.kz.ci'
+  'client-fingerprint': 'android'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/dHDYcThDj41G04x5009'
+    'host': 'u2.iran.kz.ci'
+    'mode': 'auto'
+  'udp': true
+- 'name': '🇺🇸 US Buffalo 1773ms #94'
+  'server': 'u3.iran.kz.ci'
+  'port': 443
+  'type': 'vless'
+  'uuid': 'cb08b754-0f7b-40ed-9be0-c4ef00e814eb'
+  'tls': true
+  'alpn':
+  - 'http/1.1'
+  'servername': 'u3.iran.kz.ci'
+  'client-fingerprint': 'android'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/dHDYcThDj41G04x5009'
+    'host': 'u3.iran.kz.ci'
+    'mode': 'auto'
+  'udp': true
+- 'name': '🇺🇸 US NewYork 1788ms #95'
+  'server': 'r0.xxd-8.ccwu.cc'
+  'port': 443
+  'type': 'vless'
+  'uuid': '0f82ba4b-3a55-468d-bb89-ec2e25e21699'
+  'tls': true
+  'alpn':
+  - 'http/1.1'
+  'servername': 'r0.xxd-8.ccwu.cc'
+  'client-fingerprint': 'android'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/n62obVJjMAsZQoBeO7w'
+    'host': 'r0.xxd-8.ccwu.cc'
+    'mode': 'auto'
+  'udp': true
+- 'name': '🇺🇸 US Seattle 1904ms #98'
+  'type': 'socks5'
+  'server': '104.168.249.36'
+  'port': 1080
+  'username': 'test123'
+  'password': 'test123'
+- 'alpn':
+  - 'http/1.1'
+  'client-fingerprint': 'android'
+  'name': '🇺🇸 US NewYork 1964ms #100'
+  'network': 'xhttp'
+  'port': 443
+  'server': 's0.taiwan-3.ccwu.cc'
+  'servername': 's0.taiwan-3.ccwu.cc'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '0f82ba4b-3a55-468d-bb89-ec2e25e21699'
+  'xhttp-opts':
+    'host': 's0.taiwan-3.ccwu.cc'
+    'mode': 'auto'
+    'path': '/n62obVJjMAsZQoBeO7w'
+- 'name': '🇺🇸 US NewYork 2127ms #102'
+  'type': 'http'
+  'server': 'brd.superproxy.io'
+  'port': 44445
+  'username': 'brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-178.171.61.129'
+  'password': 'pxcq0elxyl75'
+  'tls': true
+  'sni': 'brd.superproxy.io'
+- 'name': '🇺🇸 US NewYork 2131ms #103'
+  'server': 's3.taiwan-3.ccwu.cc'
+  'port': 443
+  'type': 'vless'
+  'uuid': '7f7170aa-567b-49d6-af23-9b9eec82a0bb'
+  'tls': true
+  'alpn':
+  - 'http/1.1'
+  'servername': 's3.taiwan-3.ccwu.cc'
+  'client-fingerprint': 'android'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/n62obVJjMAsZQoBeO7w'
+    'host': 's3.taiwan-3.ccwu.cc'
+    'mode': 'auto'
+  'udp': true
+- 'name': '🇺🇸 US NewYork 2183ms #105'
+  'server': 'r2.xxd-8.ccwu.cc'
+  'port': 443
+  'type': 'vless'
+  'uuid': '7f7170aa-567b-49d6-af23-9b9eec82a0bb'
+  'tls': true
+  'alpn':
+  - 'http/1.1'
+  'servername': 'r2.xxd-8.ccwu.cc'
+  'client-fingerprint': 'android'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/n62obVJjMAsZQoBeO7w'
+    'host': 'r2.xxd-8.ccwu.cc'
+    'mode': 'auto'
+  'udp': true
+- 'name': '🇺🇸 US Charleston 2338ms #111'
+  'type': 'http'
+  'server': '50.184.176.222'
+  'port': 8090
+  'tls': true
+  'sni': '50.184.176.222'
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US NewYork 2451ms #112'
+  'server': 'g5.c0-8.ccwu.cc'
+  'port': 443
+  'type': 'vless'
+  'uuid': 'e7a235f3-0255-4b62-9155-53d1fcb79e2e'
+  'tls': true
+  'alpn':
+  - 'http/1.1'
+  'servername': 'g5.c0-8.ccwu.cc'
+  'client-fingerprint': 'android'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/YeG2uPgJMiscgv4o'
+    'host': 'g5.c0-8.ccwu.cc'
+    'mode': 'auto'
+  'udp': true
+- 'name': '🇺🇸 US Richardson 2609ms #116'
+  'type': 'vless'
+  'server': '196.196.148.234'
+  'port': 443
+  'uuid': '45e66283-51ea-4184-8104-bef27b73b989'
+  'flow': 'xtls-rprx-vision'
+  'udp': true
+  'tls': true
+  'client-fingerprint': 'firefox'
+  'servername': '8cc3e3t.us12.safetunn.shop'
+  'reality-opts':
+    'public-key': '7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI'
+    'short-id': '0fce982486ad9e62'
+- 'alpn':
+  - 'http/1.1'
+  'client-fingerprint': 'android'
+  'name': '🇺🇸 US NewYork 2771ms #120'
+  'network': 'xhttp'
+  'port': 443
+  'server': 's9.taiwan-3.ccwu.cc'
+  'servername': 's9.taiwan-3.ccwu.cc'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '0f82ba4b-3a55-468d-bb89-ec2e25e21699'
+  'xhttp-opts':
+    'host': 's9.taiwan-3.ccwu.cc'
+    'mode': 'auto'
+    'path': '/n62obVJjMAsZQoBeO7w'
+- 'alpn':
+  - 'http/1.1'
+  'client-fingerprint': 'android'
+  'name': '🇺🇸 US NewYork 2943ms #121'
+  'network': 'xhttp'
+  'port': 443
+  'server': 'f5.w-2.de5.net'
+  'servername': 'f5.w-2.de5.net'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '64911c54-3cac-42ba-9b7d-9627941790d6'
+  'xhttp-opts':
+    'host': 'f5.w-2.de5.net'
+    'mode': 'auto'
+    'path': '/aGiFDmqbm6w6hZ50KkyGk0aBZ4iC'
+'proxy-groups':
+- 'name': '🚀 节点选择'
+  'type': 'select'
+  'proxies':
+  - '♻️ 自动选择'
+  - '🔒 加密节点'
+  - '⚠️ 明文代理'
+  - 'DIRECT'
+  - '🇺🇸 US Buffalo 525ms #09'
+  - '🇺🇸 US Buffalo 538ms #10'
+  - '🇺🇸 US EastLosAngeles 696ms #25'
+  - '🇺🇸 US SanJose 796ms #33'
+  - '🇺🇸 US NewYork 958ms #50'
+  - '🇺🇸 US LosAngeles 978ms #53'
+  - '🇺🇸 US Richardson 1084ms #62'
+  - '🇺🇸 US EastLosAngeles 1099ms #65'
+  - '🇺🇸 US Buffalo 1170ms #68'
+  - '🇺🇸 US Secaucus 1234ms #71'
+  - '🇺🇸 US Carlstadt 1333ms #74'
+  - '🇺🇸 US SantaClara 1391ms #76'
+  - '🇺🇸 US NewYork 1403ms #77'
+  - '🇺🇸 US Buffalo 1420ms #78'
+  - '🇺🇸 US Buffalo 1497ms #80'
+  - '🇺🇸 US Buffalo 1523ms #82'
+  - '🇺🇸 US Buffalo 1560ms #84'
+  - '🇺🇸 US Buffalo 1577ms #86'
+  - '🇺🇸 US NewYork 1649ms #87'
+  - '🇺🇸 US SanJose 1653ms #89'
+  - '🇺🇸 US Buffalo 1676ms #91'
+  - '🇺🇸 US Buffalo 1710ms #92'
+  - '🇺🇸 US Buffalo 1768ms #93'
+  - '🇺🇸 US Buffalo 1773ms #94'
+  - '🇺🇸 US NewYork 1788ms #95'
+  - '🇺🇸 US NewYork 1964ms #100'
+  - '🇺🇸 US NewYork 2131ms #103'
+  - '🇺🇸 US NewYork 2183ms #105'
+  - '🇺🇸 US NewYork 2451ms #112'
+  - '🇺🇸 US Richardson 2609ms #116'
+  - '🇺🇸 US NewYork 2771ms #120'
+  - '🇺🇸 US NewYork 2943ms #121'
+- 'name': '♻️ 自动选择'
+  'type': 'url-test'
+  'proxies':
+  - '🇺🇸 US Buffalo 525ms #09'
+  - '🇺🇸 US Buffalo 538ms #10'
+  - '🇺🇸 US EastLosAngeles 696ms #25'
+  - '🇺🇸 US SanJose 796ms #33'
+  - '🇺🇸 US NewYork 958ms #50'
+  - '🇺🇸 US LosAngeles 978ms #53'
+  - '🇺🇸 US Richardson 1084ms #62'
+  - '🇺🇸 US EastLosAngeles 1099ms #65'
+  - '🇺🇸 US Buffalo 1170ms #68'
+  - '🇺🇸 US Secaucus 1234ms #71'
+  - '🇺🇸 US Carlstadt 1333ms #74'
+  - '🇺🇸 US SantaClara 1391ms #76'
+  - '🇺🇸 US NewYork 1403ms #77'
+  - '🇺🇸 US Buffalo 1420ms #78'
+  - '🇺🇸 US Buffalo 1497ms #80'
+  - '🇺🇸 US Buffalo 1523ms #82'
+  - '🇺🇸 US Buffalo 1560ms #84'
+  - '🇺🇸 US Buffalo 1577ms #86'
+  - '🇺🇸 US NewYork 1649ms #87'
+  - '🇺🇸 US SanJose 1653ms #89'
+  - '🇺🇸 US Buffalo 1676ms #91'
+  - '🇺🇸 US Buffalo 1710ms #92'
+  - '🇺🇸 US Buffalo 1768ms #93'
+  - '🇺🇸 US Buffalo 1773ms #94'
+  - '🇺🇸 US NewYork 1788ms #95'
+  - '🇺🇸 US NewYork 1964ms #100'
+  - '🇺🇸 US NewYork 2131ms #103'
+  - '🇺🇸 US NewYork 2183ms #105'
+  - '🇺🇸 US NewYork 2451ms #112'
+  - '🇺🇸 US Richardson 2609ms #116'
+  - '🇺🇸 US NewYork 2771ms #120'
+  - '🇺🇸 US NewYork 2943ms #121'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 300
+  'tolerance': 60
+- 'name': '🔒 加密节点'
+  'type': 'select'
+  'proxies':
+  - '♻️ 自动选择'
+  - '🇺🇸 US Buffalo 525ms #09'
+  - '🇺🇸 US Buffalo 538ms #10'
+  - '🇺🇸 US EastLosAngeles 696ms #25'
+  - '🇺🇸 US SanJose 796ms #33'
+  - '🇺🇸 US NewYork 958ms #50'
+  - '🇺🇸 US LosAngeles 978ms #53'
+  - '🇺🇸 US Richardson 1084ms #62'
+  - '🇺🇸 US EastLosAngeles 1099ms #65'
+  - '🇺🇸 US Buffalo 1170ms #68'
+  - '🇺🇸 US Secaucus 1234ms #71'
+  - '🇺🇸 US Carlstadt 1333ms #74'
+  - '🇺🇸 US SantaClara 1391ms #76'
+  - '🇺🇸 US NewYork 1403ms #77'
+  - '🇺🇸 US Buffalo 1420ms #78'
+  - '🇺🇸 US Buffalo 1497ms #80'
+  - '🇺🇸 US Buffalo 1523ms #82'
+  - '🇺🇸 US Buffalo 1560ms #84'
+  - '🇺🇸 US Buffalo 1577ms #86'
+  - '🇺🇸 US NewYork 1649ms #87'
+  - '🇺🇸 US SanJose 1653ms #89'
+  - '🇺🇸 US Buffalo 1676ms #91'
+  - '🇺🇸 US Buffalo 1710ms #92'
+  - '🇺🇸 US Buffalo 1768ms #93'
+  - '🇺🇸 US Buffalo 1773ms #94'
+  - '🇺🇸 US NewYork 1788ms #95'
+  - '🇺🇸 US NewYork 1964ms #100'
+  - '🇺🇸 US NewYork 2131ms #103'
+  - '🇺🇸 US NewYork 2183ms #105'
+  - '🇺🇸 US NewYork 2451ms #112'
+  - '🇺🇸 US Richardson 2609ms #116'
+  - '🇺🇸 US NewYork 2771ms #120'
+  - '🇺🇸 US NewYork 2943ms #121'
+- 'name': '⚠️ 明文代理'
+  'type': 'select'
+  'proxies':
+  - 'DIRECT'
+  - '🇺🇸 US SanJose 834ms #38'
+  - '🇺🇸 US LosAngeles 948ms #48'
+  - '🇺🇸 US LosAngeles 972ms #52'
+  - '🇺🇸 US LosAngeles 1563ms #85'
+  - '🇺🇸 US Seattle 1904ms #98'
+  - '🇺🇸 US NewYork 2127ms #102'
+  - '🇺🇸 US Charleston 2338ms #111'
+- 'name': '🇺🇸 美国池'
+  'type': 'url-test'
+  'proxies':
+  - '🇺🇸 US Buffalo 525ms #09'
+  - '🇺🇸 US Buffalo 538ms #10'
+  - '🇺🇸 US EastLosAngeles 696ms #25'
+  - '🇺🇸 US SanJose 796ms #33'
+  - '🇺🇸 US SanJose 834ms #38'
+  - '🇺🇸 US LosAngeles 948ms #48'
+  - '🇺🇸 US NewYork 958ms #50'
+  - '🇺🇸 US LosAngeles 972ms #52'
+  - '🇺🇸 US LosAngeles 978ms #53'
+  - '🇺🇸 US Richardson 1084ms #62'
+  - '🇺🇸 US EastLosAngeles 1099ms #65'
+  - '🇺🇸 US Buffalo 1170ms #68'
+  - '🇺🇸 US Secaucus 1234ms #71'
+  - '🇺🇸 US Carlstadt 1333ms #74'
+  - '🇺🇸 US SantaClara 1391ms #76'
+  - '🇺🇸 US NewYork 1403ms #77'
+  - '🇺🇸 US Buffalo 1420ms #78'
+  - '🇺🇸 US Buffalo 1497ms #80'
+  - '🇺🇸 US Buffalo 1523ms #82'
+  - '🇺🇸 US Buffalo 1560ms #84'
+  - '🇺🇸 US LosAngeles 1563ms #85'
+  - '🇺🇸 US Buffalo 1577ms #86'
+  - '🇺🇸 US NewYork 1649ms #87'
+  - '🇺🇸 US SanJose 1653ms #89'
+  - '🇺🇸 US Buffalo 1676ms #91'
+  - '🇺🇸 US Buffalo 1710ms #92'
+  - '🇺🇸 US Buffalo 1768ms #93'
+  - '🇺🇸 US Buffalo 1773ms #94'
+  - '🇺🇸 US NewYork 1788ms #95'
+  - '🇺🇸 US Seattle 1904ms #98'
+  - '🇺🇸 US NewYork 1964ms #100'
+  - '🇺🇸 US NewYork 2127ms #102'
+  - '🇺🇸 US NewYork 2131ms #103'
+  - '🇺🇸 US NewYork 2183ms #105'
+  - '🇺🇸 US Charleston 2338ms #111'
+  - '🇺🇸 US NewYork 2451ms #112'
+  - '🇺🇸 US Richardson 2609ms #116'
+  - '🇺🇸 US NewYork 2771ms #120'
+  - '🇺🇸 US NewYork 2943ms #121'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 300
+  'tolerance': 60
+- 'name': '🤖 AI 服务'
+  'type': 'url-test'
+  'proxies':
+  - '🇺🇸 US Buffalo 525ms #09'
+  - '🇺🇸 US Buffalo 538ms #10'
+  - '🇺🇸 US EastLosAngeles 696ms #25'
+  - '🇺🇸 US SanJose 796ms #33'
+  - '🇺🇸 US NewYork 958ms #50'
+  - '🇺🇸 US LosAngeles 978ms #53'
+  - '🇺🇸 US Richardson 1084ms #62'
+  - '🇺🇸 US EastLosAngeles 1099ms #65'
+  - '🇺🇸 US Buffalo 1170ms #68'
+  - '🇺🇸 US Secaucus 1234ms #71'
+  - '🇺🇸 US Carlstadt 1333ms #74'
+  - '🇺🇸 US SantaClara 1391ms #76'
+  - '🇺🇸 US NewYork 1403ms #77'
+  - '🇺🇸 US Buffalo 1420ms #78'
+  - '🇺🇸 US Buffalo 1497ms #80'
+  - '🇺🇸 US Buffalo 1523ms #82'
+  - '🇺🇸 US Buffalo 1560ms #84'
+  - '🇺🇸 US Buffalo 1577ms #86'
+  - '🇺🇸 US NewYork 1649ms #87'
+  - '🇺🇸 US SanJose 1653ms #89'
+  - '🇺🇸 US Buffalo 1676ms #91'
+  - '🇺🇸 US Buffalo 1710ms #92'
+  - '🇺🇸 US Buffalo 1768ms #93'
+  - '🇺🇸 US Buffalo 1773ms #94'
+  - '🇺🇸 US NewYork 1788ms #95'
+  - '🇺🇸 US NewYork 1964ms #100'
+  - '🇺🇸 US NewYork 2131ms #103'
+  - '🇺🇸 US NewYork 2183ms #105'
+  - '🇺🇸 US NewYork 2451ms #112'
+  - '🇺🇸 US Richardson 2609ms #116'
+  - '🇺🇸 US NewYork 2771ms #120'
+  - '🇺🇸 US NewYork 2943ms #121'
+  'url': 'https://www.openai.com/cdn-cgi/trace'
+  'interval': 300
+- 'name': '🌍 国外媒体'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - '♻️ 自动选择'
+  - 'DIRECT'
+- 'name': '📲 电报消息'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - '♻️ 自动选择'
+  - 'DIRECT'
+- 'name': '🐟 漏网之鱼'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - 'DIRECT'
+'rules':
+- 'DOMAIN-SUFFIX,openai.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-KEYWORD,telegram,📲 电报消息'
+- 'DOMAIN-SUFFIX,t.me,📲 电报消息'
+- 'DOMAIN-SUFFIX,youtube.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,googlevideo.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'GEOIP,LAN,DIRECT,no-resolve'
+- 'GEOIP,CN,DIRECT'
+- 'MATCH,🐟 漏网之鱼'

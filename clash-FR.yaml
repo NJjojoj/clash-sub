@@ -1,0 +1,121 @@
+# 按国家拆分 · 🇫🇷 · 4 节点 · 2026-12-12 09:07
+
+'port': 7890
+'socks-port': 7891
+'allow-lan': false
+'mode': 'rule'
+'log-level': 'info'
+'ipv6': false
+'proxies':
+- 'name': '🇫🇷 FR Gravelines 882ms #39'
+  'port': 6103
+  'server': '87.98.174.157'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'udp': true
+- 'type': 'vless'
+  'name': '🇫🇷 FR Aulnay-sous-Bois 933ms #45'
+  'server': '194.76.146.25'
+  'port': 443
+  'uuid': '92e8d9dc-8e3b-4f81-a278-d18c6bf1b962'
+  'udp': true
+  'tls': true
+  'servername': 'app-base-njw3ky.pages.dev'
+  'sni': 'app-base-njw3ky.pages.dev'
+  'skip-cert-verify': false
+  'alpn':
+  - 'http/1.1'
+  'client-fingerprint': 'chrome'
+  'network': 'ws'
+  'ws-opts':
+    'path': '/ws?ip=194.76.146.25:443fp=chrome'
+    'headers':
+      'Host': 'app-base-njw3ky.pages.dev'
+- 'name': '🇫🇷 FR LaBazoge 951ms #49'
+  'type': 'http'
+  'server': '80.15.99.54'
+  'port': 8090
+  'tls': true
+  'sni': '80.15.99.54'
+  'skip-cert-verify': true
+- 'alpn':
+  - 'h3'
+  'auth-str': 'dongtaiwang.com'
+  'down': '55 Mbps'
+  'name': '🇫🇷 FR Paris 1965ms #101'
+  'port': 24667
+  'protocol': 'udp'
+  'server': '62.210.70.191'
+  'skip-cert-verify': true
+  'sni': 'bing.com'
+  'type': 'hysteria'
+  'up': '11 Mbps'
+'proxy-groups':
+- 'name': '🚀 节点选择'
+  'type': 'select'
+  'proxies':
+  - '♻️ 自动选择'
+  - '🔒 加密节点'
+  - '⚠️ 明文代理'
+  - 'DIRECT'
+  - '🇫🇷 FR Aulnay-sous-Bois 933ms #45'
+  - '🇫🇷 FR Paris 1965ms #101'
+- 'name': '♻️ 自动选择'
+  'type': 'url-test'
+  'proxies': &id001
+  - '🇫🇷 FR Aulnay-sous-Bois 933ms #45'
+  - '🇫🇷 FR Paris 1965ms #101'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 300
+  'tolerance': 60
+- 'name': '🔒 加密节点'
+  'type': 'select'
+  'proxies':
+  - '♻️ 自动选择'
+  - '🇫🇷 FR Aulnay-sous-Bois 933ms #45'
+  - '🇫🇷 FR Paris 1965ms #101'
+- 'name': '⚠️ 明文代理'
+  'type': 'select'
+  'proxies':
+  - 'DIRECT'
+  - '🇫🇷 FR Gravelines 882ms #39'
+  - '🇫🇷 FR LaBazoge 951ms #49'
+- 'name': '🤖 AI 服务'
+  'type': 'url-test'
+  'proxies': *id001
+  'url': 'https://www.openai.com/cdn-cgi/trace'
+  'interval': 300
+- 'name': '🌍 国外媒体'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - '♻️ 自动选择'
+  - 'DIRECT'
+- 'name': '📲 电报消息'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - '♻️ 自动选择'
+  - 'DIRECT'
+- 'name': '🐟 漏网之鱼'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - 'DIRECT'
+'rules':
+- 'DOMAIN-SUFFIX,openai.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-KEYWORD,telegram,📲 电报消息'
+- 'DOMAIN-SUFFIX,t.me,📲 电报消息'
+- 'DOMAIN-SUFFIX,youtube.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,googlevideo.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'GEOIP,LAN,DIRECT,no-resolve'
+- 'GEOIP,CN,DIRECT'
+- 'MATCH,🐟 漏网之鱼'
