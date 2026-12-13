@@ -1,4 +1,4 @@
-# 按国家拆分 · LT · 2 节点 · 2026-12-13 19:35
+# 按国家拆分 · LT · 2 节点 · 2026-12-13 22:20
 
 'port': 7890
 'socks-port': 7891
@@ -7,7 +7,7 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🏴 LT Vilnius 1846ms #54'
+- 'name': '🏴 LT Vilnius 1818ms #41'
   'server': '45.15.179.54'
   'port': 443
   'type': 'vless'
@@ -20,7 +20,7 @@
   'client-fingerprint': 'chrome'
   'network': 'tcp'
   'udp': true
-- 'name': '🏴 LT Vilnius 2111ms #59'
+- 'name': '🏴 LT Vilnius 2554ms #55'
   'server': 'bdc5a0t.lt3.h1clayd.click'
   'port': 443
   'type': 'vless'
@@ -40,15 +40,14 @@
   - '♻️ 自动选择'
   - '⚡ 低延迟'
   - '🔒 加密节点'
-  - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🏴 LT Vilnius 1846ms #54'
-  - '🏴 LT Vilnius 2111ms #59'
+  - '🏴 LT Vilnius 1818ms #41'
+  - '🏴 LT Vilnius 2554ms #55'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🏴 LT Vilnius 1846ms #54'
-  - '🏴 LT Vilnius 2111ms #59'
+  - '🏴 LT Vilnius 1818ms #41'
+  - '🏴 LT Vilnius 2554ms #55'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -57,8 +56,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🏴 LT Vilnius 1846ms #54'
-  - '🏴 LT Vilnius 2111ms #59'
+  - '🏴 LT Vilnius 1818ms #41'
+  - '🏴 LT Vilnius 2554ms #55'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -68,8 +67,8 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🏴 LT Vilnius 1846ms #54'
-  - '🏴 LT Vilnius 2111ms #59'
+  - '🏴 LT Vilnius 1818ms #41'
+  - '🏴 LT Vilnius 2554ms #55'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
@@ -102,8 +101,8 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
 - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
@@ -119,9 +118,27 @@
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gist.github.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,discord.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,github.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,objects.githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'

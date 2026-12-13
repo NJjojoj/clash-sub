@@ -512,10 +512,11 @@ def main():
              "DOMAIN-SUFFIX,api.openai.com,🤖 AI 服务",
              "DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务", "DOMAIN-SUFFIX,claude.ai,🤖 AI 服务",
              "DOMAIN-SUFFIX,claude.com,🤖 AI 服务",
-             # Google 系 AI 国内实测直连可达（gemini/aistudio/generativelanguage），不走代理
+             # Google 系 AI：网页版（gemini.google.com / aistudio.google.com）国内可直连，
+             # API 端点 generativelanguage.googleapis.com 直连受限，仍走 AI 分组
              "DOMAIN-SUFFIX,gemini.google.com,DIRECT",
              "DOMAIN-SUFFIX,aistudio.google.com,DIRECT",
-             "DOMAIN-SUFFIX,generativelanguage.googleapis.com,DIRECT",
+             "DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务",
              "DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务",
              "DOMAIN-SUFFIX,cursor.com,🤖 AI 服务", "DOMAIN-SUFFIX,x.ai,🤖 AI 服务",
              # Devin AI IDE（历史记录：之前无规则、误走漏网之鱼）
@@ -525,9 +526,19 @@ def main():
              "DOMAIN-SUFFIX,netflix.com,🌍 国外媒体", "DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体",
              "DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体",
              "DOMAIN-SUFFIX,reddit.com,🌍 国外媒体", "DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体",
+             # 常被墙的开发/办公站点补全（不补会掉进 MATCH 漏网之鱼，靠运气）
+             "DOMAIN-SUFFIX,gitlab.com,🚀 节点选择", "DOMAIN-SUFFIX,gist.github.com,🚀 节点选择",
+             "DOMAIN-SUFFIX,github.io,🚀 节点选择", "DOMAIN-SUFFIX,githubusercontent.com,🚀 节点选择",
+             "DOMAIN-SUFFIX,docker.com,🚀 节点选择", "DOMAIN-SUFFIX,docker.io,🚀 节点选择",
+             "DOMAIN-SUFFIX,ghcr.io,🚀 节点选择", "DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择",
+             "DOMAIN-SUFFIX,nodejs.org,🚀 节点选择", "DOMAIN-SUFFIX,pypi.org,🚀 节点选择",
+             "DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择",
+             "DOMAIN-SUFFIX,huggingface.co,🚀 节点选择", "DOMAIN-SUFFIX,hf.co,🚀 节点选择",
+             "DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体", "DOMAIN-SUFFIX,discord.com,🌍 国外媒体",
+             "DOMAIN-SUFFIX,spotify.com,🌍 国外媒体", "DOMAIN-SUFFIX,steampowered.com,🚀 节点选择",
              "DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择",
-             "DOMAIN-SUFFIX,github.com,🚀 节点选择",
-             "DOMAIN-SUFFIX,objects.githubusercontent.com,🚀 节点选择",
+             "DOMAIN-SUFFIX,google.com,🚀 节点选择", "DOMAIN-SUFFIX,gstatic.com,🚀 节点选择",
+             "DOMAIN-SUFFIX,googleapis.com,🚀 节点选择",
              # 域名级国内直连：防 DNS 污染把国内域名解析到境外后误走代理（Geosite cn）
              "GEOSITE,cn,DIRECT",
              "GEOIP,LAN,DIRECT,no-resolve", "GEOIP,CN,DIRECT", "MATCH,🐟 漏网之鱼"]

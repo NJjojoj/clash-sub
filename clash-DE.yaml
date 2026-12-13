@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇩🇪 · 10 节点 · 2026-12-13 20:23
+# 按国家拆分 · 🇩🇪 · 9 节点 · 2026-12-13 22:20
 
 'port': 7890
 'socks-port': 7891
@@ -7,36 +7,36 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'client-fingerprint': 'firefox'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇩🇪 DE Nuremberg 622ms #13'
-  'network': 'tcp'
+- 'name': '🇩🇪 DE FrankfurtamMain 744ms #14'
+  'password': 'None'
   'port': 443
-  'reality-opts':
-    'public-key': 'V_ElVis-FRUV_VVfc3OARl7GAJk83zBEPpw03FfPN3Q'
-    'short-id': '6c02cf6b4c948424'
-  'server': 'edu.leadmedia.space'
-  'servername': 'edu.leadmedia.space'
+  'server': '149.36.50.1'
+  'skip-cert-verify': true
   'tls': true
-  'type': 'vless'
+  'type': 'http'
   'udp': true
-  'uuid': '7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff'
-- 'name': '🇩🇪 DE FrankfurtamMain 813ms #18'
+- 'name': '🇩🇪 DE FrankfurtamMain 860ms #19'
+  'port': 9002
+  'server': '158.173.154.5'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'udp': true
+- 'name': '🇩🇪 DE Frankfurt 888ms #22'
+  'port': 443
+  'server': '172.64.69.89'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'udp': true
+- 'name': '🇩🇪 DE FrankfurtamMain 947ms #25'
   'port': 9002
   'server': '158.173.154.1'
   'skip-cert-verify': true
   'tls': true
   'type': 'http'
   'udp': true
-- 'name': '🇩🇪 DE FrankfurtamMain 929ms #20'
-  'password': 'None'
-  'port': 9002
-  'server': '158.173.154.4'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
-- 'name': '🇩🇪 DE Berlin 1584ms #39'
+- 'name': '🇩🇪 DE Berlin 1825ms #42'
   'server': '31.58.118.183'
   'port': 443
   'type': 'hysteria2'
@@ -44,38 +44,19 @@
   'auth': 'cf4bb54a-7b88-4edf-962b-8068c7ecfffa'
   'sni': 'dc1.evilnet.lat'
   'skip-cert-verify': true
-- 'name': '🇩🇪 DE Frankfurt 1591ms #41'
+- 'name': '🇩🇪 DE FrankfurtamMain 1934ms #43'
+  'type': 'http'
+  'server': '158.173.154.3'
+  'port': 9002
+  'tls': true
+  'skip-cert-verify': true
+- 'name': '🇩🇪 DE Frankfurt 2563ms #57'
   'port': 443
   'server': '172.64.68.89'
   'skip-cert-verify': true
   'tls': true
   'type': 'http'
-- 'name': '🇩🇪 DE Frankfurt 1812ms #45'
-  'port': 443
-  'server': '172.64.69.89'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
-- 'name': '🇩🇪 DE FrankfurtamMain 2102ms #54'
-  'server': '86.54.42.183'
-  'port': 49345
-  'type': 'vless'
-  'uuid': '553479fc-6eef-463c-af8d-fb988324c4b7'
-  'tls': false
-  'encryption': 'mlkem768x25519plus.native.0rtt.WFh4FoFWbzlEhG2dPo0enynOVnf2rgeUAiNFy654Vws'
-  'network': 'tcp'
-  'udp': true
-- 'name': '🇩🇪 DE FrankfurtamMain 2551ms #66'
-  'server': '188.225.83.219'
-  'port': 443
-  'type': 'hysteria2'
-  'password': '0xJ5rAQVkpnQxcwec26DWh'
-  'auth': '0xJ5rAQVkpnQxcwec26DWh'
-  'sni': 'www.godotengine.org'
-  'skip-cert-verify': true
-  'udp': true
-- 'name': '🇩🇪 DE BadSodenamTaunus 2751ms #68'
+- 'name': '🇩🇪 DE BadSodenamTaunus 2646ms #59'
   'server': 'jpaws.5560721.xyz'
   'port': 49993
   'type': 'anytls'
@@ -83,9 +64,10 @@
   'udp': true
   'sni': 'dean.5560721.xyz'
   'skip-cert-verify': true
-- 'name': '🇩🇪 DE FrankfurtamMain 3436ms #72'
+- 'name': '🇩🇪 DE FrankfurtamMain 3235ms #65'
+  'password': 'None'
   'port': 9002
-  'server': '158.173.154.5'
+  'server': '158.173.154.4'
   'skip-cert-verify': true
   'tls': true
   'type': 'http'
@@ -99,19 +81,13 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇩🇪 DE Nuremberg 622ms #13'
-  - '🇩🇪 DE Berlin 1584ms #39'
-  - '🇩🇪 DE FrankfurtamMain 2102ms #54'
-  - '🇩🇪 DE FrankfurtamMain 2551ms #66'
-  - '🇩🇪 DE BadSodenamTaunus 2751ms #68'
+  - '🇩🇪 DE Berlin 1825ms #42'
+  - '🇩🇪 DE BadSodenamTaunus 2646ms #59'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇩🇪 DE Nuremberg 622ms #13'
-  - '🇩🇪 DE Berlin 1584ms #39'
-  - '🇩🇪 DE FrankfurtamMain 2102ms #54'
-  - '🇩🇪 DE FrankfurtamMain 2551ms #66'
-  - '🇩🇪 DE BadSodenamTaunus 2751ms #68'
+  - '🇩🇪 DE Berlin 1825ms #42'
+  - '🇩🇪 DE BadSodenamTaunus 2646ms #59'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -120,11 +96,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇩🇪 DE Nuremberg 622ms #13'
-  - '🇩🇪 DE Berlin 1584ms #39'
-  - '🇩🇪 DE FrankfurtamMain 2102ms #54'
-  - '🇩🇪 DE FrankfurtamMain 2551ms #66'
-  - '🇩🇪 DE BadSodenamTaunus 2751ms #68'
+  - '🇩🇪 DE Berlin 1825ms #42'
+  - '🇩🇪 DE BadSodenamTaunus 2646ms #59'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -134,20 +107,19 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇩🇪 DE Nuremberg 622ms #13'
-  - '🇩🇪 DE Berlin 1584ms #39'
-  - '🇩🇪 DE FrankfurtamMain 2102ms #54'
-  - '🇩🇪 DE FrankfurtamMain 2551ms #66'
-  - '🇩🇪 DE BadSodenamTaunus 2751ms #68'
+  - '🇩🇪 DE Berlin 1825ms #42'
+  - '🇩🇪 DE BadSodenamTaunus 2646ms #59'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇩🇪 DE FrankfurtamMain 813ms #18'
-  - '🇩🇪 DE FrankfurtamMain 929ms #20'
-  - '🇩🇪 DE Frankfurt 1591ms #41'
-  - '🇩🇪 DE Frankfurt 1812ms #45'
-  - '🇩🇪 DE FrankfurtamMain 3436ms #72'
+  - '🇩🇪 DE FrankfurtamMain 744ms #14'
+  - '🇩🇪 DE FrankfurtamMain 860ms #19'
+  - '🇩🇪 DE Frankfurt 888ms #22'
+  - '🇩🇪 DE FrankfurtamMain 947ms #25'
+  - '🇩🇪 DE FrankfurtamMain 1934ms #43'
+  - '🇩🇪 DE Frankfurt 2563ms #57'
+  - '🇩🇪 DE FrankfurtamMain 3235ms #65'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
@@ -182,7 +154,7 @@
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
 - 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
-- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,DIRECT'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
@@ -197,9 +169,27 @@
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gist.github.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,discord.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,github.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,objects.githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'

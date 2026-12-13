@@ -1,4 +1,4 @@
-# 按国家拆分 · NG · 2 节点 · 2026-12-13 20:23
+# 按国家拆分 · NG · 2 节点 · 2026-12-13 22:20
 
 'port': 7890
 'socks-port': 7891
@@ -7,7 +7,7 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🏴 NG Abuja 1858ms #47'
+- 'name': '🏴 NG Abuja 3438ms #67'
   'server': '169.40.37.218'
   'port': 25330
   'type': 'vless'
@@ -22,7 +22,7 @@
   'client-fingerprint': 'firefox'
   'network': 'tcp'
   'udp': true
-- 'name': '🏴 NG Abuja 3589ms #74'
+- 'name': '🏴 NG Abuja 3581ms #68'
   'type': 'vless'
   'server': '35752dr.es1.hopnode.icu'
   'port': 25330
@@ -43,13 +43,13 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🏴 NG Abuja 1858ms #47'
-  - '🏴 NG Abuja 3589ms #74'
+  - '🏴 NG Abuja 3438ms #67'
+  - '🏴 NG Abuja 3581ms #68'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🏴 NG Abuja 1858ms #47'
-  - '🏴 NG Abuja 3589ms #74'
+  - '🏴 NG Abuja 3438ms #67'
+  - '🏴 NG Abuja 3581ms #68'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -58,8 +58,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🏴 NG Abuja 1858ms #47'
-  - '🏴 NG Abuja 3589ms #74'
+  - '🏴 NG Abuja 3438ms #67'
+  - '🏴 NG Abuja 3581ms #68'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -69,8 +69,8 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🏴 NG Abuja 1858ms #47'
-  - '🏴 NG Abuja 3589ms #74'
+  - '🏴 NG Abuja 3438ms #67'
+  - '🏴 NG Abuja 3581ms #68'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
@@ -105,7 +105,7 @@
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
 - 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
-- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,DIRECT'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
@@ -120,9 +120,27 @@
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gist.github.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,discord.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,github.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,objects.githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'

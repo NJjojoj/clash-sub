@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇰🇷 · 3 节点 · 2026-12-13 20:23
+# 按国家拆分 · 🇰🇷 · 2 节点 · 2026-12-13 22:20
 
 'port': 7890
 'socks-port': 7891
@@ -7,31 +7,19 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇰🇷 KR Suwon 485ms #05'
+- 'name': '🇰🇷 KR Suwon 343ms #03'
   'type': 'socks5'
   'server': '121.169.46.116'
   'port': 1090
   'username': 'Og%3D%3D'
   'password': 'Og%3D%3D'
-- 'name': '🇰🇷 KR Suwon 1466ms #37'
-  'type': 'socks5'
-  'server': '121.169.46.116'
-  'port': 1090
-  'username': 'VDJjbE0wUWxNMFE2Og=='
-- 'name': '🇰🇷 KR Incheon 3382ms #71'
-  'server': 'vl.027.node-for-bigairport.com'
-  'port': 443
-  'type': 'vless'
-  'uuid': 'b4f9985b-2809-4e20-89d0-9255107ee4a1'
-  'tls': true
-  'flow': 'xtls-rprx-vision'
-  'reality-opts':
-    'public-key': '2a9IE87YZrm1dsNWDqxF3eUiDcU0FOAfb9tQZb0AJhg'
-    'short-id': '7a633511'
-  'servername': 'ap-northeast-2.console.aws.amazon.com'
-  'client-fingerprint': 'firefox'
-  'network': 'tcp'
-  'udp': true
+- 'name': '🇰🇷 KR Gangbuk-gu 886ms #21'
+  'password': 'c06066fd-e1d4-4bbc-9b7d-b8933d7476c5'
+  'port': 55014
+  'server': 'h1.woyaosongwaimai.top'
+  'skip-cert-verify': true
+  'sni': 'atlkr1.jueduibupao.top'
+  'type': 'anytls'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -41,11 +29,11 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇰🇷 KR Incheon 3382ms #71'
+  - '🇰🇷 KR Gangbuk-gu 886ms #21'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇰🇷 KR Incheon 3382ms #71'
+  - '🇰🇷 KR Gangbuk-gu 886ms #21'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -54,7 +42,7 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇰🇷 KR Incheon 3382ms #71'
+  - '🇰🇷 KR Gangbuk-gu 886ms #21'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -64,13 +52,12 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇰🇷 KR Incheon 3382ms #71'
+  - '🇰🇷 KR Gangbuk-gu 886ms #21'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇰🇷 KR Suwon 485ms #05'
-  - '🇰🇷 KR Suwon 1466ms #37'
+  - '🇰🇷 KR Suwon 343ms #03'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
@@ -105,7 +92,7 @@
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
 - 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
-- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,DIRECT'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
@@ -120,9 +107,27 @@
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gist.github.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,discord.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,github.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,objects.githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'

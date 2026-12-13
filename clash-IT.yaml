@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇮🇹 · 10 节点 · 2026-12-13 20:23
+# 按国家拆分 · 🇮🇹 · 8 节点 · 2026-12-13 22:20
 
 'port': 7890
 'socks-port': 7891
@@ -7,73 +7,59 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇮🇹 IT Milan 478ms #04'
-  'server': '202.50.253.99'
+- 'name': '🇮🇹 IT Milan 503ms #05'
+  'server': '202.50.253.54'
   'port': 19999
   'type': 'ss'
   'cipher': 'aes-256-gcm'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'udp': true
-- 'name': '🇮🇹 IT Milan 538ms #07'
-  'type': 'ss'
-  'server': '202.50.253.36'
-  'port': 19999
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 552ms #08'
-  'server': '202.50.253.72'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 553ms #09'
-  'server': '202.50.253.27'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 566ms #10'
-  'server': '202.50.253.45'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 572ms #11'
-  'type': 'ss'
-  'server': '202.50.253.63'
-  'port': 19999
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 574ms #12'
-  'server': '202.50.253.81'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 1335ms #30'
-  'server': '202.50.253.18'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 1365ms #32'
+- 'name': '🇮🇹 IT Milan 508ms #06'
   'server': '202.50.253.90'
   'port': 19999
   'type': 'ss'
   'cipher': 'aes-256-gcm'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'udp': true
-- 'name': '🇮🇹 IT Milan 2611ms #67'
-  'server': '202.50.253.54'
+- 'name': '🇮🇹 IT Milan 536ms #09'
+  'server': '202.50.253.45'
   'port': 19999
   'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 544ms #10'
+  'server': '202.50.253.99'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 561ms #11'
+  'server': '202.50.253.27'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 1377ms #34'
+  'type': 'ss'
+  'server': '202.50.253.36'
+  'port': 19999
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 1535ms #39'
+  'server': '202.50.253.18'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 2558ms #56'
+  'type': 'ss'
+  'server': '202.50.253.63'
+  'port': 19999
   'cipher': 'aes-256-gcm'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'udp': true
@@ -85,29 +71,25 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇮🇹 IT Milan 478ms #04'
-  - '🇮🇹 IT Milan 538ms #07'
-  - '🇮🇹 IT Milan 552ms #08'
-  - '🇮🇹 IT Milan 553ms #09'
-  - '🇮🇹 IT Milan 566ms #10'
-  - '🇮🇹 IT Milan 572ms #11'
-  - '🇮🇹 IT Milan 574ms #12'
-  - '🇮🇹 IT Milan 1335ms #30'
-  - '🇮🇹 IT Milan 1365ms #32'
-  - '🇮🇹 IT Milan 2611ms #67'
+  - '🇮🇹 IT Milan 503ms #05'
+  - '🇮🇹 IT Milan 508ms #06'
+  - '🇮🇹 IT Milan 536ms #09'
+  - '🇮🇹 IT Milan 544ms #10'
+  - '🇮🇹 IT Milan 561ms #11'
+  - '🇮🇹 IT Milan 1377ms #34'
+  - '🇮🇹 IT Milan 1535ms #39'
+  - '🇮🇹 IT Milan 2558ms #56'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇮🇹 IT Milan 478ms #04'
-  - '🇮🇹 IT Milan 538ms #07'
-  - '🇮🇹 IT Milan 552ms #08'
-  - '🇮🇹 IT Milan 553ms #09'
-  - '🇮🇹 IT Milan 566ms #10'
-  - '🇮🇹 IT Milan 572ms #11'
-  - '🇮🇹 IT Milan 574ms #12'
-  - '🇮🇹 IT Milan 1335ms #30'
-  - '🇮🇹 IT Milan 1365ms #32'
-  - '🇮🇹 IT Milan 2611ms #67'
+  - '🇮🇹 IT Milan 503ms #05'
+  - '🇮🇹 IT Milan 508ms #06'
+  - '🇮🇹 IT Milan 536ms #09'
+  - '🇮🇹 IT Milan 544ms #10'
+  - '🇮🇹 IT Milan 561ms #11'
+  - '🇮🇹 IT Milan 1377ms #34'
+  - '🇮🇹 IT Milan 1535ms #39'
+  - '🇮🇹 IT Milan 2558ms #56'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -116,16 +98,14 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇮🇹 IT Milan 478ms #04'
-  - '🇮🇹 IT Milan 538ms #07'
-  - '🇮🇹 IT Milan 552ms #08'
-  - '🇮🇹 IT Milan 553ms #09'
-  - '🇮🇹 IT Milan 566ms #10'
-  - '🇮🇹 IT Milan 572ms #11'
-  - '🇮🇹 IT Milan 574ms #12'
-  - '🇮🇹 IT Milan 1335ms #30'
-  - '🇮🇹 IT Milan 1365ms #32'
-  - '🇮🇹 IT Milan 2611ms #67'
+  - '🇮🇹 IT Milan 503ms #05'
+  - '🇮🇹 IT Milan 508ms #06'
+  - '🇮🇹 IT Milan 536ms #09'
+  - '🇮🇹 IT Milan 544ms #10'
+  - '🇮🇹 IT Milan 561ms #11'
+  - '🇮🇹 IT Milan 1377ms #34'
+  - '🇮🇹 IT Milan 1535ms #39'
+  - '🇮🇹 IT Milan 2558ms #56'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -135,16 +115,14 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇮🇹 IT Milan 478ms #04'
-  - '🇮🇹 IT Milan 538ms #07'
-  - '🇮🇹 IT Milan 552ms #08'
-  - '🇮🇹 IT Milan 553ms #09'
-  - '🇮🇹 IT Milan 566ms #10'
-  - '🇮🇹 IT Milan 572ms #11'
-  - '🇮🇹 IT Milan 574ms #12'
-  - '🇮🇹 IT Milan 1335ms #30'
-  - '🇮🇹 IT Milan 1365ms #32'
-  - '🇮🇹 IT Milan 2611ms #67'
+  - '🇮🇹 IT Milan 503ms #05'
+  - '🇮🇹 IT Milan 508ms #06'
+  - '🇮🇹 IT Milan 536ms #09'
+  - '🇮🇹 IT Milan 544ms #10'
+  - '🇮🇹 IT Milan 561ms #11'
+  - '🇮🇹 IT Milan 1377ms #34'
+  - '🇮🇹 IT Milan 1535ms #39'
+  - '🇮🇹 IT Milan 2558ms #56'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
@@ -179,7 +157,7 @@
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
 - 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
-- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,DIRECT'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
@@ -194,9 +172,27 @@
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gist.github.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,discord.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,github.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,objects.githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'

@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇯🇵 · 3 节点 · 2026-12-13 20:23
+# 按国家拆分 · 🇯🇵 · 4 节点 · 2026-12-13 22:20
 
 'port': 7890
 'socks-port': 7891
@@ -7,7 +7,7 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇯🇵 JP ChiyodaCity 256ms #02'
+- 'name': '🇯🇵 JP ChiyodaCity 290ms #02'
   'server': '116.206.92.180'
   'port': 443
   'type': 'vmess'
@@ -17,17 +17,30 @@
   'tls': false
   'skip-cert-verify': true
   'udp': true
-- 'name': '🇯🇵 JP Tokyo 1990ms #52'
-  'type': 'socks5'
-  'server': '101.36.104.239'
-  'port': 10808
-- 'name': '🇯🇵 JP Tokyo 3759ms #76'
-  'password': 'FuxeHy2_2026Pass'
-  'port': 443
-  'server': 'oracle.fuxe-source.top'
+- 'client-fingerprint': 'random'
+  'name': '🇯🇵 JP Tokyo 519ms #08'
+  'network': 'tcp'
+  'port': 13779
+  'reality-opts':
+    'public-key': 'llTyp52oRXnJmQ3I9UUrmlwbMA79B-wLCRHCu-8dLGg'
+    'short-id': 'af1bdd293097b664'
+  'server': '202.144.192.76'
+  'servername': 'tesla.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '928e6cce-8ced-4243-9a48-a6642edd09b0'
+- 'name': '🇯🇵 JP Tokyo 756ms #16'
+  'password': 'c06066fd-e1d4-4bbc-9b7d-b8933d7476c5'
+  'port': 55004
+  'server': 'h1.woyaosongwaimai.top'
   'skip-cert-verify': true
-  'sni': 'oracle.fuxe-source.top'
-  'type': 'hysteria2'
+  'sni': 'atljp1.jueduibupao.top'
+  'type': 'anytls'
+- 'name': '🇯🇵 JP Tokyo 2686ms #60'
+  'type': 'socks5'
+  'server': '101.36.104.46'
+  'port': 10808
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -38,13 +51,15 @@
   - '⚠️ 明文代理'
   - '🇯🇵 日本池'
   - 'DIRECT'
-  - '🇯🇵 JP ChiyodaCity 256ms #02'
-  - '🇯🇵 JP Tokyo 3759ms #76'
+  - '🇯🇵 JP ChiyodaCity 290ms #02'
+  - '🇯🇵 JP Tokyo 519ms #08'
+  - '🇯🇵 JP Tokyo 756ms #16'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇯🇵 JP ChiyodaCity 256ms #02'
-  - '🇯🇵 JP Tokyo 3759ms #76'
+  - '🇯🇵 JP ChiyodaCity 290ms #02'
+  - '🇯🇵 JP Tokyo 519ms #08'
+  - '🇯🇵 JP Tokyo 756ms #16'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -53,8 +68,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇯🇵 JP ChiyodaCity 256ms #02'
-  - '🇯🇵 JP Tokyo 3759ms #76'
+  - '🇯🇵 JP ChiyodaCity 290ms #02'
+  - '🇯🇵 JP Tokyo 519ms #08'
+  - '🇯🇵 JP Tokyo 756ms #16'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -63,9 +79,10 @@
 - 'name': '🇯🇵 日本池'
   'type': 'url-test'
   'proxies':
-  - '🇯🇵 JP ChiyodaCity 256ms #02'
-  - '🇯🇵 JP Tokyo 1990ms #52'
-  - '🇯🇵 JP Tokyo 3759ms #76'
+  - '🇯🇵 JP ChiyodaCity 290ms #02'
+  - '🇯🇵 JP Tokyo 519ms #08'
+  - '🇯🇵 JP Tokyo 756ms #16'
+  - '🇯🇵 JP Tokyo 2686ms #60'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -75,18 +92,20 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇯🇵 JP ChiyodaCity 256ms #02'
-  - '🇯🇵 JP Tokyo 3759ms #76'
+  - '🇯🇵 JP ChiyodaCity 290ms #02'
+  - '🇯🇵 JP Tokyo 519ms #08'
+  - '🇯🇵 JP Tokyo 756ms #16'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇯🇵 JP Tokyo 1990ms #52'
+  - '🇯🇵 JP Tokyo 2686ms #60'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies':
-  - '🇯🇵 JP ChiyodaCity 256ms #02'
-  - '🇯🇵 JP Tokyo 3759ms #76'
+  - '🇯🇵 JP ChiyodaCity 290ms #02'
+  - '🇯🇵 JP Tokyo 519ms #08'
+  - '🇯🇵 JP Tokyo 756ms #16'
   'url': 'https://www.openai.com/cdn-cgi/trace'
   'interval': 180
   'tolerance': 50
@@ -118,7 +137,7 @@
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
 - 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
-- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,DIRECT'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
@@ -133,9 +152,27 @@
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gist.github.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,discord.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,github.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,objects.githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'
