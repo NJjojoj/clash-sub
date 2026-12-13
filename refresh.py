@@ -349,6 +349,7 @@ def build_rules():
         "DOMAIN-SUFFIX,devin.ai,🤖 AI 服务", "DOMAIN-SUFFIX,devin.com,🤖 AI 服务",
         # 2) 国内全部直连（AI 域名已置顶，不会被这里误伤）
         "GEOIP,LAN,DIRECT,no-resolve", "GEOSITE,cn,DIRECT", "GEOIP,CN,DIRECT",
+        "DOMAIN-SUFFIX,steamchina.cn,DIRECT",  # 蒸汽平台（完美世界国内运营）属国内服务，直连
         # 3) GitHub 国内镜像/加速域名直连：软件内置镜像落代理会绕远变慢，失效域名留着无害
         "DOMAIN-SUFFIX,ghproxy.com,DIRECT", "DOMAIN-SUFFIX,gh-proxy.com,DIRECT",
         "DOMAIN-SUFFIX,ghproxy.net,DIRECT", "DOMAIN-SUFFIX,ghproxy.link,DIRECT",
@@ -374,8 +375,14 @@ def build_rules():
         "DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择",
         "DOMAIN-SUFFIX,huggingface.co,🚀 节点选择", "DOMAIN-SUFFIX,hf.co,🚀 节点选择",
         "DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体", "DOMAIN-SUFFIX,discord.com,🌍 国外媒体",
-        "DOMAIN-SUFFIX,spotify.com,🌍 国外媒体", "DOMAIN-SUFFIX,steampowered.com,🚀 节点选择",
+        "DOMAIN-SUFFIX,spotify.com,🌍 国外媒体",
+        # Steam 全域名走代理：商店/社区/静态资源/用户内容/下载 CDN，避免靠 MATCH 兜底时运气成分。
+        # 注意 steamchina.cn（国内蒸汽平台）已在上面国内直连区，按首个匹配生效，不会被这里吞掉。
+        "DOMAIN-SUFFIX,steampowered.com,🚀 节点选择",
         "DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择",
+        "DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择",
+        "DOMAIN-SUFFIX,steamusercontent.com,🚀 节点选择",
+        "DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择",
         "DOMAIN-SUFFIX,google.com,🚀 节点选择", "DOMAIN-SUFFIX,gstatic.com,🚀 节点选择",
         "DOMAIN-SUFFIX,googleapis.com,🚀 节点选择",
         # 5) 兜底
