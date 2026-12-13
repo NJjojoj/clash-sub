@@ -1,4 +1,4 @@
-# 免费节点精选订阅 · AI 服务按地区优选（台→日→新→美）
+# 免费节点精选订阅 · AI 服务按实测存活优选（欧洲存活节点在前，台日新美槽位保留）
 # 加密节点 160 个 · AI 出口固定 select · 国内域名/IP 直连 · 全量见 clash-full.yaml
 
 
@@ -1823,6 +1823,36 @@
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
+  - '🇮🇹 IT Milan 205ms #150'
+  - '🇮🇹 IT Milan 204ms #145'
+  - '🇮🇹 IT Milan 205ms #147'
+  - '🇮🇹 IT Milan 206ms #152'
+  - '🇮🇹 IT Milan 201ms #136'
+  - '🇮🇹 IT Milan 202ms #140'
+  - '🇮🇹 IT Milan 206ms #153'
+  - '🇮🇹 IT Milan 205ms #148'
+  - '🇮🇹 IT Milan 208ms #157'
+  - '🇮🇹 IT Milan 205ms #149'
+  - '🇵🇱 PL Warsaw 314ms #226'
+  - '🇫🇷 FR Paris 318ms #227'
+  - '🇮🇹 IT Milan 195ms #117'
+  - '🇮🇹 IT Milan 207ms #155'
+  - '🇮🇹 IT Milan 220ms #169'
+  - '🇵🇱 PL Wroclaw 323ms #242'
+  - '🇫🇷 FR Paris 188ms #100'
+  - '🇫🇷 FR Paris 195ms #114'
+  - '🇫🇷 FR Paris 197ms #123'
+  - '🇫🇷 FR Paris 204ms #144'
+  - '🇫🇷 FR Paris 205ms #146'
+  - '🇫🇷 FR Paris 214ms #164'
+  - '🇫🇷 FR Paris 220ms #170'
+  - '🇫🇷 FR Lille 267ms #193'
+  - '🇫🇷 FR Paris 273ms #198'
+  - '🇫🇷 FR Paris 289ms #206'
+  - '🇫🇷 FR Paris 297ms #211'
+  - '🇫🇷 FR Paris 297ms #212'
+  - '🇫🇷 FR Paris 298ms #213'
+  - '🇫🇷 FR Wattrelos 321ms #230'
   - '🇨🇳台 TW Taipei 583ms #351'
   - '🇨🇳台 TW Taipei 584ms #352'
   - '🇯🇵 JP Tokyo 320ms #228'
@@ -1863,7 +1893,6 @@
   - '🇺🇸 US NewYork 37ms #16'
   - '🇺🇸 US Chicago 40ms #17'
   - '🇺🇸 US Chicago 41ms #18'
-  - '🇺🇸 US Atlanta 43ms #19'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':

@@ -301,13 +301,19 @@ def build_groups(enc_names, plain_names, cc_names):
     # 万一它失效，magpie 侧 provider fallback（google → Kimi3 → GPT-4.1 → GLM-5.4）自动兜底，
     # 用户也可在 Verge 界面手动切。按「台→日→新→美、同地区按名字里的延迟升序」排序。
     enc_set = set(enc_names)
+    # AI 出口地区优先级：2026-12-14 实测发现台/日/新/美节点批量过期（TCP 全不通），
+    # 仅 IT/PL/FR 有存活节点且 Google 连通(204)。故把欧洲存活地区提到最前做兜底出口，
+    # 后面仍保留台/日/新/美槽位——下次探测刷出新的亚洲节点时会按此优先级自动补位。
+    # 注意：欧洲节点带 API key 调 Gemini 是否地区支持尚未验证（无 key 仅返回 403 PERMISSION_DENIED），
+    # magpie 侧有 provider fallback，若欧洲出口报地区不支持可手动切回台/日/新槽位。
+    AI_REGIONS = ("IT", "PL", "FR", "TW", "JP", "SG", "US")
     ai = []
-    for cc in ("TW", "JP", "SG", "US"):
+    for cc in AI_REGIONS:
         ai += [n for n in cc_names.get(cc, []) if n in enc_set][:15]
-    ai = ai[:60] or [n for n in enc_names if "HK" not in n][:60] or enc_names
+    ai = ai[:70] or [n for n in enc_names if "HK" not in n][:70] or enc_names
 
     def _ai_key(name):
-        cc_idx = next((i for i, c in enumerate(("TW", "JP", "SG", "US"))
+        cc_idx = next((i for i, c in enumerate(AI_REGIONS)
                        if name in cc_names.get(c, [])), 9)
         return (cc_idx, _ms(name))
     ai = sorted(ai, key=_ai_key)
