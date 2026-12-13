@@ -301,8 +301,16 @@ def build_groups(enc_names, plain_names, cc_names):
     for cc in ("JP", "TW", "SG", "US"):
         ai += [n for n in cc_names.get(cc, []) if n in enc_set][:15]
     ai = ai[:60] or [n for n in enc_names if "HK" not in n][:60] or enc_names
+    # 探测 URL：能设环境变量 GEMINI_PROBE_KEY 就探测 Gemini 的 models 端点（只读列表、不耗额度），
+    # 好节点 200、被 Google 拒的节点 400；没设就退回 cdn-cgi/trace（只能测延迟）。
+    # expected-status 只认 200：没有它，回 400 也算探测成功，而 400 常常比 200 更快，
+    # url-test 会专挑坏节点 —— 这是「节点通、Gemini 一直 400」的真正原因。
+    # key 不进公开仓库：本机用环境变量，Actions 用仓库 Secret。
+    ai_probe_key = os.environ.get("GEMINI_PROBE_KEY", "").strip()
+    ai_probe = ("https://generativelanguage.googleapis.com/v1beta/models?key=" + ai_probe_key
+                if ai_probe_key else "https://www.openai.com/cdn-cgi/trace")
     groups.append({"name": "🤖 AI 服务", "type": "url-test", "proxies": ai,
-                   "url": "https://www.openai.com/cdn-cgi/trace", "interval": 180, "tolerance": 50,
+                   "url": ai_probe, "expected-status": "200", "interval": 180, "tolerance": 50,
                    "lazy": False, "max-failed-times": 3})
     groups.append({"name": "🌍 国外媒体", "type": "select", "proxies": ["🚀 节点选择", "♻️ 自动选择", "DIRECT"]})
     groups.append({"name": "📲 电报消息", "type": "select", "proxies": ["🚀 节点选择", "♻️ 自动选择", "DIRECT"]})

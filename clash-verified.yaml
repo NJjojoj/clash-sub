@@ -1248,6 +1248,7 @@
   - '🇺🇸 US Ashburn 2173ms #75'
   - '🇺🇸 US Richardson 2587ms #83'
   'url': 'https://www.openai.com/cdn-cgi/trace'
+  'expected-status': '200'
   'interval': 180
   'tolerance': 50
   'lazy': false
