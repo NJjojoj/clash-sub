@@ -1,5 +1,6 @@
-# 免费节点精选订阅 · 2026-12-13 17:12
-# 加密节点 80 个（按延迟精选）· 全量见 clash-full.yaml
+# 免费节点精选订阅 · AI 服务按地区优选（台→日→新→美）
+# 加密节点 80 个 · AI 出口固定 select（可手动切换）· 全量见 clash-full.yaml
+
 
 'port': 7890
 'socks-port': 7891
@@ -8,6 +9,173 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
+- 'name': '🇨🇳台 TW Taipei 583ms #351'
+  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+  'port': 443
+  'server': '160.187.100.109'
+  'skip-cert-verify': true
+  'sni': 'vpn-tw-002.fastervpn.world'
+  'type': 'hysteria2'
+- 'name': '🇨🇳台 TW Taipei 584ms #352'
+  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+  'port': 443
+  'server': '103.115.109.49'
+  'skip-cert-verify': true
+  'sni': 't.me'
+  'type': 'hysteria2'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇯🇵 JP Tokyo 320ms #228'
+  'password': '123456'
+  'port': 5555
+  'server': '8.209.253.213'
+  'type': 'ss'
+- 'name': '🇯🇵 JP Tokyo 321ms #231'
+  'server': '8.216.8.135'
+  'port': 5555
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 123456
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇯🇵 JP Tokyo 321ms #232'
+  'password': '123456'
+  'port': 5555
+  'server': '8.216.18.167'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇯🇵 JP Tokyo 321ms #233'
+  'password': '123456'
+  'port': 5555
+  'server': '8.216.9.42'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇯🇵 JP Tokyo 321ms #234'
+  'password': '123456'
+  'port': 6666
+  'server': '8.216.7.10'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇯🇵 JP Tokyo 322ms #235'
+  'password': '123456'
+  'port': 5555
+  'server': '8.216.4.146'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇯🇵 JP Tokyo 322ms #236'
+  'password': '123456'
+  'port': 5555
+  'server': '8.216.9.151'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇯🇵 JP Tokyo 322ms #237'
+  'password': '123456'
+  'port': 5555
+  'server': '8.216.9.154'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇯🇵 JP Tokyo 322ms #238'
+  'password': '123456'
+  'port': 5555
+  'server': '8.216.18.189'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇯🇵 JP Tokyo 322ms #239'
+  'password': '123456'
+  'port': 5555
+  'server': '8.216.6.19'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇯🇵 JP Tokyo 322ms #240'
+  'password': '123456'
+  'port': 5555
+  'server': '47.74.17.125'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇯🇵 JP Tokyo 322ms #241'
+  'password': '123456'
+  'port': 5555
+  'server': '8.209.221.90'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇯🇵 JP Tokyo 323ms #243'
+  'password': '123456'
+  'port': 5555
+  'server': '8.209.196.11'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇯🇵 JP Tokyo 323ms #244'
+  'password': '123456'
+  'port': 5555
+  'server': '8.211.174.60'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇯🇵 JP Tokyo 323ms #245'
+  'password': '123456'
+  'port': 5555
+  'server': '8.216.17.52'
+  'type': 'ss'
+- 'cipher': 'rc4-md5'
+  'name': '🇸🇬 SG Singapore 438ms #309'
+  'password': '14fFPrbezE3HDZzsMOr6'
+  'port': 8080
+  'server': '68.183.227.236'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'rc4-md5'
+  'name': '🇸🇬 SG Singapore 447ms #312'
+  'password': '14fFPrbezE3HDZzsMOr6'
+  'port': 8080
+  'server': '128.199.172.224'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇸🇬 SG Singapore 447ms #314'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '149.88.106.74'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇸🇬 SG Singapore 449ms #316'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '149.88.107.47'
+  'type': 'ss'
+- 'cipher': 'rc4-md5'
+  'name': '🇸🇬 SG Singapore 452ms #317'
+  'password': '14fFPrbezE3HDZzsMOr6'
+  'port': 8080
+  'server': '68.183.227.4'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇸🇬 SG Singapore 454ms #318'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '149.88.107.74'
+  'type': 'ss'
+- 'cipher': 'rc4-md5'
+  'name': '🇸🇬 SG Singapore 455ms #320'
+  'password': '14fFPrbezE3HDZzsMOr6'
+  'port': 8080
+  'server': '68.183.235.240'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇸🇬 SG Singapore 456ms #321'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': 'leviko-sg9385.shopingggg.ir'
+  'type': 'ss'
+  'udp': true
+- 'cipher': '2022-blake3-aes-256-gcm'
+  'name': '🇸🇬 SG Singapore 539ms #339'
+  'password': 'sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA='
+  'port': 14384
+  'server': '129.150.59.74'
+  'type': 'ss'
+  'udp': true
 - 'cipher': 'aes-256-gcm'
   'name': '🇺🇸 US Ashburn 9ms #01'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
@@ -406,201 +574,6 @@
   'cipher': 'aes-256-gcm'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'udp': true
-- 'name': '🇮🇹 IT Milan 206ms #153'
-  'server': '202.50.253.18'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇮🇹 IT Milan 207ms #155'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '185.164.175.81'
-  'type': 'ss'
-  'udp': true
-- 'name': '🇮🇹 IT Milan 208ms #157'
-  'server': '202.50.253.54'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇨🇭 CH Zurich 209ms #159'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '23.166.88.127'
-  'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 214ms #164'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '23.162.152.22'
-  'type': 'ss'
-- 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🇦🇹 AT Vienna 215ms #166'
-  'password': 'AdawffFMHymlasRb0VOP3HFf7sTG5sJx'
-  'port': 8388
-  'server': '152.53.1.57'
-  'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 220ms #170'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '167.17.64.175'
-  'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇦🇹 AT Vienna 231ms #172'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': 'leviko-at8730.shopingggg.ir'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-cfb'
-  'name': '🏴 BG Sofia 236ms #175'
-  'password': '4R3hUfZ2FHhDmNcP'
-  'port': 9061
-  'server': '213.183.63.60'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇸🇪 SE Stockholm 241ms #177'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '138.199.55.243'
-  'type': 'ss'
-- 'cipher': '2022-blake3-chacha20-poly1305'
-  'name': '🇩🇪 DE FrankfurtamMain 243ms #179'
-  'password': 'Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4='
-  'port': 443
-  'server': '35.177.221.187'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🇪🇸 ES Barcelona 243ms #181'
-  'password': 'qItG8SueYQcP'
-  'port': 443
-  'server': '108.181.121.170'
-  'type': 'ss'
-- 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🇪🇸 ES Barcelona 256ms #190'
-  'password': 'qItG8SueYQcP'
-  'port': 443
-  'server': 'leviko-es0761.shopingggg.ir'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇦🇹 AT Vienna 259ms #191'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '82.110.60.9'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇨🇭 CH Zurich 264ms #192'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '79.127.184.75'
-  'type': 'ss'
-- 'alterId': 0
-  'cipher': 'auto'
-  'name': '🇫🇷 FR Lille 267ms #193'
-  'network': 'raw'
-  'port': 1270
-  'server': '46.105.222.156'
-  'servername': 'xmfhlpy.com'
-  'skip-cert-verify': false
-  'tls': true
-  'type': 'vmess'
-  'udp': true
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-- 'alterId': 0
-  'cipher': 'auto'
-  'name': '🇬🇧 GB London 270ms #196'
-  'network': 'tcp'
-  'port': 1270
-  'server': 'leviko-gb9114.shopingggg.ir'
-  'servername': 'xmfhlpy.com'
-  'skip-cert-verify': false
-  'tls': true
-  'type': 'vmess'
-  'udp': true
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-- 'cipher': 'aes-256-cfb'
-  'name': '🏴 LT Vilnius 272ms #197'
-  'password': 'mwgRg9hRq3b4Qnwb'
-  'port': 9068
-  'server': '195.238.126.20'
-  'type': 'ss'
-  'udp': true
-- 'name': '🇫🇷 FR Paris 273ms #198'
-  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-  'port': 443
-  'server': '13.36.234.11'
-  'skip-cert-verify': true
-  'sni': 'vpn-fr-001.fastervpn.world'
-  'type': 'hysteria2'
-- 'cipher': 'aes-256-cfb'
-  'name': '🏴 LT Vilnius 273ms #199'
-  'password': 'qYEN5HX4JKeVCdEC'
-  'port': 9039
-  'server': '195.238.126.84'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-cfb'
-  'name': '🏴 LT Vilnius 274ms #200'
-  'password': '37Z4TFCYhfxcpc9Q'
-  'port': 9086
-  'server': '195.238.126.20'
-  'type': 'ss'
-  'udp': true
-- 'cipher': '2022-blake3-chacha20-poly1305'
-  'name': '🇩🇪 DE FrankfurtamMain 276ms #201'
-  'password': '+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg='
-  'port': 443
-  'server': '51.44.168.156'
-  'type': 'ss'
-  'udp': true
-- 'cipher': '2022-blake3-chacha20-poly1305'
-  'name': '🇩🇪 DE FrankfurtamMain 279ms #202'
-  'password': 'Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4='
-  'port': 443
-  'server': '18.170.74.192'
-  'type': 'ss'
-  'udp': true
-- 'alterId': 0
-  'cipher': 'auto'
-  'name': '🇩🇪 DE Frankfurt 282ms #203'
-  'network': 'tcp'
-  'port': 1270
-  'server': '193.108.119.87'
-  'servername': '193.108.119.87'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'vmess'
-  'udp': true
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-- 'cipher': '2022-blake3-chacha20-poly1305'
-  'name': '🇩🇪 DE FrankfurtamMain 284ms #205'
-  'password': '0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE='
-  'port': 443
-  'server': '54.194.198.81'
-  'type': 'ss'
-  'udp': true
-- 'alterId': 0
-  'cipher': 'auto'
-  'name': '🇫🇷 FR Paris 289ms #206'
-  'network': 'tcp'
-  'port': 1270
-  'server': '172.99.189.239'
-  'servername': 'xmfhlpy.com'
-  'skip-cert-verify': false
-  'tls': true
-  'type': 'vmess'
-  'udp': true
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -608,8 +581,37 @@
   - '♻️ 自动选择'
   - '⚡ 低延迟'
   - '🔒 加密节点'
+  - '🇨🇳 台湾池'
+  - '🇯🇵 日本池'
+  - '🇸🇬 新加坡池'
   - '🇺🇸 美国池'
   - 'DIRECT'
+  - '🇨🇳台 TW Taipei 583ms #351'
+  - '🇨🇳台 TW Taipei 584ms #352'
+  - '🇯🇵 JP Tokyo 320ms #228'
+  - '🇯🇵 JP Tokyo 321ms #231'
+  - '🇯🇵 JP Tokyo 321ms #232'
+  - '🇯🇵 JP Tokyo 321ms #233'
+  - '🇯🇵 JP Tokyo 321ms #234'
+  - '🇯🇵 JP Tokyo 322ms #235'
+  - '🇯🇵 JP Tokyo 322ms #236'
+  - '🇯🇵 JP Tokyo 322ms #237'
+  - '🇯🇵 JP Tokyo 322ms #238'
+  - '🇯🇵 JP Tokyo 322ms #239'
+  - '🇯🇵 JP Tokyo 322ms #240'
+  - '🇯🇵 JP Tokyo 322ms #241'
+  - '🇯🇵 JP Tokyo 323ms #243'
+  - '🇯🇵 JP Tokyo 323ms #244'
+  - '🇯🇵 JP Tokyo 323ms #245'
+  - '🇸🇬 SG Singapore 438ms #309'
+  - '🇸🇬 SG Singapore 447ms #312'
+  - '🇸🇬 SG Singapore 447ms #314'
+  - '🇸🇬 SG Singapore 449ms #316'
+  - '🇸🇬 SG Singapore 452ms #317'
+  - '🇸🇬 SG Singapore 454ms #318'
+  - '🇸🇬 SG Singapore 455ms #320'
+  - '🇸🇬 SG Singapore 456ms #321'
+  - '🇸🇬 SG Singapore 539ms #339'
   - '🇺🇸 US Ashburn 9ms #01'
   - '🇺🇸 US Warrenton 9ms #02'
   - '🇺🇸 US Reston 9ms #03'
@@ -664,35 +666,35 @@
   - '🇮🇹 IT Milan 205ms #149'
   - '🇮🇹 IT Milan 205ms #150'
   - '🇮🇹 IT Milan 206ms #152'
-  - '🇮🇹 IT Milan 206ms #153'
-  - '🇮🇹 IT Milan 207ms #155'
-  - '🇮🇹 IT Milan 208ms #157'
-  - '🇨🇭 CH Zurich 209ms #159'
-  - '🇫🇷 FR Paris 214ms #164'
-  - '🇦🇹 AT Vienna 215ms #166'
-  - '🇫🇷 FR Paris 220ms #170'
-  - '🇦🇹 AT Vienna 231ms #172'
-  - '🏴 BG Sofia 236ms #175'
-  - '🇸🇪 SE Stockholm 241ms #177'
-  - '🇩🇪 DE FrankfurtamMain 243ms #179'
-  - '🇪🇸 ES Barcelona 243ms #181'
-  - '🇪🇸 ES Barcelona 256ms #190'
-  - '🇦🇹 AT Vienna 259ms #191'
-  - '🇨🇭 CH Zurich 264ms #192'
-  - '🇫🇷 FR Lille 267ms #193'
-  - '🇬🇧 GB London 270ms #196'
-  - '🏴 LT Vilnius 272ms #197'
-  - '🇫🇷 FR Paris 273ms #198'
-  - '🏴 LT Vilnius 273ms #199'
-  - '🏴 LT Vilnius 274ms #200'
-  - '🇩🇪 DE FrankfurtamMain 276ms #201'
-  - '🇩🇪 DE FrankfurtamMain 279ms #202'
-  - '🇩🇪 DE Frankfurt 282ms #203'
-  - '🇩🇪 DE FrankfurtamMain 284ms #205'
-  - '🇫🇷 FR Paris 289ms #206'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
+  - '🇨🇳台 TW Taipei 583ms #351'
+  - '🇨🇳台 TW Taipei 584ms #352'
+  - '🇯🇵 JP Tokyo 320ms #228'
+  - '🇯🇵 JP Tokyo 321ms #231'
+  - '🇯🇵 JP Tokyo 321ms #232'
+  - '🇯🇵 JP Tokyo 321ms #233'
+  - '🇯🇵 JP Tokyo 321ms #234'
+  - '🇯🇵 JP Tokyo 322ms #235'
+  - '🇯🇵 JP Tokyo 322ms #236'
+  - '🇯🇵 JP Tokyo 322ms #237'
+  - '🇯🇵 JP Tokyo 322ms #238'
+  - '🇯🇵 JP Tokyo 322ms #239'
+  - '🇯🇵 JP Tokyo 322ms #240'
+  - '🇯🇵 JP Tokyo 322ms #241'
+  - '🇯🇵 JP Tokyo 323ms #243'
+  - '🇯🇵 JP Tokyo 323ms #244'
+  - '🇯🇵 JP Tokyo 323ms #245'
+  - '🇸🇬 SG Singapore 438ms #309'
+  - '🇸🇬 SG Singapore 447ms #312'
+  - '🇸🇬 SG Singapore 447ms #314'
+  - '🇸🇬 SG Singapore 449ms #316'
+  - '🇸🇬 SG Singapore 452ms #317'
+  - '🇸🇬 SG Singapore 454ms #318'
+  - '🇸🇬 SG Singapore 455ms #320'
+  - '🇸🇬 SG Singapore 456ms #321'
+  - '🇸🇬 SG Singapore 539ms #339'
   - '🇺🇸 US Ashburn 9ms #01'
   - '🇺🇸 US Warrenton 9ms #02'
   - '🇺🇸 US Reston 9ms #03'
@@ -747,32 +749,6 @@
   - '🇮🇹 IT Milan 205ms #149'
   - '🇮🇹 IT Milan 205ms #150'
   - '🇮🇹 IT Milan 206ms #152'
-  - '🇮🇹 IT Milan 206ms #153'
-  - '🇮🇹 IT Milan 207ms #155'
-  - '🇮🇹 IT Milan 208ms #157'
-  - '🇨🇭 CH Zurich 209ms #159'
-  - '🇫🇷 FR Paris 214ms #164'
-  - '🇦🇹 AT Vienna 215ms #166'
-  - '🇫🇷 FR Paris 220ms #170'
-  - '🇦🇹 AT Vienna 231ms #172'
-  - '🏴 BG Sofia 236ms #175'
-  - '🇸🇪 SE Stockholm 241ms #177'
-  - '🇩🇪 DE FrankfurtamMain 243ms #179'
-  - '🇪🇸 ES Barcelona 243ms #181'
-  - '🇪🇸 ES Barcelona 256ms #190'
-  - '🇦🇹 AT Vienna 259ms #191'
-  - '🇨🇭 CH Zurich 264ms #192'
-  - '🇫🇷 FR Lille 267ms #193'
-  - '🇬🇧 GB London 270ms #196'
-  - '🏴 LT Vilnius 272ms #197'
-  - '🇫🇷 FR Paris 273ms #198'
-  - '🏴 LT Vilnius 273ms #199'
-  - '🏴 LT Vilnius 274ms #200'
-  - '🇩🇪 DE FrankfurtamMain 276ms #201'
-  - '🇩🇪 DE FrankfurtamMain 279ms #202'
-  - '🇩🇪 DE Frankfurt 282ms #203'
-  - '🇩🇪 DE FrankfurtamMain 284ms #205'
-  - '🇫🇷 FR Paris 289ms #206'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -796,6 +772,56 @@
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '🇨🇳 台湾池'
+  'type': 'url-test'
+  'proxies':
+  - '🇨🇳台 TW Taipei 583ms #351'
+  - '🇨🇳台 TW Taipei 584ms #352'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 120
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '🇯🇵 日本池'
+  'type': 'url-test'
+  'proxies':
+  - '🇯🇵 JP Tokyo 320ms #228'
+  - '🇯🇵 JP Tokyo 321ms #231'
+  - '🇯🇵 JP Tokyo 321ms #232'
+  - '🇯🇵 JP Tokyo 321ms #233'
+  - '🇯🇵 JP Tokyo 321ms #234'
+  - '🇯🇵 JP Tokyo 322ms #235'
+  - '🇯🇵 JP Tokyo 322ms #236'
+  - '🇯🇵 JP Tokyo 322ms #237'
+  - '🇯🇵 JP Tokyo 322ms #238'
+  - '🇯🇵 JP Tokyo 322ms #239'
+  - '🇯🇵 JP Tokyo 322ms #240'
+  - '🇯🇵 JP Tokyo 322ms #241'
+  - '🇯🇵 JP Tokyo 323ms #243'
+  - '🇯🇵 JP Tokyo 323ms #244'
+  - '🇯🇵 JP Tokyo 323ms #245'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 120
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '🇸🇬 新加坡池'
+  'type': 'url-test'
+  'proxies':
+  - '🇸🇬 SG Singapore 438ms #309'
+  - '🇸🇬 SG Singapore 447ms #312'
+  - '🇸🇬 SG Singapore 447ms #314'
+  - '🇸🇬 SG Singapore 449ms #316'
+  - '🇸🇬 SG Singapore 452ms #317'
+  - '🇸🇬 SG Singapore 454ms #318'
+  - '🇸🇬 SG Singapore 455ms #320'
+  - '🇸🇬 SG Singapore 456ms #321'
+  - '🇸🇬 SG Singapore 539ms #339'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 120
+  'tolerance': 50
   'lazy': false
   'max-failed-times': 3
 - 'name': '🇺🇸 美国池'
@@ -822,6 +848,32 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
+  - '🇨🇳台 TW Taipei 583ms #351'
+  - '🇨🇳台 TW Taipei 584ms #352'
+  - '🇯🇵 JP Tokyo 320ms #228'
+  - '🇯🇵 JP Tokyo 321ms #231'
+  - '🇯🇵 JP Tokyo 321ms #232'
+  - '🇯🇵 JP Tokyo 321ms #233'
+  - '🇯🇵 JP Tokyo 321ms #234'
+  - '🇯🇵 JP Tokyo 322ms #235'
+  - '🇯🇵 JP Tokyo 322ms #236'
+  - '🇯🇵 JP Tokyo 322ms #237'
+  - '🇯🇵 JP Tokyo 322ms #238'
+  - '🇯🇵 JP Tokyo 322ms #239'
+  - '🇯🇵 JP Tokyo 322ms #240'
+  - '🇯🇵 JP Tokyo 322ms #241'
+  - '🇯🇵 JP Tokyo 323ms #243'
+  - '🇯🇵 JP Tokyo 323ms #244'
+  - '🇯🇵 JP Tokyo 323ms #245'
+  - '🇸🇬 SG Singapore 438ms #309'
+  - '🇸🇬 SG Singapore 447ms #312'
+  - '🇸🇬 SG Singapore 447ms #314'
+  - '🇸🇬 SG Singapore 449ms #316'
+  - '🇸🇬 SG Singapore 452ms #317'
+  - '🇸🇬 SG Singapore 454ms #318'
+  - '🇸🇬 SG Singapore 455ms #320'
+  - '🇸🇬 SG Singapore 456ms #321'
+  - '🇸🇬 SG Singapore 539ms #339'
   - '🇺🇸 US Ashburn 9ms #01'
   - '🇺🇸 US Warrenton 9ms #02'
   - '🇺🇸 US Reston 9ms #03'
@@ -876,35 +928,35 @@
   - '🇮🇹 IT Milan 205ms #149'
   - '🇮🇹 IT Milan 205ms #150'
   - '🇮🇹 IT Milan 206ms #152'
-  - '🇮🇹 IT Milan 206ms #153'
-  - '🇮🇹 IT Milan 207ms #155'
-  - '🇮🇹 IT Milan 208ms #157'
-  - '🇨🇭 CH Zurich 209ms #159'
-  - '🇫🇷 FR Paris 214ms #164'
-  - '🇦🇹 AT Vienna 215ms #166'
-  - '🇫🇷 FR Paris 220ms #170'
-  - '🇦🇹 AT Vienna 231ms #172'
-  - '🏴 BG Sofia 236ms #175'
-  - '🇸🇪 SE Stockholm 241ms #177'
-  - '🇩🇪 DE FrankfurtamMain 243ms #179'
-  - '🇪🇸 ES Barcelona 243ms #181'
-  - '🇪🇸 ES Barcelona 256ms #190'
-  - '🇦🇹 AT Vienna 259ms #191'
-  - '🇨🇭 CH Zurich 264ms #192'
-  - '🇫🇷 FR Lille 267ms #193'
-  - '🇬🇧 GB London 270ms #196'
-  - '🏴 LT Vilnius 272ms #197'
-  - '🇫🇷 FR Paris 273ms #198'
-  - '🏴 LT Vilnius 273ms #199'
-  - '🏴 LT Vilnius 274ms #200'
-  - '🇩🇪 DE FrankfurtamMain 276ms #201'
-  - '🇩🇪 DE FrankfurtamMain 279ms #202'
-  - '🇩🇪 DE Frankfurt 282ms #203'
-  - '🇩🇪 DE FrankfurtamMain 284ms #205'
-  - '🇫🇷 FR Paris 289ms #206'
 - 'name': '🤖 AI 服务'
-  'type': 'url-test'
+  'type': 'select'
   'proxies':
+  - '🇨🇳台 TW Taipei 583ms #351'
+  - '🇨🇳台 TW Taipei 584ms #352'
+  - '🇯🇵 JP Tokyo 320ms #228'
+  - '🇯🇵 JP Tokyo 321ms #231'
+  - '🇯🇵 JP Tokyo 321ms #232'
+  - '🇯🇵 JP Tokyo 321ms #233'
+  - '🇯🇵 JP Tokyo 321ms #234'
+  - '🇯🇵 JP Tokyo 322ms #235'
+  - '🇯🇵 JP Tokyo 322ms #236'
+  - '🇯🇵 JP Tokyo 322ms #237'
+  - '🇯🇵 JP Tokyo 322ms #238'
+  - '🇯🇵 JP Tokyo 322ms #239'
+  - '🇯🇵 JP Tokyo 322ms #240'
+  - '🇯🇵 JP Tokyo 322ms #241'
+  - '🇯🇵 JP Tokyo 323ms #243'
+  - '🇯🇵 JP Tokyo 323ms #244'
+  - '🇯🇵 JP Tokyo 323ms #245'
+  - '🇸🇬 SG Singapore 438ms #309'
+  - '🇸🇬 SG Singapore 447ms #312'
+  - '🇸🇬 SG Singapore 447ms #314'
+  - '🇸🇬 SG Singapore 449ms #316'
+  - '🇸🇬 SG Singapore 452ms #317'
+  - '🇸🇬 SG Singapore 454ms #318'
+  - '🇸🇬 SG Singapore 455ms #320'
+  - '🇸🇬 SG Singapore 456ms #321'
+  - '🇸🇬 SG Singapore 539ms #339'
   - '🇺🇸 US Ashburn 9ms #01'
   - '🇺🇸 US Warrenton 9ms #02'
   - '🇺🇸 US Reston 9ms #03'
@@ -917,12 +969,6 @@
   - '🇺🇸 US NewYork 21ms #12'
   - '🇺🇸 US Atlanta 35ms #15'
   - '🇺🇸 US NewYork 37ms #16'
-  'url': 'https://www.openai.com/cdn-cgi/trace'
-  'expected-status': '200'
-  'interval': 180
-  'tolerance': 50
-  'lazy': false
-  'max-failed-times': 3
 - 'name': '🌍 国外媒体'
   'type': 'select'
   'proxies':

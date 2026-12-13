@@ -293,25 +293,25 @@ def build_groups(enc_names, plain_names, cc_names):
     groups.append({"name": "🔒 加密节点", "type": "select", "proxies": ["♻️ 自动选择"] + enc_names})
     if plain_names:
         groups.append({"name": "⚠️ 明文代理", "type": "select", "proxies": ["DIRECT"] + plain_names})
-    # AI 组必须排除香港：Google（Gemini/generativelanguage）、OpenAI、Anthropic 对香港出口
-    # 一律返回 400 "User location is not supported"，港节点延迟最低、最容易被 url-test 选中，
-    # 选中即失败，等于白占名额。按国家均衡取样，避免日本/美国把名额吃满后新加坡没有代表。
+    # AI 组：Google（Gemini/generativelanguage）、OpenAI、Anthropic 对美国/香港出口返回
+    # 400 "User location is not supported"，只有台/日/新稳定可用（逐节点真实 chat 实测）。
+    # 固定为 select（不探测）：mihomo 健康检查解析域名走本地 DNS，与正常转发的「节点远端解析」
+    # 不是同一条路，实测 AI 组 26 个节点全判 alive=false/delay=65535，连 curl 200 的节点也一样，
+    # 缩到 1 个节点仍全失败 —— url-test 这条路在这里不可用。改为静态排序，默认第一个（台湾）出口。
+    # 万一它失效，magpie 侧 provider fallback（google → Kimi3 → GPT-4.1 → GLM-5.4）自动兜底，
+    # 用户也可在 Verge 界面手动切。按「台→日→新→美、同地区按名字里的延迟升序」排序。
     enc_set = set(enc_names)
     ai = []
-    for cc in ("JP", "TW", "SG", "US"):
+    for cc in ("TW", "JP", "SG", "US"):
         ai += [n for n in cc_names.get(cc, []) if n in enc_set][:15]
     ai = ai[:60] or [n for n in enc_names if "HK" not in n][:60] or enc_names
-    # 探测 URL：能设环境变量 GEMINI_PROBE_KEY 就探测 Gemini 的 models 端点（只读列表、不耗额度），
-    # 好节点 200、被 Google 拒的节点 400；没设就退回 cdn-cgi/trace（只能测延迟）。
-    # expected-status 只认 200：没有它，回 400 也算探测成功，而 400 常常比 200 更快，
-    # url-test 会专挑坏节点 —— 这是「节点通、Gemini 一直 400」的真正原因。
-    # key 不进公开仓库：本机用环境变量，Actions 用仓库 Secret。
-    ai_probe_key = os.environ.get("GEMINI_PROBE_KEY", "").strip()
-    ai_probe = ("https://generativelanguage.googleapis.com/v1beta/models?key=" + ai_probe_key
-                if ai_probe_key else "https://www.openai.com/cdn-cgi/trace")
-    groups.append({"name": "🤖 AI 服务", "type": "url-test", "proxies": ai,
-                   "url": ai_probe, "expected-status": "200", "interval": 180, "tolerance": 50,
-                   "lazy": False, "max-failed-times": 3})
+
+    def _ai_key(name):
+        cc_idx = next((i for i, c in enumerate(("TW", "JP", "SG", "US"))
+                       if name in cc_names.get(c, [])), 9)
+        return (cc_idx, _ms(name))
+    ai = sorted(ai, key=_ai_key)
+    groups.append({"name": "🤖 AI 服务", "type": "select", "proxies": ai})
     groups.append({"name": "🌍 国外媒体", "type": "select", "proxies": ["🚀 节点选择", "♻️ 自动选择", "DIRECT"]})
     groups.append({"name": "📲 电报消息", "type": "select", "proxies": ["🚀 节点选择", "♻️ 自动选择", "DIRECT"]})
     groups.append({"name": "🐟 漏网之鱼", "type": "select", "proxies": ["🚀 节点选择", "DIRECT"]})
@@ -591,15 +591,29 @@ def main():
     CURATED_N = 80
     PER_CC_MAX = 12
     name2cc = {n: cc for cc, ns in cc_names.items() for n in ns}
-    cur, cc_cnt = [], {}
-    for p in sorted([p for p in out if p["type"] in ENC], key=lambda p: _ms(p["name"])):
+    # AI 保底名额：Gemini 只有台/日/新出口稳定 200，美国出口一律 400「地区不支持」。
+    # Actions 从美国探测时亚洲节点延迟 320ms+，纯按延迟排序会被欧美节点（9-289ms）全部挤出
+    # 精选前 80，AI 组就没有可用出口 —— 这是远端订阅「点更新后 Gemini 又 400」的根因。
+    # 故先给这四个地区各留保底名额（按延迟升序取），再让其余节点按延迟 + 单国上限填满。
+    AI_FLOOR = {"TW": 3, "JP": 15, "SG": 9, "US": 8}
+    enc_sorted = sorted([p for p in out if p["type"] in ENC], key=lambda p: _ms(p["name"]))
+    cur, cc_cnt, chosen = [], {}, set()
+    for cc, floor in AI_FLOOR.items():
+        for p in [x for x in enc_sorted if name2cc.get(x["name"]) == cc][:floor]:
+            if p["name"] in chosen:
+                continue
+            cur.append(p); chosen.add(p["name"])
+            cc_cnt[cc] = cc_cnt.get(cc, 0) + 1
+    for p in enc_sorted:
+        if len(cur) >= CURATED_N:
+            break
+        if p["name"] in chosen:
+            continue
         cc = name2cc.get(p["name"], "XX")
         if cc_cnt.get(cc, 0) >= PER_CC_MAX:
             continue
-        cur.append(p)
+        cur.append(p); chosen.add(p["name"])
         cc_cnt[cc] = cc_cnt.get(cc, 0) + 1
-        if len(cur) >= CURATED_N:
-            break
     cur_names = {p["name"] for p in cur}
     cur_cc = {cc: [n for n in ns if n in cur_names] for cc, ns in cc_names.items()}
     cur_cc = {cc: ns for cc, ns in cur_cc.items() if ns}
