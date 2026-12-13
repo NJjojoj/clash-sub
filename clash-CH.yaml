@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇨🇭 · 4 节点 · 2026-12-13 01:02
+# 按国家拆分 · 🇨🇭 · 4 节点 · 2026-12-13 10:51
 
 'port': 7890
 'socks-port': 7891
@@ -8,37 +8,30 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-gcm'
-  'name': '🇨🇭 CH Zurich 218ms #123'
+  'name': '🇨🇭 CH Zurich 263ms #112'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '79.127.184.75'
   'type': 'ss'
 - 'cipher': 'aes-256-gcm'
-  'name': '🇨🇭 CH Zurich 218ms #124'
+  'name': '🇨🇭 CH Zurich 267ms #115'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '79.127.184.104'
   'type': 'ss'
 - 'cipher': 'aes-256-gcm'
-  'name': '🇨🇭 CH Zurich 224ms #142'
+  'name': '🇨🇭 CH Zurich 268ms #117'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '23.166.88.127'
   'type': 'ss'
-- 'client-fingerprint': 'firefox'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇨🇭 CH Geneva 304ms #189'
-  'network': 'tcp'
-  'port': 443
-  'reality-opts':
-    'public-key': 'P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY'
-    'short-id': '19253fae84102271'
-  'server': '45.90.59.15'
-  'servername': 'www.cloudflare.com'
-  'tls': true
-  'type': 'vless'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇨🇭 CH Zurich 462ms #227'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': 'leviko-ch3479.shopingggg.ir'
+  'type': 'ss'
   'udp': true
-  'uuid': '3950b45e-740d-4dca-ac95-505ec8534592'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -48,17 +41,17 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇨🇭 CH Zurich 218ms #123'
-  - '🇨🇭 CH Zurich 218ms #124'
-  - '🇨🇭 CH Zurich 224ms #142'
-  - '🇨🇭 CH Geneva 304ms #189'
+  - '🇨🇭 CH Zurich 263ms #112'
+  - '🇨🇭 CH Zurich 267ms #115'
+  - '🇨🇭 CH Zurich 268ms #117'
+  - '🇨🇭 CH Zurich 462ms #227'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇨🇭 CH Zurich 218ms #123'
-  - '🇨🇭 CH Zurich 218ms #124'
-  - '🇨🇭 CH Zurich 224ms #142'
-  - '🇨🇭 CH Geneva 304ms #189'
+  - '🇨🇭 CH Zurich 263ms #112'
+  - '🇨🇭 CH Zurich 267ms #115'
+  - '🇨🇭 CH Zurich 268ms #117'
+  - '🇨🇭 CH Zurich 462ms #227'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -67,10 +60,10 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇨🇭 CH Zurich 218ms #123'
-  - '🇨🇭 CH Zurich 218ms #124'
-  - '🇨🇭 CH Zurich 224ms #142'
-  - '🇨🇭 CH Geneva 304ms #189'
+  - '🇨🇭 CH Zurich 263ms #112'
+  - '🇨🇭 CH Zurich 267ms #115'
+  - '🇨🇭 CH Zurich 268ms #117'
+  - '🇨🇭 CH Zurich 462ms #227'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -80,10 +73,10 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇨🇭 CH Zurich 218ms #123'
-  - '🇨🇭 CH Zurich 218ms #124'
-  - '🇨🇭 CH Zurich 224ms #142'
-  - '🇨🇭 CH Geneva 304ms #189'
+  - '🇨🇭 CH Zurich 263ms #112'
+  - '🇨🇭 CH Zurich 267ms #115'
+  - '🇨🇭 CH Zurich 268ms #117'
+  - '🇨🇭 CH Zurich 462ms #227'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
@@ -115,6 +108,8 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
 - 'DOMAIN-KEYWORD,telegram,📲 电报消息'
 - 'DOMAIN-SUFFIX,t.me,📲 电报消息'
 - 'DOMAIN-SUFFIX,youtube.com,🌍 国外媒体'
@@ -122,6 +117,7 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'
 - 'MATCH,🐟 漏网之鱼'

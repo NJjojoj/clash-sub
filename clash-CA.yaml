@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇨🇦 · 28 节点 · 2026-12-13 01:02
+# 按国家拆分 · 🇨🇦 · 5 节点 · 2026-12-13 10:51
 
 'port': 7890
 'socks-port': 7891
@@ -8,73 +8,22 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'rc4-md5'
-  'name': '🇨🇦 CA Toronto 35ms #01'
+  'name': '🇨🇦 CA Toronto 72ms #10'
   'password': '14fFPrbezE3HDZzsMOr6'
   'port': 8080
   'server': '137.184.174.93'
   'type': 'ss'
   'udp': true
 - 'cipher': 'aes-256-gcm'
-  'name': '🇨🇦 CA Beauharnois 39ms #03'
-  'password': 'zDNVedRFPQexG9v'
-  'port': 445
-  'server': '51.222.12.127'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇨🇦 CA Montreal 41ms #04'
+  'name': '🇨🇦 CA Montreal 92ms #20'
   'password': 'kDWvXYZoTBcGkC4'
   'port': 8882
   'server': '51.79.49.116'
   'type': 'ss'
   'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇨🇦 CA Montreal 47ms #08'
-  'password': 'kDWvXYZoTBcGkC4'
-  'port': 8882
-  'server': '51.222.136.236'
-  'type': 'ss'
-  'udp': true
-- 'name': '🇨🇦 CA Mississauga 60ms #12'
-  'network': 'ws'
-  'port': 8080
-  'server': '104.26.13.31'
-  'servername': 'ip.sb'
-  'tls': false
-  'type': 'vless'
-  'uuid': '3e06b1db-2efb-446e-ba2d-68850dfd2f9d'
-  'ws-opts':
-    'headers':
-      'Host': 'bdfba-cool-tree-b580.v8fz4kbv.workers.dev'
-    'path': '/'
-- 'client-fingerprint': 'chrome'
-  'name': '🇨🇦 CA Mississauga 73ms #13'
-  'network': 'ws'
-  'port': 443
-  'server': '172.67.76.35'
-  'servername': 'jghj-4yv.pages.dev'
-  'tls': true
-  'type': 'vless'
-  'uuid': '13a35482-25e7-4939-831f-4fb3b70c493a'
-  'ws-opts':
-    'headers':
-      'Host': 'jghj-4yv.pages.dev'
-    'path': '/redirect.html/proxyip=ProxyIP.US.CMLiussss.net'
-- 'name': '🇨🇦 CA Mississauga 80ms #16'
-  'network': 'ws'
-  'port': 2096
-  'server': '104.26.14.111'
-  'servername': 'sayna-marazazian-try3324xyzcvbsfdg.pages.dev'
-  'tls': true
-  'type': 'vless'
-  'uuid': '87f11bac-7d5a-408b-877b-5436bf9a1485'
-  'ws-opts':
-    'headers':
-      'Host': 'sayna-marazazian-try3324xyzcvbsfdg.pages.dev'
-    'path': '/novels/torrent/teacher/pasargadcofp=firefox'
 - 'client-fingerprint': 'chrome'
   'flow': 'xtls-rprx-vision'
-  'name': '🇨🇦 CA Toronto 84ms #19'
+  'name': '🇨🇦 CA Toronto 126ms #37'
   'network': 'raw'
   'port': 443
   'reality-opts':
@@ -86,262 +35,27 @@
   'type': 'vless'
   'udp': true
   'uuid': 'ca52e2b6-fb9f-4dac-b6dc-49da9923f251'
-- 'name': '🇨🇦 CA Montreal 91ms #23'
-  'network': 'ws'
+- 'client-fingerprint': 'firefox'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇨🇦 CA Halifax 219ms #55'
+  'network': 'tcp'
   'port': 443
-  'server': '172.64.150.18'
-  'servername': 'powered-by-surena.configfarsi695fce27aa549.workers.dev'
+  'reality-opts':
+    'public-key': 'G5tb1LbsjiSn2F8mMZQPmprjl6h-WD_saip0Kdnxuxk'
+    'short-id': '1b0b728960f835eb'
+  'server': 'console.leadns.org'
+  'servername': 'console.leadns.org'
   'tls': true
   'type': 'vless'
-  'uuid': '5dc15e15-f285-4a9d-959b-0e4fbdd77b63'
-  'ws-opts':
-    'headers':
-      'Host': 'powered-by-surena.configfarsi695fce27aa549.workers.dev'
-    'path': '/?edfp=chrome'
-- 'name': '🇨🇦 CA Montreal 92ms #24'
-  'network': 'ws'
-  'port': 2053
-  'server': '162.159.236.234'
-  'servername': 'jghj-4yv.pages.dev'
-  'tls': true
-  'type': 'vless'
-  'uuid': '13a35482-25e7-4939-831f-4fb3b70c493a'
-  'ws-opts':
-    'headers':
-      'Host': 'jghj-4yv.pages.dev'
-    'path': '/favs/proxyip=ProxyIP.US.CMLiussss.netfp=chrome'
-- 'client-fingerprint': 'chrome'
-  'name': '🇨🇦 CA Montreal 105ms #25'
-  'network': 'ws'
-  'port': 2083
-  'server': '162.159.158.225'
-  'servername': 'jghj-4yv.pages.dev'
-  'tls': true
-  'type': 'vless'
-  'uuid': '13a35482-25e7-4939-831f-4fb3b70c493a'
-  'ws-opts':
-    'headers':
-      'Host': 'jghj-4yv.pages.dev'
-    'path': '/season/game/proxyip=ProxyIP.US.CMLiussss.net'
-- 'alpn':
-  - 'http/1.1'
-  'name': '🇨🇦 CA Mississauga 106ms #26'
-  'network': 'ws'
-  'port': 443
-  'server': '188.114.97.6'
-  'servername': 'stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev'
-  'tls': true
-  'type': 'vless'
-  'uuid': 'b2f2f9f2-1864-48ea-839b-22815faff1f1'
-  'ws-opts':
-    'headers':
-      'Host': 'stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev'
-    'path': '/9BozNyvQ8VdRvsYX?ed=2560fp=unsafe'
-- 'name': '🇨🇦 CA Montreal 107ms #27'
-  'network': 'ws'
-  'port': 2052
-  'server': '104.18.109.147'
-  'tls': false
-  'type': 'vless'
-  'uuid': 'c29d39bd-92a4-45db-bb61-56013998617c'
-  'ws-opts':
-    'headers':
-      'Host': 'www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com'
-    'path': '/Telegram-XV2ry2?ed=2048'
-- 'name': '🇨🇦 CA Montréal 111ms #28'
-  'port': 443
-  'server': '172.64.68.89'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-- 'type': 'vless'
-  'name': '🇨🇦 CA Montreal 112ms #29'
-  'server': '185.193.29.123'
-  'port': 443
-  'uuid': '1d16c6e0-1bbe-435b-b661-90043fee999c'
   'udp': true
-  'tls': true
-  'servername': 'notls.lukongtou.eu.org'
-  'sni': 'notls.lukongtou.eu.org'
-  'skip-cert-verify': false
-  'network': 'ws'
-  'ws-opts':
-    'path': 'Telegram-WangCai2🇨🇳'
-    'headers':
-      'Host': 'notls.lukongtou.eu.org'
-- 'client-fingerprint': 'chrome'
-  'name': '🇨🇦 CA Montreal 116ms #30'
-  'network': 'ws'
-  'port': 2096
-  'server': '104.18.40.114'
-  'servername': 'iok990.pages.dev'
-  'tls': true
-  'type': 'vless'
-  'uuid': '13a35482-25e7-4939-831f-4fb3b70c493a'
-  'ws-opts':
-    'headers':
-      'Host': 'iok990.pages.dev'
-    'path': '/'
-- 'name': '🇨🇦 CA Montréal 124ms #31'
-  'port': 443
-  'server': '172.64.69.89'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
-- 'type': 'vless'
-  'name': '🇨🇦 CA Montreal 128ms #33'
-  'server': '172.66.3.197'
-  'port': 2087
-  'uuid': '1cb47241-7a0b-4c21-85b6-b4833772487c'
-  'udp': true
-  'tls': true
-  'servername': 'io2.nnnr.me'
-  'sni': 'io2.nnnr.me'
-  'skip-cert-verify': false
-  'network': 'ws'
-  'ws-opts':
-    'path': '/content/wiki/img/proxyip=proxyip.sg.cmliussss.net'
-    'headers':
-      'Host': 'io2.nnnr.me'
-- 'ip': '172.16.0.2/32'
-  'ipv6': '2606:4700:110:8e4e:939b:b987:39aa:c46c/128'
-  'mtu': 1280
-  'name': '🇨🇦 CA Québec 132ms #34'
-  'port': 4198
-  'private-key': 'OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo='
-  'public-key': 'bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo='
-  'reserved':
-  - 0
-  - 0
-  - 0
-  'server': '8.6.112.200'
-  'type': 'wireguard'
-  'udp': true
-- 'client-fingerprint': 'chrome'
-  'name': '🇨🇦 CA Montreal 137ms #36'
-  'network': 'ws'
-  'port': 443
-  'server': '104.18.41.157'
-  'servername': 'jghj-4yv.pages.dev'
-  'tls': true
-  'type': 'vless'
-  'uuid': '13a35482-25e7-4939-831f-4fb3b70c493a'
-  'ws-opts':
-    'headers':
-      'Host': 'jghj-4yv.pages.dev'
-    'path': '/novels/stars/star/proxyip=ProxyIP.US.CMLiussss.net'
-- 'name': '🇨🇦 CA Sarnia 199ms #66'
-  'server': 'b3.j-7.de5.net'
-  'port': 443
-  'type': 'vless'
-  'uuid': '67228734-b4a5-4cf2-993a-d8f4b2d2fff4'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'b3.j-7.de5.net'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/b0PlO0YzITEiva1SSrrBVX'
-    'host': 'b3.j-7.de5.net'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇨🇦 CA Montreal 275ms #170'
-  'network': 'ws'
-  'password': 'ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f'
-  'port': 8443
-  'server': 'www.wto.org'
-  'skip-cert-verify': true
-  'sni': 'jiangjc.pages.dev'
-  'type': 'trojan'
-  'ws-opts':
-    'headers':
-      'Host': 'jiangjc.pages.dev'
-    'path': '/'
-- 'name': '🇨🇦 CA Sarnia 295ms #182'
-  'server': 'b5.j-7.de5.net'
-  'port': 443
-  'type': 'vless'
-  'uuid': '67228734-b4a5-4cf2-993a-d8f4b2d2fff4'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'b5.j-7.de5.net'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/b0PlO0YzITEiva1SSrrBVX'
-    'host': 'b5.j-7.de5.net'
-    'mode': 'auto'
-  'udp': true
+  'uuid': '7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff'
 - 'cipher': 'aes-256-gcm'
-  'name': '🇨🇦 CA Montreal 301ms #187'
-  'password': 'zDNVedRFPQexG9v'
-  'port': 445
-  'server': '51.222.141.125'
+  'name': '🇨🇦 CA Montreal 365ms #174'
+  'password': 'kDWvXYZoTBcGkC4'
+  'port': 8882
+  'server': '51.222.136.236'
   'type': 'ss'
   'udp': true
-- 'name': '🇨🇦 CA Sarnia 324ms #202'
-  'server': 'b4.j-7.de5.net'
-  'port': 443
-  'type': 'vless'
-  'uuid': '67228734-b4a5-4cf2-993a-d8f4b2d2fff4'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'b4.j-7.de5.net'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/b0PlO0YzITEiva1SSrrBVX'
-    'host': 'b4.j-7.de5.net'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇨🇦 CA Sarnia 339ms #218'
-  'server': 'b1.j-7.de5.net'
-  'port': 443
-  'type': 'vless'
-  'uuid': '67228734-b4a5-4cf2-993a-d8f4b2d2fff4'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'b1.j-7.de5.net'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/b0PlO0YzITEiva1SSrrBVX'
-    'host': 'b1.j-7.de5.net'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇨🇦 CA Sarnia 500ms #316'
-  'server': 'c4.j-8.de5.net'
-  'port': 443
-  'type': 'vless'
-  'uuid': '67228734-b4a5-4cf2-993a-d8f4b2d2fff4'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'c4.j-8.de5.net'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/b0PlO0YzITEiva1SSrrBVX'
-    'host': 'c4.j-8.de5.net'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇨🇦 CA Montreal 572ms #332'
-  'network': 'ws'
-  'port': 8080
-  'server': 'www.gov.se'
-  'servername': 'www.gov.se'
-  'tls': false
-  'type': 'vless'
-  'uuid': '989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf'
-  'ws-opts':
-    'headers':
-      'Host': 'sdf23g-billowing-moon-348e.mzm468gc.workers.dev'
-    'path': '/'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -351,61 +65,19 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇨🇦 CA Toronto 35ms #01'
-  - '🇨🇦 CA Beauharnois 39ms #03'
-  - '🇨🇦 CA Montreal 41ms #04'
-  - '🇨🇦 CA Montreal 47ms #08'
-  - '🇨🇦 CA Mississauga 60ms #12'
-  - '🇨🇦 CA Mississauga 73ms #13'
-  - '🇨🇦 CA Mississauga 80ms #16'
-  - '🇨🇦 CA Toronto 84ms #19'
-  - '🇨🇦 CA Montreal 91ms #23'
-  - '🇨🇦 CA Montreal 92ms #24'
-  - '🇨🇦 CA Montreal 105ms #25'
-  - '🇨🇦 CA Mississauga 106ms #26'
-  - '🇨🇦 CA Montreal 107ms #27'
-  - '🇨🇦 CA Montreal 112ms #29'
-  - '🇨🇦 CA Montreal 116ms #30'
-  - '🇨🇦 CA Montreal 128ms #33'
-  - '🇨🇦 CA Québec 132ms #34'
-  - '🇨🇦 CA Montreal 137ms #36'
-  - '🇨🇦 CA Sarnia 199ms #66'
-  - '🇨🇦 CA Montreal 275ms #170'
-  - '🇨🇦 CA Sarnia 295ms #182'
-  - '🇨🇦 CA Montreal 301ms #187'
-  - '🇨🇦 CA Sarnia 324ms #202'
-  - '🇨🇦 CA Sarnia 339ms #218'
-  - '🇨🇦 CA Sarnia 500ms #316'
-  - '🇨🇦 CA Montreal 572ms #332'
+  - '🇨🇦 CA Toronto 72ms #10'
+  - '🇨🇦 CA Montreal 92ms #20'
+  - '🇨🇦 CA Toronto 126ms #37'
+  - '🇨🇦 CA Halifax 219ms #55'
+  - '🇨🇦 CA Montreal 365ms #174'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇨🇦 CA Toronto 35ms #01'
-  - '🇨🇦 CA Beauharnois 39ms #03'
-  - '🇨🇦 CA Montreal 41ms #04'
-  - '🇨🇦 CA Montreal 47ms #08'
-  - '🇨🇦 CA Mississauga 60ms #12'
-  - '🇨🇦 CA Mississauga 73ms #13'
-  - '🇨🇦 CA Mississauga 80ms #16'
-  - '🇨🇦 CA Toronto 84ms #19'
-  - '🇨🇦 CA Montreal 91ms #23'
-  - '🇨🇦 CA Montreal 92ms #24'
-  - '🇨🇦 CA Montreal 105ms #25'
-  - '🇨🇦 CA Mississauga 106ms #26'
-  - '🇨🇦 CA Montreal 107ms #27'
-  - '🇨🇦 CA Montreal 112ms #29'
-  - '🇨🇦 CA Montreal 116ms #30'
-  - '🇨🇦 CA Montreal 128ms #33'
-  - '🇨🇦 CA Québec 132ms #34'
-  - '🇨🇦 CA Montreal 137ms #36'
-  - '🇨🇦 CA Sarnia 199ms #66'
-  - '🇨🇦 CA Montreal 275ms #170'
-  - '🇨🇦 CA Sarnia 295ms #182'
-  - '🇨🇦 CA Montreal 301ms #187'
-  - '🇨🇦 CA Sarnia 324ms #202'
-  - '🇨🇦 CA Sarnia 339ms #218'
-  - '🇨🇦 CA Sarnia 500ms #316'
-  - '🇨🇦 CA Montreal 572ms #332'
+  - '🇨🇦 CA Toronto 72ms #10'
+  - '🇨🇦 CA Montreal 92ms #20'
+  - '🇨🇦 CA Toronto 126ms #37'
+  - '🇨🇦 CA Halifax 219ms #55'
+  - '🇨🇦 CA Montreal 365ms #174'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -414,18 +86,11 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇨🇦 CA Toronto 35ms #01'
-  - '🇨🇦 CA Beauharnois 39ms #03'
-  - '🇨🇦 CA Montreal 41ms #04'
-  - '🇨🇦 CA Montreal 47ms #08'
-  - '🇨🇦 CA Mississauga 60ms #12'
-  - '🇨🇦 CA Mississauga 73ms #13'
-  - '🇨🇦 CA Mississauga 80ms #16'
-  - '🇨🇦 CA Toronto 84ms #19'
-  - '🇨🇦 CA Montreal 91ms #23'
-  - '🇨🇦 CA Montreal 92ms #24'
-  - '🇨🇦 CA Montreal 105ms #25'
-  - '🇨🇦 CA Mississauga 106ms #26'
+  - '🇨🇦 CA Toronto 72ms #10'
+  - '🇨🇦 CA Montreal 92ms #20'
+  - '🇨🇦 CA Toronto 126ms #37'
+  - '🇨🇦 CA Halifax 219ms #55'
+  - '🇨🇦 CA Montreal 365ms #174'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -435,38 +100,11 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇨🇦 CA Toronto 35ms #01'
-  - '🇨🇦 CA Beauharnois 39ms #03'
-  - '🇨🇦 CA Montreal 41ms #04'
-  - '🇨🇦 CA Montreal 47ms #08'
-  - '🇨🇦 CA Mississauga 60ms #12'
-  - '🇨🇦 CA Mississauga 73ms #13'
-  - '🇨🇦 CA Mississauga 80ms #16'
-  - '🇨🇦 CA Toronto 84ms #19'
-  - '🇨🇦 CA Montreal 91ms #23'
-  - '🇨🇦 CA Montreal 92ms #24'
-  - '🇨🇦 CA Montreal 105ms #25'
-  - '🇨🇦 CA Mississauga 106ms #26'
-  - '🇨🇦 CA Montreal 107ms #27'
-  - '🇨🇦 CA Montreal 112ms #29'
-  - '🇨🇦 CA Montreal 116ms #30'
-  - '🇨🇦 CA Montreal 128ms #33'
-  - '🇨🇦 CA Québec 132ms #34'
-  - '🇨🇦 CA Montreal 137ms #36'
-  - '🇨🇦 CA Sarnia 199ms #66'
-  - '🇨🇦 CA Montreal 275ms #170'
-  - '🇨🇦 CA Sarnia 295ms #182'
-  - '🇨🇦 CA Montreal 301ms #187'
-  - '🇨🇦 CA Sarnia 324ms #202'
-  - '🇨🇦 CA Sarnia 339ms #218'
-  - '🇨🇦 CA Sarnia 500ms #316'
-  - '🇨🇦 CA Montreal 572ms #332'
-- 'name': '⚠️ 明文代理'
-  'type': 'select'
-  'proxies':
-  - 'DIRECT'
-  - '🇨🇦 CA Montréal 111ms #28'
-  - '🇨🇦 CA Montréal 124ms #31'
+  - '🇨🇦 CA Toronto 72ms #10'
+  - '🇨🇦 CA Montreal 92ms #20'
+  - '🇨🇦 CA Toronto 126ms #37'
+  - '🇨🇦 CA Halifax 219ms #55'
+  - '🇨🇦 CA Montreal 365ms #174'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
@@ -498,6 +136,8 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
 - 'DOMAIN-KEYWORD,telegram,📲 电报消息'
 - 'DOMAIN-SUFFIX,t.me,📲 电报消息'
 - 'DOMAIN-SUFFIX,youtube.com,🌍 国外媒体'
@@ -505,6 +145,7 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'
 - 'MATCH,🐟 漏网之鱼'

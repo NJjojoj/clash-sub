@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇺🇸 · 14 节点 · 2026-12-13 17:26
+# 按国家拆分 · 🇺🇸 · 69 节点 · 2026-12-13 10:51
 
 'port': 7890
 'socks-port': 7891
@@ -7,7 +7,322 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇺🇸 US Buffalo 629ms #07'
+- 'name': '🇺🇸 US Minneapolis 51ms #01'
+  'port': 443
+  'server': '172.64.69.89'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'udp': true
+- 'name': '🇺🇸 US Minneapolis 51ms #02'
+  'port': 443
+  'server': '172.64.68.89'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇺🇸 US Chicago 52ms #03'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '38.128.66.32'
+  'type': 'ss'
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇺🇸 US NewYork 63ms #04'
+  'password': 'eDfN7SODQceIOmIAbtJJtK'
+  'port': 443
+  'server': '198.98.53.130'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇺🇸 US Atlanta 70ms #05'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '38.22.17.219'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇺🇸 US Atlanta 70ms #06'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '167.88.63.99'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇺🇸 US Reston 70ms #07'
+  'password': 'Y6R9pAtvxxzmGC'
+  'port': 8888
+  'server': '15.204.246.107'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇺🇸 US Reston 70ms #08'
+  'password': 'pKEW8JPByTVTLtM'
+  'port': 4444
+  'server': '15.204.247.244'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇺🇸 US Reston 71ms #09'
+  'password': 'kDWvXYZoTBcGkC4'
+  'port': 8882
+  'server': '15.204.233.41'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇺🇸 US Reston 75ms #11'
+  'password': 'lGqs95QkFHo2NV'
+  'port': 5498
+  'server': '15.204.246.111'
+  'type': 'ss'
+  'udp': true
+- 'alterId': 0
+  'cipher': 'auto'
+  'name': '🇺🇸 US Chicago 76ms #12'
+  'network': 'tcp'
+  'port': 1270
+  'server': '38.64.138.187'
+  'servername': 'xmfhlpy.com'
+  'skip-cert-verify': false
+  'tls': true
+  'type': 'vmess'
+  'udp': true
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇺🇸 US Miami 80ms #13'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '66.163.125.120'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇺🇸 US Ashburn 80ms #14'
+  'password': 'H12pAAJYL'
+  'port': 443
+  'server': '108.181.133.138'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇺🇸 US SantaClara 80ms #15'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '137.184.89.151'
+  'type': 'ss'
+- 'client-fingerprint': 'chrome'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇺🇸 US Chicago 83ms #16'
+  'network': 'tcp'
+  'port': 18662
+  'reality-opts':
+    'public-key': 'k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0'
+    'short-id': '48050fab'
+  'server': '67.220.73.204'
+  'servername': 'www.apple.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '814bd064-544d-4255-a070-5705c03f6da9'
+- 'alterId': 0
+  'cipher': 'auto'
+  'name': '🇺🇸 US Chicago 85ms #17'
+  'network': 'tcp'
+  'port': 1270
+  'server': '38.64.138.135'
+  'servername': 'xmfhlpy.com'
+  'skip-cert-verify': false
+  'tls': true
+  'type': 'vmess'
+  'udp': true
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇺🇸 US LosAngeles 88ms #18'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '23.150.152.38'
+  'type': 'ss'
+- 'client-fingerprint': 'chrome'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇺🇸 US Charlottesville 91ms #19'
+  'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': 'Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc'
+    'short-id': ''
+  'server': '47.253.226.114'
+  'servername': 'www.cloudflare.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '055a1ce8-2a16-4a0d-a2c2-22826c9b2413'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇺🇸 US Atlanta 92ms #21'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '149.40.57.134'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇺🇸 US Miami 92ms #22'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '38.91.107.188'
+  'type': 'ss'
+- 'cipher': 'aes-128-gcm'
+  'name': '🇺🇸 US Phoenix 94ms #23'
+  'password': 'shadowsocks'
+  'port': 443
+  'server': '173.244.56.6'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'rc4-md5'
+  'name': '🇺🇸 US SanJose 97ms #24'
+  'password': '14fFPrbezE3HDZzsMOr6'
+  'port': 8080
+  'server': '107.155.57.11'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'rc4-md5'
+  'name': '🇺🇸 US Chicago 97ms #25'
+  'password': '14fFPrbezE3HDZzsMOr6'
+  'port': 8080
+  'server': '138.199.42.68'
+  'type': 'ss'
+  'udp': true
+- 'client-fingerprint': 'chrome'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇺🇸 US Secaucus 98ms #26'
+  'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': '8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To'
+    'short-id': 'a3a578ab'
+  'server': '185.95.231.156'
+  'servername': 'www.apple.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '1f8cf47a-b66a-4916-979f-26edfcf44eea'
+- 'alterId': 0
+  'cipher': 'auto'
+  'name': '🇺🇸 US Atlanta 102ms #27'
+  'network': 'tcp'
+  'port': 1270
+  'server': '167.88.63.39'
+  'servername': 'xmfhlpy.com'
+  'skip-cert-verify': false
+  'tls': true
+  'type': 'vmess'
+  'udp': true
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+- 'ip': '172.16.0.2/32'
+  'ipv6': '2606:4700:110:8e4e:939b:b987:39aa:c46c/128'
+  'mtu': 1280
+  'name': '🇺🇸 US DesMoines 106ms #28'
+  'port': 4198
+  'private-key': 'OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo='
+  'public-key': 'bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo='
+  'reserved':
+  - 0
+  - 0
+  - 0
+  'server': '8.6.112.200'
+  'type': 'wireguard'
+  'udp': true
+- 'cipher': 'aes-128-gcm'
+  'name': '🇺🇸 US Phoenix 108ms #29'
+  'password': 'shadowsocks'
+  'port': 443
+  'server': '173.244.56.9'
+  'type': 'ss'
+  'udp': true
+- 'client-fingerprint': 'chrome'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇺🇸 US NorthBergen 108ms #30'
+  'network': 'tcp'
+  'port': 28190
+  'reality-opts':
+    'public-key': 'ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno'
+    'short-id': ''
+  'server': '159.89.87.21'
+  'servername': 'aws.amazon.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '14c80e0e-f7ce-4991-94fc-99a1db4a9b1e'
+- 'name': '🇺🇸 US Buffalo 110ms #31'
+  'server': '172.245.106.236'
+  'port': 23567
+  'type': 'vmess'
+  'uuid': '94b804fa-f7f0-4105-9544-ec667c876bee'
+  'alterId': 0
+  'cipher': 'auto'
+  'tls': false
+  'alpn':
+  - ''
+  'skip-cert-verify': true
+  'network': 'http'
+  'http-opts':
+    'method': 'GET'
+    'path':
+    - '/x'
+    'headers':
+      'Host':
+      - 'down-cdn.dingtalk.com'
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇺🇸 US Miami 111ms #32'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '84.20.27.183'
+  'type': 'ss'
+  'udp': true
+- 'name': '🇺🇸 US Washington 113ms #33'
+  'type': 'http'
+  'server': '149.102.227.91'
+  'port': 9443
+  'tls': true
+  'skip-cert-verify': true
+- 'client-fingerprint': 'firefox'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇺🇸 US RedondoBeach 117ms #34'
+  'network': 'raw'
+  'port': 443
+  'reality-opts':
+    'public-key': 'vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY'
+    'short-id': '446efed1ff571486'
+  'server': '38.145.220.193'
+  'servername': 'www.cloudflare.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '07a4351f-f5c8-4739-b70a-f76c08c9c9a0'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇺🇸 US Phoenix 117ms #35'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '95.215.201.18'
+  'type': 'ss'
+  'udp': true
+- 'client-fingerprint': 'firefox'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇺🇸 US SanJose 124ms #36'
+  'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': 'fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o'
+    'short-id': '99d2b87fbd'
+  'server': '18.144.176.31'
+  'servername': 'www.amd.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '8251213a-d8d8-4386-990e-eb278943292d'
+- 'name': '🇺🇸 US Minkler 127ms #38'
+  'password': '4afd4e1b1b0edd429b10d800a1cf64a7'
+  'port': 8443
+  'server': '47.89.232.46'
+  'skip-cert-verify': true
+  'sni': '47.89.232.46%252cus'
+  'type': 'hysteria2'
+- 'name': '🇺🇸 US Buffalo 127ms #39'
   'server': '172.245.106.236'
   'port': 52080
   'type': 'vmess'
@@ -27,119 +342,104 @@
       'Host':
       - 'down-cdn.dingtalk.com'
   'udp': true
-- 'name': '🇺🇸 US Ashburn 746ms #11'
-  'type': 'http'
-  'server': '35.233.232.48'
+- 'client-fingerprint': 'chrome'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇺🇸 US Minkler 130ms #40'
+  'network': 'tcp'
   'port': 443
+  'reality-opts':
+    'public-key': 'SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs'
+    'short-id': '896f52ba2cfca903'
+  'server': '47.251.108.158'
+  'servername': 'www.cloudflare.com'
   'tls': true
-  'sni': '35.233.232.48'
-  'skip-cert-verify': true
-- 'name': '🇺🇸 US SanJose 759ms #12'
-  'server': '198.247.70.193'
-  'port': 33556
-  'type': 'tuic'
-  'password': 'alvin9999.com'
-  'uuid': '4aa8b639-21ab-45df-acf3-1b9f9a605e35'
-  'sni': 'quick2.634570.xyz'
-  'skip-cert-verify': true
-  'alpn':
-  - 'h3'
-  'disable-sni': false
-  'reduce-rtt': false
-  'request-timeout': 0
-  'udp-relay-mode': 'native'
-  'congestion-controller': 'bbr'
-- 'name': '🇺🇸 US LosAngeles 958ms #17'
-  'type': 'http'
-  'server': '138.199.35.216'
-  'port': 9002
-  'username': 'null'
-  'password': 'null'
-  'tls': true
-  'skip-cert-verify': true
-- 'name': '🇺🇸 US LosAngeles 965ms #18'
-  'type': 'http'
-  'server': '138.199.35.216'
-  'port': 9002
-  'username': 'null'
-  'password': 'None'
-  'tls': true
-  'skip-cert-verify': true
-- 'name': '🇺🇸 US LosAngeles 1222ms #22'
-  'type': 'http'
-  'server': '138.199.35.195'
-  'port': 9002
-  'username': 'null'
-  'password': 'null'
-  'tls': true
-  'skip-cert-verify': true
-- 'name': '🇺🇸 US LosAngeles 1284ms #24'
-  'type': 'http'
-  'server': '138.199.35.217'
-  'port': 9002
-  'username': 'null'
-  'password': 'null'
-  'tls': true
-  'sni': '138.199.35.217'
-  'skip-cert-verify': true
-- 'name': '🇺🇸 US SanJose 1772ms #35'
-  'type': 'http'
-  'server': '38.28.185.166'
-  'port': 443
-  'tls': true
-  'skip-cert-verify': true
-- 'name': '🇺🇸 US LosAngeles 1967ms #37'
-  'type': 'http'
-  'server': '138.199.35.196'
-  'port': 9002
-  'tls': true
-  'sni': '138.199.35.196'
-  'skip-cert-verify': true
-- 'alpn':
-  - 'h3'
-  'auth-str': 'dongtaiwang.com'
-  'auth_str': 'dongtaiwang.com'
-  'down': 55
-  'name': '🇺🇸 US SanJose 2052ms #38'
-  'port': 11008
-  'protocol': 'udp'
-  'server': '38.6.222.132'
-  'skip-cert-verify': true
-  'sni': 'bing.com'
-  'type': 'hysteria'
+  'type': 'vless'
   'udp': true
-  'up': 11
-- 'name': '🇺🇸 US LosAngeles 2124ms #40'
+  'uuid': '975fc322-6e38-434b-a53c-d39fed49b9a9'
+- 'name': '🇺🇸 US Dallas 132ms #41'
   'type': 'http'
-  'server': '138.199.35.202'
-  'port': 9002
-  'username': 'null'
-  'password': 'null'
+  'server': 'brd.superproxy.io'
+  'port': 44445
+  'username': 'brd-customer-hl_2285d03b-zone-isp_proxy1-ip-178.171.7.163'
+  'password': '467ze9ytmwif'
   'tls': true
-  'sni': '138.199.35.202'
-  'skip-cert-verify': true
-- 'name': '🇺🇸 US SanJose 2174ms #41'
-  'type': 'http'
-  'server': '38.28.185.247'
+  'sni': 'brd.superproxy.io'
+- 'client-fingerprint': 'safari'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇺🇸 US NewYork 136ms #42'
+  'network': 'tcp'
   'port': 443
+  'reality-opts':
+    'public-key': 'LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8'
+    'short-id': '472c65f5eb2cec18'
+  'server': '38.125.120.177'
+  'servername': 'www.apple.com'
   'tls': true
-  'skip-cert-verify': true
-- 'alpn':
-  - 'h3'
-  'auth-str': 'dongtaiwang.com'
-  'auth_str': 'dongtaiwang.com'
-  'down': 55
-  'name': '🇺🇸 US SanJose 2354ms #47'
-  'port': 20022
-  'protocol': 'udp'
-  'server': '137.175.82.41'
-  'skip-cert-verify': true
-  'sni': 'bing.com'
-  'type': 'hysteria'
+  'type': 'vless'
   'udp': true
-  'up': 11
+  'uuid': '58c71bfc-ec29-4b4a-b255-b32d9bc4b125'
+- 'name': '🇺🇸 US NewYork 137ms #43'
+  'type': 'http'
+  'server': 'brd.superproxy.io'
+  'port': 44445
+  'username': 'brd-customer-hl_9221adb1-zone-isp_proxy1-ip-158.46.209.96'
+  'password': 'd0rfia3gczd6'
+  'tls': true
+  'sni': 'brd.superproxy.io'
+- 'client-fingerprint': 'random'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇺🇸 US Hillsboro 152ms #44'
+  'network': 'tcp'
+  'port': 23576
+  'reality-opts':
+    'public-key': '1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s'
+    'short-id': ''
+  'server': '15.204.97.219'
+  'servername': 'fuck.rkn'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '48ff2b70-e180-582f-8866-d9a2edeed5f5'
+- 'client-fingerprint': 'chrome'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇺🇸 US Atlanta 154ms #45'
+  'network': 'tcp'
+  'port': 52014
+  'reality-opts':
+    'public-key': 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
+    'short-id': 'd4b7e8c1a9f2b3e5'
+  'server': '149.40.57.135'
+  'servername': 'cloudflare.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
+- 'alterId': 0
+  'cipher': 'auto'
+  'name': '🇺🇸 US Seattle 154ms #46'
+  'network': 'raw'
+  'port': 1270
+  'server': '38.143.66.142'
+  'servername': 'xmfhlpy.com'
+  'skip-cert-verify': false
+  'tls': true
+  'type': 'vmess'
+  'udp': true
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+- 'alterId': 0
+  'cipher': 'auto'
+  'name': '🇺🇸 US SantaClara 154ms #47'
+  'network': 'tcp'
+  'port': 1270
+  'server': '169.197.142.68'
+  'servername': 'xmfhlpy.com'
+  'skip-cert-verify': false
+  'tls': true
+  'type': 'vmess'
+  'udp': true
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
 - 'type': 'vless'
-  'name': '🇺🇸 US SulphurSprings 2393ms #48'
+  'name': '🇺🇸 US SulphurSprings 164ms #48'
   'server': '188.164.248.143'
   'port': 443
   'uuid': '49788819-8727-41dc-8b9d-221e45e8ef3c'
@@ -154,6 +454,250 @@
     'path': '/youtube-user1980ai'
     'headers':
       'Host': 'youtube-user1980ai.894565.xyz'
+- 'client-fingerprint': 'chrome'
+  'name': '🇺🇸 US LosAngeles 175ms #49'
+  'network': 'raw'
+  'port': 443
+  'reality-opts':
+    'public-key': 'QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw'
+    'short-id': '85338d3f6157600a'
+  'server': '142.111.17.243'
+  'servername': 'www.microsoft.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': 'a0cbcae7-53b0-5972-a140-c896694207c2'
+- 'name': '🇺🇸 US SaltLakeCity 200ms #50'
+  'type': 'http'
+  'server': 'brd.superproxy.io'
+  'port': 44445
+  'username': 'brd-customer-hl_f9afca3e-zone-isp_proxy1-ip-92.112.19.77'
+  'password': '9p27ahf20ga4'
+  'tls': true
+  'skip-cert-verify': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇺🇸 US Reston 213ms #51'
+  'password': 'FoOiGlkAA9yPEGP'
+  'port': 7307
+  'server': '15.204.246.132'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇺🇸 US SantaClara 216ms #53'
+  'password': 'ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu'
+  'port': 42878
+  'server': '23.230.52.119'
+  'type': 'ss'
+- 'name': '🇺🇸 US LosAngeles 235ms #76'
+  'type': 'http'
+  'server': '138.199.35.196'
+  'port': 9002
+  'tls': true
+  'sni': '138.199.35.196'
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 238ms #80'
+  'type': 'http'
+  'server': '138.199.35.215'
+  'port': 9002
+  'tls': true
+  'sni': '138.199.35.215'
+  'skip-cert-verify': true
+- 'client-fingerprint': 'firefox'
+  'name': '🇺🇸 US LosAngeles 244ms #89'
+  'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': 'QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw'
+    'short-id': '85338d3f6157600a'
+  'server': 'us02.dedione.mirrorspeed.com'
+  'servername': 'www.microsoft.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': 'a0cbcae7-53b0-5972-a140-c896694207c2'
+- 'name': '🇺🇸 US LosAngeles 246ms #92'
+  'type': 'http'
+  'server': '138.199.35.195'
+  'port': 9002
+  'username': 'null'
+  'password': 'null'
+  'tls': true
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 254ms #101'
+  'type': 'http'
+  'server': '138.199.35.217'
+  'port': 9002
+  'username': 'null'
+  'password': 'null'
+  'tls': true
+  'sni': '138.199.35.217'
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 255ms #103'
+  'type': 'http'
+  'server': '138.199.35.216'
+  'port': 9002
+  'username': 'null'
+  'password': 'null'
+  'tls': true
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 255ms #104'
+  'type': 'http'
+  'server': '138.199.35.202'
+  'port': 9002
+  'username': 'null'
+  'password': 'null'
+  'tls': true
+  'sni': '138.199.35.202'
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 294ms #159'
+  'type': 'http'
+  'server': '138.199.35.216'
+  'port': 9002
+  'username': 'null'
+  'password': 'None'
+  'tls': true
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US SanJose 302ms #161'
+  'server': '198.247.70.193'
+  'port': 33556
+  'type': 'tuic'
+  'password': 'alvin9999.com'
+  'uuid': '4aa8b639-21ab-45df-acf3-1b9f9a605e35'
+  'sni': 'quick2.634570.xyz'
+  'skip-cert-verify': true
+  'alpn':
+  - 'h3'
+  'disable-sni': false
+  'reduce-rtt': false
+  'request-timeout': 0
+  'udp-relay-mode': 'native'
+  'congestion-controller': 'bbr'
+- 'name': '🇺🇸 US Ashburn 309ms #162'
+  'type': 'http'
+  'server': '35.233.232.48'
+  'port': 443
+  'tls': true
+  'sni': '35.233.232.48'
+  'skip-cert-verify': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇺🇸 US Reston 312ms #163'
+  'password': 'kDWvXYZoTBcGkC4'
+  'port': 8881
+  'server': '15.204.246.108'
+  'type': 'ss'
+  'udp': true
+- 'name': '🇺🇸 US SanJose 372ms #179'
+  'type': 'http'
+  'server': '137.175.22.88'
+  'port': 443
+  'tls': true
+  'sni': '137.175.22.88'
+  'skip-cert-verify': true
+- 'client-fingerprint': 'firefox'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇺🇸 US LosAngeles 394ms #188'
+  'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': 'LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4'
+    'short-id': 'c47eebaddf019503'
+  'server': '38.180.192.162'
+  'servername': 'usa2.nfnpx.online'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '2c503dae-01ce-48f3-9cca-2bfd360d0e5a'
+- 'client-fingerprint': 'chrome'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇺🇸 US NewYork 397ms #190'
+  'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': 'e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg'
+    'short-id': 'c39cc7310a'
+  'server': 'leviko-us9606.shopingggg.ir'
+  'servername': 'yahoo.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': 'd65cc14c-f53f-4fe2-b262-97856601319c'
+- 'client-fingerprint': 'chrome'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇺🇸 US Ashburn 568ms #275'
+  'network': 'raw'
+  'port': 25360
+  'reality-opts':
+    'public-key': 'pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k'
+    'short-id': '4a32765e4de4cfc9'
+  'server': 'bd09cbr.nl10.hopnode.icu'
+  'servername': ''
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '53a44f0c-a480-4042-802c-92e796ed77c9'
+- 'type': 'vless'
+  'name': '🇺🇸 US Carlstadt 604ms #289'
+  'server': 'xray-fqer2v7f-workspace-v5kuc1.cloady.io'
+  'port': 443
+  'uuid': '04716e85-9051-f320-8d18-a6e4396b80ac'
+  'udp': true
+  'tls': true
+  'servername': 'xray-fqer2v7f-workspace-v5kuc1.cloady.io'
+  'sni': 'xray-fqer2v7f-workspace-v5kuc1.cloady.io'
+  'skip-cert-verify': false
+  'client-fingerprint': 'chrome'
+  'network': 'ws'
+  'ws-opts':
+    'path': '/ffeb22b7540ede98'
+- 'name': '🇺🇸 US SanJose 752ms #321'
+  'type': 'http'
+  'server': '38.28.185.224'
+  'port': 443
+  'tls': true
+  'sni': '38.28.185.224'
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US SaltLakeCity 814ms #332'
+  'server': 'wokgdap4.509821.xyz'
+  'port': 2087
+  'type': 'vless'
+  'uuid': '708865d4-2268-4350-9403-6f8451a03225'
+  'tls': true
+  'flow': 'xtls-rprx-vision'
+  'reality-opts':
+    'public-key': 'LzYHeFLLf1N3nUlC2v88ueeMYKD2o0mgEAlRqJbsKhk'
+    'short-id': 'f77f2943b5ebbc33'
+  'servername': 'www.hoyoverse.com'
+  'client-fingerprint': 'chrome'
+  'network': 'tcp'
+  'udp': true
+- 'client-fingerprint': 'firefox'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇺🇸 US LosAngeles 959ms #347'
+  'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': 'MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0'
+    'short-id': 'c5265be9bcd5c30c'
+  'server': '186.244.245.117'
+  'servername': 'gateway.icloud.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '753c69a3-c2c5-42fc-b212-d65be44eff11'
+- 'client-fingerprint': 'chrome'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇺🇸 US Boston 1048ms #352'
+  'network': 'raw'
+  'port': 443
+  'reality-opts':
+    'public-key': 'zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls'
+    'short-id': '9f1fc5a631ef3126'
+  'server': '2.24.124.64'
+  'servername': 'www.cloudflare.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '719b9354-45e2-4718-8709-d965b64554db'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -164,19 +708,115 @@
   - '⚠️ 明文代理'
   - '🇺🇸 美国池'
   - 'DIRECT'
-  - '🇺🇸 US Buffalo 629ms #07'
-  - '🇺🇸 US SanJose 759ms #12'
-  - '🇺🇸 US SanJose 2052ms #38'
-  - '🇺🇸 US SanJose 2354ms #47'
-  - '🇺🇸 US SulphurSprings 2393ms #48'
+  - '🇺🇸 US Chicago 52ms #03'
+  - '🇺🇸 US NewYork 63ms #04'
+  - '🇺🇸 US Atlanta 70ms #05'
+  - '🇺🇸 US Atlanta 70ms #06'
+  - '🇺🇸 US Reston 70ms #07'
+  - '🇺🇸 US Reston 70ms #08'
+  - '🇺🇸 US Reston 71ms #09'
+  - '🇺🇸 US Reston 75ms #11'
+  - '🇺🇸 US Chicago 76ms #12'
+  - '🇺🇸 US Miami 80ms #13'
+  - '🇺🇸 US Ashburn 80ms #14'
+  - '🇺🇸 US SantaClara 80ms #15'
+  - '🇺🇸 US Chicago 83ms #16'
+  - '🇺🇸 US Chicago 85ms #17'
+  - '🇺🇸 US LosAngeles 88ms #18'
+  - '🇺🇸 US Charlottesville 91ms #19'
+  - '🇺🇸 US Atlanta 92ms #21'
+  - '🇺🇸 US Miami 92ms #22'
+  - '🇺🇸 US Phoenix 94ms #23'
+  - '🇺🇸 US SanJose 97ms #24'
+  - '🇺🇸 US Chicago 97ms #25'
+  - '🇺🇸 US Secaucus 98ms #26'
+  - '🇺🇸 US Atlanta 102ms #27'
+  - '🇺🇸 US DesMoines 106ms #28'
+  - '🇺🇸 US Phoenix 108ms #29'
+  - '🇺🇸 US NorthBergen 108ms #30'
+  - '🇺🇸 US Buffalo 110ms #31'
+  - '🇺🇸 US Miami 111ms #32'
+  - '🇺🇸 US RedondoBeach 117ms #34'
+  - '🇺🇸 US Phoenix 117ms #35'
+  - '🇺🇸 US SanJose 124ms #36'
+  - '🇺🇸 US Minkler 127ms #38'
+  - '🇺🇸 US Buffalo 127ms #39'
+  - '🇺🇸 US Minkler 130ms #40'
+  - '🇺🇸 US NewYork 136ms #42'
+  - '🇺🇸 US Hillsboro 152ms #44'
+  - '🇺🇸 US Atlanta 154ms #45'
+  - '🇺🇸 US Seattle 154ms #46'
+  - '🇺🇸 US SantaClara 154ms #47'
+  - '🇺🇸 US SulphurSprings 164ms #48'
+  - '🇺🇸 US LosAngeles 175ms #49'
+  - '🇺🇸 US Reston 213ms #51'
+  - '🇺🇸 US SantaClara 216ms #53'
+  - '🇺🇸 US LosAngeles 244ms #89'
+  - '🇺🇸 US SanJose 302ms #161'
+  - '🇺🇸 US Reston 312ms #163'
+  - '🇺🇸 US LosAngeles 394ms #188'
+  - '🇺🇸 US NewYork 397ms #190'
+  - '🇺🇸 US Ashburn 568ms #275'
+  - '🇺🇸 US Carlstadt 604ms #289'
+  - '🇺🇸 US SaltLakeCity 814ms #332'
+  - '🇺🇸 US LosAngeles 959ms #347'
+  - '🇺🇸 US Boston 1048ms #352'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇺🇸 US Buffalo 629ms #07'
-  - '🇺🇸 US SanJose 759ms #12'
-  - '🇺🇸 US SanJose 2052ms #38'
-  - '🇺🇸 US SanJose 2354ms #47'
-  - '🇺🇸 US SulphurSprings 2393ms #48'
+  - '🇺🇸 US Chicago 52ms #03'
+  - '🇺🇸 US NewYork 63ms #04'
+  - '🇺🇸 US Atlanta 70ms #05'
+  - '🇺🇸 US Atlanta 70ms #06'
+  - '🇺🇸 US Reston 70ms #07'
+  - '🇺🇸 US Reston 70ms #08'
+  - '🇺🇸 US Reston 71ms #09'
+  - '🇺🇸 US Reston 75ms #11'
+  - '🇺🇸 US Chicago 76ms #12'
+  - '🇺🇸 US Miami 80ms #13'
+  - '🇺🇸 US Ashburn 80ms #14'
+  - '🇺🇸 US SantaClara 80ms #15'
+  - '🇺🇸 US Chicago 83ms #16'
+  - '🇺🇸 US Chicago 85ms #17'
+  - '🇺🇸 US LosAngeles 88ms #18'
+  - '🇺🇸 US Charlottesville 91ms #19'
+  - '🇺🇸 US Atlanta 92ms #21'
+  - '🇺🇸 US Miami 92ms #22'
+  - '🇺🇸 US Phoenix 94ms #23'
+  - '🇺🇸 US SanJose 97ms #24'
+  - '🇺🇸 US Chicago 97ms #25'
+  - '🇺🇸 US Secaucus 98ms #26'
+  - '🇺🇸 US Atlanta 102ms #27'
+  - '🇺🇸 US DesMoines 106ms #28'
+  - '🇺🇸 US Phoenix 108ms #29'
+  - '🇺🇸 US NorthBergen 108ms #30'
+  - '🇺🇸 US Buffalo 110ms #31'
+  - '🇺🇸 US Miami 111ms #32'
+  - '🇺🇸 US RedondoBeach 117ms #34'
+  - '🇺🇸 US Phoenix 117ms #35'
+  - '🇺🇸 US SanJose 124ms #36'
+  - '🇺🇸 US Minkler 127ms #38'
+  - '🇺🇸 US Buffalo 127ms #39'
+  - '🇺🇸 US Minkler 130ms #40'
+  - '🇺🇸 US NewYork 136ms #42'
+  - '🇺🇸 US Hillsboro 152ms #44'
+  - '🇺🇸 US Atlanta 154ms #45'
+  - '🇺🇸 US Seattle 154ms #46'
+  - '🇺🇸 US SantaClara 154ms #47'
+  - '🇺🇸 US SulphurSprings 164ms #48'
+  - '🇺🇸 US LosAngeles 175ms #49'
+  - '🇺🇸 US Reston 213ms #51'
+  - '🇺🇸 US SantaClara 216ms #53'
+  - '🇺🇸 US LosAngeles 244ms #89'
+  - '🇺🇸 US SanJose 302ms #161'
+  - '🇺🇸 US Reston 312ms #163'
+  - '🇺🇸 US LosAngeles 394ms #188'
+  - '🇺🇸 US NewYork 397ms #190'
+  - '🇺🇸 US Ashburn 568ms #275'
+  - '🇺🇸 US Carlstadt 604ms #289'
+  - '🇺🇸 US SaltLakeCity 814ms #332'
+  - '🇺🇸 US LosAngeles 959ms #347'
+  - '🇺🇸 US Boston 1048ms #352'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -185,11 +825,18 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇺🇸 US Buffalo 629ms #07'
-  - '🇺🇸 US SanJose 759ms #12'
-  - '🇺🇸 US SanJose 2052ms #38'
-  - '🇺🇸 US SanJose 2354ms #47'
-  - '🇺🇸 US SulphurSprings 2393ms #48'
+  - '🇺🇸 US Chicago 52ms #03'
+  - '🇺🇸 US NewYork 63ms #04'
+  - '🇺🇸 US Atlanta 70ms #05'
+  - '🇺🇸 US Atlanta 70ms #06'
+  - '🇺🇸 US Reston 70ms #07'
+  - '🇺🇸 US Reston 70ms #08'
+  - '🇺🇸 US Reston 71ms #09'
+  - '🇺🇸 US Reston 75ms #11'
+  - '🇺🇸 US Chicago 76ms #12'
+  - '🇺🇸 US Miami 80ms #13'
+  - '🇺🇸 US Ashburn 80ms #14'
+  - '🇺🇸 US SantaClara 80ms #15'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -198,20 +845,75 @@
 - 'name': '🇺🇸 美国池'
   'type': 'url-test'
   'proxies':
-  - '🇺🇸 US Buffalo 629ms #07'
-  - '🇺🇸 US Ashburn 746ms #11'
-  - '🇺🇸 US SanJose 759ms #12'
-  - '🇺🇸 US LosAngeles 958ms #17'
-  - '🇺🇸 US LosAngeles 965ms #18'
-  - '🇺🇸 US LosAngeles 1222ms #22'
-  - '🇺🇸 US LosAngeles 1284ms #24'
-  - '🇺🇸 US SanJose 1772ms #35'
-  - '🇺🇸 US LosAngeles 1967ms #37'
-  - '🇺🇸 US SanJose 2052ms #38'
-  - '🇺🇸 US LosAngeles 2124ms #40'
-  - '🇺🇸 US SanJose 2174ms #41'
-  - '🇺🇸 US SanJose 2354ms #47'
-  - '🇺🇸 US SulphurSprings 2393ms #48'
+  - '🇺🇸 US Minneapolis 51ms #01'
+  - '🇺🇸 US Minneapolis 51ms #02'
+  - '🇺🇸 US Chicago 52ms #03'
+  - '🇺🇸 US NewYork 63ms #04'
+  - '🇺🇸 US Atlanta 70ms #05'
+  - '🇺🇸 US Atlanta 70ms #06'
+  - '🇺🇸 US Reston 70ms #07'
+  - '🇺🇸 US Reston 70ms #08'
+  - '🇺🇸 US Reston 71ms #09'
+  - '🇺🇸 US Reston 75ms #11'
+  - '🇺🇸 US Chicago 76ms #12'
+  - '🇺🇸 US Miami 80ms #13'
+  - '🇺🇸 US Ashburn 80ms #14'
+  - '🇺🇸 US SantaClara 80ms #15'
+  - '🇺🇸 US Chicago 83ms #16'
+  - '🇺🇸 US Chicago 85ms #17'
+  - '🇺🇸 US LosAngeles 88ms #18'
+  - '🇺🇸 US Charlottesville 91ms #19'
+  - '🇺🇸 US Atlanta 92ms #21'
+  - '🇺🇸 US Miami 92ms #22'
+  - '🇺🇸 US Phoenix 94ms #23'
+  - '🇺🇸 US SanJose 97ms #24'
+  - '🇺🇸 US Chicago 97ms #25'
+  - '🇺🇸 US Secaucus 98ms #26'
+  - '🇺🇸 US Atlanta 102ms #27'
+  - '🇺🇸 US DesMoines 106ms #28'
+  - '🇺🇸 US Phoenix 108ms #29'
+  - '🇺🇸 US NorthBergen 108ms #30'
+  - '🇺🇸 US Buffalo 110ms #31'
+  - '🇺🇸 US Miami 111ms #32'
+  - '🇺🇸 US Washington 113ms #33'
+  - '🇺🇸 US RedondoBeach 117ms #34'
+  - '🇺🇸 US Phoenix 117ms #35'
+  - '🇺🇸 US SanJose 124ms #36'
+  - '🇺🇸 US Minkler 127ms #38'
+  - '🇺🇸 US Buffalo 127ms #39'
+  - '🇺🇸 US Minkler 130ms #40'
+  - '🇺🇸 US Dallas 132ms #41'
+  - '🇺🇸 US NewYork 136ms #42'
+  - '🇺🇸 US NewYork 137ms #43'
+  - '🇺🇸 US Hillsboro 152ms #44'
+  - '🇺🇸 US Atlanta 154ms #45'
+  - '🇺🇸 US Seattle 154ms #46'
+  - '🇺🇸 US SantaClara 154ms #47'
+  - '🇺🇸 US SulphurSprings 164ms #48'
+  - '🇺🇸 US LosAngeles 175ms #49'
+  - '🇺🇸 US SaltLakeCity 200ms #50'
+  - '🇺🇸 US Reston 213ms #51'
+  - '🇺🇸 US SantaClara 216ms #53'
+  - '🇺🇸 US LosAngeles 235ms #76'
+  - '🇺🇸 US LosAngeles 238ms #80'
+  - '🇺🇸 US LosAngeles 244ms #89'
+  - '🇺🇸 US LosAngeles 246ms #92'
+  - '🇺🇸 US LosAngeles 254ms #101'
+  - '🇺🇸 US LosAngeles 255ms #103'
+  - '🇺🇸 US LosAngeles 255ms #104'
+  - '🇺🇸 US LosAngeles 294ms #159'
+  - '🇺🇸 US SanJose 302ms #161'
+  - '🇺🇸 US Ashburn 309ms #162'
+  - '🇺🇸 US Reston 312ms #163'
+  - '🇺🇸 US SanJose 372ms #179'
+  - '🇺🇸 US LosAngeles 394ms #188'
+  - '🇺🇸 US NewYork 397ms #190'
+  - '🇺🇸 US Ashburn 568ms #275'
+  - '🇺🇸 US Carlstadt 604ms #289'
+  - '🇺🇸 US SanJose 752ms #321'
+  - '🇺🇸 US SaltLakeCity 814ms #332'
+  - '🇺🇸 US LosAngeles 959ms #347'
+  - '🇺🇸 US Boston 1048ms #352'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -221,32 +923,135 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇺🇸 US Buffalo 629ms #07'
-  - '🇺🇸 US SanJose 759ms #12'
-  - '🇺🇸 US SanJose 2052ms #38'
-  - '🇺🇸 US SanJose 2354ms #47'
-  - '🇺🇸 US SulphurSprings 2393ms #48'
+  - '🇺🇸 US Chicago 52ms #03'
+  - '🇺🇸 US NewYork 63ms #04'
+  - '🇺🇸 US Atlanta 70ms #05'
+  - '🇺🇸 US Atlanta 70ms #06'
+  - '🇺🇸 US Reston 70ms #07'
+  - '🇺🇸 US Reston 70ms #08'
+  - '🇺🇸 US Reston 71ms #09'
+  - '🇺🇸 US Reston 75ms #11'
+  - '🇺🇸 US Chicago 76ms #12'
+  - '🇺🇸 US Miami 80ms #13'
+  - '🇺🇸 US Ashburn 80ms #14'
+  - '🇺🇸 US SantaClara 80ms #15'
+  - '🇺🇸 US Chicago 83ms #16'
+  - '🇺🇸 US Chicago 85ms #17'
+  - '🇺🇸 US LosAngeles 88ms #18'
+  - '🇺🇸 US Charlottesville 91ms #19'
+  - '🇺🇸 US Atlanta 92ms #21'
+  - '🇺🇸 US Miami 92ms #22'
+  - '🇺🇸 US Phoenix 94ms #23'
+  - '🇺🇸 US SanJose 97ms #24'
+  - '🇺🇸 US Chicago 97ms #25'
+  - '🇺🇸 US Secaucus 98ms #26'
+  - '🇺🇸 US Atlanta 102ms #27'
+  - '🇺🇸 US DesMoines 106ms #28'
+  - '🇺🇸 US Phoenix 108ms #29'
+  - '🇺🇸 US NorthBergen 108ms #30'
+  - '🇺🇸 US Buffalo 110ms #31'
+  - '🇺🇸 US Miami 111ms #32'
+  - '🇺🇸 US RedondoBeach 117ms #34'
+  - '🇺🇸 US Phoenix 117ms #35'
+  - '🇺🇸 US SanJose 124ms #36'
+  - '🇺🇸 US Minkler 127ms #38'
+  - '🇺🇸 US Buffalo 127ms #39'
+  - '🇺🇸 US Minkler 130ms #40'
+  - '🇺🇸 US NewYork 136ms #42'
+  - '🇺🇸 US Hillsboro 152ms #44'
+  - '🇺🇸 US Atlanta 154ms #45'
+  - '🇺🇸 US Seattle 154ms #46'
+  - '🇺🇸 US SantaClara 154ms #47'
+  - '🇺🇸 US SulphurSprings 164ms #48'
+  - '🇺🇸 US LosAngeles 175ms #49'
+  - '🇺🇸 US Reston 213ms #51'
+  - '🇺🇸 US SantaClara 216ms #53'
+  - '🇺🇸 US LosAngeles 244ms #89'
+  - '🇺🇸 US SanJose 302ms #161'
+  - '🇺🇸 US Reston 312ms #163'
+  - '🇺🇸 US LosAngeles 394ms #188'
+  - '🇺🇸 US NewYork 397ms #190'
+  - '🇺🇸 US Ashburn 568ms #275'
+  - '🇺🇸 US Carlstadt 604ms #289'
+  - '🇺🇸 US SaltLakeCity 814ms #332'
+  - '🇺🇸 US LosAngeles 959ms #347'
+  - '🇺🇸 US Boston 1048ms #352'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇺🇸 US Ashburn 746ms #11'
-  - '🇺🇸 US LosAngeles 958ms #17'
-  - '🇺🇸 US LosAngeles 965ms #18'
-  - '🇺🇸 US LosAngeles 1222ms #22'
-  - '🇺🇸 US LosAngeles 1284ms #24'
-  - '🇺🇸 US SanJose 1772ms #35'
-  - '🇺🇸 US LosAngeles 1967ms #37'
-  - '🇺🇸 US LosAngeles 2124ms #40'
-  - '🇺🇸 US SanJose 2174ms #41'
+  - '🇺🇸 US Minneapolis 51ms #01'
+  - '🇺🇸 US Minneapolis 51ms #02'
+  - '🇺🇸 US Washington 113ms #33'
+  - '🇺🇸 US Dallas 132ms #41'
+  - '🇺🇸 US NewYork 137ms #43'
+  - '🇺🇸 US SaltLakeCity 200ms #50'
+  - '🇺🇸 US LosAngeles 235ms #76'
+  - '🇺🇸 US LosAngeles 238ms #80'
+  - '🇺🇸 US LosAngeles 246ms #92'
+  - '🇺🇸 US LosAngeles 254ms #101'
+  - '🇺🇸 US LosAngeles 255ms #103'
+  - '🇺🇸 US LosAngeles 255ms #104'
+  - '🇺🇸 US LosAngeles 294ms #159'
+  - '🇺🇸 US Ashburn 309ms #162'
+  - '🇺🇸 US SanJose 372ms #179'
+  - '🇺🇸 US SanJose 752ms #321'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies':
-  - '🇺🇸 US Buffalo 629ms #07'
-  - '🇺🇸 US SanJose 759ms #12'
-  - '🇺🇸 US SanJose 2052ms #38'
-  - '🇺🇸 US SanJose 2354ms #47'
-  - '🇺🇸 US SulphurSprings 2393ms #48'
+  - '🇺🇸 US Chicago 52ms #03'
+  - '🇺🇸 US NewYork 63ms #04'
+  - '🇺🇸 US Atlanta 70ms #05'
+  - '🇺🇸 US Atlanta 70ms #06'
+  - '🇺🇸 US Reston 70ms #07'
+  - '🇺🇸 US Reston 70ms #08'
+  - '🇺🇸 US Reston 71ms #09'
+  - '🇺🇸 US Reston 75ms #11'
+  - '🇺🇸 US Chicago 76ms #12'
+  - '🇺🇸 US Miami 80ms #13'
+  - '🇺🇸 US Ashburn 80ms #14'
+  - '🇺🇸 US SantaClara 80ms #15'
+  - '🇺🇸 US Chicago 83ms #16'
+  - '🇺🇸 US Chicago 85ms #17'
+  - '🇺🇸 US LosAngeles 88ms #18'
+  - '🇺🇸 US Charlottesville 91ms #19'
+  - '🇺🇸 US Atlanta 92ms #21'
+  - '🇺🇸 US Miami 92ms #22'
+  - '🇺🇸 US Phoenix 94ms #23'
+  - '🇺🇸 US SanJose 97ms #24'
+  - '🇺🇸 US Chicago 97ms #25'
+  - '🇺🇸 US Secaucus 98ms #26'
+  - '🇺🇸 US Atlanta 102ms #27'
+  - '🇺🇸 US DesMoines 106ms #28'
+  - '🇺🇸 US Phoenix 108ms #29'
+  - '🇺🇸 US NorthBergen 108ms #30'
+  - '🇺🇸 US Buffalo 110ms #31'
+  - '🇺🇸 US Miami 111ms #32'
+  - '🇺🇸 US RedondoBeach 117ms #34'
+  - '🇺🇸 US Phoenix 117ms #35'
+  - '🇺🇸 US SanJose 124ms #36'
+  - '🇺🇸 US Minkler 127ms #38'
+  - '🇺🇸 US Buffalo 127ms #39'
+  - '🇺🇸 US Minkler 130ms #40'
+  - '🇺🇸 US NewYork 136ms #42'
+  - '🇺🇸 US Hillsboro 152ms #44'
+  - '🇺🇸 US Atlanta 154ms #45'
+  - '🇺🇸 US Seattle 154ms #46'
+  - '🇺🇸 US SantaClara 154ms #47'
+  - '🇺🇸 US SulphurSprings 164ms #48'
+  - '🇺🇸 US LosAngeles 175ms #49'
+  - '🇺🇸 US Reston 213ms #51'
+  - '🇺🇸 US SantaClara 216ms #53'
+  - '🇺🇸 US LosAngeles 244ms #89'
+  - '🇺🇸 US SanJose 302ms #161'
+  - '🇺🇸 US Reston 312ms #163'
+  - '🇺🇸 US LosAngeles 394ms #188'
+  - '🇺🇸 US NewYork 397ms #190'
+  - '🇺🇸 US Ashburn 568ms #275'
+  - '🇺🇸 US Carlstadt 604ms #289'
+  - '🇺🇸 US SaltLakeCity 814ms #332'
+  - '🇺🇸 US LosAngeles 959ms #347'
+  - '🇺🇸 US Boston 1048ms #352'
   'url': 'https://www.openai.com/cdn-cgi/trace'
   'interval': 180
   'tolerance': 50
@@ -275,6 +1080,8 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
 - 'DOMAIN-KEYWORD,telegram,📲 电报消息'
 - 'DOMAIN-SUFFIX,t.me,📲 电报消息'
 - 'DOMAIN-SUFFIX,youtube.com,🌍 国外媒体'
@@ -282,6 +1089,7 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'
 - 'MATCH,🐟 漏网之鱼'

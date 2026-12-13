@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇪🇸 · 4 节点 · 2026-12-13 01:02
+# 按国家拆分 · 🇪🇸 · 4 节点 · 2026-12-13 10:51
 
 'port': 7890
 'socks-port': 7891
@@ -8,32 +8,39 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-cfb'
-  'name': '🇪🇸 ES Madrid 190ms #60'
-  'password': 'S7KwUu7yBy58S3Ga'
-  'port': 9042
-  'server': '5.188.181.201'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-cfb'
-  'name': '🇪🇸 ES Madrid 191ms #61'
+  'name': '🇪🇸 ES Madrid 221ms #57'
   'password': 'JdmRK9gMEqFgs8nP'
   'port': 9003
   'server': '5.188.181.201'
   'type': 'ss'
   'udp': true
 - 'cipher': 'aes-256-cfb'
-  'name': '🇪🇸 ES Madrid 195ms #63'
-  'password': 'KnJGad3FqTvjqbaX'
-  'port': 9014
+  'name': '🇪🇸 ES Madrid 239ms #81'
+  'password': 'M3t2ZEQcMGRWBjRa'
+  'port': 9011
   'server': '5.188.181.201'
   'type': 'ss'
   'udp': true
 - 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🇪🇸 ES Barcelona 264ms #164'
+  'name': '🇪🇸 ES Barcelona 407ms #197'
   'password': 'qItG8SueYQcP'
   'port': 443
-  'server': '108.181.121.170'
+  'server': 'leviko-es0761.shopingggg.ir'
   'type': 'ss'
+  'udp': true
+- 'client-fingerprint': 'firefox'
+  'name': '🇪🇸 ES Madrid 452ms #222'
+  'network': 'tcp'
+  'port': 2053
+  'reality-opts':
+    'public-key': 'vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU'
+    'short-id': '385366c80310403d'
+  'server': '212.227.235.66'
+  'servername': 'www.apple.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '06b21aa9-65fe-4896-b0b6-a72182e1ed8a'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -43,17 +50,17 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇪🇸 ES Madrid 190ms #60'
-  - '🇪🇸 ES Madrid 191ms #61'
-  - '🇪🇸 ES Madrid 195ms #63'
-  - '🇪🇸 ES Barcelona 264ms #164'
+  - '🇪🇸 ES Madrid 221ms #57'
+  - '🇪🇸 ES Madrid 239ms #81'
+  - '🇪🇸 ES Barcelona 407ms #197'
+  - '🇪🇸 ES Madrid 452ms #222'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇪🇸 ES Madrid 190ms #60'
-  - '🇪🇸 ES Madrid 191ms #61'
-  - '🇪🇸 ES Madrid 195ms #63'
-  - '🇪🇸 ES Barcelona 264ms #164'
+  - '🇪🇸 ES Madrid 221ms #57'
+  - '🇪🇸 ES Madrid 239ms #81'
+  - '🇪🇸 ES Barcelona 407ms #197'
+  - '🇪🇸 ES Madrid 452ms #222'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -62,10 +69,10 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇪🇸 ES Madrid 190ms #60'
-  - '🇪🇸 ES Madrid 191ms #61'
-  - '🇪🇸 ES Madrid 195ms #63'
-  - '🇪🇸 ES Barcelona 264ms #164'
+  - '🇪🇸 ES Madrid 221ms #57'
+  - '🇪🇸 ES Madrid 239ms #81'
+  - '🇪🇸 ES Barcelona 407ms #197'
+  - '🇪🇸 ES Madrid 452ms #222'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -75,10 +82,10 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇪🇸 ES Madrid 190ms #60'
-  - '🇪🇸 ES Madrid 191ms #61'
-  - '🇪🇸 ES Madrid 195ms #63'
-  - '🇪🇸 ES Barcelona 264ms #164'
+  - '🇪🇸 ES Madrid 221ms #57'
+  - '🇪🇸 ES Madrid 239ms #81'
+  - '🇪🇸 ES Barcelona 407ms #197'
+  - '🇪🇸 ES Madrid 452ms #222'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
@@ -110,6 +117,8 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
 - 'DOMAIN-KEYWORD,telegram,📲 电报消息'
 - 'DOMAIN-SUFFIX,t.me,📲 电报消息'
 - 'DOMAIN-SUFFIX,youtube.com,🌍 国外媒体'
@@ -117,6 +126,7 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'
 - 'MATCH,🐟 漏网之鱼'

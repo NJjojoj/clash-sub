@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇳🇱 · 12 节点 · 2026-12-13 17:26
+# 按国家拆分 · 🇳🇱 · 63 节点 · 2026-12-13 10:51
 
 'port': 7890
 'socks-port': 7891
@@ -7,42 +7,338 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇳🇱 NL Amsterdam 824ms #14'
-  'server': '196.240.5.28'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇳🇱 NL Amsterdam 217ms #54'
+  'password': 'nokTUYZRdvjWU9tX'
+  'port': 8388
+  'server': '132.243.250.48'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇳🇱 NL Amsterdam 225ms #59'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '151.241.19.36'
+  'type': 'ss'
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 228ms #60'
+  'password': 'oZIoA69Q8yhcQV8ka3Pa3A'
+  'port': 8080
+  'server': '82.38.31.157'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 228ms #61'
+  'password': 'QCXDxuDlTTMD7jtgHUjIoj'
+  'port': 8080
+  'server': '193.29.139.168'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 229ms #62'
+  'password': 'QCXDxuDlTTMD7jtgHUjIoj'
+  'port': 8080
+  'server': '193.29.139.212'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 229ms #63'
+  'password': 'CJmTCCx7Ltud'
   'port': 443
+  'server': '108.181.122.170'
+  'type': 'ss'
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 230ms #64'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.210'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 230ms #65'
+  'password': 'oZIoA69Q8yhcQV8ka3Pa3A'
+  'port': 8080
+  'server': '178.83.185.156'
+  'type': 'ss'
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 231ms #66'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.187'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 231ms #67'
+  'password': 'oZIoA69Q8yhcQV8ka3Pa3A'
+  'port': 8080
+  'server': '82.38.31.49'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 232ms #68'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '193.29.139.198'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 233ms #69'
+  'password': 'oZIoA69Q8yhcQV8ka3Pa3A'
+  'port': 8080
+  'server': '82.38.31.61'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 233ms #70'
+  'password': 'oZIoA69Q8yhcQV8ka3Pa3A'
+  'port': 8080
+  'server': '82.38.31.39'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 233ms #71'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.203'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇳🇱 NL Amsterdam 233ms #73'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '151.241.19.29'
+  'type': 'ss'
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 234ms #74'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.183'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-128-cfb'
+  'name': '🇳🇱 NL Rozendaal 235ms #75'
+  'password': 'shadowsocks'
+  'port': 443
+  'server': '109.201.152.181'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 236ms #77'
+  'password': 'oZIoA69Q8yhcQV8ka3Pa3A'
+  'port': 443
+  'server': '193.29.139.235'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 238ms #79'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.200'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 239ms #82'
+  'password': 'oZIoA69Q8yhcQV8ka3Pa3A'
+  'port': 8080
+  'server': '82.38.31.62'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 240ms #84'
+  'password': 'oZIoA69Q8yhcQV8ka3Pa3A'
+  'port': 8080
+  'server': '82.38.31.35'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 240ms #85'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.205'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 241ms #86'
+  'password': '29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF'
+  'port': 51628
+  'server': '156.67.120.205'
+  'type': 'ss'
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 243ms #87'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.204'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 243ms #88'
+  'password': 'oZIoA69Q8yhcQV8ka3Pa3A'
+  'port': 8080
+  'server': '82.38.31.156'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 244ms #90'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.180'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 246ms #91'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.185'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 249ms #93'
+  'password': 'oZIoA69Q8yhcQV8ka3Pa3A'
+  'port': 443
+  'server': '82.38.31.162'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 250ms #94'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.186'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 250ms #95'
+  'password': 'oZIoA69Q8yhcQV8ka3Pa3A'
+  'port': 8080
+  'server': '82.38.31.66'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 252ms #98'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.198'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 253ms #99'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.202'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 257ms #105'
+  'password': 'oZIoA69Q8yhcQV8ka3Pa3A'
+  'port': 443
+  'server': '82.38.31.165'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 257ms #106'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.184'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 257ms #107'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.182'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 266ms #114'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.176'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 279ms #135'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.212'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 325ms #165'
+  'password': 'oZIoA69Q8yhcQV8ka3Pa3A'
+  'port': 8080
+  'server': '82.38.31.46'
+  'type': 'ss'
+  'udp': true
+- 'name': '🇳🇱 NL Amsterdam 334ms #170'
+  'password': '04920673-035c-410d-94e4-5b1469d3fb6f'
+  'port': 42848
+  'server': '171.22.183.158'
+  'skip-cert-verify': false
+  'sni': '171.22.183.158'
+  'tls': false
+  'type': 'hysteria2'
+- 'name': '🇳🇱 NL Haarlem 344ms #171'
+  'network': 'ws'
+  'port': 80
+  'server': '163.172.213.174'
+  'tls': false
   'type': 'vless'
-  'uuid': 'e9756df6-c789-416d-b264-6d94035b9e17'
+  'uuid': 'e73df646-1f62-41bf-8c50-653497d603d0'
+  'ws-opts':
+    'headers':
+      'Host': 'SC-TheNetherlands2.09vpn.com'
+    'path': '/vless/'
+- 'name': '🇳🇱 NL Amsterdam 366ms #175'
+  'password': 'd4ca9415f0eac7897472e1e5b86d2e96'
+  'port': 443
+  'server': '50.7.38.243'
+  'skip-cert-verify': false
+  'sni': 'promo.betust.net'
+  'tls': false
+  'type': 'hysteria2'
+- 'client-fingerprint': 'firefox'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇳🇱 NL Amsterdam 368ms #176'
+  'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': 'dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I'
+    'short-id': '76fcb5564b425e62'
+  'server': '216.57.105.110'
+  'servername': 'nl2.nfnpx.online'
   'tls': true
-  'servername': 'e9756df6.ferrin.uk'
+  'type': 'vless'
+  'udp': true
+  'uuid': '2c503dae-01ce-48f3-9cca-2bfd360d0e5a'
+- 'name': '🇳🇱 NL Amsterdam 418ms #207'
+  'server': '165.231.104.218'
+  'port': 8443
+  'type': 'vless'
+  'uuid': '5524a128-0265-49bb-9e9f-98d2b226b7bb'
+  'tls': true
+  'alpn':
+  - 'h2'
+  'flow': 'xtls-rprx-vision'
+  'servername': 'api-v2.adhara.gripe'
   'client-fingerprint': 'firefox'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/'
-    'mode': 'auto'
+  'network': 'tcp'
   'udp': true
-- 'name': '🇳🇱 NL Amsterdam 1396ms #27'
-  'port': 9002
-  'server': '84.17.47.124'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
-- 'name': '🇳🇱 NL Amsterdam 1475ms #28'
-  'port': 9002
-  'server': '84.17.47.125'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
-- 'name': '🇳🇱 NL Amsterdam 1530ms #30'
-  'password': 'None'
+- 'name': '🇳🇱 NL Amsterdam 453ms #223'
+  'password': 'null'
   'port': 9002
   'server': '84.17.47.148'
   'skip-cert-verify': true
   'tls': true
   'type': 'http'
   'udp': true
-- 'name': '🇳🇱 NL Amsterdam 2183ms #42'
+  'username': 'null'
+- 'name': '🇳🇱 NL Amsterdam 462ms #228'
+  'port': 9002
+  'server': '84.17.47.124'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'udp': true
+- 'name': '🇳🇱 NL Amsterdam 463ms #229'
   'password': 'None'
   'port': 9002
   'server': '84.17.47.149'
@@ -50,7 +346,137 @@
   'tls': true
   'type': 'http'
   'udp': true
-- 'name': '🇳🇱 NL Amsterdam 2255ms #44'
+- 'name': '🇳🇱 NL Amsterdam 463ms #230'
+  'password': 'None'
+  'port': 9002
+  'server': '84.17.47.148'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'udp': true
+- 'name': '🇳🇱 NL Amsterdam 466ms #231'
+  'type': 'http'
+  'server': '89.150.35.94'
+  'port': 443
+  'tls': true
+  'skip-cert-verify': true
+- 'name': '🇳🇱 NL Amsterdam 483ms #238'
+  'password': 'null'
+  'port': 9002
+  'server': '84.17.47.125'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'udp': true
+  'username': 'null'
+- 'name': '🇳🇱 NL Amsterdam 484ms #239'
+  'port': 9002
+  'server': '84.17.47.125'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'udp': true
+- 'name': '🇳🇱 NL Amsterdam 484ms #240'
+  'password': 'null'
+  'port': 9002
+  'server': '84.17.47.147'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'udp': true
+  'username': 'null'
+- 'name': '🇳🇱 NL Amsterdam 506ms #248'
+  'password': '04920673-035c-410d-94e4-5b1469d3fb6f'
+  'port': 42848
+  'server': '91.211.27.231'
+  'sni': '91.211.27.231'
+  'tls': false
+  'type': 'hysteria2'
+- 'client-fingerprint': 'firefox'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇳🇱 NL Amsterdam 510ms #250'
+  'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': 'dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I'
+    'short-id': '76fcb5564b425e62'
+  'server': 'nl1-in.starmy.store'
+  'servername': 'nl1.nfnpx.online'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '2c503dae-01ce-48f3-9cca-2bfd360d0e5a'
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 516ms #255'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '193.29.139.132'
+  'type': 'ss'
+  'udp': true
+- 'name': '🇳🇱 NL Amsterdam 572ms #277'
+  'server': '201.34.142.108'
+  'port': 443
+  'type': 'vless'
+  'uuid': '4777d90d-265b-4927-a0d1-63f36ed1421c'
+  'tls': true
+  'client-fingerprint': 'chrome'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/assets/nlrelay01/'
+    'mode': 'auto'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 648ms #304'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.201'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 677ms #314'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.193'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 795ms #329'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.191'
+  'type': 'ss'
+  'udp': true
+- 'name': '🇳🇱 NL Amsterdam 807ms #331'
+  'password': 'None'
+  'port': 9002
+  'server': '84.17.47.123'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'udp': true
+- 'alpn':
+  - 'http/1.1'
+  'client-fingerprint': 'firefox'
+  'name': '🇳🇱 NL Amsterdam 835ms #338'
+  'network': 'ws'
+  'port': 443
+  'server': '31.77.131.6'
+  'servername': 'nl6.mmgse.dynv6.net'
+  'tls': true
+  'type': 'vless'
+  'uuid': '31bb50c4-06cf-43f0-a599-71cc3e76dc10'
+  'ws-opts':
+    'headers':
+      'Host': 'nl6.mmgse.dynv6.net'
+    'path': '/e7b3f2a1'
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 877ms #339'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.178'
+  'type': 'ss'
+  'udp': true
+- 'name': '🇳🇱 NL Amsterdam 934ms #344'
   'type': 'vless'
   'server': '76574ct.nl8.h1clayd.click'
   'port': 443
@@ -62,63 +488,13 @@
   'reality-opts':
     'public-key': '9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc'
     'short-id': '2ca59bdc5121f921'
-- 'name': '🇳🇱 NL Amsterdam 2491ms #52'
-  'password': 'null'
-  'port': 9002
-  'server': '84.17.47.125'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇳🇱 NL Amsterdam 941ms #345'
+  'password': 'k1dBOmOB4oqi7Ump37a1bQ'
+  'port': 8080
+  'server': '82.38.31.190'
+  'type': 'ss'
   'udp': true
-  'username': 'null'
-- 'name': '🇳🇱 NL Amsterdam 3256ms #55'
-  'type': 'vless'
-  'server': '164.5.225.144'
-  'port': 443
-  'uuid': '1921f41b-3860-4a73-93c1-2d89e7b44b0b'
-  'udp': true
-  'tls': true
-  'client-fingerprint': 'firefox'
-  'servername': '55661dt.nl9.hopnode.icu'
-  'reality-opts':
-    'public-key': '9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY'
-    'short-id': 'e1fe01eaac657173'
-- 'name': '🇳🇱 NL Amsterdam 3261ms #56'
-  'password': 'null'
-  'port': 9002
-  'server': '84.17.47.148'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
-  'username': 'null'
-- 'name': '🇳🇱 NL Amsterdam 3292ms #57'
-  'type': 'vless'
-  'server': '196.196.148.85'
-  'port': 443
-  'uuid': 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
-  'udp': true
-  'tls': true
-  'client-fingerprint': 'firefox'
-  'servername': '5d0319t.nl7.h1clayd.click'
-  'reality-opts':
-    'public-key': 'l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs'
-    'short-id': '361d0dd59c70516f'
-- 'name': '🇳🇱 NL Amsterdam 3552ms #58'
-  'password': 'null'
-  'port': 9002
-  'server': '84.17.47.147'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
-  'username': 'null'
-- 'name': '🇳🇱 NL Amsterdam 3774ms #61'
-  'type': 'http'
-  'server': '89.150.35.94'
-  'port': 443
-  'tls': true
-  'skip-cert-verify': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -128,17 +504,117 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇳🇱 NL Amsterdam 824ms #14'
-  - '🇳🇱 NL Amsterdam 2255ms #44'
-  - '🇳🇱 NL Amsterdam 3256ms #55'
-  - '🇳🇱 NL Amsterdam 3292ms #57'
+  - '🇳🇱 NL Amsterdam 217ms #54'
+  - '🇳🇱 NL Amsterdam 225ms #59'
+  - '🇳🇱 NL Amsterdam 228ms #60'
+  - '🇳🇱 NL Amsterdam 228ms #61'
+  - '🇳🇱 NL Amsterdam 229ms #62'
+  - '🇳🇱 NL Amsterdam 229ms #63'
+  - '🇳🇱 NL Amsterdam 230ms #64'
+  - '🇳🇱 NL Amsterdam 230ms #65'
+  - '🇳🇱 NL Amsterdam 231ms #66'
+  - '🇳🇱 NL Amsterdam 231ms #67'
+  - '🇳🇱 NL Amsterdam 232ms #68'
+  - '🇳🇱 NL Amsterdam 233ms #69'
+  - '🇳🇱 NL Amsterdam 233ms #70'
+  - '🇳🇱 NL Amsterdam 233ms #71'
+  - '🇳🇱 NL Amsterdam 233ms #73'
+  - '🇳🇱 NL Amsterdam 234ms #74'
+  - '🇳🇱 NL Rozendaal 235ms #75'
+  - '🇳🇱 NL Amsterdam 236ms #77'
+  - '🇳🇱 NL Amsterdam 238ms #79'
+  - '🇳🇱 NL Amsterdam 239ms #82'
+  - '🇳🇱 NL Amsterdam 240ms #84'
+  - '🇳🇱 NL Amsterdam 240ms #85'
+  - '🇳🇱 NL Amsterdam 241ms #86'
+  - '🇳🇱 NL Amsterdam 243ms #87'
+  - '🇳🇱 NL Amsterdam 243ms #88'
+  - '🇳🇱 NL Amsterdam 244ms #90'
+  - '🇳🇱 NL Amsterdam 246ms #91'
+  - '🇳🇱 NL Amsterdam 249ms #93'
+  - '🇳🇱 NL Amsterdam 250ms #94'
+  - '🇳🇱 NL Amsterdam 250ms #95'
+  - '🇳🇱 NL Amsterdam 252ms #98'
+  - '🇳🇱 NL Amsterdam 253ms #99'
+  - '🇳🇱 NL Amsterdam 257ms #105'
+  - '🇳🇱 NL Amsterdam 257ms #106'
+  - '🇳🇱 NL Amsterdam 257ms #107'
+  - '🇳🇱 NL Amsterdam 266ms #114'
+  - '🇳🇱 NL Amsterdam 279ms #135'
+  - '🇳🇱 NL Amsterdam 325ms #165'
+  - '🇳🇱 NL Amsterdam 334ms #170'
+  - '🇳🇱 NL Haarlem 344ms #171'
+  - '🇳🇱 NL Amsterdam 366ms #175'
+  - '🇳🇱 NL Amsterdam 368ms #176'
+  - '🇳🇱 NL Amsterdam 418ms #207'
+  - '🇳🇱 NL Amsterdam 506ms #248'
+  - '🇳🇱 NL Amsterdam 510ms #250'
+  - '🇳🇱 NL Amsterdam 516ms #255'
+  - '🇳🇱 NL Amsterdam 572ms #277'
+  - '🇳🇱 NL Amsterdam 648ms #304'
+  - '🇳🇱 NL Amsterdam 677ms #314'
+  - '🇳🇱 NL Amsterdam 795ms #329'
+  - '🇳🇱 NL Amsterdam 835ms #338'
+  - '🇳🇱 NL Amsterdam 877ms #339'
+  - '🇳🇱 NL Amsterdam 934ms #344'
+  - '🇳🇱 NL Amsterdam 941ms #345'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇳🇱 NL Amsterdam 824ms #14'
-  - '🇳🇱 NL Amsterdam 2255ms #44'
-  - '🇳🇱 NL Amsterdam 3256ms #55'
-  - '🇳🇱 NL Amsterdam 3292ms #57'
+  - '🇳🇱 NL Amsterdam 217ms #54'
+  - '🇳🇱 NL Amsterdam 225ms #59'
+  - '🇳🇱 NL Amsterdam 228ms #60'
+  - '🇳🇱 NL Amsterdam 228ms #61'
+  - '🇳🇱 NL Amsterdam 229ms #62'
+  - '🇳🇱 NL Amsterdam 229ms #63'
+  - '🇳🇱 NL Amsterdam 230ms #64'
+  - '🇳🇱 NL Amsterdam 230ms #65'
+  - '🇳🇱 NL Amsterdam 231ms #66'
+  - '🇳🇱 NL Amsterdam 231ms #67'
+  - '🇳🇱 NL Amsterdam 232ms #68'
+  - '🇳🇱 NL Amsterdam 233ms #69'
+  - '🇳🇱 NL Amsterdam 233ms #70'
+  - '🇳🇱 NL Amsterdam 233ms #71'
+  - '🇳🇱 NL Amsterdam 233ms #73'
+  - '🇳🇱 NL Amsterdam 234ms #74'
+  - '🇳🇱 NL Rozendaal 235ms #75'
+  - '🇳🇱 NL Amsterdam 236ms #77'
+  - '🇳🇱 NL Amsterdam 238ms #79'
+  - '🇳🇱 NL Amsterdam 239ms #82'
+  - '🇳🇱 NL Amsterdam 240ms #84'
+  - '🇳🇱 NL Amsterdam 240ms #85'
+  - '🇳🇱 NL Amsterdam 241ms #86'
+  - '🇳🇱 NL Amsterdam 243ms #87'
+  - '🇳🇱 NL Amsterdam 243ms #88'
+  - '🇳🇱 NL Amsterdam 244ms #90'
+  - '🇳🇱 NL Amsterdam 246ms #91'
+  - '🇳🇱 NL Amsterdam 249ms #93'
+  - '🇳🇱 NL Amsterdam 250ms #94'
+  - '🇳🇱 NL Amsterdam 250ms #95'
+  - '🇳🇱 NL Amsterdam 252ms #98'
+  - '🇳🇱 NL Amsterdam 253ms #99'
+  - '🇳🇱 NL Amsterdam 257ms #105'
+  - '🇳🇱 NL Amsterdam 257ms #106'
+  - '🇳🇱 NL Amsterdam 257ms #107'
+  - '🇳🇱 NL Amsterdam 266ms #114'
+  - '🇳🇱 NL Amsterdam 279ms #135'
+  - '🇳🇱 NL Amsterdam 325ms #165'
+  - '🇳🇱 NL Amsterdam 334ms #170'
+  - '🇳🇱 NL Haarlem 344ms #171'
+  - '🇳🇱 NL Amsterdam 366ms #175'
+  - '🇳🇱 NL Amsterdam 368ms #176'
+  - '🇳🇱 NL Amsterdam 418ms #207'
+  - '🇳🇱 NL Amsterdam 506ms #248'
+  - '🇳🇱 NL Amsterdam 510ms #250'
+  - '🇳🇱 NL Amsterdam 516ms #255'
+  - '🇳🇱 NL Amsterdam 572ms #277'
+  - '🇳🇱 NL Amsterdam 648ms #304'
+  - '🇳🇱 NL Amsterdam 677ms #314'
+  - '🇳🇱 NL Amsterdam 795ms #329'
+  - '🇳🇱 NL Amsterdam 835ms #338'
+  - '🇳🇱 NL Amsterdam 877ms #339'
+  - '🇳🇱 NL Amsterdam 934ms #344'
+  - '🇳🇱 NL Amsterdam 941ms #345'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -147,10 +623,18 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇳🇱 NL Amsterdam 824ms #14'
-  - '🇳🇱 NL Amsterdam 2255ms #44'
-  - '🇳🇱 NL Amsterdam 3256ms #55'
-  - '🇳🇱 NL Amsterdam 3292ms #57'
+  - '🇳🇱 NL Amsterdam 217ms #54'
+  - '🇳🇱 NL Amsterdam 225ms #59'
+  - '🇳🇱 NL Amsterdam 228ms #60'
+  - '🇳🇱 NL Amsterdam 228ms #61'
+  - '🇳🇱 NL Amsterdam 229ms #62'
+  - '🇳🇱 NL Amsterdam 229ms #63'
+  - '🇳🇱 NL Amsterdam 230ms #64'
+  - '🇳🇱 NL Amsterdam 230ms #65'
+  - '🇳🇱 NL Amsterdam 231ms #66'
+  - '🇳🇱 NL Amsterdam 231ms #67'
+  - '🇳🇱 NL Amsterdam 232ms #68'
+  - '🇳🇱 NL Amsterdam 233ms #69'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -160,22 +644,73 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇳🇱 NL Amsterdam 824ms #14'
-  - '🇳🇱 NL Amsterdam 2255ms #44'
-  - '🇳🇱 NL Amsterdam 3256ms #55'
-  - '🇳🇱 NL Amsterdam 3292ms #57'
+  - '🇳🇱 NL Amsterdam 217ms #54'
+  - '🇳🇱 NL Amsterdam 225ms #59'
+  - '🇳🇱 NL Amsterdam 228ms #60'
+  - '🇳🇱 NL Amsterdam 228ms #61'
+  - '🇳🇱 NL Amsterdam 229ms #62'
+  - '🇳🇱 NL Amsterdam 229ms #63'
+  - '🇳🇱 NL Amsterdam 230ms #64'
+  - '🇳🇱 NL Amsterdam 230ms #65'
+  - '🇳🇱 NL Amsterdam 231ms #66'
+  - '🇳🇱 NL Amsterdam 231ms #67'
+  - '🇳🇱 NL Amsterdam 232ms #68'
+  - '🇳🇱 NL Amsterdam 233ms #69'
+  - '🇳🇱 NL Amsterdam 233ms #70'
+  - '🇳🇱 NL Amsterdam 233ms #71'
+  - '🇳🇱 NL Amsterdam 233ms #73'
+  - '🇳🇱 NL Amsterdam 234ms #74'
+  - '🇳🇱 NL Rozendaal 235ms #75'
+  - '🇳🇱 NL Amsterdam 236ms #77'
+  - '🇳🇱 NL Amsterdam 238ms #79'
+  - '🇳🇱 NL Amsterdam 239ms #82'
+  - '🇳🇱 NL Amsterdam 240ms #84'
+  - '🇳🇱 NL Amsterdam 240ms #85'
+  - '🇳🇱 NL Amsterdam 241ms #86'
+  - '🇳🇱 NL Amsterdam 243ms #87'
+  - '🇳🇱 NL Amsterdam 243ms #88'
+  - '🇳🇱 NL Amsterdam 244ms #90'
+  - '🇳🇱 NL Amsterdam 246ms #91'
+  - '🇳🇱 NL Amsterdam 249ms #93'
+  - '🇳🇱 NL Amsterdam 250ms #94'
+  - '🇳🇱 NL Amsterdam 250ms #95'
+  - '🇳🇱 NL Amsterdam 252ms #98'
+  - '🇳🇱 NL Amsterdam 253ms #99'
+  - '🇳🇱 NL Amsterdam 257ms #105'
+  - '🇳🇱 NL Amsterdam 257ms #106'
+  - '🇳🇱 NL Amsterdam 257ms #107'
+  - '🇳🇱 NL Amsterdam 266ms #114'
+  - '🇳🇱 NL Amsterdam 279ms #135'
+  - '🇳🇱 NL Amsterdam 325ms #165'
+  - '🇳🇱 NL Amsterdam 334ms #170'
+  - '🇳🇱 NL Haarlem 344ms #171'
+  - '🇳🇱 NL Amsterdam 366ms #175'
+  - '🇳🇱 NL Amsterdam 368ms #176'
+  - '🇳🇱 NL Amsterdam 418ms #207'
+  - '🇳🇱 NL Amsterdam 506ms #248'
+  - '🇳🇱 NL Amsterdam 510ms #250'
+  - '🇳🇱 NL Amsterdam 516ms #255'
+  - '🇳🇱 NL Amsterdam 572ms #277'
+  - '🇳🇱 NL Amsterdam 648ms #304'
+  - '🇳🇱 NL Amsterdam 677ms #314'
+  - '🇳🇱 NL Amsterdam 795ms #329'
+  - '🇳🇱 NL Amsterdam 835ms #338'
+  - '🇳🇱 NL Amsterdam 877ms #339'
+  - '🇳🇱 NL Amsterdam 934ms #344'
+  - '🇳🇱 NL Amsterdam 941ms #345'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇳🇱 NL Amsterdam 1396ms #27'
-  - '🇳🇱 NL Amsterdam 1475ms #28'
-  - '🇳🇱 NL Amsterdam 1530ms #30'
-  - '🇳🇱 NL Amsterdam 2183ms #42'
-  - '🇳🇱 NL Amsterdam 2491ms #52'
-  - '🇳🇱 NL Amsterdam 3261ms #56'
-  - '🇳🇱 NL Amsterdam 3552ms #58'
-  - '🇳🇱 NL Amsterdam 3774ms #61'
+  - '🇳🇱 NL Amsterdam 453ms #223'
+  - '🇳🇱 NL Amsterdam 462ms #228'
+  - '🇳🇱 NL Amsterdam 463ms #229'
+  - '🇳🇱 NL Amsterdam 463ms #230'
+  - '🇳🇱 NL Amsterdam 466ms #231'
+  - '🇳🇱 NL Amsterdam 483ms #238'
+  - '🇳🇱 NL Amsterdam 484ms #239'
+  - '🇳🇱 NL Amsterdam 484ms #240'
+  - '🇳🇱 NL Amsterdam 807ms #331'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
@@ -207,6 +742,8 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
 - 'DOMAIN-KEYWORD,telegram,📲 电报消息'
 - 'DOMAIN-SUFFIX,t.me,📲 电报消息'
 - 'DOMAIN-SUFFIX,youtube.com,🌍 国外媒体'
@@ -214,6 +751,7 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'
 - 'MATCH,🐟 漏网之鱼'

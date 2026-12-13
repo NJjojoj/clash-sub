@@ -1,4 +1,4 @@
-# 按国家拆分 · LV · 3 节点 · 2026-12-12 07:59
+# 按国家拆分 · LV · 2 节点 · 2026-12-13 10:51
 
 'port': 7890
 'socks-port': 7891
@@ -8,26 +8,26 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-cfb'
-  'name': '🏴 LV Riga 385ms #132'
-  'password': 'HAVAdE3nXhqA5nHp'
-  'port': 9017
+  'name': '🏴 LV Riga 387ms #183'
+  'password': 'rpgbNnU9rDDU4aWZ'
+  'port': 9094
   'server': '185.135.86.175'
   'type': 'ss'
   'udp': true
-- 'cipher': 'aes-256-cfb'
-  'name': '🏴 LV Riga 399ms #135'
-  'password': 'UTJA57ypk2XKQpnm'
-  'port': 9033
-  'server': '185.135.86.175'
-  'type': 'ss'
+- 'client-fingerprint': 'firefox'
+  'flow': 'xtls-rprx-vision'
+  'name': '🏴 LV Riga 652ms #306'
+  'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': 'ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc'
+    'short-id': '4523f6666f8f0588'
+  'server': '193.42.127.33'
+  'servername': 'media.leadsyn.space'
+  'tls': true
+  'type': 'vless'
   'udp': true
-- 'cipher': 'aes-256-cfb'
-  'name': '🏴 LV Riga 418ms #144'
-  'password': 'hbtvgUz5uNYyB3Rf'
-  'port': 9036
-  'server': '185.135.86.175'
-  'type': 'ss'
-  'udp': true
+  'uuid': '7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -37,15 +37,13 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🏴 LV Riga 385ms #132'
-  - '🏴 LV Riga 399ms #135'
-  - '🏴 LV Riga 418ms #144'
+  - '🏴 LV Riga 387ms #183'
+  - '🏴 LV Riga 652ms #306'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🏴 LV Riga 385ms #132'
-  - '🏴 LV Riga 399ms #135'
-  - '🏴 LV Riga 418ms #144'
+  - '🏴 LV Riga 387ms #183'
+  - '🏴 LV Riga 652ms #306'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -54,9 +52,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🏴 LV Riga 385ms #132'
-  - '🏴 LV Riga 399ms #135'
-  - '🏴 LV Riga 418ms #144'
+  - '🏴 LV Riga 387ms #183'
+  - '🏴 LV Riga 652ms #306'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -66,9 +63,8 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🏴 LV Riga 385ms #132'
-  - '🏴 LV Riga 399ms #135'
-  - '🏴 LV Riga 418ms #144'
+  - '🏴 LV Riga 387ms #183'
+  - '🏴 LV Riga 652ms #306'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
@@ -100,6 +96,8 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
 - 'DOMAIN-KEYWORD,telegram,📲 电报消息'
 - 'DOMAIN-SUFFIX,t.me,📲 电报消息'
 - 'DOMAIN-SUFFIX,youtube.com,🌍 国外媒体'
@@ -107,6 +105,7 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'
 - 'MATCH,🐟 漏网之鱼'

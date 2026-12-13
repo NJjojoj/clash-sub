@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇵🇱 · 2 节点 · 2026-12-12 22:16
+# 按国家拆分 · 🇵🇱 · 3 节点 · 2026-12-13 10:51
 
 'port': 7890
 'socks-port': 7891
@@ -7,28 +7,47 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'type': 'vless'
-  'name': '🇵🇱 PL Warsaw 1993ms #46'
-  'server': 'ug6luxsp.edgecdn.pro'
-  'port': 443
-  'uuid': 'c84c315a-30a1-4080-9db7-9a2bcdaf72b2'
-  'flow': 'xtls-rprx-vision'
-  'udp': true
-  'tls': true
-  'servername': 'wl3.milas.top'
-  'sni': 'wl3.milas.top'
-  'skip-cert-verify': false
-  'client-fingerprint': 'chrome'
+- 'client-fingerprint': 'chrome'
+  'name': '🇵🇱 PL Wroclaw 416ms #204'
+  'network': 'tcp'
+  'port': 2053
   'reality-opts':
-    'public-key': 'HNWITFJIXnw95R_sAmdPPV80FJ-flx0CN9Nk7EO9WWE'
-- 'name': '🇵🇱 PL Warsaw 3752ms #70'
-  'type': 'http'
-  'server': '151.115.54.133'
-  'port': 443
-  'username': 'null'
-  'password': 'None'
+    'public-key': 'pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8'
+    'short-id': 'c11f8da39d01266b'
+  'server': '54.37.136.194'
+  'servername': 'www.apple.com'
   'tls': true
-  'skip-cert-verify': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '9958519e-fd0b-4e73-8169-68d807f35c69'
+- 'client-fingerprint': 'firefox'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇵🇱 PL Warsaw 443ms #218'
+  'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': 'LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4'
+    'short-id': 'c47eebaddf019503'
+  'server': '144.31.4.91'
+  'servername': 'pl2.nfnpx.online'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '2c503dae-01ce-48f3-9cca-2bfd360d0e5a'
+- 'client-fingerprint': 'random'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇵🇱 PL Warsaw 952ms #346'
+  'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': 'GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE'
+    'short-id': '2e3656d5425ca623'
+  'server': 'lesson7.schoolpizorbz.xyz'
+  'servername': ''
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': 'e894c08a-fecc-46f5-bf03-c95d0274c79d'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -38,11 +57,15 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇵🇱 PL Warsaw 1993ms #46'
+  - '🇵🇱 PL Wroclaw 416ms #204'
+  - '🇵🇱 PL Warsaw 443ms #218'
+  - '🇵🇱 PL Warsaw 952ms #346'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇵🇱 PL Warsaw 1993ms #46'
+  - '🇵🇱 PL Wroclaw 416ms #204'
+  - '🇵🇱 PL Warsaw 443ms #218'
+  - '🇵🇱 PL Warsaw 952ms #346'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -51,7 +74,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇵🇱 PL Warsaw 1993ms #46'
+  - '🇵🇱 PL Wroclaw 416ms #204'
+  - '🇵🇱 PL Warsaw 443ms #218'
+  - '🇵🇱 PL Warsaw 952ms #346'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -61,12 +86,9 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇵🇱 PL Warsaw 1993ms #46'
-- 'name': '⚠️ 明文代理'
-  'type': 'select'
-  'proxies':
-  - 'DIRECT'
-  - '🇵🇱 PL Warsaw 3752ms #70'
+  - '🇵🇱 PL Wroclaw 416ms #204'
+  - '🇵🇱 PL Warsaw 443ms #218'
+  - '🇵🇱 PL Warsaw 952ms #346'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
@@ -98,6 +120,8 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
 - 'DOMAIN-KEYWORD,telegram,📲 电报消息'
 - 'DOMAIN-SUFFIX,t.me,📲 电报消息'
 - 'DOMAIN-SUFFIX,youtube.com,🌍 国外媒体'
@@ -105,6 +129,7 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'
 - 'MATCH,🐟 漏网之鱼'

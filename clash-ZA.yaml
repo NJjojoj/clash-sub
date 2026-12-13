@@ -1,4 +1,4 @@
-# 按国家拆分 · ZA · 2 节点 · 2026-12-13 01:02
+# 按国家拆分 · ZA · 2 节点 · 2026-12-13 10:51
 
 'port': 7890
 'socks-port': 7891
@@ -8,14 +8,14 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🏴 ZA Johannesburg 454ms #295'
+  'name': '🏴 ZA Johannesburg 482ms #235'
   'password': 'Xsy8Ox4yOV3xLlpxtjzs3X'
   'port': 16233
   'server': '102.133.165.160'
   'type': 'ss'
   'udp': true
 - 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🏴 ZA Johannesburg 456ms #298'
+  'name': '🏴 ZA Johannesburg 487ms #241'
   'password': 'aduB9HGxQHjA2SBMRjkHX6'
   'port': 443
   'server': '102.37.156.224'
@@ -30,13 +30,13 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🏴 ZA Johannesburg 454ms #295'
-  - '🏴 ZA Johannesburg 456ms #298'
+  - '🏴 ZA Johannesburg 482ms #235'
+  - '🏴 ZA Johannesburg 487ms #241'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🏴 ZA Johannesburg 454ms #295'
-  - '🏴 ZA Johannesburg 456ms #298'
+  - '🏴 ZA Johannesburg 482ms #235'
+  - '🏴 ZA Johannesburg 487ms #241'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -45,8 +45,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🏴 ZA Johannesburg 454ms #295'
-  - '🏴 ZA Johannesburg 456ms #298'
+  - '🏴 ZA Johannesburg 482ms #235'
+  - '🏴 ZA Johannesburg 487ms #241'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -56,8 +56,8 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🏴 ZA Johannesburg 454ms #295'
-  - '🏴 ZA Johannesburg 456ms #298'
+  - '🏴 ZA Johannesburg 482ms #235'
+  - '🏴 ZA Johannesburg 487ms #241'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
@@ -89,6 +89,8 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
 - 'DOMAIN-KEYWORD,telegram,📲 电报消息'
 - 'DOMAIN-SUFFIX,t.me,📲 电报消息'
 - 'DOMAIN-SUFFIX,youtube.com,🌍 国外媒体'
@@ -96,6 +98,7 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'
 - 'MATCH,🐟 漏网之鱼'

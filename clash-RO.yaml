@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇷🇴 · 3 节点 · 2026-12-13 01:02
+# 按国家拆分 · 🇷🇴 · 2 节点 · 2026-12-13 10:51
 
 'port': 7890
 'socks-port': 7891
@@ -7,28 +7,7 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇷🇴 RO Bucharest 374ms #251'
-  'password': 'gf1:gfhysteria2024'
-  'port': 443
-  'server': '185.156.44.99'
-  'skip-cert-verify': true
-  'sni': 'css.rbxcdn.com'
-  'type': 'hysteria2'
-- 'client-fingerprint': 'chrome'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇷🇴 RO Bucharest 402ms #272'
-  'network': 'tcp'
-  'port': 443
-  'reality-opts':
-    'public-key': 'i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU'
-    'short-id': 'd06d78e974491b6e'
-  'server': '46.28.67.55'
-  'servername': 'www.cloudflare.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': 'd1a6a033-fdbd-46a6-a177-3370ba042b9f'
-- 'name': '🇷🇴 RO Bucharest 538ms #327'
+- 'name': '🇷🇴 RO Bucharest 697ms #317'
   'password': 'None'
   'port': 9002
   'server': '193.176.84.24'
@@ -36,6 +15,13 @@
   'tls': true
   'type': 'http'
   'udp': true
+- 'name': '🇷🇴 RO Bucharest 1099ms #354'
+  'password': 'gf1:gfhysteria2024'
+  'port': 443
+  'server': '185.156.44.99'
+  'skip-cert-verify': true
+  'sni': 'css.rbxcdn.com'
+  'type': 'hysteria2'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -45,13 +31,11 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇷🇴 RO Bucharest 374ms #251'
-  - '🇷🇴 RO Bucharest 402ms #272'
+  - '🇷🇴 RO Bucharest 1099ms #354'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇷🇴 RO Bucharest 374ms #251'
-  - '🇷🇴 RO Bucharest 402ms #272'
+  - '🇷🇴 RO Bucharest 1099ms #354'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -60,8 +44,7 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇷🇴 RO Bucharest 374ms #251'
-  - '🇷🇴 RO Bucharest 402ms #272'
+  - '🇷🇴 RO Bucharest 1099ms #354'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -71,13 +54,12 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇷🇴 RO Bucharest 374ms #251'
-  - '🇷🇴 RO Bucharest 402ms #272'
+  - '🇷🇴 RO Bucharest 1099ms #354'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇷🇴 RO Bucharest 538ms #327'
+  - '🇷🇴 RO Bucharest 697ms #317'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
@@ -109,6 +91,8 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
 - 'DOMAIN-KEYWORD,telegram,📲 电报消息'
 - 'DOMAIN-SUFFIX,t.me,📲 电报消息'
 - 'DOMAIN-SUFFIX,youtube.com,🌍 国外媒体'
@@ -116,6 +100,7 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'
 - 'MATCH,🐟 漏网之鱼'

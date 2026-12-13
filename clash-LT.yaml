@@ -1,4 +1,4 @@
-# 按国家拆分 · LT · 3 节点 · 2026-12-13 01:02
+# 按国家拆分 · LT · 3 节点 · 2026-12-13 10:51
 
 'port': 7890
 'socks-port': 7891
@@ -8,24 +8,24 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-cfb'
-  'name': '🏴 LT Vilnius 268ms #166'
-  'password': 'qYEN5HX4JKeVCdEC'
-  'port': 9039
-  'server': '195.238.126.84'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-cfb'
-  'name': '🏴 LT Vilnius 269ms #167'
+  'name': '🏴 LT Vilnius 300ms #160'
   'password': 'mwgRg9hRq3b4Qnwb'
   'port': 9068
   'server': '195.238.126.20'
   'type': 'ss'
   'udp': true
 - 'cipher': 'aes-256-cfb'
-  'name': '🏴 LT Vilnius 274ms #168'
+  'name': '🏴 LT Vilnius 327ms #166'
   'password': '37Z4TFCYhfxcpc9Q'
   'port': 9086
   'server': '195.238.126.20'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-cfb'
+  'name': '🏴 LT Vilnius 331ms #168'
+  'password': 'qYEN5HX4JKeVCdEC'
+  'port': 9039
+  'server': '195.238.126.84'
   'type': 'ss'
   'udp': true
 'proxy-groups':
@@ -37,15 +37,15 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🏴 LT Vilnius 268ms #166'
-  - '🏴 LT Vilnius 269ms #167'
-  - '🏴 LT Vilnius 274ms #168'
+  - '🏴 LT Vilnius 300ms #160'
+  - '🏴 LT Vilnius 327ms #166'
+  - '🏴 LT Vilnius 331ms #168'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🏴 LT Vilnius 268ms #166'
-  - '🏴 LT Vilnius 269ms #167'
-  - '🏴 LT Vilnius 274ms #168'
+  - '🏴 LT Vilnius 300ms #160'
+  - '🏴 LT Vilnius 327ms #166'
+  - '🏴 LT Vilnius 331ms #168'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -54,9 +54,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🏴 LT Vilnius 268ms #166'
-  - '🏴 LT Vilnius 269ms #167'
-  - '🏴 LT Vilnius 274ms #168'
+  - '🏴 LT Vilnius 300ms #160'
+  - '🏴 LT Vilnius 327ms #166'
+  - '🏴 LT Vilnius 331ms #168'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -66,9 +66,9 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🏴 LT Vilnius 268ms #166'
-  - '🏴 LT Vilnius 269ms #167'
-  - '🏴 LT Vilnius 274ms #168'
+  - '🏴 LT Vilnius 300ms #160'
+  - '🏴 LT Vilnius 327ms #166'
+  - '🏴 LT Vilnius 331ms #168'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
@@ -100,6 +100,8 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
 - 'DOMAIN-KEYWORD,telegram,📲 电报消息'
 - 'DOMAIN-SUFFIX,t.me,📲 电报消息'
 - 'DOMAIN-SUFFIX,youtube.com,🌍 国外媒体'
@@ -107,6 +109,7 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'
 - 'MATCH,🐟 漏网之鱼'
