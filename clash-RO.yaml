@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇷🇴 · 2 节点 · 2026-12-13 10:51
+# 按国家拆分 · 🇷🇴 · 2 节点 · 2026-12-13 17:12
 
 'port': 7890
 'socks-port': 7891
@@ -7,7 +7,21 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇷🇴 RO Bucharest 697ms #317'
+- 'client-fingerprint': 'chrome'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇷🇴 RO Bucharest 437ms #308'
+  'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': 'i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU'
+    'short-id': 'd06d78e974491b6e'
+  'server': '46.28.67.55'
+  'servername': 'www.cloudflare.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': 'd1a6a033-fdbd-46a6-a177-3370ba042b9f'
+- 'name': '🇷🇴 RO Bucharest 554ms #344'
   'password': 'None'
   'port': 9002
   'server': '193.176.84.24'
@@ -15,13 +29,6 @@
   'tls': true
   'type': 'http'
   'udp': true
-- 'name': '🇷🇴 RO Bucharest 1099ms #354'
-  'password': 'gf1:gfhysteria2024'
-  'port': 443
-  'server': '185.156.44.99'
-  'skip-cert-verify': true
-  'sni': 'css.rbxcdn.com'
-  'type': 'hysteria2'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -31,11 +38,11 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇷🇴 RO Bucharest 1099ms #354'
+  - '🇷🇴 RO Bucharest 437ms #308'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
-  'proxies': &id001
-  - '🇷🇴 RO Bucharest 1099ms #354'
+  'proxies':
+  - '🇷🇴 RO Bucharest 437ms #308'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -44,7 +51,7 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇷🇴 RO Bucharest 1099ms #354'
+  - '🇷🇴 RO Bucharest 437ms #308'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -54,16 +61,18 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇷🇴 RO Bucharest 1099ms #354'
+  - '🇷🇴 RO Bucharest 437ms #308'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇷🇴 RO Bucharest 697ms #317'
+  - '🇷🇴 RO Bucharest 554ms #344'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
-  'proxies': *id001
+  'proxies':
+  - '🇷🇴 RO Bucharest 437ms #308'
   'url': 'https://www.openai.com/cdn-cgi/trace'
+  'expected-status': '200'
   'interval': 180
   'tolerance': 50
   'lazy': false
@@ -88,9 +97,16 @@
 'rules':
 - 'DOMAIN-SUFFIX,openai.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,api.openai.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
 - 'DOMAIN-KEYWORD,telegram,📲 电报消息'
@@ -100,6 +116,29 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gist.github.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,discord.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'

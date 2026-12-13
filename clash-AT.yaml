@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇦🇹 · 3 节点 · 2026-12-13 10:51
+# 按国家拆分 · 🇦🇹 · 3 节点 · 2026-12-13 17:12
 
 'port': 7890
 'socks-port': 7891
@@ -8,23 +8,23 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🇦🇹 AT Vienna 259ms #108'
+  'name': '🇦🇹 AT Vienna 215ms #166'
   'password': 'AdawffFMHymlasRb0VOP3HFf7sTG5sJx'
   'port': 8388
   'server': '152.53.1.57'
   'type': 'ss'
 - 'cipher': 'aes-256-gcm'
-  'name': '🇦🇹 AT Vienna 275ms #121'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '82.110.60.9'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇦🇹 AT Vienna 489ms #243'
+  'name': '🇦🇹 AT Vienna 231ms #172'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': 'leviko-at8730.shopingggg.ir'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇦🇹 AT Vienna 259ms #191'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '82.110.60.9'
   'type': 'ss'
   'udp': true
 'proxy-groups':
@@ -34,17 +34,16 @@
   - '♻️ 自动选择'
   - '⚡ 低延迟'
   - '🔒 加密节点'
-  - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇦🇹 AT Vienna 259ms #108'
-  - '🇦🇹 AT Vienna 275ms #121'
-  - '🇦🇹 AT Vienna 489ms #243'
+  - '🇦🇹 AT Vienna 215ms #166'
+  - '🇦🇹 AT Vienna 231ms #172'
+  - '🇦🇹 AT Vienna 259ms #191'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
-  'proxies': &id001
-  - '🇦🇹 AT Vienna 259ms #108'
-  - '🇦🇹 AT Vienna 275ms #121'
-  - '🇦🇹 AT Vienna 489ms #243'
+  'proxies':
+  - '🇦🇹 AT Vienna 215ms #166'
+  - '🇦🇹 AT Vienna 231ms #172'
+  - '🇦🇹 AT Vienna 259ms #191'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -53,9 +52,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇦🇹 AT Vienna 259ms #108'
-  - '🇦🇹 AT Vienna 275ms #121'
-  - '🇦🇹 AT Vienna 489ms #243'
+  - '🇦🇹 AT Vienna 215ms #166'
+  - '🇦🇹 AT Vienna 231ms #172'
+  - '🇦🇹 AT Vienna 259ms #191'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -65,13 +64,17 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇦🇹 AT Vienna 259ms #108'
-  - '🇦🇹 AT Vienna 275ms #121'
-  - '🇦🇹 AT Vienna 489ms #243'
+  - '🇦🇹 AT Vienna 215ms #166'
+  - '🇦🇹 AT Vienna 231ms #172'
+  - '🇦🇹 AT Vienna 259ms #191'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
-  'proxies': *id001
+  'proxies':
+  - '🇦🇹 AT Vienna 215ms #166'
+  - '🇦🇹 AT Vienna 231ms #172'
+  - '🇦🇹 AT Vienna 259ms #191'
   'url': 'https://www.openai.com/cdn-cgi/trace'
+  'expected-status': '200'
   'interval': 180
   'tolerance': 50
   'lazy': false
@@ -96,9 +99,16 @@
 'rules':
 - 'DOMAIN-SUFFIX,openai.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,api.openai.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
 - 'DOMAIN-KEYWORD,telegram,📲 电报消息'
@@ -108,6 +118,29 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gist.github.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,discord.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'

@@ -1,0 +1,144 @@
+# 按国家拆分 · EE · 2 节点 · 2026-12-13 17:12
+
+'port': 7890
+'socks-port': 7891
+'allow-lan': false
+'mode': 'rule'
+'log-level': 'info'
+'ipv6': false
+'proxies':
+- 'flow': 'xtls-rprx-vision'
+  'name': '🏴 EE Tallinn 404ms #292'
+  'network': 'tcp'
+  'port': 8443
+  'server': '196.198.111.197'
+  'servername': '6b128932-v4.cervantes.org.uk'
+  'skip-cert-verify': false
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': 'adef9c8a-7d40-45c6-86a5-83aa26990e25'
+- 'flow': 'xtls-rprx-vision'
+  'name': '🏴 EE Tallinn 419ms #297'
+  'network': 'tcp'
+  'port': 8443
+  'server': '196.198.111.206'
+  'servername': '6b128932-v4.cervantes.org.uk'
+  'skip-cert-verify': false
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': 'adef9c8a-7d40-45c6-86a5-83aa26990e25'
+'proxy-groups':
+- 'name': '🚀 节点选择'
+  'type': 'select'
+  'proxies':
+  - '♻️ 自动选择'
+  - '⚡ 低延迟'
+  - '🔒 加密节点'
+  - 'DIRECT'
+  - '🏴 EE Tallinn 404ms #292'
+  - '🏴 EE Tallinn 419ms #297'
+- 'name': '♻️ 自动选择'
+  'type': 'url-test'
+  'proxies':
+  - '🏴 EE Tallinn 404ms #292'
+  - '🏴 EE Tallinn 419ms #297'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 90
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '⚡ 低延迟'
+  'type': 'url-test'
+  'proxies':
+  - '🏴 EE Tallinn 404ms #292'
+  - '🏴 EE Tallinn 419ms #297'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 60
+  'tolerance': 30
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '🔒 加密节点'
+  'type': 'select'
+  'proxies':
+  - '♻️ 自动选择'
+  - '🏴 EE Tallinn 404ms #292'
+  - '🏴 EE Tallinn 419ms #297'
+- 'name': '🤖 AI 服务'
+  'type': 'url-test'
+  'proxies':
+  - '🏴 EE Tallinn 404ms #292'
+  - '🏴 EE Tallinn 419ms #297'
+  'url': 'https://www.openai.com/cdn-cgi/trace'
+  'expected-status': '200'
+  'interval': 180
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '🌍 国外媒体'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - '♻️ 自动选择'
+  - 'DIRECT'
+- 'name': '📲 电报消息'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - '♻️ 自动选择'
+  - 'DIRECT'
+- 'name': '🐟 漏网之鱼'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - 'DIRECT'
+'rules':
+- 'DOMAIN-SUFFIX,openai.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,api.openai.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
+- 'DOMAIN-KEYWORD,telegram,📲 电报消息'
+- 'DOMAIN-SUFFIX,t.me,📲 电报消息'
+- 'DOMAIN-SUFFIX,youtube.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,googlevideo.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gist.github.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,discord.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
+- 'GEOSITE,cn,DIRECT'
+- 'GEOIP,LAN,DIRECT,no-resolve'
+- 'GEOIP,CN,DIRECT'
+- 'MATCH,🐟 漏网之鱼'

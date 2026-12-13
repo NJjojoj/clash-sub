@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇮🇹 · 10 节点 · 2026-12-13 22:59
+# 按国家拆分 · 🇮🇹 · 13 节点 · 2026-12-13 17:12
 
 'port': 7890
 'socks-port': 7891
@@ -7,75 +7,95 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇮🇹 IT Milan 492ms #04'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇮🇹 IT Milan 195ms #117'
+  'password': 'itzvpn@321'
+  'port': 8388
+  'server': '57.131.27.21'
+  'type': 'ss'
+- 'name': '🇮🇹 IT Milan 201ms #136'
+  'type': 'ss'
+  'server': '202.50.253.90'
+  'port': 19999
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 202ms #140'
   'type': 'ss'
   'server': '202.50.253.27'
   'port': 19999
   'cipher': 'aes-256-gcm'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'udp': true
-- 'name': '🇮🇹 IT Milan 507ms #06'
-  'server': '202.50.253.99'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 538ms #08'
-  'server': '202.50.253.63'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 548ms #09'
-  'server': '202.50.253.18'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 565ms #11'
-  'server': '202.50.253.72'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 579ms #12'
+- 'name': '🇮🇹 IT Milan 204ms #145'
   'server': '202.50.253.45'
   'port': 19999
   'type': 'ss'
   'cipher': 'aes-256-gcm'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'udp': true
-- 'name': '🇮🇹 IT Milan 601ms #14'
-  'server': '202.50.253.36'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 1444ms #45'
+- 'name': '🇮🇹 IT Milan 205ms #147'
   'server': '202.50.253.81'
   'port': 19999
   'type': 'ss'
   'cipher': 'aes-256-gcm'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'udp': true
-- 'name': '🇮🇹 IT Milan 1527ms #48'
+- 'name': '🇮🇹 IT Milan 205ms #148'
+  'server': '202.50.253.63'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 205ms #149'
+  'server': '202.50.253.72'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 205ms #150'
+  'server': '202.50.253.36'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 206ms #152'
+  'server': '202.50.253.99'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 206ms #153'
+  'server': '202.50.253.18'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇮🇹 IT Milan 207ms #155'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '185.164.175.81'
+  'type': 'ss'
+  'udp': true
+- 'name': '🇮🇹 IT Milan 208ms #157'
   'server': '202.50.253.54'
   'port': 19999
   'type': 'ss'
   'cipher': 'aes-256-gcm'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'udp': true
-- 'name': '🇮🇹 IT Milan 1990ms #68'
-  'type': 'ss'
-  'server': '202.50.253.90'
-  'port': 19999
-  'cipher': 'aes-256-gcm'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇮🇹 IT Milan 220ms #169'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': 'leviko-it5253.shopingggg.ir'
+  'type': 'ss'
   'udp': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
@@ -85,29 +105,35 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇮🇹 IT Milan 492ms #04'
-  - '🇮🇹 IT Milan 507ms #06'
-  - '🇮🇹 IT Milan 538ms #08'
-  - '🇮🇹 IT Milan 548ms #09'
-  - '🇮🇹 IT Milan 565ms #11'
-  - '🇮🇹 IT Milan 579ms #12'
-  - '🇮🇹 IT Milan 601ms #14'
-  - '🇮🇹 IT Milan 1444ms #45'
-  - '🇮🇹 IT Milan 1527ms #48'
-  - '🇮🇹 IT Milan 1990ms #68'
+  - '🇮🇹 IT Milan 195ms #117'
+  - '🇮🇹 IT Milan 201ms #136'
+  - '🇮🇹 IT Milan 202ms #140'
+  - '🇮🇹 IT Milan 204ms #145'
+  - '🇮🇹 IT Milan 205ms #147'
+  - '🇮🇹 IT Milan 205ms #148'
+  - '🇮🇹 IT Milan 205ms #149'
+  - '🇮🇹 IT Milan 205ms #150'
+  - '🇮🇹 IT Milan 206ms #152'
+  - '🇮🇹 IT Milan 206ms #153'
+  - '🇮🇹 IT Milan 207ms #155'
+  - '🇮🇹 IT Milan 208ms #157'
+  - '🇮🇹 IT Milan 220ms #169'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇮🇹 IT Milan 492ms #04'
-  - '🇮🇹 IT Milan 507ms #06'
-  - '🇮🇹 IT Milan 538ms #08'
-  - '🇮🇹 IT Milan 548ms #09'
-  - '🇮🇹 IT Milan 565ms #11'
-  - '🇮🇹 IT Milan 579ms #12'
-  - '🇮🇹 IT Milan 601ms #14'
-  - '🇮🇹 IT Milan 1444ms #45'
-  - '🇮🇹 IT Milan 1527ms #48'
-  - '🇮🇹 IT Milan 1990ms #68'
+  - '🇮🇹 IT Milan 195ms #117'
+  - '🇮🇹 IT Milan 201ms #136'
+  - '🇮🇹 IT Milan 202ms #140'
+  - '🇮🇹 IT Milan 204ms #145'
+  - '🇮🇹 IT Milan 205ms #147'
+  - '🇮🇹 IT Milan 205ms #148'
+  - '🇮🇹 IT Milan 205ms #149'
+  - '🇮🇹 IT Milan 205ms #150'
+  - '🇮🇹 IT Milan 206ms #152'
+  - '🇮🇹 IT Milan 206ms #153'
+  - '🇮🇹 IT Milan 207ms #155'
+  - '🇮🇹 IT Milan 208ms #157'
+  - '🇮🇹 IT Milan 220ms #169'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -116,16 +142,18 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇮🇹 IT Milan 492ms #04'
-  - '🇮🇹 IT Milan 507ms #06'
-  - '🇮🇹 IT Milan 538ms #08'
-  - '🇮🇹 IT Milan 548ms #09'
-  - '🇮🇹 IT Milan 565ms #11'
-  - '🇮🇹 IT Milan 579ms #12'
-  - '🇮🇹 IT Milan 601ms #14'
-  - '🇮🇹 IT Milan 1444ms #45'
-  - '🇮🇹 IT Milan 1527ms #48'
-  - '🇮🇹 IT Milan 1990ms #68'
+  - '🇮🇹 IT Milan 195ms #117'
+  - '🇮🇹 IT Milan 201ms #136'
+  - '🇮🇹 IT Milan 202ms #140'
+  - '🇮🇹 IT Milan 204ms #145'
+  - '🇮🇹 IT Milan 205ms #147'
+  - '🇮🇹 IT Milan 205ms #148'
+  - '🇮🇹 IT Milan 205ms #149'
+  - '🇮🇹 IT Milan 205ms #150'
+  - '🇮🇹 IT Milan 206ms #152'
+  - '🇮🇹 IT Milan 206ms #153'
+  - '🇮🇹 IT Milan 207ms #155'
+  - '🇮🇹 IT Milan 208ms #157'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -135,30 +163,37 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇮🇹 IT Milan 492ms #04'
-  - '🇮🇹 IT Milan 507ms #06'
-  - '🇮🇹 IT Milan 538ms #08'
-  - '🇮🇹 IT Milan 548ms #09'
-  - '🇮🇹 IT Milan 565ms #11'
-  - '🇮🇹 IT Milan 579ms #12'
-  - '🇮🇹 IT Milan 601ms #14'
-  - '🇮🇹 IT Milan 1444ms #45'
-  - '🇮🇹 IT Milan 1527ms #48'
-  - '🇮🇹 IT Milan 1990ms #68'
+  - '🇮🇹 IT Milan 195ms #117'
+  - '🇮🇹 IT Milan 201ms #136'
+  - '🇮🇹 IT Milan 202ms #140'
+  - '🇮🇹 IT Milan 204ms #145'
+  - '🇮🇹 IT Milan 205ms #147'
+  - '🇮🇹 IT Milan 205ms #148'
+  - '🇮🇹 IT Milan 205ms #149'
+  - '🇮🇹 IT Milan 205ms #150'
+  - '🇮🇹 IT Milan 206ms #152'
+  - '🇮🇹 IT Milan 206ms #153'
+  - '🇮🇹 IT Milan 207ms #155'
+  - '🇮🇹 IT Milan 208ms #157'
+  - '🇮🇹 IT Milan 220ms #169'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies':
-  - '🇮🇹 IT Milan 492ms #04'
-  - '🇮🇹 IT Milan 507ms #06'
-  - '🇮🇹 IT Milan 538ms #08'
-  - '🇮🇹 IT Milan 548ms #09'
-  - '🇮🇹 IT Milan 565ms #11'
-  - '🇮🇹 IT Milan 579ms #12'
-  - '🇮🇹 IT Milan 601ms #14'
-  - '🇮🇹 IT Milan 1444ms #45'
-  - '🇮🇹 IT Milan 1527ms #48'
-  - '🇮🇹 IT Milan 1990ms #68'
+  - '🇮🇹 IT Milan 195ms #117'
+  - '🇮🇹 IT Milan 201ms #136'
+  - '🇮🇹 IT Milan 202ms #140'
+  - '🇮🇹 IT Milan 204ms #145'
+  - '🇮🇹 IT Milan 205ms #147'
+  - '🇮🇹 IT Milan 205ms #148'
+  - '🇮🇹 IT Milan 205ms #149'
+  - '🇮🇹 IT Milan 205ms #150'
+  - '🇮🇹 IT Milan 206ms #152'
+  - '🇮🇹 IT Milan 206ms #153'
+  - '🇮🇹 IT Milan 207ms #155'
+  - '🇮🇹 IT Milan 208ms #157'
+  - '🇮🇹 IT Milan 220ms #169'
   'url': 'https://www.openai.com/cdn-cgi/trace'
+  'expected-status': '200'
   'interval': 180
   'tolerance': 50
   'lazy': false

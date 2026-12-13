@@ -1,4 +1,4 @@
-# 按国家拆分 · LT · 2 节点 · 2026-12-13 22:20
+# 按国家拆分 · LT · 3 节点 · 2026-12-13 17:12
 
 'port': 7890
 'socks-port': 7891
@@ -7,31 +7,26 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🏴 LT Vilnius 1818ms #41'
-  'server': '45.15.179.54'
-  'port': 443
-  'type': 'vless'
-  'uuid': '891f0db1-7a8c-40b5-9c47-39f540e12c64'
-  'tls': true
-  'reality-opts':
-    'public-key': 'I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo'
-    'short-id': '0b7a02ad3ef5b4e3'
-  'servername': 'bdc5a0t.lt4.h1clayd.click'
-  'client-fingerprint': 'chrome'
-  'network': 'tcp'
+- 'cipher': 'aes-256-cfb'
+  'name': '🏴 LT Vilnius 272ms #197'
+  'password': 'mwgRg9hRq3b4Qnwb'
+  'port': 9068
+  'server': '195.238.126.20'
+  'type': 'ss'
   'udp': true
-- 'name': '🏴 LT Vilnius 2554ms #55'
-  'server': 'bdc5a0t.lt3.h1clayd.click'
-  'port': 443
-  'type': 'vless'
-  'uuid': '891f0db1-7a8c-40b5-9c47-39f540e12c64'
-  'tls': true
-  'reality-opts':
-    'public-key': 'I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo'
-    'short-id': '0b7a02ad3ef5b4e3'
-  'servername': 'bdc5a0t.lt3.h1clayd.click'
-  'client-fingerprint': 'chrome'
-  'network': 'tcp'
+- 'cipher': 'aes-256-cfb'
+  'name': '🏴 LT Vilnius 273ms #199'
+  'password': 'qYEN5HX4JKeVCdEC'
+  'port': 9039
+  'server': '195.238.126.84'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-cfb'
+  'name': '🏴 LT Vilnius 274ms #200'
+  'password': '37Z4TFCYhfxcpc9Q'
+  'port': 9086
+  'server': '195.238.126.20'
+  'type': 'ss'
   'udp': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
@@ -41,13 +36,15 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🏴 LT Vilnius 1818ms #41'
-  - '🏴 LT Vilnius 2554ms #55'
+  - '🏴 LT Vilnius 272ms #197'
+  - '🏴 LT Vilnius 273ms #199'
+  - '🏴 LT Vilnius 274ms #200'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
-  'proxies': &id001
-  - '🏴 LT Vilnius 1818ms #41'
-  - '🏴 LT Vilnius 2554ms #55'
+  'proxies':
+  - '🏴 LT Vilnius 272ms #197'
+  - '🏴 LT Vilnius 273ms #199'
+  - '🏴 LT Vilnius 274ms #200'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -56,8 +53,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🏴 LT Vilnius 1818ms #41'
-  - '🏴 LT Vilnius 2554ms #55'
+  - '🏴 LT Vilnius 272ms #197'
+  - '🏴 LT Vilnius 273ms #199'
+  - '🏴 LT Vilnius 274ms #200'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -67,12 +65,17 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🏴 LT Vilnius 1818ms #41'
-  - '🏴 LT Vilnius 2554ms #55'
+  - '🏴 LT Vilnius 272ms #197'
+  - '🏴 LT Vilnius 273ms #199'
+  - '🏴 LT Vilnius 274ms #200'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
-  'proxies': *id001
+  'proxies':
+  - '🏴 LT Vilnius 272ms #197'
+  - '🏴 LT Vilnius 273ms #199'
+  - '🏴 LT Vilnius 274ms #200'
   'url': 'https://www.openai.com/cdn-cgi/trace'
+  'expected-status': '200'
   'interval': 180
   'tolerance': 50
   'lazy': false
@@ -101,8 +104,8 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
-- 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'

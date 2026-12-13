@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇪🇸 · 4 节点 · 2026-12-13 10:51
+# 按国家拆分 · 🇪🇸 · 6 节点 · 2026-12-13 17:12
 
 'port': 7890
 'socks-port': 7891
@@ -8,28 +8,34 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-cfb'
-  'name': '🇪🇸 ES Madrid 221ms #57'
-  'password': 'JdmRK9gMEqFgs8nP'
-  'port': 9003
+  'name': '🇪🇸 ES Madrid 183ms #95'
+  'password': 'p9z5BVADH2YFs3MN'
+  'port': 9040
   'server': '5.188.181.201'
   'type': 'ss'
   'udp': true
 - 'cipher': 'aes-256-cfb'
-  'name': '🇪🇸 ES Madrid 239ms #81'
-  'password': 'M3t2ZEQcMGRWBjRa'
-  'port': 9011
+  'name': '🇪🇸 ES Madrid 202ms #138'
+  'password': 'S7KwUu7yBy58S3Ga'
+  'port': 9042
   'server': '5.188.181.201'
   'type': 'ss'
   'udp': true
 - 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🇪🇸 ES Barcelona 407ms #197'
+  'name': '🇪🇸 ES Barcelona 243ms #181'
+  'password': 'qItG8SueYQcP'
+  'port': 443
+  'server': '108.181.121.170'
+  'type': 'ss'
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇪🇸 ES Barcelona 256ms #190'
   'password': 'qItG8SueYQcP'
   'port': 443
   'server': 'leviko-es0761.shopingggg.ir'
   'type': 'ss'
   'udp': true
 - 'client-fingerprint': 'firefox'
-  'name': '🇪🇸 ES Madrid 452ms #222'
+  'name': '🇪🇸 ES Madrid 292ms #209'
   'network': 'tcp'
   'port': 2053
   'reality-opts':
@@ -41,6 +47,13 @@
   'type': 'vless'
   'udp': true
   'uuid': '06b21aa9-65fe-4896-b0b6-a72182e1ed8a'
+- 'cipher': 'aes-256-cfb'
+  'name': '🇪🇸 ES Madrid 298ms #214'
+  'password': 'JdmRK9gMEqFgs8nP'
+  'port': 9003
+  'server': '5.188.181.201'
+  'type': 'ss'
+  'udp': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -48,19 +61,22 @@
   - '♻️ 自动选择'
   - '⚡ 低延迟'
   - '🔒 加密节点'
-  - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇪🇸 ES Madrid 221ms #57'
-  - '🇪🇸 ES Madrid 239ms #81'
-  - '🇪🇸 ES Barcelona 407ms #197'
-  - '🇪🇸 ES Madrid 452ms #222'
+  - '🇪🇸 ES Madrid 183ms #95'
+  - '🇪🇸 ES Madrid 202ms #138'
+  - '🇪🇸 ES Barcelona 243ms #181'
+  - '🇪🇸 ES Barcelona 256ms #190'
+  - '🇪🇸 ES Madrid 292ms #209'
+  - '🇪🇸 ES Madrid 298ms #214'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
-  'proxies': &id001
-  - '🇪🇸 ES Madrid 221ms #57'
-  - '🇪🇸 ES Madrid 239ms #81'
-  - '🇪🇸 ES Barcelona 407ms #197'
-  - '🇪🇸 ES Madrid 452ms #222'
+  'proxies':
+  - '🇪🇸 ES Madrid 183ms #95'
+  - '🇪🇸 ES Madrid 202ms #138'
+  - '🇪🇸 ES Barcelona 243ms #181'
+  - '🇪🇸 ES Barcelona 256ms #190'
+  - '🇪🇸 ES Madrid 292ms #209'
+  - '🇪🇸 ES Madrid 298ms #214'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -69,10 +85,12 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇪🇸 ES Madrid 221ms #57'
-  - '🇪🇸 ES Madrid 239ms #81'
-  - '🇪🇸 ES Barcelona 407ms #197'
-  - '🇪🇸 ES Madrid 452ms #222'
+  - '🇪🇸 ES Madrid 183ms #95'
+  - '🇪🇸 ES Madrid 202ms #138'
+  - '🇪🇸 ES Barcelona 243ms #181'
+  - '🇪🇸 ES Barcelona 256ms #190'
+  - '🇪🇸 ES Madrid 292ms #209'
+  - '🇪🇸 ES Madrid 298ms #214'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -82,14 +100,23 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇪🇸 ES Madrid 221ms #57'
-  - '🇪🇸 ES Madrid 239ms #81'
-  - '🇪🇸 ES Barcelona 407ms #197'
-  - '🇪🇸 ES Madrid 452ms #222'
+  - '🇪🇸 ES Madrid 183ms #95'
+  - '🇪🇸 ES Madrid 202ms #138'
+  - '🇪🇸 ES Barcelona 243ms #181'
+  - '🇪🇸 ES Barcelona 256ms #190'
+  - '🇪🇸 ES Madrid 292ms #209'
+  - '🇪🇸 ES Madrid 298ms #214'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
-  'proxies': *id001
+  'proxies':
+  - '🇪🇸 ES Madrid 183ms #95'
+  - '🇪🇸 ES Madrid 202ms #138'
+  - '🇪🇸 ES Barcelona 243ms #181'
+  - '🇪🇸 ES Barcelona 256ms #190'
+  - '🇪🇸 ES Madrid 292ms #209'
+  - '🇪🇸 ES Madrid 298ms #214'
   'url': 'https://www.openai.com/cdn-cgi/trace'
+  'expected-status': '200'
   'interval': 180
   'tolerance': 50
   'lazy': false
@@ -114,9 +141,16 @@
 'rules':
 - 'DOMAIN-SUFFIX,openai.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,api.openai.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
 - 'DOMAIN-KEYWORD,telegram,📲 电报消息'
@@ -126,6 +160,29 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gist.github.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,discord.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'

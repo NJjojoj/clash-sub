@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇦🇺 · 7 节点 · 2026-12-13 10:51
+# 按国家拆分 · 🇦🇺 · 7 节点 · 2026-12-13 17:12
 
 'port': 7890
 'socks-port': 7891
@@ -7,15 +7,7 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇦🇺 AU Sydney 525ms #257'
-  'password': 'UX82473651'
-  'port': 443
-  'server': '87.121.33.34'
-  'skip-cert-verify': false
-  'sni': 'liked-doe.otter826.click'
-  'type': 'trojan'
-  'udp': true
-- 'name': '🇦🇺 AU Sydney 527ms #259'
+- 'name': '🇦🇺 AU Sydney 579ms #347'
   'password': 'UX82473651'
   'port': 443
   'server': '87.121.33.206'
@@ -23,7 +15,7 @@
   'sni': 'inviting-serval.otter826.click'
   'type': 'trojan'
   'udp': true
-- 'name': '🇦🇺 AU Sydney 528ms #260'
+- 'name': '🇦🇺 AU Sydney 579ms #348'
   'password': 'UX82473651'
   'port': 443
   'server': '87.121.33.113'
@@ -31,15 +23,15 @@
   'sni': 'glad-mallard.otter826.click'
   'type': 'trojan'
   'udp': true
-- 'name': '🇦🇺 AU Sydney 542ms #262'
+- 'name': '🇦🇺 AU Sydney 580ms #349'
   'password': 'UX82473651'
   'port': 443
-  'server': 'liked-doe.otter826.click'
-  'skip-cert-verify': true
+  'server': '87.121.33.34'
+  'skip-cert-verify': false
   'sni': 'liked-doe.otter826.click'
   'type': 'trojan'
   'udp': true
-- 'name': '🇦🇺 AU Sydney 549ms #267'
+- 'name': '🇦🇺 AU Sydney 580ms #350'
   'network': 'tcp'
   'port': 443
   'server': '82.117.225.12'
@@ -49,7 +41,7 @@
   'type': 'vless'
   'udp': true
   'uuid': '03fcc618-b93d-6796-6aed-8a38c975d581'
-- 'name': '🇦🇺 AU Sydney 550ms #268'
+- 'name': '🇦🇺 AU Sydney 587ms #353'
   'password': 'UX82473651'
   'port': 443
   'server': 'glad-mallard.otter826.click'
@@ -57,7 +49,15 @@
   'sni': ''
   'type': 'trojan'
   'udp': true
-- 'name': '🇦🇺 AU Sydney 553ms #269'
+- 'name': '🇦🇺 AU Sydney 601ms #355'
+  'password': 'UX82473651'
+  'port': 443
+  'server': 'liked-doe.otter826.click'
+  'skip-cert-verify': true
+  'sni': 'liked-doe.otter826.click'
+  'type': 'trojan'
+  'udp': true
+- 'name': '🇦🇺 AU Sydney 601ms #356'
   'password': 'UX82473651'
   'port': 443
   'server': 'inviting-serval.otter826.click'
@@ -72,25 +72,24 @@
   - '♻️ 自动选择'
   - '⚡ 低延迟'
   - '🔒 加密节点'
-  - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇦🇺 AU Sydney 525ms #257'
-  - '🇦🇺 AU Sydney 527ms #259'
-  - '🇦🇺 AU Sydney 528ms #260'
-  - '🇦🇺 AU Sydney 542ms #262'
-  - '🇦🇺 AU Sydney 549ms #267'
-  - '🇦🇺 AU Sydney 550ms #268'
-  - '🇦🇺 AU Sydney 553ms #269'
+  - '🇦🇺 AU Sydney 579ms #347'
+  - '🇦🇺 AU Sydney 579ms #348'
+  - '🇦🇺 AU Sydney 580ms #349'
+  - '🇦🇺 AU Sydney 580ms #350'
+  - '🇦🇺 AU Sydney 587ms #353'
+  - '🇦🇺 AU Sydney 601ms #355'
+  - '🇦🇺 AU Sydney 601ms #356'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
-  'proxies': &id001
-  - '🇦🇺 AU Sydney 525ms #257'
-  - '🇦🇺 AU Sydney 527ms #259'
-  - '🇦🇺 AU Sydney 528ms #260'
-  - '🇦🇺 AU Sydney 542ms #262'
-  - '🇦🇺 AU Sydney 549ms #267'
-  - '🇦🇺 AU Sydney 550ms #268'
-  - '🇦🇺 AU Sydney 553ms #269'
+  'proxies':
+  - '🇦🇺 AU Sydney 579ms #347'
+  - '🇦🇺 AU Sydney 579ms #348'
+  - '🇦🇺 AU Sydney 580ms #349'
+  - '🇦🇺 AU Sydney 580ms #350'
+  - '🇦🇺 AU Sydney 587ms #353'
+  - '🇦🇺 AU Sydney 601ms #355'
+  - '🇦🇺 AU Sydney 601ms #356'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -99,13 +98,13 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇦🇺 AU Sydney 525ms #257'
-  - '🇦🇺 AU Sydney 527ms #259'
-  - '🇦🇺 AU Sydney 528ms #260'
-  - '🇦🇺 AU Sydney 542ms #262'
-  - '🇦🇺 AU Sydney 549ms #267'
-  - '🇦🇺 AU Sydney 550ms #268'
-  - '🇦🇺 AU Sydney 553ms #269'
+  - '🇦🇺 AU Sydney 579ms #347'
+  - '🇦🇺 AU Sydney 579ms #348'
+  - '🇦🇺 AU Sydney 580ms #349'
+  - '🇦🇺 AU Sydney 580ms #350'
+  - '🇦🇺 AU Sydney 587ms #353'
+  - '🇦🇺 AU Sydney 601ms #355'
+  - '🇦🇺 AU Sydney 601ms #356'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -115,17 +114,25 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇦🇺 AU Sydney 525ms #257'
-  - '🇦🇺 AU Sydney 527ms #259'
-  - '🇦🇺 AU Sydney 528ms #260'
-  - '🇦🇺 AU Sydney 542ms #262'
-  - '🇦🇺 AU Sydney 549ms #267'
-  - '🇦🇺 AU Sydney 550ms #268'
-  - '🇦🇺 AU Sydney 553ms #269'
+  - '🇦🇺 AU Sydney 579ms #347'
+  - '🇦🇺 AU Sydney 579ms #348'
+  - '🇦🇺 AU Sydney 580ms #349'
+  - '🇦🇺 AU Sydney 580ms #350'
+  - '🇦🇺 AU Sydney 587ms #353'
+  - '🇦🇺 AU Sydney 601ms #355'
+  - '🇦🇺 AU Sydney 601ms #356'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
-  'proxies': *id001
+  'proxies':
+  - '🇦🇺 AU Sydney 579ms #347'
+  - '🇦🇺 AU Sydney 579ms #348'
+  - '🇦🇺 AU Sydney 580ms #349'
+  - '🇦🇺 AU Sydney 580ms #350'
+  - '🇦🇺 AU Sydney 587ms #353'
+  - '🇦🇺 AU Sydney 601ms #355'
+  - '🇦🇺 AU Sydney 601ms #356'
   'url': 'https://www.openai.com/cdn-cgi/trace'
+  'expected-status': '200'
   'interval': 180
   'tolerance': 50
   'lazy': false
@@ -150,9 +157,16 @@
 'rules':
 - 'DOMAIN-SUFFIX,openai.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,api.openai.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
 - 'DOMAIN-KEYWORD,telegram,📲 电报消息'
@@ -162,6 +176,29 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gist.github.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,discord.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'

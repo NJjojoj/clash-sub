@@ -1,4 +1,4 @@
-# 按国家拆分 · LV · 2 节点 · 2026-12-13 22:59
+# 按国家拆分 · LV · 3 节点 · 2026-12-13 17:12
 
 'port': 7890
 'socks-port': 7891
@@ -7,22 +7,21 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'alpn':
-  - 'h2'
-  'client-fingerprint': 'chrome'
-  'name': '🏴 LV Riga 1143ms #33'
-  'network': 'xhttp'
-  'port': 443
-  'server': '196.240.5.25'
-  'servername': '96c7d0b7.ferrin.uk'
-  'tls': true
-  'type': 'vless'
+- 'cipher': 'aes-256-cfb'
+  'name': '🏴 LV Riga 302ms #218'
+  'password': '37Z4TFCYhfxcpc9Q'
+  'port': 9086
+  'server': '185.135.86.175'
+  'type': 'ss'
   'udp': true
-  'uuid': '96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50'
-  'xhttp-opts':
-    'mode': 'auto'
-    'path': '/lv'
-- 'name': '🏴 LV Riga 1169ms #35'
+- 'cipher': 'aes-256-cfb'
+  'name': '🏴 LV Riga 302ms #219'
+  'password': 'rpgbNnU9rDDU4aWZ'
+  'port': 9094
+  'server': '185.135.86.175'
+  'type': 'ss'
+  'udp': true
+- 'name': '🏴 LV Riga 436ms #306'
   'server': '196.240.6.122'
   'port': 443
   'type': 'vless'
@@ -43,13 +42,15 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🏴 LV Riga 1143ms #33'
-  - '🏴 LV Riga 1169ms #35'
+  - '🏴 LV Riga 302ms #218'
+  - '🏴 LV Riga 302ms #219'
+  - '🏴 LV Riga 436ms #306'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🏴 LV Riga 1143ms #33'
-  - '🏴 LV Riga 1169ms #35'
+  - '🏴 LV Riga 302ms #218'
+  - '🏴 LV Riga 302ms #219'
+  - '🏴 LV Riga 436ms #306'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -58,8 +59,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🏴 LV Riga 1143ms #33'
-  - '🏴 LV Riga 1169ms #35'
+  - '🏴 LV Riga 302ms #218'
+  - '🏴 LV Riga 302ms #219'
+  - '🏴 LV Riga 436ms #306'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -69,14 +71,17 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🏴 LV Riga 1143ms #33'
-  - '🏴 LV Riga 1169ms #35'
+  - '🏴 LV Riga 302ms #218'
+  - '🏴 LV Riga 302ms #219'
+  - '🏴 LV Riga 436ms #306'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies':
-  - '🏴 LV Riga 1143ms #33'
-  - '🏴 LV Riga 1169ms #35'
+  - '🏴 LV Riga 302ms #218'
+  - '🏴 LV Riga 302ms #219'
+  - '🏴 LV Riga 436ms #306'
   'url': 'https://www.openai.com/cdn-cgi/trace'
+  'expected-status': '200'
   'interval': 180
   'tolerance': 50
   'lazy': false

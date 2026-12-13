@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇬🇧 · 12 节点 · 2026-12-13 10:51
+# 按国家拆分 · 🇬🇧 · 13 节点 · 2026-12-13 17:12
 
 'port': 7890
 'socks-port': 7891
@@ -7,60 +7,86 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇬🇧 GB Bexley 213ms #52'
+- 'name': '🇬🇧 GB Bexley 160ms #84'
   'port': 4443
   'server': '57.129.131.200'
   'tls': false
   'type': 'vless'
   'uuid': 'd300b913-0df9-47f9-a3eb-fec6bb879872'
 - 'cipher': 'aes-256-gcm'
-  'name': '🇬🇧 GB London 219ms #56'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '198.244.202.215'
-  'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇬🇧 GB London 223ms #58'
+  'name': '🇬🇧 GB London 166ms #85'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '185.176.206.9'
   'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇬🇧 GB London 233ms #72'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '38.114.120.221'
-  'type': 'ss'
 - 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🇬🇧 GB London 239ms #83'
+  'name': '🇬🇧 GB London 168ms #88'
   'password': 'n87cM0Lv7Y3T'
   'port': 443
   'server': '66.163.117.245'
   'type': 'ss'
 - 'cipher': 'aes-128-gcm'
-  'name': '🇬🇧 GB Stretford 255ms #102'
+  'name': '🇬🇧 GB Stretford 186ms #97'
+  'password': 'shadowsocks'
+  'port': 443
+  'server': '141.98.101.181'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-128-gcm'
+  'name': '🇬🇧 GB Stretford 186ms #98'
+  'password': 'shadowsocks'
+  'port': 443
+  'server': '141.98.101.182'
+  'type': 'ss'
+- 'cipher': 'aes-128-gcm'
+  'name': '🇬🇧 GB Stretford 190ms #102'
+  'password': 'shadowsocks'
+  'port': 443
+  'server': '141.98.101.178'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-128-gcm'
+  'name': '🇬🇧 GB Stretford 195ms #116'
   'password': 'shadowsocks'
   'port': 443
   'server': '141.98.101.179'
   'type': 'ss'
   'udp': true
-- 'name': '🇬🇧 GB London 374ms #180'
-  'server': '128.254.186.113'
-  'port': 13337
-  'type': 'hysteria2'
-  'password': '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-  'auth': '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-  'sni': 'mother-earth.fyi'
-  'skip-cert-verify': true
+- 'alterId': 0
+  'cipher': 'auto'
+  'name': '🇬🇧 GB London 270ms #196'
+  'network': 'tcp'
+  'port': 1270
+  'server': 'leviko-gb9114.shopingggg.ir'
+  'servername': 'xmfhlpy.com'
+  'skip-cert-verify': false
+  'tls': true
+  'type': 'vmess'
   'udp': true
-- 'name': '🇬🇧 GB London 387ms #184'
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+- 'name': '🇬🇧 GB London 301ms #217'
+  'password': '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
+  'port': 13337
+  'server': '128.254.186.82'
+  'skip-cert-verify': true
+  'sni': '127.0.0.1'
+  'type': 'hysteria2'
+- 'name': '🇬🇧 GB London 314ms #225'
+  'password': '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
+  'port': 13337
+  'server': '128.254.186.38'
+  'skip-cert-verify': true
+  'sni': ''
+  'type': 'hysteria2'
+- 'name': '🇬🇧 GB London 328ms #258'
   'password': '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
   'port': 13337
   'server': '128.254.186.163'
+  'skip-cert-verify': true
   'sni': 'mother-earth.fyi'
   'tls': false
   'type': 'hysteria2'
-- 'name': '🇬🇧 GB Slough 419ms #208'
+- 'name': '🇬🇧 GB Slough 539ms #340'
   'server': '196.240.5.28'
   'port': 443
   'type': 'vless'
@@ -73,39 +99,13 @@
     'path': '/'
     'mode': 'auto'
   'udp': true
-- 'cipher': 'rc4-md5'
-  'name': '🇬🇧 GB CityofLondon 445ms #220'
-  'password': '14fFPrbezE3HDZzsMOr6'
-  'port': 8080
-  'server': '146.70.61.37'
-  'type': 'ss'
-  'udp': true
-- 'client-fingerprint': 'safari'
-  'name': '🇬🇧 GB London 622ms #293'
-  'network': 'tcp'
-  'port': 2053
-  'reality-opts':
-    'public-key': 'nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE'
-    'short-id': '3611e663b53177f2'
-  'server': '46.250.240.80'
-  'servername': 'www.cloudflare.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': 'f7fa5a16-1279-46ba-ac18-001b41884080'
-- 'client-fingerprint': 'edge'
-  'name': '🇬🇧 GB London 794ms #328'
-  'network': 'tcp'
-  'port': 2053
-  'reality-opts':
-    'public-key': 'zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE'
-    'short-id': '1ae3e2a180b2e0f8'
-  'server': '46.250.250.149'
-  'servername': 'www.cloudflare.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': 'e7109e79-7211-445a-a8e5-8a2c914bee9c'
+- 'name': '🇬🇧 GB London 614ms #359'
+  'password': '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
+  'port': 13337
+  'server': '128.254.186.213'
+  'sni': 'mother-earth.fyi'
+  'tls': false
+  'type': 'hysteria2'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -113,35 +113,36 @@
   - '♻️ 自动选择'
   - '⚡ 低延迟'
   - '🔒 加密节点'
-  - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇬🇧 GB Bexley 213ms #52'
-  - '🇬🇧 GB London 219ms #56'
-  - '🇬🇧 GB London 223ms #58'
-  - '🇬🇧 GB London 233ms #72'
-  - '🇬🇧 GB London 239ms #83'
-  - '🇬🇧 GB Stretford 255ms #102'
-  - '🇬🇧 GB London 374ms #180'
-  - '🇬🇧 GB London 387ms #184'
-  - '🇬🇧 GB Slough 419ms #208'
-  - '🇬🇧 GB CityofLondon 445ms #220'
-  - '🇬🇧 GB London 622ms #293'
-  - '🇬🇧 GB London 794ms #328'
+  - '🇬🇧 GB Bexley 160ms #84'
+  - '🇬🇧 GB London 166ms #85'
+  - '🇬🇧 GB London 168ms #88'
+  - '🇬🇧 GB Stretford 186ms #97'
+  - '🇬🇧 GB Stretford 186ms #98'
+  - '🇬🇧 GB Stretford 190ms #102'
+  - '🇬🇧 GB Stretford 195ms #116'
+  - '🇬🇧 GB London 270ms #196'
+  - '🇬🇧 GB London 301ms #217'
+  - '🇬🇧 GB London 314ms #225'
+  - '🇬🇧 GB London 328ms #258'
+  - '🇬🇧 GB Slough 539ms #340'
+  - '🇬🇧 GB London 614ms #359'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
-  'proxies': &id001
-  - '🇬🇧 GB Bexley 213ms #52'
-  - '🇬🇧 GB London 219ms #56'
-  - '🇬🇧 GB London 223ms #58'
-  - '🇬🇧 GB London 233ms #72'
-  - '🇬🇧 GB London 239ms #83'
-  - '🇬🇧 GB Stretford 255ms #102'
-  - '🇬🇧 GB London 374ms #180'
-  - '🇬🇧 GB London 387ms #184'
-  - '🇬🇧 GB Slough 419ms #208'
-  - '🇬🇧 GB CityofLondon 445ms #220'
-  - '🇬🇧 GB London 622ms #293'
-  - '🇬🇧 GB London 794ms #328'
+  'proxies':
+  - '🇬🇧 GB Bexley 160ms #84'
+  - '🇬🇧 GB London 166ms #85'
+  - '🇬🇧 GB London 168ms #88'
+  - '🇬🇧 GB Stretford 186ms #97'
+  - '🇬🇧 GB Stretford 186ms #98'
+  - '🇬🇧 GB Stretford 190ms #102'
+  - '🇬🇧 GB Stretford 195ms #116'
+  - '🇬🇧 GB London 270ms #196'
+  - '🇬🇧 GB London 301ms #217'
+  - '🇬🇧 GB London 314ms #225'
+  - '🇬🇧 GB London 328ms #258'
+  - '🇬🇧 GB Slough 539ms #340'
+  - '🇬🇧 GB London 614ms #359'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -150,18 +151,18 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇬🇧 GB Bexley 213ms #52'
-  - '🇬🇧 GB London 219ms #56'
-  - '🇬🇧 GB London 223ms #58'
-  - '🇬🇧 GB London 233ms #72'
-  - '🇬🇧 GB London 239ms #83'
-  - '🇬🇧 GB Stretford 255ms #102'
-  - '🇬🇧 GB London 374ms #180'
-  - '🇬🇧 GB London 387ms #184'
-  - '🇬🇧 GB Slough 419ms #208'
-  - '🇬🇧 GB CityofLondon 445ms #220'
-  - '🇬🇧 GB London 622ms #293'
-  - '🇬🇧 GB London 794ms #328'
+  - '🇬🇧 GB Bexley 160ms #84'
+  - '🇬🇧 GB London 166ms #85'
+  - '🇬🇧 GB London 168ms #88'
+  - '🇬🇧 GB Stretford 186ms #97'
+  - '🇬🇧 GB Stretford 186ms #98'
+  - '🇬🇧 GB Stretford 190ms #102'
+  - '🇬🇧 GB Stretford 195ms #116'
+  - '🇬🇧 GB London 270ms #196'
+  - '🇬🇧 GB London 301ms #217'
+  - '🇬🇧 GB London 314ms #225'
+  - '🇬🇧 GB London 328ms #258'
+  - '🇬🇧 GB Slough 539ms #340'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -171,22 +172,37 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇬🇧 GB Bexley 213ms #52'
-  - '🇬🇧 GB London 219ms #56'
-  - '🇬🇧 GB London 223ms #58'
-  - '🇬🇧 GB London 233ms #72'
-  - '🇬🇧 GB London 239ms #83'
-  - '🇬🇧 GB Stretford 255ms #102'
-  - '🇬🇧 GB London 374ms #180'
-  - '🇬🇧 GB London 387ms #184'
-  - '🇬🇧 GB Slough 419ms #208'
-  - '🇬🇧 GB CityofLondon 445ms #220'
-  - '🇬🇧 GB London 622ms #293'
-  - '🇬🇧 GB London 794ms #328'
+  - '🇬🇧 GB Bexley 160ms #84'
+  - '🇬🇧 GB London 166ms #85'
+  - '🇬🇧 GB London 168ms #88'
+  - '🇬🇧 GB Stretford 186ms #97'
+  - '🇬🇧 GB Stretford 186ms #98'
+  - '🇬🇧 GB Stretford 190ms #102'
+  - '🇬🇧 GB Stretford 195ms #116'
+  - '🇬🇧 GB London 270ms #196'
+  - '🇬🇧 GB London 301ms #217'
+  - '🇬🇧 GB London 314ms #225'
+  - '🇬🇧 GB London 328ms #258'
+  - '🇬🇧 GB Slough 539ms #340'
+  - '🇬🇧 GB London 614ms #359'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
-  'proxies': *id001
+  'proxies':
+  - '🇬🇧 GB Bexley 160ms #84'
+  - '🇬🇧 GB London 166ms #85'
+  - '🇬🇧 GB London 168ms #88'
+  - '🇬🇧 GB Stretford 186ms #97'
+  - '🇬🇧 GB Stretford 186ms #98'
+  - '🇬🇧 GB Stretford 190ms #102'
+  - '🇬🇧 GB Stretford 195ms #116'
+  - '🇬🇧 GB London 270ms #196'
+  - '🇬🇧 GB London 301ms #217'
+  - '🇬🇧 GB London 314ms #225'
+  - '🇬🇧 GB London 328ms #258'
+  - '🇬🇧 GB Slough 539ms #340'
+  - '🇬🇧 GB London 614ms #359'
   'url': 'https://www.openai.com/cdn-cgi/trace'
+  'expected-status': '200'
   'interval': 180
   'tolerance': 50
   'lazy': false
@@ -211,9 +227,16 @@
 'rules':
 - 'DOMAIN-SUFFIX,openai.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,api.openai.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
 - 'DOMAIN-KEYWORD,telegram,📲 电报消息'
@@ -223,6 +246,29 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gist.github.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,discord.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'
