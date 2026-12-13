@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇫🇷 · 2 节点 · 2026-12-13 20:08
+# 按国家拆分 · 🇫🇷 · 2 节点 · 2026-12-13 20:23
 
 'port': 7890
 'socks-port': 7891
@@ -7,16 +7,9 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇫🇷 FR Gravelines 1612ms #49'
-  'port': 6103
-  'server': '87.98.174.157'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
 - 'client-fingerprint': 'firefox'
   'flow': 'xtls-rprx-vision'
-  'name': '🇫🇷 FR Saint-Denis 1893ms #55'
+  'name': '🇫🇷 FR Saint-Denis 1099ms #23'
   'network': 'tcp'
   'port': 443
   'reality-opts':
@@ -28,6 +21,13 @@
   'type': 'vless'
   'udp': true
   'uuid': 'c833fdae-5e94-4528-98a9-69d6e72fdf6f'
+- 'name': '🇫🇷 FR Gravelines 2537ms #65'
+  'port': 6103
+  'server': '87.98.174.157'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'udp': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -37,11 +37,11 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇫🇷 FR Saint-Denis 1893ms #55'
+  - '🇫🇷 FR Saint-Denis 1099ms #23'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇫🇷 FR Saint-Denis 1893ms #55'
+  - '🇫🇷 FR Saint-Denis 1099ms #23'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -50,7 +50,7 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇫🇷 FR Saint-Denis 1893ms #55'
+  - '🇫🇷 FR Saint-Denis 1099ms #23'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -60,12 +60,12 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇫🇷 FR Saint-Denis 1893ms #55'
+  - '🇫🇷 FR Saint-Denis 1099ms #23'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇫🇷 FR Gravelines 1612ms #49'
+  - '🇫🇷 FR Gravelines 2537ms #65'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
@@ -98,9 +98,9 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,DIRECT'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'

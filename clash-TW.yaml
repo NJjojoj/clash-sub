@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇨🇳台 · 3 节点 · 2026-12-13 20:08
+# 按国家拆分 · 🇨🇳台 · 3 节点 · 2026-12-13 20:23
 
 'port': 7890
 'socks-port': 7891
@@ -7,14 +7,7 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇨🇳台 TW SanchongDistrict 275ms #01'
-  'server': 'a54ge.df6h451rh.xin'
-  'port': 443
-  'type': 'anytls'
-  'password': '0324fbc29561'
-  'udp': true
-  'skip-cert-verify': true
-- 'name': '🇨🇳台 TW Taichung 969ms #22'
+- 'name': '🇨🇳台 TW Taichung 214ms #01'
   'server': 'er8u54dh.df6h451rh.xin'
   'port': 443
   'type': 'anytls'
@@ -22,7 +15,14 @@
   'udp': true
   'sni': 'px.ads.linkedin.com'
   'skip-cert-verify': true
-- 'name': '🇨🇳台 TW Hsinchu 1239ms #32'
+- 'name': '🇨🇳台 TW Dacun 488ms #06'
+  'server': 'a54ge.df6h451rh.xin'
+  'port': 443
+  'type': 'anytls'
+  'password': '0324fbc29561'
+  'udp': true
+  'skip-cert-verify': true
+- 'name': '🇨🇳台 TW Hsinchu 677ms #14'
   'server': 'mfjh645drfj1dr6j5.df6h451rh.xin'
   'port': 443
   'type': 'anytls'
@@ -40,15 +40,15 @@
   - '🔒 加密节点'
   - '🇨🇳 台湾池'
   - 'DIRECT'
-  - '🇨🇳台 TW SanchongDistrict 275ms #01'
-  - '🇨🇳台 TW Taichung 969ms #22'
-  - '🇨🇳台 TW Hsinchu 1239ms #32'
+  - '🇨🇳台 TW Taichung 214ms #01'
+  - '🇨🇳台 TW Dacun 488ms #06'
+  - '🇨🇳台 TW Hsinchu 677ms #14'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW SanchongDistrict 275ms #01'
-  - '🇨🇳台 TW Taichung 969ms #22'
-  - '🇨🇳台 TW Hsinchu 1239ms #32'
+  - '🇨🇳台 TW Taichung 214ms #01'
+  - '🇨🇳台 TW Dacun 488ms #06'
+  - '🇨🇳台 TW Hsinchu 677ms #14'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -57,9 +57,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW SanchongDistrict 275ms #01'
-  - '🇨🇳台 TW Taichung 969ms #22'
-  - '🇨🇳台 TW Hsinchu 1239ms #32'
+  - '🇨🇳台 TW Taichung 214ms #01'
+  - '🇨🇳台 TW Dacun 488ms #06'
+  - '🇨🇳台 TW Hsinchu 677ms #14'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -68,9 +68,9 @@
 - 'name': '🇨🇳 台湾池'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW SanchongDistrict 275ms #01'
-  - '🇨🇳台 TW Taichung 969ms #22'
-  - '🇨🇳台 TW Hsinchu 1239ms #32'
+  - '🇨🇳台 TW Taichung 214ms #01'
+  - '🇨🇳台 TW Dacun 488ms #06'
+  - '🇨🇳台 TW Hsinchu 677ms #14'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -80,15 +80,15 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇨🇳台 TW SanchongDistrict 275ms #01'
-  - '🇨🇳台 TW Taichung 969ms #22'
-  - '🇨🇳台 TW Hsinchu 1239ms #32'
+  - '🇨🇳台 TW Taichung 214ms #01'
+  - '🇨🇳台 TW Dacun 488ms #06'
+  - '🇨🇳台 TW Hsinchu 677ms #14'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW SanchongDistrict 275ms #01'
-  - '🇨🇳台 TW Taichung 969ms #22'
-  - '🇨🇳台 TW Hsinchu 1239ms #32'
+  - '🇨🇳台 TW Taichung 214ms #01'
+  - '🇨🇳台 TW Dacun 488ms #06'
+  - '🇨🇳台 TW Hsinchu 677ms #14'
   'url': 'https://www.openai.com/cdn-cgi/trace'
   'interval': 180
   'tolerance': 50
@@ -118,9 +118,9 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,DIRECT'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'

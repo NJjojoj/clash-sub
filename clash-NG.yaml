@@ -1,4 +1,4 @@
-# 按国家拆分 · NG · 2 节点 · 2026-12-13 20:08
+# 按国家拆分 · NG · 2 节点 · 2026-12-13 20:23
 
 'port': 7890
 'socks-port': 7891
@@ -7,7 +7,7 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🏴 NG Abuja 1802ms #53'
+- 'name': '🏴 NG Abuja 1858ms #47'
   'server': '169.40.37.218'
   'port': 25330
   'type': 'vless'
@@ -22,7 +22,7 @@
   'client-fingerprint': 'firefox'
   'network': 'tcp'
   'udp': true
-- 'name': '🏴 NG Abuja 2763ms #70'
+- 'name': '🏴 NG Abuja 3589ms #74'
   'type': 'vless'
   'server': '35752dr.es1.hopnode.icu'
   'port': 25330
@@ -43,13 +43,13 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🏴 NG Abuja 1802ms #53'
-  - '🏴 NG Abuja 2763ms #70'
+  - '🏴 NG Abuja 1858ms #47'
+  - '🏴 NG Abuja 3589ms #74'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🏴 NG Abuja 1802ms #53'
-  - '🏴 NG Abuja 2763ms #70'
+  - '🏴 NG Abuja 1858ms #47'
+  - '🏴 NG Abuja 3589ms #74'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -58,8 +58,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🏴 NG Abuja 1802ms #53'
-  - '🏴 NG Abuja 2763ms #70'
+  - '🏴 NG Abuja 1858ms #47'
+  - '🏴 NG Abuja 3589ms #74'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -69,8 +69,8 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🏴 NG Abuja 1802ms #53'
-  - '🏴 NG Abuja 2763ms #70'
+  - '🏴 NG Abuja 1858ms #47'
+  - '🏴 NG Abuja 3589ms #74'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
@@ -103,9 +103,9 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,DIRECT'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'

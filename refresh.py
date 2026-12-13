@@ -512,9 +512,10 @@ def main():
              "DOMAIN-SUFFIX,api.openai.com,🤖 AI 服务",
              "DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务", "DOMAIN-SUFFIX,claude.ai,🤖 AI 服务",
              "DOMAIN-SUFFIX,claude.com,🤖 AI 服务",
-             "DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务",
-             "DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务",
-             "DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务",
+             # Google 系 AI 国内实测直连可达（gemini/aistudio/generativelanguage），不走代理
+             "DOMAIN-SUFFIX,gemini.google.com,DIRECT",
+             "DOMAIN-SUFFIX,aistudio.google.com,DIRECT",
+             "DOMAIN-SUFFIX,generativelanguage.googleapis.com,DIRECT",
              "DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务",
              "DOMAIN-SUFFIX,cursor.com,🤖 AI 服务", "DOMAIN-SUFFIX,x.ai,🤖 AI 服务",
              # Devin AI IDE（历史记录：之前无规则、误走漏网之鱼）

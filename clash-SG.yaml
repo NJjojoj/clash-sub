@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇸🇬 · 2 节点 · 2026-12-13 19:46
+# 按国家拆分 · 🇸🇬 · 2 节点 · 2026-12-13 20:23
 
 'port': 7890
 'socks-port': 7891
@@ -7,7 +7,7 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇸🇬 SG Singapore 1259ms #31'
+- 'name': '🇸🇬 SG Singapore 716ms #16'
   'server': 'vl.028.node-for-bigairport.com'
   'port': 443
   'type': 'vless'
@@ -21,20 +21,20 @@
   'client-fingerprint': 'firefox'
   'network': 'tcp'
   'udp': true
-- 'name': '🇸🇬 SG Singapore 1757ms #47'
-  'server': 'wokgdap4.509821.xyz'
-  'port': 32541
-  'type': 'vless'
-  'uuid': '708865d4-2268-4350-9403-6f8451a03225'
-  'tls': true
+- 'client-fingerprint': 'firefox'
   'flow': 'xtls-rprx-vision'
-  'reality-opts':
-    'public-key': 'GILOXPoeqQSp7hRGm0SPkgt0nu39h2sROC1NKo4GNj8'
-    'short-id': '8a01f2f8c1cf5cec'
-  'servername': 'www.hoyoverse.com'
-  'client-fingerprint': 'chrome'
+  'name': '🇸🇬 SG Singapore 3864ms #77'
   'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': '2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I'
+    'short-id': 'e148f71a25c7f167'
+  'server': '66.90.116.78'
+  'servername': 'www.apple.com'
+  'tls': true
+  'type': 'vless'
   'udp': true
+  'uuid': '29fa207c-e157-4aac-b0fb-1eda28031788'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -44,13 +44,13 @@
   - '🔒 加密节点'
   - '🇸🇬 新加坡池'
   - 'DIRECT'
-  - '🇸🇬 SG Singapore 1259ms #31'
-  - '🇸🇬 SG Singapore 1757ms #47'
+  - '🇸🇬 SG Singapore 716ms #16'
+  - '🇸🇬 SG Singapore 3864ms #77'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇸🇬 SG Singapore 1259ms #31'
-  - '🇸🇬 SG Singapore 1757ms #47'
+  - '🇸🇬 SG Singapore 716ms #16'
+  - '🇸🇬 SG Singapore 3864ms #77'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -59,8 +59,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇸🇬 SG Singapore 1259ms #31'
-  - '🇸🇬 SG Singapore 1757ms #47'
+  - '🇸🇬 SG Singapore 716ms #16'
+  - '🇸🇬 SG Singapore 3864ms #77'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -69,8 +69,8 @@
 - 'name': '🇸🇬 新加坡池'
   'type': 'url-test'
   'proxies':
-  - '🇸🇬 SG Singapore 1259ms #31'
-  - '🇸🇬 SG Singapore 1757ms #47'
+  - '🇸🇬 SG Singapore 716ms #16'
+  - '🇸🇬 SG Singapore 3864ms #77'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -80,13 +80,13 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇸🇬 SG Singapore 1259ms #31'
-  - '🇸🇬 SG Singapore 1757ms #47'
+  - '🇸🇬 SG Singapore 716ms #16'
+  - '🇸🇬 SG Singapore 3864ms #77'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies':
-  - '🇸🇬 SG Singapore 1259ms #31'
-  - '🇸🇬 SG Singapore 1757ms #47'
+  - '🇸🇬 SG Singapore 716ms #16'
+  - '🇸🇬 SG Singapore 3864ms #77'
   'url': 'https://www.openai.com/cdn-cgi/trace'
   'interval': 180
   'tolerance': 50
@@ -116,9 +116,9 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,DIRECT'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'

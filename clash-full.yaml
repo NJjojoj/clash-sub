@@ -1,6 +1,6 @@
-# 免费节点实测全量订阅 · 2026-12-13 20:08
-# 抓取 1000 个节点 → 测延迟通过 95 → 真实外网复验通过 79
-# 加密节点 49 个（推荐）· 明文代理 30 个（勿用于登录/支付）
+# 免费节点实测全量订阅 · 2026-12-13 20:23
+# 抓取 1000 个节点 → 测延迟通过 91 → 真实外网复验通过 77
+# 加密节点 48 个（推荐）· 明文代理 29 个（勿用于登录/支付）
 
 'port': 7890
 'socks-port': 7891
@@ -9,182 +9,7 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇨🇳台 TW SanchongDistrict 275ms #01'
-  'server': 'a54ge.df6h451rh.xin'
-  'port': 443
-  'type': 'anytls'
-  'password': '0324fbc29561'
-  'udp': true
-  'skip-cert-verify': true
-- 'name': '🇭🇰 HK TsingYi 395ms #02'
-  'type': 'http'
-  'server': 'fan.240104.xyz'
-  'port': 443
-  'tls': true
-  'sni': 'fan.240104.xyz'
-  'skip-cert-verify': true
-- 'name': '🇭🇰 HK KwuTung 462ms #03'
-  'server': '5641sdds.df6h451rh.xin'
-  'port': 443
-  'type': 'anytls'
-  'password': '0324fbc29561'
-  'client-fingerprint': 'chrome'
-  'udp': true
-  'sni': 'images.ctfassets.net'
-  'skip-cert-verify': true
-- 'name': '🇮🇹 IT Milan 508ms #04'
-  'server': '202.50.253.99'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 523ms #05'
-  'type': 'ss'
-  'server': '202.50.253.63'
-  'port': 19999
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 525ms #06'
-  'server': '202.50.253.18'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 560ms #07'
-  'server': '202.50.253.72'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 568ms #08'
-  'server': '202.50.253.81'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 580ms #09'
-  'server': '202.50.253.54'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 588ms #10'
-  'server': '202.50.253.90'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'name': '🇮🇹 IT Milan 590ms #11'
-  'server': '202.50.253.27'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
-- 'client-fingerprint': 'firefox'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇭🇰 HK HongKong 702ms #12'
-  'network': 'tcp'
-  'port': 443
-  'reality-opts':
-    'public-key': 'rAxzB1FhfxBO9ijh5FLVmo21nVVrkGxnH9ZUaORZgQA'
-    'short-id': 'e34bd35bf4'
-  'server': 'vl.004.node-for-bigairport.com'
-  'servername': 'ap-east-1.console.aws.amazon.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': 'b4f9985b-2809-4e20-89d0-9255107ee4a1'
-- 'name': '🇩🇪 DE FrankfurtamMain 776ms #13'
-  'port': 9002
-  'server': '158.173.154.5'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
-- 'name': '🇩🇪 DE Frankfurt 778ms #14'
-  'port': 443
-  'server': '172.64.69.89'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
-- 'name': '🇳🇱 NL Amsterdam 805ms #15'
-  'server': '165.231.104.218'
-  'port': 8443
-  'type': 'vless'
-  'uuid': '5524a128-0265-49bb-9e9f-98d2b226b7bb'
-  'tls': true
-  'alpn':
-  - 'h2'
-  'flow': 'xtls-rprx-vision'
-  'servername': 'api-v2.adhara.gripe'
-  'client-fingerprint': 'firefox'
-  'network': 'tcp'
-  'udp': true
-- 'name': '🇳🇱 NL Amsterdam 816ms #16'
-  'server': '196.240.5.28'
-  'port': 443
-  'type': 'vless'
-  'uuid': 'e9756df6-c789-416d-b264-6d94035b9e17'
-  'tls': true
-  'servername': 'e9756df6.ferrin.uk'
-  'client-fingerprint': 'firefox'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US Ashburn 845ms #17'
-  'type': 'http'
-  'server': '35.233.232.48'
-  'port': 443
-  'tls': true
-  'sni': '35.233.232.48'
-  'skip-cert-verify': true
-- 'name': '🇳🇱 NL Amsterdam 860ms #18'
-  'password': 'null'
-  'port': 9002
-  'server': '84.17.47.147'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
-  'username': 'null'
-- 'name': '🇩🇪 DE FrankfurtamMain 907ms #19'
-  'type': 'http'
-  'server': '158.173.154.3'
-  'port': 9002
-  'tls': true
-  'skip-cert-verify': true
-- 'name': '🏴 LY Tripoli 922ms #20'
-  'type': 'vless'
-  'server': 'ec5a2bg.es2.hopnode.icu'
-  'port': 443
-  'uuid': '55bd4521-3f45-4749-9855-6f37d0140984'
-  'tls': true
-  'servername': 'ec5a2bg.es2.hopnode.icu'
-  'client-fingerprint': 'chrome'
-  'network': 'grpc'
-  'grpc-opts':
-    'grpc-service-name': 'fbff9296e4c2'
-  'reality-opts':
-    'public-key': '1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8'
-    'short-id': '5bdc33e6167b1475'
-- 'name': '🏴 TH Bangkok 964ms #21'
-  'type': 'socks5'
-  'server': '87.84.49.206'
-  'port': 62000
-  'username': 'ks878449260d'
-  'password': 'YlRoWvE0dL_cUqS94wPeKnA4'
-- 'name': '🇨🇳台 TW Taichung 969ms #22'
+- 'name': '🇨🇳台 TW Taichung 214ms #01'
   'server': 'er8u54dh.df6h451rh.xin'
   'port': 443
   'type': 'anytls'
@@ -192,15 +17,211 @@
   'udp': true
   'sni': 'px.ads.linkedin.com'
   'skip-cert-verify': true
-- 'name': '🇳🇱 NL Amsterdam 981ms #23'
-  'password': 'None'
+- 'name': '🇯🇵 JP ChiyodaCity 256ms #02'
+  'server': '116.206.92.180'
+  'port': 443
+  'type': 'vmess'
+  'uuid': 'a7e26545-0fb8-4d50-94bc-3740d57a33e8'
+  'alterId': 0
+  'cipher': 'auto'
+  'tls': false
+  'skip-cert-verify': true
+  'udp': true
+- 'name': '🇭🇰 HK TsingYi 406ms #03'
+  'type': 'http'
+  'server': '202.85.53.25'
+  'port': 443
+  'tls': true
+  'skip-cert-verify': true
+- 'name': '🇮🇹 IT Milan 478ms #04'
+  'server': '202.50.253.99'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇰🇷 KR Suwon 485ms #05'
+  'type': 'socks5'
+  'server': '121.169.46.116'
+  'port': 1090
+  'username': 'Og%3D%3D'
+  'password': 'Og%3D%3D'
+- 'name': '🇨🇳台 TW Dacun 488ms #06'
+  'server': 'a54ge.df6h451rh.xin'
+  'port': 443
+  'type': 'anytls'
+  'password': '0324fbc29561'
+  'udp': true
+  'skip-cert-verify': true
+- 'name': '🇮🇹 IT Milan 538ms #07'
+  'type': 'ss'
+  'server': '202.50.253.36'
+  'port': 19999
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 552ms #08'
+  'server': '202.50.253.72'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 553ms #09'
+  'server': '202.50.253.27'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 566ms #10'
+  'server': '202.50.253.45'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 572ms #11'
+  'type': 'ss'
+  'server': '202.50.253.63'
+  'port': 19999
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇮🇹 IT Milan 574ms #12'
+  'server': '202.50.253.81'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'client-fingerprint': 'firefox'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇩🇪 DE Nuremberg 622ms #13'
+  'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': 'V_ElVis-FRUV_VVfc3OARl7GAJk83zBEPpw03FfPN3Q'
+    'short-id': '6c02cf6b4c948424'
+  'server': 'edu.leadmedia.space'
+  'servername': 'edu.leadmedia.space'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff'
+- 'name': '🇨🇳台 TW Hsinchu 677ms #14'
+  'server': 'mfjh645drfj1dr6j5.df6h451rh.xin'
+  'port': 443
+  'type': 'anytls'
+  'password': '0324fbc29561'
+  'client-fingerprint': 'chrome'
+  'udp': true
+  'sni': 'px.ads.linkedin.com'
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 706ms #15'
+  'type': 'anytls'
+  'server': 'sdf65h46wr.df6h451rh.xin'
+  'port': 443
+  'password': '0324fbc29561'
+  'udp': true
+  'skip-cert-verify': true
+- 'name': '🇸🇬 SG Singapore 716ms #16'
+  'server': 'vl.028.node-for-bigairport.com'
+  'port': 443
+  'type': 'vless'
+  'uuid': 'b4f9985b-2809-4e20-89d0-9255107ee4a1'
+  'tls': true
+  'flow': 'xtls-rprx-vision'
+  'reality-opts':
+    'public-key': 'D3a_NnikQ-57lNkBoJfq1KriMbG_GHHZi6Vj_LXdYVA'
+    'short-id': 'd796e1154e'
+  'servername': 'ap-southeast-1.console.aws.amazon.com'
+  'client-fingerprint': 'firefox'
+  'network': 'tcp'
+  'udp': true
+- 'name': '🇳🇱 NL Amsterdam 771ms #17'
+  'password': 'null'
   'port': 9002
-  'server': '84.17.47.123'
+  'server': '84.17.47.148'
   'skip-cert-verify': true
   'tls': true
   'type': 'http'
   'udp': true
-- 'name': '🇺🇸 US SanJose 1007ms #24'
+  'username': 'null'
+- 'name': '🇩🇪 DE FrankfurtamMain 813ms #18'
+  'port': 9002
+  'server': '158.173.154.1'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'udp': true
+- 'client-fingerprint': 'chrome'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇺🇸 US Ashburn 877ms #19'
+  'network': 'raw'
+  'port': 25360
+  'reality-opts':
+    'public-key': 'pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k'
+    'short-id': '4a32765e4de4cfc9'
+  'server': 'bd09cbr.nl10.hopnode.icu'
+  'servername': ''
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '53a44f0c-a480-4042-802c-92e796ed77c9'
+- 'name': '🇩🇪 DE FrankfurtamMain 929ms #20'
+  'password': 'None'
+  'port': 9002
+  'server': '158.173.154.4'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'udp': true
+- 'name': '🇺🇸 US LosAngeles 956ms #21'
+  'type': 'http'
+  'server': '138.199.35.216'
+  'port': 9002
+  'username': 'null'
+  'password': 'null'
+  'tls': true
+  'skip-cert-verify': true
+- 'name': '🇬🇧 GB London 1002ms #22'
+  'server': '128.254.186.113'
+  'port': 13337
+  'type': 'hysteria2'
+  'password': '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
+  'auth': '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
+  'sni': 'mother-earth.fyi'
+  'skip-cert-verify': true
+  'udp': true
+- 'client-fingerprint': 'firefox'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇫🇷 FR Saint-Denis 1099ms #23'
+  'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': 'r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs'
+    'short-id': 'a8'
+  'server': 'api.videodolina.cc'
+  'servername': 'api.riveatlas.cc'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': 'c833fdae-5e94-4528-98a9-69d6e72fdf6f'
+- 'name': '🇳🇱 NL Amsterdam 1103ms #24'
+  'port': 9002
+  'server': '84.17.47.125'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'udp': true
+- 'name': '🏴 TH Bangkok 1128ms #25'
+  'type': 'socks5'
+  'server': '87.84.49.206'
+  'port': 62000
+  'username': 'ks878449260d'
+  'password': 'YlRoWvE0dL_cUqS94wPeKnA4'
+- 'name': '🇺🇸 US SanJose 1169ms #26'
   'server': '198.247.70.193'
   'port': 33556
   'type': 'tuic'
@@ -215,41 +236,51 @@
   'request-timeout': 0
   'udp-relay-mode': 'native'
   'congestion-controller': 'bbr'
-- 'name': '🇳🇱 NL Amsterdam 1023ms #25'
+- 'name': '🇳🇱 NL Amsterdam 1252ms #27'
   'port': 9002
   'server': '84.17.47.124'
   'skip-cert-verify': true
   'tls': true
   'type': 'http'
   'udp': true
-- 'name': '🇰🇷 KR Suwon 1084ms #26'
-  'type': 'socks5'
-  'server': '121.169.46.116'
-  'port': 1090
-  'username': 'VDJjbE0wUWxNMFE2Og=='
-- 'name': '🇺🇸 US LosAngeles 1115ms #27'
-  'type': 'http'
-  'server': '138.199.35.196'
+- 'name': '🇳🇱 NL Amsterdam 1266ms #28'
+  'password': 'None'
   'port': 9002
-  'tls': true
-  'sni': '138.199.35.196'
+  'server': '84.17.47.123'
   'skip-cert-verify': true
-- 'name': '🇺🇸 US Secaucus 1179ms #28'
-  'server': 'cdn-usa.peregrine-sub.net'
-  'port': 25323
-  'type': 'vless'
-  'uuid': '53a44f0c-a480-4042-802c-92e796ed77c9'
   'tls': true
-  'packet-encoding': 'xudp'
-  'flow': 'xtls-rprx-vision'
-  'reality-opts':
-    'public-key': 'MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4'
-    'short-id': '9b4f3c3936a17085'
-  'servername': 'cdn-usa.peregrine-sub.net'
-  'client-fingerprint': 'ios'
-  'network': 'tcp'
+  'type': 'http'
   'udp': true
-- 'name': '🇺🇸 US Buffalo 1180ms #29'
+- 'name': '🇳🇱 NL Amsterdam 1289ms #29'
+  'password': 'None'
+  'port': 9002
+  'server': '84.17.47.148'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'udp': true
+- 'name': '🇮🇹 IT Milan 1335ms #30'
+  'server': '202.50.253.18'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇺🇸 US Ashburn 1341ms #31'
+  'type': 'http'
+  'server': '35.233.232.48'
+  'port': 443
+  'tls': true
+  'sni': '35.233.232.48'
+  'skip-cert-verify': true
+- 'name': '🇮🇹 IT Milan 1365ms #32'
+  'server': '202.50.253.90'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇺🇸 US Buffalo 1371ms #33'
   'server': '172.245.106.236'
   'port': 52080
   'type': 'vmess'
@@ -269,70 +300,17 @@
       'Host':
       - 'down-cdn.dingtalk.com'
   'udp': true
-- 'name': '🇵🇱 PL Warsaw 1191ms #30'
-  'server': 'fenjournal.novacelestia.live'
-  'port': 443
-  'type': 'vless'
-  'uuid': '37f72dc8-0cac-4cab-a820-9c911d0011f7'
-  'tls': true
-  'alpn':
-  - 'h2'
-  'servername': 'fenjournal.novacelestia.live'
-  'client-fingerprint': 'firefox'
-  'network': 'grpc'
-  'grpc-opts':
-    'grpc-mode': 'gun'
-    'grpc-service-name': 'glush.pl.wifi.v1'
-  'udp': true
-- 'name': '🇹🇷 TR Istanbul 1206ms #31'
-  'type': 'vless'
-  'server': '6eceedt.tr2.safetunn.shop'
-  'port': 443
-  'uuid': '45e66283-51ea-4184-8104-bef27b73b989'
-  'flow': 'xtls-rprx-vision'
-  'udp': true
-  'tls': true
-  'client-fingerprint': 'firefox'
-  'servername': '6eceedt.tr2.safetunn.shop'
-  'reality-opts':
-    'public-key': 'oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY'
-    'short-id': '35743ad235e9b7aa'
-- 'name': '🇨🇳台 TW Hsinchu 1239ms #32'
-  'server': 'mfjh645drfj1dr6j5.df6h451rh.xin'
-  'port': 443
-  'type': 'anytls'
-  'password': '0324fbc29561'
-  'client-fingerprint': 'chrome'
-  'udp': true
-  'sni': 'px.ads.linkedin.com'
-  'skip-cert-verify': true
-- 'name': '🇳🇱 NL Amsterdam 1260ms #33'
-  'password': 'null'
-  'port': 9002
-  'server': '84.17.47.125'
-  'skip-cert-verify': true
-  'tls': true
+- 'name': '🇭🇰 HK TsingYi 1373ms #34'
   'type': 'http'
-  'udp': true
-  'username': 'null'
-- 'name': '🇩🇪 DE FrankfurtamMain 1277ms #34'
-  'port': 9002
-  'server': '158.173.154.1'
-  'skip-cert-verify': true
+  'server': 'fan.240104.xyz'
+  'port': 443
   'tls': true
-  'type': 'http'
-  'udp': true
-- 'name': '🇮🇹 IT Milan 1281ms #35'
-  'type': 'ss'
-  'server': '202.50.253.36'
-  'port': 19999
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
+  'sni': 'fan.240104.xyz'
+  'skip-cert-verify': true
 - 'ip': '172.16.0.2/32'
   'ipv6': '2606:4700:110:8e4e:939b:b987:39aa:c46c/128'
   'mtu': 1280
-  'name': '🏴 CN Nanjing 1292ms #36'
+  'name': '🏴 CN Nanjing 1409ms #35'
   'port': 4198
   'private-key': 'OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo='
   'public-key': 'bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo='
@@ -343,48 +321,40 @@
   'server': '8.6.112.200'
   'type': 'wireguard'
   'udp': true
-- 'name': '🇳🇱 NL Amsterdam 1334ms #37'
-  'type': 'vless'
-  'server': '164.5.225.144'
+- 'name': '🇳🇱 NL Kerkrade 1432ms #36'
+  'server': '196.242.10.27'
   'port': 443
-  'uuid': '1921f41b-3860-4a73-93c1-2d89e7b44b0b'
-  'udp': true
+  'type': 'vless'
+  'uuid': '2d6b68d0-8376-4338-8225-db1c8226a6eb'
   'tls': true
-  'client-fingerprint': 'firefox'
-  'servername': '55661dt.nl9.hopnode.icu'
   'reality-opts':
-    'public-key': '9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY'
-    'short-id': 'e1fe01eaac657173'
-- 'name': '🇮🇹 IT Milan 1349ms #38'
-  'server': '202.50.253.45'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    'public-key': 'U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM'
+    'short-id': '3c32e1d148f1b29c'
+  'servername': '8d3887t.nl25.h1clayd.shop'
+  'client-fingerprint': 'chrome'
+  'network': 'tcp'
   'udp': true
-- 'name': '🇺🇸 US Richardson 1367ms #39'
+- 'name': '🇰🇷 KR Suwon 1466ms #37'
+  'type': 'socks5'
+  'server': '121.169.46.116'
+  'port': 1090
+  'username': 'VDJjbE0wUWxNMFE2Og=='
+- 'name': '🇺🇸 US Secaucus 1519ms #38'
+  'server': 'cdn-usa.peregrine-sub.net'
+  'port': 25323
   'type': 'vless'
-  'server': '8cc3e3t.us12.safetunn.shop'
-  'port': 443
-  'uuid': '45e66283-51ea-4184-8104-bef27b73b989'
+  'uuid': '53a44f0c-a480-4042-802c-92e796ed77c9'
+  'tls': true
+  'packet-encoding': 'xudp'
   'flow': 'xtls-rprx-vision'
-  'udp': true
-  'tls': true
-  'client-fingerprint': 'firefox'
-  'servername': '8cc3e3t.us12.safetunn.shop'
   'reality-opts':
-    'public-key': '7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI'
-    'short-id': '0fce982486ad9e62'
-- 'name': '🇬🇧 GB London 1414ms #40'
-  'server': '128.254.186.113'
-  'port': 13337
-  'type': 'hysteria2'
-  'password': '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-  'auth': '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-  'sni': 'mother-earth.fyi'
-  'skip-cert-verify': true
+    'public-key': 'MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4'
+    'short-id': '9b4f3c3936a17085'
+  'servername': 'cdn-usa.peregrine-sub.net'
+  'client-fingerprint': 'ios'
+  'network': 'tcp'
   'udp': true
-- 'name': '🇩🇪 DE Berlin 1435ms #41'
+- 'name': '🇩🇪 DE Berlin 1584ms #39'
   'server': '31.58.118.183'
   'port': 443
   'type': 'hysteria2'
@@ -392,16 +362,7 @@
   'auth': 'cf4bb54a-7b88-4edf-962b-8068c7ecfffa'
   'sni': 'dc1.evilnet.lat'
   'skip-cert-verify': true
-- 'name': '🇺🇸 US LosAngeles 1453ms #42'
-  'type': 'http'
-  'server': '138.199.35.202'
-  'port': 9002
-  'username': 'null'
-  'password': 'null'
-  'tls': true
-  'sni': '138.199.35.202'
-  'skip-cert-verify': true
-- 'name': '🇺🇸 US Buffalo 1473ms #43'
+- 'name': '🇺🇸 US Buffalo 1584ms #40'
   'server': '172.245.106.236'
   'port': 23567
   'type': 'vmess'
@@ -421,40 +382,13 @@
       'Host':
       - 'down-cdn.dingtalk.com'
   'udp': true
-- 'name': '🇩🇪 DE FrankfurtamMain 1560ms #44'
-  'server': 'sclass-c2.catcat321.com'
-  'port': 20003
-  'type': 'trojan'
-  'password': 'ca71cf46-cebd-42f1-8c1f-42f60dac6246'
-  'sni': 'hk.catxstar.com'
-  'skip-cert-verify': true
-  'udp': true
-- 'name': '🇩🇪 DE BadSodenamTaunus 1569ms #45'
-  'server': 'jpaws.5560721.xyz'
-  'port': 49993
-  'type': 'anytls'
-  'password': '2dede7dc-3b34-4fcb-a52a-92771fb01ce8'
-  'udp': true
-  'sni': 'dean.5560721.xyz'
-  'skip-cert-verify': true
-- 'name': '🇩🇪 DE FrankfurtamMain 1581ms #46'
-  'password': 'None'
-  'port': 9002
-  'server': '158.173.154.4'
+- 'name': '🇩🇪 DE Frankfurt 1591ms #41'
+  'port': 443
+  'server': '172.64.68.89'
   'skip-cert-verify': true
   'tls': true
   'type': 'http'
-  'udp': true
-- 'name': '🇳🇱 NL Amsterdam 1581ms #47'
-  'password': 'null'
-  'port': 9002
-  'server': '84.17.47.148'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
-  'username': 'null'
-- 'name': '🇳🇱 NL Amsterdam 1601ms #48'
+- 'name': '🇳🇱 NL Amsterdam 1631ms #42'
   'password': 'None'
   'port': 9002
   'server': '84.17.47.149'
@@ -462,41 +396,48 @@
   'tls': true
   'type': 'http'
   'udp': true
-- 'name': '🇫🇷 FR Gravelines 1612ms #49'
-  'port': 6103
-  'server': '87.98.174.157'
-  'skip-cert-verify': true
-  'tls': true
+- 'name': '🇺🇸 US LosAngeles 1726ms #43'
   'type': 'http'
-  'udp': true
-- 'name': '🇩🇪 DE FrankfurtamMain 1672ms #50'
-  'server': '71b840t.de40.hopnode.icu'
-  'port': 443
-  'type': 'vless'
-  'uuid': 'a083b3b6-40b2-4e56-9a3d-dec544126d22'
+  'server': '138.199.35.216'
+  'port': 9002
+  'username': 'null'
+  'password': 'None'
   'tls': true
-  'reality-opts':
-    'public-key': '3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE'
-    'short-id': 'e572b6579ea525d4'
-  'servername': '71b840t.de40.hopnode.icu'
+  'skip-cert-verify': true
+- 'name': '🇳🇱 NL Amsterdam 1772ms #44'
+  'server': '165.231.104.218'
+  'port': 8443
+  'type': 'vless'
+  'uuid': '5524a128-0265-49bb-9e9f-98d2b226b7bb'
+  'tls': true
+  'alpn':
+  - 'h2'
+  'flow': 'xtls-rprx-vision'
+  'servername': 'api-v2.adhara.gripe'
   'client-fingerprint': 'firefox'
   'network': 'tcp'
   'udp': true
-- 'name': '🇩🇪 DE Frankfurt 1738ms #51'
+- 'name': '🇩🇪 DE Frankfurt 1812ms #45'
   'port': 443
-  'server': '172.64.68.89'
+  'server': '172.64.69.89'
   'skip-cert-verify': true
   'tls': true
   'type': 'http'
-- 'name': '🇺🇸 US LosAngeles 1747ms #52'
-  'type': 'http'
-  'server': '138.199.35.195'
-  'port': 9002
-  'username': 'null'
-  'password': 'null'
+  'udp': true
+- 'name': '🇳🇱 NL Amsterdam 1850ms #46'
+  'server': '196.240.5.28'
+  'port': 443
+  'type': 'vless'
+  'uuid': 'e9756df6-c789-416d-b264-6d94035b9e17'
   'tls': true
-  'skip-cert-verify': true
-- 'name': '🏴 NG Abuja 1802ms #53'
+  'servername': 'e9756df6.ferrin.uk'
+  'client-fingerprint': 'firefox'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/'
+    'mode': 'auto'
+  'udp': true
+- 'name': '🏴 NG Abuja 1858ms #47'
   'server': '169.40.37.218'
   'port': 25330
   'type': 'vless'
@@ -511,42 +452,7 @@
   'client-fingerprint': 'firefox'
   'network': 'tcp'
   'udp': true
-- 'name': '🇩🇪 DE FrankfurtamMain 1864ms #54'
-  'server': '86.54.42.183'
-  'port': 49345
-  'type': 'vless'
-  'uuid': '553479fc-6eef-463c-af8d-fb988324c4b7'
-  'tls': false
-  'encryption': 'mlkem768x25519plus.native.0rtt.WFh4FoFWbzlEhG2dPo0enynOVnf2rgeUAiNFy654Vws'
-  'network': 'tcp'
-  'udp': true
-- 'client-fingerprint': 'firefox'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇫🇷 FR Saint-Denis 1893ms #55'
-  'network': 'tcp'
-  'port': 443
-  'reality-opts':
-    'public-key': 'r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs'
-    'short-id': 'a8'
-  'server': 'api.videodolina.cc'
-  'servername': 'api.riveatlas.cc'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': 'c833fdae-5e94-4528-98a9-69d6e72fdf6f'
-- 'name': '🇳🇱 NL Amsterdam 1959ms #56'
-  'type': 'vless'
-  'server': '55661dt.nl9.hopnode.icu'
-  'port': 443
-  'uuid': '1921f41b-3860-4a73-93c1-2d89e7b44b0b'
-  'udp': true
-  'tls': true
-  'client-fingerprint': 'firefox'
-  'servername': '55661dt.nl9.hopnode.icu'
-  'reality-opts':
-    'public-key': '9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY'
-    'short-id': 'e1fe01eaac657173'
-- 'name': '🇺🇸 US LosAngeles 1994ms #57'
+- 'name': '🇺🇸 US LosAngeles 1886ms #48'
   'type': 'http'
   'server': '138.199.35.217'
   'port': 9002
@@ -555,41 +461,103 @@
   'tls': true
   'sni': '138.199.35.217'
   'skip-cert-verify': true
-- 'name': '🇷🇴 RO Bucharest 2012ms #58'
-  'password': 'None'
-  'port': 9002
-  'server': '193.176.84.24'
-  'skip-cert-verify': true
-  'tls': true
+- 'name': '🇺🇸 US LosAngeles 1929ms #49'
   'type': 'http'
-  'udp': true
-- 'name': '🏴 EE Tallinn 2063ms #59'
+  'server': '138.199.35.196'
+  'port': 9002
+  'tls': true
+  'sni': '138.199.35.196'
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 1971ms #50'
+  'type': 'http'
+  'server': '138.199.35.202'
+  'port': 9002
+  'username': 'null'
+  'password': 'null'
+  'tls': true
+  'sni': '138.199.35.202'
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 1979ms #51'
+  'type': 'http'
+  'server': '138.199.35.215'
+  'port': 9002
+  'tls': true
+  'sni': '138.199.35.215'
+  'skip-cert-verify': true
+- 'name': '🇯🇵 JP Tokyo 1990ms #52'
+  'type': 'socks5'
+  'server': '101.36.104.239'
+  'port': 10808
+- 'name': '🇻🇳 VN QuậnBốn 2086ms #53'
+  'type': 'socks5'
+  'server': '221.133.22.51'
+  'port': 62000
+  'username': 'KUs4xRXd'
+  'password': '480w0Yy4'
+- 'name': '🇩🇪 DE FrankfurtamMain 2102ms #54'
+  'server': '86.54.42.183'
+  'port': 49345
   'type': 'vless'
-  'server': '79.182.72.1'
+  'uuid': '553479fc-6eef-463c-af8d-fb988324c4b7'
+  'tls': false
+  'encryption': 'mlkem768x25519plus.native.0rtt.WFh4FoFWbzlEhG2dPo0enynOVnf2rgeUAiNFy654Vws'
+  'network': 'tcp'
+  'udp': true
+- 'alpn':
+  - 'h3'
+  'auth-str': 'dongtaiwang.com'
+  'auth_str': 'dongtaiwang.com'
+  'down': 55
+  'name': '🇺🇸 US SanJose 2163ms #55'
+  'port': 20022
+  'protocol': 'udp'
+  'server': '137.175.82.41'
+  'skip-cert-verify': true
+  'sni': 'bing.com'
+  'type': 'hysteria'
+  'udp': true
+  'up': 11
+- 'name': '🏴 LY Tripoli 2255ms #56'
+  'type': 'vless'
+  'server': 'ec5a2bg.es2.hopnode.icu'
   'port': 443
-  'uuid': '63752397-93b6-4508-960e-d02af372e220'
+  'uuid': '55bd4521-3f45-4749-9855-6f37d0140984'
+  'tls': true
+  'servername': 'ec5a2bg.es2.hopnode.icu'
+  'client-fingerprint': 'chrome'
+  'network': 'grpc'
+  'grpc-opts':
+    'grpc-service-name': 'fbff9296e4c2'
+  'reality-opts':
+    'public-key': '1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8'
+    'short-id': '5bdc33e6167b1475'
+- 'name': '🇺🇸 US Richardson 2305ms #57'
+  'type': 'vless'
+  'server': '8cc3e3t.us12.safetunn.shop'
+  'port': 443
+  'uuid': '45e66283-51ea-4184-8104-bef27b73b989'
+  'flow': 'xtls-rprx-vision'
   'udp': true
   'tls': true
   'client-fingerprint': 'firefox'
-  'servername': '4d4f0et.ee5.safetunn.shop'
+  'servername': '8cc3e3t.us12.safetunn.shop'
   'reality-opts':
-    'public-key': 'ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI'
-    'short-id': 'e8295d03424ff37a'
-- 'client-fingerprint': 'firefox'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇩🇪 DE Nuremberg 2065ms #60'
-  'network': 'tcp'
+    'public-key': '7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI'
+    'short-id': '0fce982486ad9e62'
+- 'name': '🏴 LT Vilnius 2358ms #58'
+  'server': 'bdc5a0t.lt3.h1clayd.click'
   'port': 443
-  'reality-opts':
-    'public-key': 'V_ElVis-FRUV_VVfc3OARl7GAJk83zBEPpw03FfPN3Q'
-    'short-id': '6c02cf6b4c948424'
-  'server': 'edu.leadmedia.space'
-  'servername': 'edu.leadmedia.space'
-  'tls': true
   'type': 'vless'
+  'uuid': '891f0db1-7a8c-40b5-9c47-39f540e12c64'
+  'tls': true
+  'reality-opts':
+    'public-key': 'I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo'
+    'short-id': '0b7a02ad3ef5b4e3'
+  'servername': 'bdc5a0t.lt3.h1clayd.click'
+  'client-fingerprint': 'chrome'
+  'network': 'tcp'
   'udp': true
-  'uuid': '7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff'
-- 'name': '🇳🇱 NL Amsterdam 2091ms #61'
+- 'name': '🇳🇱 NL Amsterdam 2364ms #59'
   'type': 'vless'
   'server': '13.141.51.162'
   'port': 443
@@ -601,94 +569,148 @@
   'reality-opts':
     'public-key': '9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY'
     'short-id': 'e1fe01eaac657173'
-- 'name': '🏴 LT Vilnius 2099ms #62'
-  'server': '45.15.179.54'
-  'port': 443
-  'type': 'vless'
-  'uuid': '891f0db1-7a8c-40b5-9c47-39f540e12c64'
-  'tls': true
-  'reality-opts':
-    'public-key': 'I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo'
-    'short-id': '0b7a02ad3ef5b4e3'
-  'servername': 'bdc5a0t.lt4.h1clayd.click'
-  'client-fingerprint': 'chrome'
-  'network': 'tcp'
-  'udp': true
-- 'alpn':
-  - 'h3'
-  'auth-str': 'dongtaiwang.com'
-  'auth_str': 'dongtaiwang.com'
-  'down': 55
-  'name': '🇺🇸 US SanJose 2505ms #63'
-  'port': 20022
-  'protocol': 'udp'
-  'server': '137.175.82.41'
-  'skip-cert-verify': true
-  'sni': 'bing.com'
-  'type': 'hysteria'
-  'udp': true
-  'up': 11
-- 'name': '🇳🇱 NL Amsterdam 2556ms #64'
+- 'name': '🇳🇱 NL Amsterdam 2388ms #60'
+  'password': 'null'
   'port': 9002
   'server': '84.17.47.125'
   'skip-cert-verify': true
   'tls': true
   'type': 'http'
   'udp': true
-- 'name': '🇺🇸 US LosAngeles 2582ms #65'
-  'type': 'http'
-  'server': '138.199.35.216'
-  'port': 9002
   'username': 'null'
+- 'type': 'vless'
+  'name': '🇺🇸 US SulphurSprings 2402ms #61'
+  'server': '188.164.248.143'
+  'port': 443
+  'uuid': '49788819-8727-41dc-8b9d-221e45e8ef3c'
+  'udp': true
+  'tls': true
+  'servername': 'youtube-user1980ai.894565.xyz'
+  'sni': 'youtube-user1980ai.894565.xyz'
+  'skip-cert-verify': false
+  'client-fingerprint': 'chrome'
+  'network': 'ws'
+  'ws-opts':
+    'path': '/youtube-user1980ai'
+    'headers':
+      'Host': 'youtube-user1980ai.894565.xyz'
+- 'name': '🇷🇴 RO Bucharest 2469ms #62'
   'password': 'None'
-  'tls': true
+  'port': 9002
+  'server': '193.176.84.24'
   'skip-cert-verify': true
-- 'name': '🇳🇱 NL Amsterdam 2602ms #66'
-  'type': 'vless'
-  'server': '5d0319t.nl7.h1clayd.click'
-  'port': 443
-  'uuid': 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
-  'udp': true
   'tls': true
-  'client-fingerprint': 'chrome'
-  'servername': '5d0319t.nl7.h1clayd.click'
-  'reality-opts':
-    'public-key': 'l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs'
-    'short-id': '361d0dd59c70516f'
-- 'name': '🇻🇳 VN QuậnBốn 2673ms #67'
-  'type': 'socks5'
-  'server': '221.133.22.51'
-  'port': 62000
-  'username': 'KUs4xRXd'
-  'password': '480w0Yy4'
-- 'name': '🇫🇮 FI Helsinki 2717ms #68'
-  'server': 'storage-finland.peregrine-sub.net'
-  'port': 25353
-  'type': 'vless'
-  'uuid': '53a44f0c-a480-4042-802c-92e796ed77c9'
-  'tls': true
-  'flow': 'xtls-rprx-vision'
-  'reality-opts':
-    'public-key': 'lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY'
-    'short-id': '664b92f5168dd1b4'
-  'servername': 'storage-finland.peregrine-sub.net'
-  'client-fingerprint': 'chrome'
-  'network': 'tcp'
+  'type': 'http'
   'udp': true
-- 'name': '🇺🇸 US Richardson 2740ms #69'
+- 'name': '🇳🇱 NL Amsterdam 2500ms #63'
   'type': 'vless'
-  'server': '196.196.148.234'
+  'server': '164.5.225.144'
   'port': 443
-  'uuid': '45e66283-51ea-4184-8104-bef27b73b989'
-  'flow': 'xtls-rprx-vision'
+  'uuid': '1921f41b-3860-4a73-93c1-2d89e7b44b0b'
   'udp': true
   'tls': true
   'client-fingerprint': 'firefox'
-  'servername': '8cc3e3t.us12.safetunn.shop'
+  'servername': '55661dt.nl9.hopnode.icu'
   'reality-opts':
-    'public-key': '7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI'
-    'short-id': '0fce982486ad9e62'
-- 'name': '🏴 NG Abuja 2763ms #70'
+    'public-key': '9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY'
+    'short-id': 'e1fe01eaac657173'
+- 'name': '🇳🇱 NL Amsterdam 2514ms #64'
+  'type': 'vless'
+  'server': '164.5.225.125'
+  'port': 443
+  'uuid': '1921f41b-3860-4a73-93c1-2d89e7b44b0b'
+  'udp': true
+  'tls': true
+  'client-fingerprint': 'firefox'
+  'servername': '55661dt.nl9.hopnode.icu'
+  'reality-opts':
+    'public-key': '9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY'
+    'short-id': 'e1fe01eaac657173'
+- 'name': '🇫🇷 FR Gravelines 2537ms #65'
+  'port': 6103
+  'server': '87.98.174.157'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'udp': true
+- 'name': '🇩🇪 DE FrankfurtamMain 2551ms #66'
+  'server': '188.225.83.219'
+  'port': 443
+  'type': 'hysteria2'
+  'password': '0xJ5rAQVkpnQxcwec26DWh'
+  'auth': '0xJ5rAQVkpnQxcwec26DWh'
+  'sni': 'www.godotengine.org'
+  'skip-cert-verify': true
+  'udp': true
+- 'name': '🇮🇹 IT Milan 2611ms #67'
+  'server': '202.50.253.54'
+  'port': 19999
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'udp': true
+- 'name': '🇩🇪 DE BadSodenamTaunus 2751ms #68'
+  'server': 'jpaws.5560721.xyz'
+  'port': 49993
+  'type': 'anytls'
+  'password': '2dede7dc-3b34-4fcb-a52a-92771fb01ce8'
+  'udp': true
+  'sni': 'dean.5560721.xyz'
+  'skip-cert-verify': true
+- 'name': '🇵🇱 PL Warsaw 2979ms #69'
+  'type': 'vless'
+  'server': '45.92.143.22'
+  'port': 443
+  'uuid': 'e3a5bf36-5607-4fc7-bd56-a11d335e204b'
+  'udp': true
+  'tls': true
+  'client-fingerprint': 'chrome'
+  'servername': '95e489t.pl17.hopnode.icu'
+  'reality-opts':
+    'public-key': 'tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4'
+    'short-id': '1463e3da6fb051f8'
+- 'name': '🇺🇸 US SanJose 2991ms #70'
+  'server': '137.175.82.42'
+  'port': 20022
+  'type': 'hysteria'
+  'auth_str': 'dongtaiwang.com'
+  'auth-str': 'dongtaiwang.com'
+  'up': 20
+  'down': 20
+  'protocol': 'udp'
+  'sni': 'bing.com'
+  'skip-cert-verify': true
+  'alpn':
+  - 'h3'
+  'udp': true
+- 'name': '🇰🇷 KR Incheon 3382ms #71'
+  'server': 'vl.027.node-for-bigairport.com'
+  'port': 443
+  'type': 'vless'
+  'uuid': 'b4f9985b-2809-4e20-89d0-9255107ee4a1'
+  'tls': true
+  'flow': 'xtls-rprx-vision'
+  'reality-opts':
+    'public-key': '2a9IE87YZrm1dsNWDqxF3eUiDcU0FOAfb9tQZb0AJhg'
+    'short-id': '7a633511'
+  'servername': 'ap-northeast-2.console.aws.amazon.com'
+  'client-fingerprint': 'firefox'
+  'network': 'tcp'
+  'udp': true
+- 'name': '🇩🇪 DE FrankfurtamMain 3436ms #72'
+  'port': 9002
+  'server': '158.173.154.5'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'udp': true
+- 'name': '🇳🇱 NL Amsterdam 3453ms #73'
+  'type': 'http'
+  'server': '89.150.35.94'
+  'port': 443
+  'tls': true
+  'skip-cert-verify': true
+- 'name': '🏴 NG Abuja 3589ms #74'
   'type': 'vless'
   'server': '35752dr.es1.hopnode.icu'
   'port': 25330
@@ -701,93 +723,39 @@
   'reality-opts':
     'public-key': '-F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8'
     'short-id': 'd5ecb7f638c7d229'
-- 'name': '🇳🇱 NL Amsterdam 2766ms #71'
-  'password': 'None'
-  'port': 9002
-  'server': '84.17.47.148'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
-- 'name': '🇺🇸 US LosAngeles 2778ms #72'
-  'type': 'http'
-  'server': '138.199.35.215'
-  'port': 9002
-  'tls': true
-  'sni': '138.199.35.215'
-  'skip-cert-verify': true
-- 'name': '🇳🇱 NL Kerkrade 2853ms #73'
-  'server': '196.242.10.27'
-  'port': 443
+- 'name': '🏴 EE Tallinn 3590ms #75'
   'type': 'vless'
-  'uuid': '2d6b68d0-8376-4338-8225-db1c8226a6eb'
+  'server': '79.182.72.1'
+  'port': 443
+  'uuid': '63752397-93b6-4508-960e-d02af372e220'
+  'udp': true
   'tls': true
+  'client-fingerprint': 'firefox'
+  'servername': '4d4f0et.ee5.safetunn.shop'
   'reality-opts':
-    'public-key': 'U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM'
-    'short-id': '3c32e1d148f1b29c'
-  'servername': '8d3887t.nl25.h1clayd.shop'
-  'client-fingerprint': 'chrome'
+    'public-key': 'ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI'
+    'short-id': 'e8295d03424ff37a'
+- 'name': '🇯🇵 JP Tokyo 3759ms #76'
+  'password': 'FuxeHy2_2026Pass'
+  'port': 443
+  'server': 'oracle.fuxe-source.top'
+  'skip-cert-verify': true
+  'sni': 'oracle.fuxe-source.top'
+  'type': 'hysteria2'
+- 'client-fingerprint': 'firefox'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇸🇬 SG Singapore 3864ms #77'
   'network': 'tcp'
-  'udp': true
-- 'name': '🇺🇸 US LosAngeles 2983ms #74'
-  'type': 'http'
-  'server': '138.199.35.216'
-  'port': 9002
-  'username': 'null'
-  'password': 'null'
-  'tls': true
-  'skip-cert-verify': true
-- 'name': '🇳🇱 NL Amsterdam 3110ms #75'
-  'type': 'vless'
-  'server': '196.196.148.85'
   'port': 443
-  'uuid': 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
-  'udp': true
-  'tls': true
-  'client-fingerprint': 'firefox'
-  'servername': '5d0319t.nl7.h1clayd.click'
   'reality-opts':
-    'public-key': 'l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs'
-    'short-id': '361d0dd59c70516f'
-- 'name': '🇭🇰 HK TsingYi 3442ms #76'
-  'type': 'http'
-  'server': '202.85.53.25'
-  'port': 443
+    'public-key': '2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I'
+    'short-id': 'e148f71a25c7f167'
+  'server': '66.90.116.78'
+  'servername': 'www.apple.com'
   'tls': true
-  'skip-cert-verify': true
-- 'name': '🇺🇸 US SanJose 3512ms #77'
-  'type': 'http'
-  'server': '137.175.22.88'
-  'port': 443
-  'tls': true
-  'sni': '137.175.22.88'
-  'skip-cert-verify': true
-- 'name': '🇳🇱 NL Amsterdam 3522ms #78'
   'type': 'vless'
-  'server': '164.5.225.125'
-  'port': 443
-  'uuid': '1921f41b-3860-4a73-93c1-2d89e7b44b0b'
   'udp': true
-  'tls': true
-  'client-fingerprint': 'firefox'
-  'servername': '55661dt.nl9.hopnode.icu'
-  'reality-opts':
-    'public-key': '9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY'
-    'short-id': 'e1fe01eaac657173'
-- 'alpn':
-  - 'h3'
-  'auth-str': 'dongtaiwang.com'
-  'auth_str': 'dongtaiwang.com'
-  'down': 55
-  'name': '🇺🇸 US SanJose 3661ms #79'
-  'port': 11008
-  'protocol': 'udp'
-  'server': '38.6.222.132'
-  'skip-cert-verify': true
-  'sni': 'bing.com'
-  'type': 'hysteria'
-  'udp': true
-  'up': 11
+  'uuid': '29fa207c-e157-4aac-b0fb-1eda28031788'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -798,109 +766,109 @@
   - '⚠️ 明文代理'
   - '🇭🇰 香港池'
   - '🇨🇳 台湾池'
+  - '🇯🇵 日本池'
+  - '🇸🇬 新加坡池'
   - '🇺🇸 美国池'
   - 'DIRECT'
-  - '🇨🇳台 TW SanchongDistrict 275ms #01'
-  - '🇭🇰 HK KwuTung 462ms #03'
-  - '🇮🇹 IT Milan 508ms #04'
-  - '🇮🇹 IT Milan 523ms #05'
-  - '🇮🇹 IT Milan 525ms #06'
-  - '🇮🇹 IT Milan 560ms #07'
-  - '🇮🇹 IT Milan 568ms #08'
-  - '🇮🇹 IT Milan 580ms #09'
-  - '🇮🇹 IT Milan 588ms #10'
-  - '🇮🇹 IT Milan 590ms #11'
-  - '🇭🇰 HK HongKong 702ms #12'
-  - '🇳🇱 NL Amsterdam 805ms #15'
-  - '🇳🇱 NL Amsterdam 816ms #16'
-  - '🏴 LY Tripoli 922ms #20'
-  - '🇨🇳台 TW Taichung 969ms #22'
-  - '🇺🇸 US SanJose 1007ms #24'
-  - '🇺🇸 US Secaucus 1179ms #28'
-  - '🇺🇸 US Buffalo 1180ms #29'
-  - '🇵🇱 PL Warsaw 1191ms #30'
-  - '🇹🇷 TR Istanbul 1206ms #31'
-  - '🇨🇳台 TW Hsinchu 1239ms #32'
-  - '🇮🇹 IT Milan 1281ms #35'
-  - '🏴 CN Nanjing 1292ms #36'
-  - '🇳🇱 NL Amsterdam 1334ms #37'
-  - '🇮🇹 IT Milan 1349ms #38'
-  - '🇺🇸 US Richardson 1367ms #39'
-  - '🇬🇧 GB London 1414ms #40'
-  - '🇩🇪 DE Berlin 1435ms #41'
-  - '🇺🇸 US Buffalo 1473ms #43'
-  - '🇩🇪 DE FrankfurtamMain 1560ms #44'
-  - '🇩🇪 DE BadSodenamTaunus 1569ms #45'
-  - '🇩🇪 DE FrankfurtamMain 1672ms #50'
-  - '🏴 NG Abuja 1802ms #53'
-  - '🇩🇪 DE FrankfurtamMain 1864ms #54'
-  - '🇫🇷 FR Saint-Denis 1893ms #55'
-  - '🇳🇱 NL Amsterdam 1959ms #56'
-  - '🏴 EE Tallinn 2063ms #59'
-  - '🇩🇪 DE Nuremberg 2065ms #60'
-  - '🇳🇱 NL Amsterdam 2091ms #61'
-  - '🏴 LT Vilnius 2099ms #62'
-  - '🇺🇸 US SanJose 2505ms #63'
-  - '🇳🇱 NL Amsterdam 2602ms #66'
-  - '🇫🇮 FI Helsinki 2717ms #68'
-  - '🇺🇸 US Richardson 2740ms #69'
-  - '🏴 NG Abuja 2763ms #70'
-  - '🇳🇱 NL Kerkrade 2853ms #73'
-  - '🇳🇱 NL Amsterdam 3110ms #75'
-  - '🇳🇱 NL Amsterdam 3522ms #78'
-  - '🇺🇸 US SanJose 3661ms #79'
+  - '🇨🇳台 TW Taichung 214ms #01'
+  - '🇯🇵 JP ChiyodaCity 256ms #02'
+  - '🇮🇹 IT Milan 478ms #04'
+  - '🇨🇳台 TW Dacun 488ms #06'
+  - '🇮🇹 IT Milan 538ms #07'
+  - '🇮🇹 IT Milan 552ms #08'
+  - '🇮🇹 IT Milan 553ms #09'
+  - '🇮🇹 IT Milan 566ms #10'
+  - '🇮🇹 IT Milan 572ms #11'
+  - '🇮🇹 IT Milan 574ms #12'
+  - '🇩🇪 DE Nuremberg 622ms #13'
+  - '🇨🇳台 TW Hsinchu 677ms #14'
+  - '🇺🇸 US LosAngeles 706ms #15'
+  - '🇸🇬 SG Singapore 716ms #16'
+  - '🇺🇸 US Ashburn 877ms #19'
+  - '🇬🇧 GB London 1002ms #22'
+  - '🇫🇷 FR Saint-Denis 1099ms #23'
+  - '🇺🇸 US SanJose 1169ms #26'
+  - '🇮🇹 IT Milan 1335ms #30'
+  - '🇮🇹 IT Milan 1365ms #32'
+  - '🇺🇸 US Buffalo 1371ms #33'
+  - '🏴 CN Nanjing 1409ms #35'
+  - '🇳🇱 NL Kerkrade 1432ms #36'
+  - '🇺🇸 US Secaucus 1519ms #38'
+  - '🇩🇪 DE Berlin 1584ms #39'
+  - '🇺🇸 US Buffalo 1584ms #40'
+  - '🇳🇱 NL Amsterdam 1772ms #44'
+  - '🇳🇱 NL Amsterdam 1850ms #46'
+  - '🏴 NG Abuja 1858ms #47'
+  - '🇩🇪 DE FrankfurtamMain 2102ms #54'
+  - '🇺🇸 US SanJose 2163ms #55'
+  - '🏴 LY Tripoli 2255ms #56'
+  - '🇺🇸 US Richardson 2305ms #57'
+  - '🏴 LT Vilnius 2358ms #58'
+  - '🇳🇱 NL Amsterdam 2364ms #59'
+  - '🇺🇸 US SulphurSprings 2402ms #61'
+  - '🇳🇱 NL Amsterdam 2500ms #63'
+  - '🇳🇱 NL Amsterdam 2514ms #64'
+  - '🇩🇪 DE FrankfurtamMain 2551ms #66'
+  - '🇮🇹 IT Milan 2611ms #67'
+  - '🇩🇪 DE BadSodenamTaunus 2751ms #68'
+  - '🇵🇱 PL Warsaw 2979ms #69'
+  - '🇺🇸 US SanJose 2991ms #70'
+  - '🇰🇷 KR Incheon 3382ms #71'
+  - '🏴 NG Abuja 3589ms #74'
+  - '🏴 EE Tallinn 3590ms #75'
+  - '🇯🇵 JP Tokyo 3759ms #76'
+  - '🇸🇬 SG Singapore 3864ms #77'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW SanchongDistrict 275ms #01'
-  - '🇭🇰 HK KwuTung 462ms #03'
-  - '🇮🇹 IT Milan 508ms #04'
-  - '🇮🇹 IT Milan 523ms #05'
-  - '🇮🇹 IT Milan 525ms #06'
-  - '🇮🇹 IT Milan 560ms #07'
-  - '🇮🇹 IT Milan 568ms #08'
-  - '🇮🇹 IT Milan 580ms #09'
-  - '🇮🇹 IT Milan 588ms #10'
-  - '🇮🇹 IT Milan 590ms #11'
-  - '🇭🇰 HK HongKong 702ms #12'
-  - '🇳🇱 NL Amsterdam 805ms #15'
-  - '🇳🇱 NL Amsterdam 816ms #16'
-  - '🏴 LY Tripoli 922ms #20'
-  - '🇨🇳台 TW Taichung 969ms #22'
-  - '🇺🇸 US SanJose 1007ms #24'
-  - '🇺🇸 US Secaucus 1179ms #28'
-  - '🇺🇸 US Buffalo 1180ms #29'
-  - '🇵🇱 PL Warsaw 1191ms #30'
-  - '🇹🇷 TR Istanbul 1206ms #31'
-  - '🇨🇳台 TW Hsinchu 1239ms #32'
-  - '🇮🇹 IT Milan 1281ms #35'
-  - '🏴 CN Nanjing 1292ms #36'
-  - '🇳🇱 NL Amsterdam 1334ms #37'
-  - '🇮🇹 IT Milan 1349ms #38'
-  - '🇺🇸 US Richardson 1367ms #39'
-  - '🇬🇧 GB London 1414ms #40'
-  - '🇩🇪 DE Berlin 1435ms #41'
-  - '🇺🇸 US Buffalo 1473ms #43'
-  - '🇩🇪 DE FrankfurtamMain 1560ms #44'
-  - '🇩🇪 DE BadSodenamTaunus 1569ms #45'
-  - '🇩🇪 DE FrankfurtamMain 1672ms #50'
-  - '🏴 NG Abuja 1802ms #53'
-  - '🇩🇪 DE FrankfurtamMain 1864ms #54'
-  - '🇫🇷 FR Saint-Denis 1893ms #55'
-  - '🇳🇱 NL Amsterdam 1959ms #56'
-  - '🏴 EE Tallinn 2063ms #59'
-  - '🇩🇪 DE Nuremberg 2065ms #60'
-  - '🇳🇱 NL Amsterdam 2091ms #61'
-  - '🏴 LT Vilnius 2099ms #62'
-  - '🇺🇸 US SanJose 2505ms #63'
-  - '🇳🇱 NL Amsterdam 2602ms #66'
-  - '🇫🇮 FI Helsinki 2717ms #68'
-  - '🇺🇸 US Richardson 2740ms #69'
-  - '🏴 NG Abuja 2763ms #70'
-  - '🇳🇱 NL Kerkrade 2853ms #73'
-  - '🇳🇱 NL Amsterdam 3110ms #75'
-  - '🇳🇱 NL Amsterdam 3522ms #78'
-  - '🇺🇸 US SanJose 3661ms #79'
+  - '🇨🇳台 TW Taichung 214ms #01'
+  - '🇯🇵 JP ChiyodaCity 256ms #02'
+  - '🇮🇹 IT Milan 478ms #04'
+  - '🇨🇳台 TW Dacun 488ms #06'
+  - '🇮🇹 IT Milan 538ms #07'
+  - '🇮🇹 IT Milan 552ms #08'
+  - '🇮🇹 IT Milan 553ms #09'
+  - '🇮🇹 IT Milan 566ms #10'
+  - '🇮🇹 IT Milan 572ms #11'
+  - '🇮🇹 IT Milan 574ms #12'
+  - '🇩🇪 DE Nuremberg 622ms #13'
+  - '🇨🇳台 TW Hsinchu 677ms #14'
+  - '🇺🇸 US LosAngeles 706ms #15'
+  - '🇸🇬 SG Singapore 716ms #16'
+  - '🇺🇸 US Ashburn 877ms #19'
+  - '🇬🇧 GB London 1002ms #22'
+  - '🇫🇷 FR Saint-Denis 1099ms #23'
+  - '🇺🇸 US SanJose 1169ms #26'
+  - '🇮🇹 IT Milan 1335ms #30'
+  - '🇮🇹 IT Milan 1365ms #32'
+  - '🇺🇸 US Buffalo 1371ms #33'
+  - '🏴 CN Nanjing 1409ms #35'
+  - '🇳🇱 NL Kerkrade 1432ms #36'
+  - '🇺🇸 US Secaucus 1519ms #38'
+  - '🇩🇪 DE Berlin 1584ms #39'
+  - '🇺🇸 US Buffalo 1584ms #40'
+  - '🇳🇱 NL Amsterdam 1772ms #44'
+  - '🇳🇱 NL Amsterdam 1850ms #46'
+  - '🏴 NG Abuja 1858ms #47'
+  - '🇩🇪 DE FrankfurtamMain 2102ms #54'
+  - '🇺🇸 US SanJose 2163ms #55'
+  - '🏴 LY Tripoli 2255ms #56'
+  - '🇺🇸 US Richardson 2305ms #57'
+  - '🏴 LT Vilnius 2358ms #58'
+  - '🇳🇱 NL Amsterdam 2364ms #59'
+  - '🇺🇸 US SulphurSprings 2402ms #61'
+  - '🇳🇱 NL Amsterdam 2500ms #63'
+  - '🇳🇱 NL Amsterdam 2514ms #64'
+  - '🇩🇪 DE FrankfurtamMain 2551ms #66'
+  - '🇮🇹 IT Milan 2611ms #67'
+  - '🇩🇪 DE BadSodenamTaunus 2751ms #68'
+  - '🇵🇱 PL Warsaw 2979ms #69'
+  - '🇺🇸 US SanJose 2991ms #70'
+  - '🇰🇷 KR Incheon 3382ms #71'
+  - '🏴 NG Abuja 3589ms #74'
+  - '🏴 EE Tallinn 3590ms #75'
+  - '🇯🇵 JP Tokyo 3759ms #76'
+  - '🇸🇬 SG Singapore 3864ms #77'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -909,18 +877,18 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW SanchongDistrict 275ms #01'
-  - '🇭🇰 HK KwuTung 462ms #03'
-  - '🇮🇹 IT Milan 508ms #04'
-  - '🇮🇹 IT Milan 523ms #05'
-  - '🇮🇹 IT Milan 525ms #06'
-  - '🇮🇹 IT Milan 560ms #07'
-  - '🇮🇹 IT Milan 568ms #08'
-  - '🇮🇹 IT Milan 580ms #09'
-  - '🇮🇹 IT Milan 588ms #10'
-  - '🇮🇹 IT Milan 590ms #11'
-  - '🇭🇰 HK HongKong 702ms #12'
-  - '🇳🇱 NL Amsterdam 805ms #15'
+  - '🇨🇳台 TW Taichung 214ms #01'
+  - '🇯🇵 JP ChiyodaCity 256ms #02'
+  - '🇮🇹 IT Milan 478ms #04'
+  - '🇨🇳台 TW Dacun 488ms #06'
+  - '🇮🇹 IT Milan 538ms #07'
+  - '🇮🇹 IT Milan 552ms #08'
+  - '🇮🇹 IT Milan 553ms #09'
+  - '🇮🇹 IT Milan 566ms #10'
+  - '🇮🇹 IT Milan 572ms #11'
+  - '🇮🇹 IT Milan 574ms #12'
+  - '🇩🇪 DE Nuremberg 622ms #13'
+  - '🇨🇳台 TW Hsinchu 677ms #14'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -929,10 +897,8 @@
 - 'name': '🇭🇰 香港池'
   'type': 'url-test'
   'proxies':
-  - '🇭🇰 HK TsingYi 395ms #02'
-  - '🇭🇰 HK KwuTung 462ms #03'
-  - '🇭🇰 HK HongKong 702ms #12'
-  - '🇭🇰 HK TsingYi 3442ms #76'
+  - '🇭🇰 HK TsingYi 406ms #03'
+  - '🇭🇰 HK TsingYi 1373ms #34'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -941,9 +907,30 @@
 - 'name': '🇨🇳 台湾池'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW SanchongDistrict 275ms #01'
-  - '🇨🇳台 TW Taichung 969ms #22'
-  - '🇨🇳台 TW Hsinchu 1239ms #32'
+  - '🇨🇳台 TW Taichung 214ms #01'
+  - '🇨🇳台 TW Dacun 488ms #06'
+  - '🇨🇳台 TW Hsinchu 677ms #14'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 120
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '🇯🇵 日本池'
+  'type': 'url-test'
+  'proxies':
+  - '🇯🇵 JP ChiyodaCity 256ms #02'
+  - '🇯🇵 JP Tokyo 1990ms #52'
+  - '🇯🇵 JP Tokyo 3759ms #76'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 120
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '🇸🇬 新加坡池'
+  'type': 'url-test'
+  'proxies':
+  - '🇸🇬 SG Singapore 716ms #16'
+  - '🇸🇬 SG Singapore 3864ms #77'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -952,23 +939,23 @@
 - 'name': '🇺🇸 美国池'
   'type': 'url-test'
   'proxies':
-  - '🇺🇸 US Ashburn 845ms #17'
-  - '🇺🇸 US SanJose 1007ms #24'
-  - '🇺🇸 US LosAngeles 1115ms #27'
-  - '🇺🇸 US Secaucus 1179ms #28'
-  - '🇺🇸 US Buffalo 1180ms #29'
-  - '🇺🇸 US Richardson 1367ms #39'
-  - '🇺🇸 US LosAngeles 1453ms #42'
-  - '🇺🇸 US Buffalo 1473ms #43'
-  - '🇺🇸 US LosAngeles 1747ms #52'
-  - '🇺🇸 US LosAngeles 1994ms #57'
-  - '🇺🇸 US SanJose 2505ms #63'
-  - '🇺🇸 US LosAngeles 2582ms #65'
-  - '🇺🇸 US Richardson 2740ms #69'
-  - '🇺🇸 US LosAngeles 2778ms #72'
-  - '🇺🇸 US LosAngeles 2983ms #74'
-  - '🇺🇸 US SanJose 3512ms #77'
-  - '🇺🇸 US SanJose 3661ms #79'
+  - '🇺🇸 US LosAngeles 706ms #15'
+  - '🇺🇸 US Ashburn 877ms #19'
+  - '🇺🇸 US LosAngeles 956ms #21'
+  - '🇺🇸 US SanJose 1169ms #26'
+  - '🇺🇸 US Ashburn 1341ms #31'
+  - '🇺🇸 US Buffalo 1371ms #33'
+  - '🇺🇸 US Secaucus 1519ms #38'
+  - '🇺🇸 US Buffalo 1584ms #40'
+  - '🇺🇸 US LosAngeles 1726ms #43'
+  - '🇺🇸 US LosAngeles 1886ms #48'
+  - '🇺🇸 US LosAngeles 1929ms #49'
+  - '🇺🇸 US LosAngeles 1971ms #50'
+  - '🇺🇸 US LosAngeles 1979ms #51'
+  - '🇺🇸 US SanJose 2163ms #55'
+  - '🇺🇸 US Richardson 2305ms #57'
+  - '🇺🇸 US SulphurSprings 2402ms #61'
+  - '🇺🇸 US SanJose 2991ms #70'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -978,105 +965,107 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇨🇳台 TW SanchongDistrict 275ms #01'
-  - '🇭🇰 HK KwuTung 462ms #03'
-  - '🇮🇹 IT Milan 508ms #04'
-  - '🇮🇹 IT Milan 523ms #05'
-  - '🇮🇹 IT Milan 525ms #06'
-  - '🇮🇹 IT Milan 560ms #07'
-  - '🇮🇹 IT Milan 568ms #08'
-  - '🇮🇹 IT Milan 580ms #09'
-  - '🇮🇹 IT Milan 588ms #10'
-  - '🇮🇹 IT Milan 590ms #11'
-  - '🇭🇰 HK HongKong 702ms #12'
-  - '🇳🇱 NL Amsterdam 805ms #15'
-  - '🇳🇱 NL Amsterdam 816ms #16'
-  - '🏴 LY Tripoli 922ms #20'
-  - '🇨🇳台 TW Taichung 969ms #22'
-  - '🇺🇸 US SanJose 1007ms #24'
-  - '🇺🇸 US Secaucus 1179ms #28'
-  - '🇺🇸 US Buffalo 1180ms #29'
-  - '🇵🇱 PL Warsaw 1191ms #30'
-  - '🇹🇷 TR Istanbul 1206ms #31'
-  - '🇨🇳台 TW Hsinchu 1239ms #32'
-  - '🇮🇹 IT Milan 1281ms #35'
-  - '🏴 CN Nanjing 1292ms #36'
-  - '🇳🇱 NL Amsterdam 1334ms #37'
-  - '🇮🇹 IT Milan 1349ms #38'
-  - '🇺🇸 US Richardson 1367ms #39'
-  - '🇬🇧 GB London 1414ms #40'
-  - '🇩🇪 DE Berlin 1435ms #41'
-  - '🇺🇸 US Buffalo 1473ms #43'
-  - '🇩🇪 DE FrankfurtamMain 1560ms #44'
-  - '🇩🇪 DE BadSodenamTaunus 1569ms #45'
-  - '🇩🇪 DE FrankfurtamMain 1672ms #50'
-  - '🏴 NG Abuja 1802ms #53'
-  - '🇩🇪 DE FrankfurtamMain 1864ms #54'
-  - '🇫🇷 FR Saint-Denis 1893ms #55'
-  - '🇳🇱 NL Amsterdam 1959ms #56'
-  - '🏴 EE Tallinn 2063ms #59'
-  - '🇩🇪 DE Nuremberg 2065ms #60'
-  - '🇳🇱 NL Amsterdam 2091ms #61'
-  - '🏴 LT Vilnius 2099ms #62'
-  - '🇺🇸 US SanJose 2505ms #63'
-  - '🇳🇱 NL Amsterdam 2602ms #66'
-  - '🇫🇮 FI Helsinki 2717ms #68'
-  - '🇺🇸 US Richardson 2740ms #69'
-  - '🏴 NG Abuja 2763ms #70'
-  - '🇳🇱 NL Kerkrade 2853ms #73'
-  - '🇳🇱 NL Amsterdam 3110ms #75'
-  - '🇳🇱 NL Amsterdam 3522ms #78'
-  - '🇺🇸 US SanJose 3661ms #79'
+  - '🇨🇳台 TW Taichung 214ms #01'
+  - '🇯🇵 JP ChiyodaCity 256ms #02'
+  - '🇮🇹 IT Milan 478ms #04'
+  - '🇨🇳台 TW Dacun 488ms #06'
+  - '🇮🇹 IT Milan 538ms #07'
+  - '🇮🇹 IT Milan 552ms #08'
+  - '🇮🇹 IT Milan 553ms #09'
+  - '🇮🇹 IT Milan 566ms #10'
+  - '🇮🇹 IT Milan 572ms #11'
+  - '🇮🇹 IT Milan 574ms #12'
+  - '🇩🇪 DE Nuremberg 622ms #13'
+  - '🇨🇳台 TW Hsinchu 677ms #14'
+  - '🇺🇸 US LosAngeles 706ms #15'
+  - '🇸🇬 SG Singapore 716ms #16'
+  - '🇺🇸 US Ashburn 877ms #19'
+  - '🇬🇧 GB London 1002ms #22'
+  - '🇫🇷 FR Saint-Denis 1099ms #23'
+  - '🇺🇸 US SanJose 1169ms #26'
+  - '🇮🇹 IT Milan 1335ms #30'
+  - '🇮🇹 IT Milan 1365ms #32'
+  - '🇺🇸 US Buffalo 1371ms #33'
+  - '🏴 CN Nanjing 1409ms #35'
+  - '🇳🇱 NL Kerkrade 1432ms #36'
+  - '🇺🇸 US Secaucus 1519ms #38'
+  - '🇩🇪 DE Berlin 1584ms #39'
+  - '🇺🇸 US Buffalo 1584ms #40'
+  - '🇳🇱 NL Amsterdam 1772ms #44'
+  - '🇳🇱 NL Amsterdam 1850ms #46'
+  - '🏴 NG Abuja 1858ms #47'
+  - '🇩🇪 DE FrankfurtamMain 2102ms #54'
+  - '🇺🇸 US SanJose 2163ms #55'
+  - '🏴 LY Tripoli 2255ms #56'
+  - '🇺🇸 US Richardson 2305ms #57'
+  - '🏴 LT Vilnius 2358ms #58'
+  - '🇳🇱 NL Amsterdam 2364ms #59'
+  - '🇺🇸 US SulphurSprings 2402ms #61'
+  - '🇳🇱 NL Amsterdam 2500ms #63'
+  - '🇳🇱 NL Amsterdam 2514ms #64'
+  - '🇩🇪 DE FrankfurtamMain 2551ms #66'
+  - '🇮🇹 IT Milan 2611ms #67'
+  - '🇩🇪 DE BadSodenamTaunus 2751ms #68'
+  - '🇵🇱 PL Warsaw 2979ms #69'
+  - '🇺🇸 US SanJose 2991ms #70'
+  - '🇰🇷 KR Incheon 3382ms #71'
+  - '🏴 NG Abuja 3589ms #74'
+  - '🏴 EE Tallinn 3590ms #75'
+  - '🇯🇵 JP Tokyo 3759ms #76'
+  - '🇸🇬 SG Singapore 3864ms #77'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇭🇰 HK TsingYi 395ms #02'
-  - '🇩🇪 DE FrankfurtamMain 776ms #13'
-  - '🇩🇪 DE Frankfurt 778ms #14'
-  - '🇺🇸 US Ashburn 845ms #17'
-  - '🇳🇱 NL Amsterdam 860ms #18'
-  - '🇩🇪 DE FrankfurtamMain 907ms #19'
-  - '🏴 TH Bangkok 964ms #21'
-  - '🇳🇱 NL Amsterdam 981ms #23'
-  - '🇳🇱 NL Amsterdam 1023ms #25'
-  - '🇰🇷 KR Suwon 1084ms #26'
-  - '🇺🇸 US LosAngeles 1115ms #27'
-  - '🇳🇱 NL Amsterdam 1260ms #33'
-  - '🇩🇪 DE FrankfurtamMain 1277ms #34'
-  - '🇺🇸 US LosAngeles 1453ms #42'
-  - '🇩🇪 DE FrankfurtamMain 1581ms #46'
-  - '🇳🇱 NL Amsterdam 1581ms #47'
-  - '🇳🇱 NL Amsterdam 1601ms #48'
-  - '🇫🇷 FR Gravelines 1612ms #49'
-  - '🇩🇪 DE Frankfurt 1738ms #51'
-  - '🇺🇸 US LosAngeles 1747ms #52'
-  - '🇺🇸 US LosAngeles 1994ms #57'
-  - '🇷🇴 RO Bucharest 2012ms #58'
-  - '🇳🇱 NL Amsterdam 2556ms #64'
-  - '🇺🇸 US LosAngeles 2582ms #65'
-  - '🇻🇳 VN QuậnBốn 2673ms #67'
-  - '🇳🇱 NL Amsterdam 2766ms #71'
-  - '🇺🇸 US LosAngeles 2778ms #72'
-  - '🇺🇸 US LosAngeles 2983ms #74'
-  - '🇭🇰 HK TsingYi 3442ms #76'
-  - '🇺🇸 US SanJose 3512ms #77'
+  - '🇭🇰 HK TsingYi 406ms #03'
+  - '🇰🇷 KR Suwon 485ms #05'
+  - '🇳🇱 NL Amsterdam 771ms #17'
+  - '🇩🇪 DE FrankfurtamMain 813ms #18'
+  - '🇩🇪 DE FrankfurtamMain 929ms #20'
+  - '🇺🇸 US LosAngeles 956ms #21'
+  - '🇳🇱 NL Amsterdam 1103ms #24'
+  - '🏴 TH Bangkok 1128ms #25'
+  - '🇳🇱 NL Amsterdam 1252ms #27'
+  - '🇳🇱 NL Amsterdam 1266ms #28'
+  - '🇳🇱 NL Amsterdam 1289ms #29'
+  - '🇺🇸 US Ashburn 1341ms #31'
+  - '🇭🇰 HK TsingYi 1373ms #34'
+  - '🇰🇷 KR Suwon 1466ms #37'
+  - '🇩🇪 DE Frankfurt 1591ms #41'
+  - '🇳🇱 NL Amsterdam 1631ms #42'
+  - '🇺🇸 US LosAngeles 1726ms #43'
+  - '🇩🇪 DE Frankfurt 1812ms #45'
+  - '🇺🇸 US LosAngeles 1886ms #48'
+  - '🇺🇸 US LosAngeles 1929ms #49'
+  - '🇺🇸 US LosAngeles 1971ms #50'
+  - '🇺🇸 US LosAngeles 1979ms #51'
+  - '🇯🇵 JP Tokyo 1990ms #52'
+  - '🇻🇳 VN QuậnBốn 2086ms #53'
+  - '🇳🇱 NL Amsterdam 2388ms #60'
+  - '🇷🇴 RO Bucharest 2469ms #62'
+  - '🇫🇷 FR Gravelines 2537ms #65'
+  - '🇩🇪 DE FrankfurtamMain 3436ms #72'
+  - '🇳🇱 NL Amsterdam 3453ms #73'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW SanchongDistrict 275ms #01'
-  - '🇭🇰 HK KwuTung 462ms #03'
-  - '🇭🇰 HK HongKong 702ms #12'
-  - '🇨🇳台 TW Taichung 969ms #22'
-  - '🇺🇸 US SanJose 1007ms #24'
-  - '🇺🇸 US Secaucus 1179ms #28'
-  - '🇺🇸 US Buffalo 1180ms #29'
-  - '🇨🇳台 TW Hsinchu 1239ms #32'
-  - '🇺🇸 US Richardson 1367ms #39'
-  - '🇺🇸 US Buffalo 1473ms #43'
-  - '🇺🇸 US SanJose 2505ms #63'
-  - '🇺🇸 US Richardson 2740ms #69'
-  - '🇺🇸 US SanJose 3661ms #79'
+  - '🇨🇳台 TW Taichung 214ms #01'
+  - '🇯🇵 JP ChiyodaCity 256ms #02'
+  - '🇨🇳台 TW Dacun 488ms #06'
+  - '🇨🇳台 TW Hsinchu 677ms #14'
+  - '🇺🇸 US LosAngeles 706ms #15'
+  - '🇸🇬 SG Singapore 716ms #16'
+  - '🇺🇸 US Ashburn 877ms #19'
+  - '🇺🇸 US SanJose 1169ms #26'
+  - '🇺🇸 US Buffalo 1371ms #33'
+  - '🇺🇸 US Secaucus 1519ms #38'
+  - '🇺🇸 US Buffalo 1584ms #40'
+  - '🇺🇸 US SanJose 2163ms #55'
+  - '🇺🇸 US Richardson 2305ms #57'
+  - '🇺🇸 US SulphurSprings 2402ms #61'
+  - '🇺🇸 US SanJose 2991ms #70'
+  - '🇯🇵 JP Tokyo 3759ms #76'
+  - '🇸🇬 SG Singapore 3864ms #77'
   'url': 'https://www.openai.com/cdn-cgi/trace'
   'interval': 180
   'tolerance': 50
@@ -1106,9 +1095,9 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,DIRECT'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'

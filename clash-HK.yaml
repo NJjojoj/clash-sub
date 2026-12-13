@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇭🇰 · 4 节点 · 2026-12-13 20:08
+# 按国家拆分 · 🇭🇰 · 2 节点 · 2026-12-13 20:23
 
 'port': 7890
 'socks-port': 7891
@@ -7,41 +7,18 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇭🇰 HK TsingYi 395ms #02'
+- 'name': '🇭🇰 HK TsingYi 406ms #03'
+  'type': 'http'
+  'server': '202.85.53.25'
+  'port': 443
+  'tls': true
+  'skip-cert-verify': true
+- 'name': '🇭🇰 HK TsingYi 1373ms #34'
   'type': 'http'
   'server': 'fan.240104.xyz'
   'port': 443
   'tls': true
   'sni': 'fan.240104.xyz'
-  'skip-cert-verify': true
-- 'name': '🇭🇰 HK KwuTung 462ms #03'
-  'server': '5641sdds.df6h451rh.xin'
-  'port': 443
-  'type': 'anytls'
-  'password': '0324fbc29561'
-  'client-fingerprint': 'chrome'
-  'udp': true
-  'sni': 'images.ctfassets.net'
-  'skip-cert-verify': true
-- 'client-fingerprint': 'firefox'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇭🇰 HK HongKong 702ms #12'
-  'network': 'tcp'
-  'port': 443
-  'reality-opts':
-    'public-key': 'rAxzB1FhfxBO9ijh5FLVmo21nVVrkGxnH9ZUaORZgQA'
-    'short-id': 'e34bd35bf4'
-  'server': 'vl.004.node-for-bigairport.com'
-  'servername': 'ap-east-1.console.aws.amazon.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': 'b4f9985b-2809-4e20-89d0-9255107ee4a1'
-- 'name': '🇭🇰 HK TsingYi 3442ms #76'
-  'type': 'http'
-  'server': '202.85.53.25'
-  'port': 443
-  'tls': true
   'skip-cert-verify': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
@@ -53,35 +30,21 @@
   - '⚠️ 明文代理'
   - '🇭🇰 香港池'
   - 'DIRECT'
-  - '🇭🇰 HK KwuTung 462ms #03'
-  - '🇭🇰 HK HongKong 702ms #12'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇭🇰 HK KwuTung 462ms #03'
-  - '🇭🇰 HK HongKong 702ms #12'
+  - '🇭🇰 HK TsingYi 406ms #03'
+  - '🇭🇰 HK TsingYi 1373ms #34'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
   'lazy': false
   'max-failed-times': 3
-- 'name': '⚡ 低延迟'
-  'type': 'url-test'
-  'proxies':
-  - '🇭🇰 HK KwuTung 462ms #03'
-  - '🇭🇰 HK HongKong 702ms #12'
-  'url': 'http://www.gstatic.com/generate_204'
-  'interval': 60
-  'tolerance': 30
-  'lazy': false
-  'max-failed-times': 3
 - 'name': '🇭🇰 香港池'
   'type': 'url-test'
   'proxies':
-  - '🇭🇰 HK TsingYi 395ms #02'
-  - '🇭🇰 HK KwuTung 462ms #03'
-  - '🇭🇰 HK HongKong 702ms #12'
-  - '🇭🇰 HK TsingYi 3442ms #76'
+  - '🇭🇰 HK TsingYi 406ms #03'
+  - '🇭🇰 HK TsingYi 1373ms #34'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -91,24 +54,12 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇭🇰 HK KwuTung 462ms #03'
-  - '🇭🇰 HK HongKong 702ms #12'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇭🇰 HK TsingYi 395ms #02'
-  - '🇭🇰 HK TsingYi 3442ms #76'
-- 'name': '🤖 AI 服务'
-  'type': 'url-test'
-  'proxies':
-  - '🇭🇰 HK KwuTung 462ms #03'
-  - '🇭🇰 HK HongKong 702ms #12'
-  'url': 'https://www.openai.com/cdn-cgi/trace'
-  'interval': 180
-  'tolerance': 50
-  'lazy': false
-  'max-failed-times': 3
+  - '🇭🇰 HK TsingYi 406ms #03'
+  - '🇭🇰 HK TsingYi 1373ms #34'
 - 'name': '🌍 国外媒体'
   'type': 'select'
   'proxies':
@@ -133,9 +84,9 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,DIRECT'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
