@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇭🇰 · 14 节点 · 2026-12-13 10:51
+# 按国家拆分 · 🇭🇰 · 4 节点 · 2026-12-13 20:08
 
 'port': 7890
 'socks-port': 7891
@@ -7,30 +7,25 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇭🇰 HK FoTan 563ms #272'
-  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+- 'name': '🇭🇰 HK TsingYi 395ms #02'
+  'type': 'http'
+  'server': 'fan.240104.xyz'
   'port': 443
-  'server': '202.146.222.174'
+  'tls': true
+  'sni': 'fan.240104.xyz'
   'skip-cert-verify': true
-  'sni': ''
-  'type': 'hysteria2'
-- 'name': '🇭🇰 HK FoTan 569ms #276'
-  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+- 'name': '🇭🇰 HK KwuTung 462ms #03'
+  'server': '5641sdds.df6h451rh.xin'
   'port': 443
-  'server': '202.146.222.29'
+  'type': 'anytls'
+  'password': '0324fbc29561'
+  'client-fingerprint': 'chrome'
+  'udp': true
+  'sni': 'images.ctfassets.net'
   'skip-cert-verify': true
-  'sni': '202.146.222.29'
-  'type': 'hysteria2'
-- 'name': '🇭🇰 HK FoTan 597ms #287'
-  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-  'port': 443
-  'server': '202.146.222.89'
-  'skip-cert-verify': true
-  'sni': '202.146.222.89'
-  'type': 'hysteria2'
 - 'client-fingerprint': 'firefox'
   'flow': 'xtls-rprx-vision'
-  'name': '🇭🇰 HK HongKong 612ms #291'
+  'name': '🇭🇰 HK HongKong 702ms #12'
   'network': 'tcp'
   'port': 443
   'reality-opts':
@@ -42,103 +37,11 @@
   'type': 'vless'
   'udp': true
   'uuid': 'b4f9985b-2809-4e20-89d0-9255107ee4a1'
-- 'name': '🇭🇰 HK HaKwaiChung 624ms #294'
-  'server': 'hk01.nube.mirrorspeed.com'
-  'port': 443
-  'type': 'vless'
-  'uuid': 'bc4f0c67-f53b-579f-b555-43fdcc192f00'
-  'tls': true
-  'tfo': false
-  'skip-cert-verify': true
-  'reality-opts':
-    'public-key': 'Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI'
-    'short-id': '644b6810b537edec'
-  'servername': 'hk01.nube.mirrorspeed.com'
-  'client-fingerprint': 'chrome'
-  'network': 'tcp'
-  'udp': true
-- 'name': '🇭🇰 HK HongKong 626ms #297'
-  'password': 'UX82473651'
-  'port': 443
-  'server': '185.14.47.138'
-  'skip-cert-verify': false
-  'sni': 'peaceful-lamprey.otter826.click'
-  'type': 'trojan'
-  'udp': true
-- 'client-fingerprint': 'chrome'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇭🇰 HK HongKong 644ms #303'
-  'network': 'tcp'
-  'port': 35193
-  'reality-opts':
-    'public-key': 'd_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE'
-    'short-id': 'e8daed2d'
-  'server': 'hk3n.wxgqlfx.vip'
-  'servername': 'www.apple.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': '35cbae61-ee10-4cb9-abb8-4950b35e9851'
-- 'name': '🇭🇰 HK HongKong 655ms #307'
-  'network': 'tcp'
-  'port': 443
-  'server': '91.199.84.134'
-  'servername': 'ekb.eg'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': '03fcc618-b93d-6796-6aed-8a38c975d581'
-- 'name': '🇭🇰 HK HongKong 666ms #312'
-  'password': 'UX82473651'
-  'port': 443
-  'server': 'peaceful-lamprey.otter826.click'
-  'skip-cert-verify': true
-  'sni': 'peaceful-lamprey.otter826.click'
-  'type': 'trojan'
-  'udp': true
-- 'name': '🇭🇰 HK TsingYi 798ms #330'
-  'type': 'http'
-  'server': 'fan.240104.xyz'
-  'port': 443
-  'tls': true
-  'sni': 'fan.240104.xyz'
-  'skip-cert-verify': true
-- 'client-fingerprint': 'chrome'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇭🇰 HK HongKong 908ms #341'
-  'network': 'raw'
-  'port': 35193
-  'reality-opts':
-    'public-key': 'd_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE'
-    'short-id': 'e8daed2d'
-  'server': '156.226.168.221'
-  'servername': 'www.apple.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': '35cbae61-ee10-4cb9-abb8-4950b35e9851'
-- 'name': '🇭🇰 HK TsingYi 908ms #342'
+- 'name': '🇭🇰 HK TsingYi 3442ms #76'
   'type': 'http'
   'server': '202.85.53.25'
   'port': 443
   'tls': true
-  'skip-cert-verify': true
-- 'name': '🇭🇰 HK KwuTung 971ms #348'
-  'server': '56481.df6h451rh.xin'
-  'port': 443
-  'type': 'anytls'
-  'password': '2902c46c8493'
-  'sni': 'images.ctfassets.net'
-  'skip-cert-verify': true
-- 'name': '🇭🇰 HK KwuTung 1043ms #351'
-  'server': '5641sdds.df6h451rh.xin'
-  'port': 443
-  'type': 'anytls'
-  'password': '0324fbc29561'
-  'client-fingerprint': 'chrome'
-  'udp': true
-  'sni': 'images.ctfassets.net'
   'skip-cert-verify': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
@@ -150,33 +53,13 @@
   - '⚠️ 明文代理'
   - '🇭🇰 香港池'
   - 'DIRECT'
-  - '🇭🇰 HK FoTan 563ms #272'
-  - '🇭🇰 HK FoTan 569ms #276'
-  - '🇭🇰 HK FoTan 597ms #287'
-  - '🇭🇰 HK HongKong 612ms #291'
-  - '🇭🇰 HK HaKwaiChung 624ms #294'
-  - '🇭🇰 HK HongKong 626ms #297'
-  - '🇭🇰 HK HongKong 644ms #303'
-  - '🇭🇰 HK HongKong 655ms #307'
-  - '🇭🇰 HK HongKong 666ms #312'
-  - '🇭🇰 HK HongKong 908ms #341'
-  - '🇭🇰 HK KwuTung 971ms #348'
-  - '🇭🇰 HK KwuTung 1043ms #351'
+  - '🇭🇰 HK KwuTung 462ms #03'
+  - '🇭🇰 HK HongKong 702ms #12'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇭🇰 HK FoTan 563ms #272'
-  - '🇭🇰 HK FoTan 569ms #276'
-  - '🇭🇰 HK FoTan 597ms #287'
-  - '🇭🇰 HK HongKong 612ms #291'
-  - '🇭🇰 HK HaKwaiChung 624ms #294'
-  - '🇭🇰 HK HongKong 626ms #297'
-  - '🇭🇰 HK HongKong 644ms #303'
-  - '🇭🇰 HK HongKong 655ms #307'
-  - '🇭🇰 HK HongKong 666ms #312'
-  - '🇭🇰 HK HongKong 908ms #341'
-  - '🇭🇰 HK KwuTung 971ms #348'
-  - '🇭🇰 HK KwuTung 1043ms #351'
+  - '🇭🇰 HK KwuTung 462ms #03'
+  - '🇭🇰 HK HongKong 702ms #12'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -185,18 +68,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇭🇰 HK FoTan 563ms #272'
-  - '🇭🇰 HK FoTan 569ms #276'
-  - '🇭🇰 HK FoTan 597ms #287'
-  - '🇭🇰 HK HongKong 612ms #291'
-  - '🇭🇰 HK HaKwaiChung 624ms #294'
-  - '🇭🇰 HK HongKong 626ms #297'
-  - '🇭🇰 HK HongKong 644ms #303'
-  - '🇭🇰 HK HongKong 655ms #307'
-  - '🇭🇰 HK HongKong 666ms #312'
-  - '🇭🇰 HK HongKong 908ms #341'
-  - '🇭🇰 HK KwuTung 971ms #348'
-  - '🇭🇰 HK KwuTung 1043ms #351'
+  - '🇭🇰 HK KwuTung 462ms #03'
+  - '🇭🇰 HK HongKong 702ms #12'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -205,20 +78,10 @@
 - 'name': '🇭🇰 香港池'
   'type': 'url-test'
   'proxies':
-  - '🇭🇰 HK FoTan 563ms #272'
-  - '🇭🇰 HK FoTan 569ms #276'
-  - '🇭🇰 HK FoTan 597ms #287'
-  - '🇭🇰 HK HongKong 612ms #291'
-  - '🇭🇰 HK HaKwaiChung 624ms #294'
-  - '🇭🇰 HK HongKong 626ms #297'
-  - '🇭🇰 HK HongKong 644ms #303'
-  - '🇭🇰 HK HongKong 655ms #307'
-  - '🇭🇰 HK HongKong 666ms #312'
-  - '🇭🇰 HK TsingYi 798ms #330'
-  - '🇭🇰 HK HongKong 908ms #341'
-  - '🇭🇰 HK TsingYi 908ms #342'
-  - '🇭🇰 HK KwuTung 971ms #348'
-  - '🇭🇰 HK KwuTung 1043ms #351'
+  - '🇭🇰 HK TsingYi 395ms #02'
+  - '🇭🇰 HK KwuTung 462ms #03'
+  - '🇭🇰 HK HongKong 702ms #12'
+  - '🇭🇰 HK TsingYi 3442ms #76'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -228,39 +91,19 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇭🇰 HK FoTan 563ms #272'
-  - '🇭🇰 HK FoTan 569ms #276'
-  - '🇭🇰 HK FoTan 597ms #287'
-  - '🇭🇰 HK HongKong 612ms #291'
-  - '🇭🇰 HK HaKwaiChung 624ms #294'
-  - '🇭🇰 HK HongKong 626ms #297'
-  - '🇭🇰 HK HongKong 644ms #303'
-  - '🇭🇰 HK HongKong 655ms #307'
-  - '🇭🇰 HK HongKong 666ms #312'
-  - '🇭🇰 HK HongKong 908ms #341'
-  - '🇭🇰 HK KwuTung 971ms #348'
-  - '🇭🇰 HK KwuTung 1043ms #351'
+  - '🇭🇰 HK KwuTung 462ms #03'
+  - '🇭🇰 HK HongKong 702ms #12'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇭🇰 HK TsingYi 798ms #330'
-  - '🇭🇰 HK TsingYi 908ms #342'
+  - '🇭🇰 HK TsingYi 395ms #02'
+  - '🇭🇰 HK TsingYi 3442ms #76'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies':
-  - '🇭🇰 HK FoTan 563ms #272'
-  - '🇭🇰 HK FoTan 569ms #276'
-  - '🇭🇰 HK FoTan 597ms #287'
-  - '🇭🇰 HK HongKong 612ms #291'
-  - '🇭🇰 HK HaKwaiChung 624ms #294'
-  - '🇭🇰 HK HongKong 626ms #297'
-  - '🇭🇰 HK HongKong 644ms #303'
-  - '🇭🇰 HK HongKong 655ms #307'
-  - '🇭🇰 HK HongKong 666ms #312'
-  - '🇭🇰 HK HongKong 908ms #341'
-  - '🇭🇰 HK KwuTung 971ms #348'
-  - '🇭🇰 HK KwuTung 1043ms #351'
+  - '🇭🇰 HK KwuTung 462ms #03'
+  - '🇭🇰 HK HongKong 702ms #12'
   'url': 'https://www.openai.com/cdn-cgi/trace'
   'interval': 180
   'tolerance': 50
@@ -286,9 +129,16 @@
 'rules':
 - 'DOMAIN-SUFFIX,openai.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,api.openai.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
 - 'DOMAIN-KEYWORD,telegram,📲 电报消息'
@@ -298,6 +148,11 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,objects.githubusercontent.com,🚀 节点选择'
 - 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'

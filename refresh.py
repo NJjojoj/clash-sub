@@ -279,7 +279,8 @@ def build_groups(enc_names, plain_names, cc_names):
 
     groups = [
         {"name": "🚀 节点选择", "type": "select",
-         "proxies": ["♻️ 自动选择", "⚡ 低延迟", "🔒 加密节点", "⚠️ 明文代理"] + pools + ["DIRECT"] + enc_names},
+         "proxies": ["♻️ 自动选择", "⚡ 低延迟", "🔒 加密节点"] + (["⚠️ 明文代理"] if plain_names else [])
+                    + pools + ["DIRECT"] + enc_names},
         hc({"name": "♻️ 自动选择", "type": "url-test", "proxies": enc_names or plain_names}, interval=90),
     ]
     if fast:
@@ -303,16 +304,16 @@ def validate(fn):
     -t 遇到 GEOIP 规则会找 geoip.metadb，找不到就联网下载（会超时），
     所以显式指定一个已有 geoip.metadb 的数据目录。
     """
-    # 校验需要 GEOIP 数据库。仓库里的 geoip.metadb 经常是空壳（<1MB），mihomo 会判 invalid 并尝试联网下载。
-    # 本机模式直接借 Clash Verge 自带的 Country.mmdb（可用），Actions 模式退回仓库自带文件。
+    # 校验需要 GEOIP/GEOsite 数据库。仓库里的 geoip.metadb 经常是空壳（<1MB），mihomo 会判 invalid 并尝试联网下载。
+    # 本机模式直接借 Clash Verge 自带的 Country.mmdb + geosite.dat + geoip.dat（可用），Actions 模式退回仓库自带文件。
     workd = os.path.join(HERE, "_work")
     verge = os.path.join(os.environ.get("APPDATA", ""), "io.github.clash-verge-rev.clash-verge-rev")
     if not GITHUB_MODE and os.path.isdir(verge):
-        src = os.path.join(verge, "Country.mmdb")
-        dst = os.path.join(workd, "Country.mmdb")
-        if os.path.exists(src) and not os.path.exists(dst):
-            os.makedirs(workd, exist_ok=True)
-            shutil.copy2(src, dst)
+        os.makedirs(workd, exist_ok=True)
+        for f in ("Country.mmdb", "geosite.dat", "geoip.dat"):
+            src, dst = os.path.join(verge, f), os.path.join(workd, f)
+            if os.path.exists(src) and not os.path.exists(dst):
+                shutil.copy2(src, dst)
     data_dir = HERE
     for cand in (workd, os.path.join(HERE, "run")):
         m = os.path.join(cand, "geoip.metadb")
@@ -508,29 +509,59 @@ def main():
     plain = [p["name"] for p in out if p["type"] not in ENC]
 
     rules = ["DOMAIN-SUFFIX,openai.com,🤖 AI 服务", "DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务",
+             "DOMAIN-SUFFIX,api.openai.com,🤖 AI 服务",
              "DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务", "DOMAIN-SUFFIX,claude.ai,🤖 AI 服务",
+             "DOMAIN-SUFFIX,claude.com,🤖 AI 服务",
              "DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务",
+             "DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务",
+             "DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务",
+             "DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务",
+             "DOMAIN-SUFFIX,cursor.com,🤖 AI 服务", "DOMAIN-SUFFIX,x.ai,🤖 AI 服务",
              # Devin AI IDE（历史记录：之前无规则、误走漏网之鱼）
              "DOMAIN-SUFFIX,devin.ai,🤖 AI 服务", "DOMAIN-SUFFIX,devin.com,🤖 AI 服务",
              "DOMAIN-KEYWORD,telegram,📲 电报消息", "DOMAIN-SUFFIX,t.me,📲 电报消息",
              "DOMAIN-SUFFIX,youtube.com,🌍 国外媒体", "DOMAIN-SUFFIX,googlevideo.com,🌍 国外媒体",
              "DOMAIN-SUFFIX,netflix.com,🌍 国外媒体", "DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体",
              "DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体",
+             "DOMAIN-SUFFIX,reddit.com,🌍 国外媒体", "DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体",
+             "DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择",
+             "DOMAIN-SUFFIX,github.com,🚀 节点选择",
+             "DOMAIN-SUFFIX,objects.githubusercontent.com,🚀 节点选择",
              # 域名级国内直连：防 DNS 污染把国内域名解析到境外后误走代理（Geosite cn）
              "GEOSITE,cn,DIRECT",
              "GEOIP,LAN,DIRECT,no-resolve", "GEOIP,CN,DIRECT", "MATCH,🐟 漏网之鱼"]
 
     today = time.strftime("%Y-%m-%d")
-    main_fn = os.path.join(REPO, "clash-verified.yaml")
-    doc = {"port": 7890, "socks-port": 7891, "allow-lan": False, "mode": "rule",
-           "log-level": "info", "ipv6": False, "proxies": out,
-           "proxy-groups": build_groups(enc, plain, cc_names), "rules": rules}
     os.makedirs(REPO, exist_ok=True)
-    with open(main_fn, "w", encoding="utf-8") as f:
-        f.write(f"# 免费节点实测订阅 · {time.strftime('%Y-%m-%d %H:%M')}\n")
-        f.write(f"# 抓取 {len(allp)} 个节点 → 测延迟通过 {len(alive)} → 真实外网复验通过 {len(out)}\n")
-        f.write(f"# 加密节点 {len(enc)} 个（推荐）· 明文代理 {len(plain)} 个（勿用于登录/支付）\n\n")
-        dump_yaml(doc, f)
+    BASE = {"port": 7890, "socks-port": 7891, "allow-lan": False, "mode": "rule",
+            "log-level": "info", "ipv6": False}
+
+    def dump_sub(fn, proxies, enc_n, plain_n, cc_map, header):
+        doc = dict(BASE)
+        doc["proxies"] = proxies
+        doc["proxy-groups"] = build_groups(enc_n, plain_n, cc_map)
+        doc["rules"] = rules
+        with open(fn, "w", encoding="utf-8") as f:
+            f.write(header + "\n\n")
+            dump_yaml(doc, f)
+
+    # 全量：加密+明文，存 clash-full.yaml
+    full_fn = os.path.join(REPO, "clash-full.yaml")
+    dump_sub(full_fn, out, enc, plain, cc_names,
+             f"# 免费节点实测全量订阅 · {time.strftime('%Y-%m-%d %H:%M')}\n"
+             f"# 抓取 {len(allp)} 个节点 → 测延迟通过 {len(alive)} → 真实外网复验通过 {len(out)}\n"
+             f"# 加密节点 {len(enc)} 个（推荐）· 明文代理 {len(plain)} 个（勿用于登录/支付）")
+
+    # 精选版：只留加密、按延迟取前 CURATED_N，作为 clash-verified.yaml 默认订阅
+    CURATED_N = 60
+    cur = sorted([p for p in out if p["type"] in ENC], key=lambda p: _ms(p["name"]))[:CURATED_N]
+    cur_names = {p["name"] for p in cur}
+    cur_cc = {cc: [n for n in ns if n in cur_names] for cc, ns in cc_names.items()}
+    cur_cc = {cc: ns for cc, ns in cur_cc.items() if ns}
+    main_fn = os.path.join(REPO, "clash-verified.yaml")
+    dump_sub(main_fn, cur, [p["name"] for p in cur], [], cur_cc,
+             f"# 免费节点精选订阅 · {time.strftime('%Y-%m-%d %H:%M')}\n"
+             f"# 加密节点 {len(cur)} 个（按延迟精选）· 全量见 clash-full.yaml")
 
     # 按国家拆分
     cc_files = {}
@@ -538,15 +569,11 @@ def main():
         if len(ns) < 2:
             continue
         ps = [p for p in out if p["name"] in ns]
-        g = build_groups([p["name"] for p in ps if p["type"] in ENC],
-                         [p["name"] for p in ps if p["type"] not in ENC], {cc: ns})
-        fn = os.path.join(REPO, f"clash-{cc}.yaml")
-        sub = {"port": 7890, "socks-port": 7891, "allow-lan": False, "mode": "rule",
-               "log-level": "info", "ipv6": False, "proxies": ps, "proxy-groups": g, "rules": rules}
-        with open(fn, "w", encoding="utf-8") as f:
-            f.write(f"# 按国家拆分 · {FLAG.get(cc, cc)} · {len(ps)} 节点 · {time.strftime('%Y-%m-%d %H:%M')}\n\n")
-            dump_yaml(sub, f)
-        cc_files[cc] = fn
+        dump_sub(os.path.join(REPO, f"clash-{cc}.yaml"), ps,
+                 [p["name"] for p in ps if p["type"] in ENC],
+                 [p["name"] for p in ps if p["type"] not in ENC], {cc: ns},
+                 f"# 按国家拆分 · {FLAG.get(cc, cc)} · {len(ps)} 节点 · {time.strftime('%Y-%m-%d %H:%M')}")
+        cc_files[cc] = f"clash-{cc}.yaml"
 
     # manifest 元数据
     manifest = {
@@ -561,11 +588,16 @@ def main():
         json.dump(manifest, f, ensure_ascii=False, indent=2)
 
     ok, err = validate(main_fn)
+    ok2, err2 = validate(full_fn)
     if not ok:
-        print(f"❌ 自校验失败：{err}")
+        print(f"❌ 精选版自校验失败：{err}")
         return
-    print(f"✅ 自校验通过")
-    print(f"   全量 {len(out)} 节点（加密 {len(enc)} / 明文 {len(plain)}）→ {main_fn}")
+    if not ok2:
+        print(f"❌ 全量版自校验失败：{err2}")
+        return
+    print(f"✅ 自校验通过（精选 + 全量）")
+    print(f"   精选 {len(cur)} 加密节点 → {main_fn}（默认订阅）")
+    print(f"   全量 {len(out)} 节点（加密 {len(enc)} / 明文 {len(plain)}）→ {full_fn}")
     for cc, fn in cc_files.items():
         print(f"   {FLAG.get(cc, cc)} {cc}: {os.path.basename(fn)}")
 

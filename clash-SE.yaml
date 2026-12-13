@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇸🇪 · 4 节点 · 2026-12-13 10:51
+# 按国家拆分 · 🇸🇪 · 3 节点 · 2026-12-13 19:46
 
 'port': 7890
 'socks-port': 7891
@@ -7,40 +7,23 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'cipher': 'aes-256-gcm'
-  'name': '🇸🇪 SE Stockholm 277ms #131'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '138.199.55.243'
-  'type': 'ss'
-- 'client-fingerprint': 'firefox'
-  'grpc-opts':
-    'grpc-service-name': '138-124-86-230-sslip-io'
-  'name': '🇸🇪 SE Stockholm 416ms #205'
-  'network': 'grpc'
-  'port': 48115
-  'server': '138.124.86.230'
-  'servername': '138-124-86-230.sslip.io'
-  'tls': true
+- 'name': '🇸🇪 SE Stockholm 1856ms #48'
+  'server': '136.148.214.36'
+  'port': 443
   'type': 'vless'
-  'uuid': 'b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b'
-- 'client-fingerprint': 'chrome'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇸🇪 SE Stockholm 542ms #263'
-  'network': 'tcp'
-  'port': 52014
+  'uuid': '2d0e52a0-2600-46a2-9b98-14ac868ce341'
+  'tls': true
+  'packet-encoding': 'xudp'
   'reality-opts':
-    'public-key': 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
-    'short-id': 'd4b7e8c1a9f2b3e5'
-  'server': 'leviko-se7304.shopingggg.ir'
-  'servername': 'cloudflare.com'
-  'tls': true
-  'type': 'vless'
+    'public-key': 'N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k'
+    'short-id': '5d790b096b251cd7'
+  'servername': '6d0d3ct.se5.h1clayd.shop'
+  'client-fingerprint': 'firefox'
+  'network': 'tcp'
   'udp': true
-  'uuid': '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
 - 'client-fingerprint': 'firefox'
   'flow': 'xtls-rprx-vision'
-  'name': '🇸🇪 SE Stockholm 605ms #290'
+  'name': '🇸🇪 SE Stockholm 2231ms #59'
   'network': 'tcp'
   'port': 443
   'reality-opts':
@@ -52,6 +35,18 @@
   'type': 'vless'
   'udp': true
   'uuid': '7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff'
+- 'name': '🇸🇪 SE Stockholm 3319ms #82'
+  'type': 'vless'
+  'server': '6d0d3ct.se5.h1clayd.shop'
+  'port': 443
+  'uuid': '2d0e52a0-2600-46a2-9b98-14ac868ce341'
+  'udp': true
+  'tls': true
+  'client-fingerprint': 'chrome'
+  'servername': '6d0d3ct.se5.h1clayd.shop'
+  'reality-opts':
+    'public-key': 'N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k'
+    'short-id': '5d790b096b251cd7'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -59,19 +54,16 @@
   - '♻️ 自动选择'
   - '⚡ 低延迟'
   - '🔒 加密节点'
-  - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇸🇪 SE Stockholm 277ms #131'
-  - '🇸🇪 SE Stockholm 416ms #205'
-  - '🇸🇪 SE Stockholm 542ms #263'
-  - '🇸🇪 SE Stockholm 605ms #290'
+  - '🇸🇪 SE Stockholm 1856ms #48'
+  - '🇸🇪 SE Stockholm 2231ms #59'
+  - '🇸🇪 SE Stockholm 3319ms #82'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇸🇪 SE Stockholm 277ms #131'
-  - '🇸🇪 SE Stockholm 416ms #205'
-  - '🇸🇪 SE Stockholm 542ms #263'
-  - '🇸🇪 SE Stockholm 605ms #290'
+  - '🇸🇪 SE Stockholm 1856ms #48'
+  - '🇸🇪 SE Stockholm 2231ms #59'
+  - '🇸🇪 SE Stockholm 3319ms #82'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -80,10 +72,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇸🇪 SE Stockholm 277ms #131'
-  - '🇸🇪 SE Stockholm 416ms #205'
-  - '🇸🇪 SE Stockholm 542ms #263'
-  - '🇸🇪 SE Stockholm 605ms #290'
+  - '🇸🇪 SE Stockholm 1856ms #48'
+  - '🇸🇪 SE Stockholm 2231ms #59'
+  - '🇸🇪 SE Stockholm 3319ms #82'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -93,10 +84,9 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇸🇪 SE Stockholm 277ms #131'
-  - '🇸🇪 SE Stockholm 416ms #205'
-  - '🇸🇪 SE Stockholm 542ms #263'
-  - '🇸🇪 SE Stockholm 605ms #290'
+  - '🇸🇪 SE Stockholm 1856ms #48'
+  - '🇸🇪 SE Stockholm 2231ms #59'
+  - '🇸🇪 SE Stockholm 3319ms #82'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001
@@ -125,9 +115,16 @@
 'rules':
 - 'DOMAIN-SUFFIX,openai.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,api.openai.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
 - 'DOMAIN-KEYWORD,telegram,📲 电报消息'
@@ -137,6 +134,11 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,objects.githubusercontent.com,🚀 节点选择'
 - 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'

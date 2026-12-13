@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇨🇳台 · 3 节点 · 2026-12-13 10:51
+# 按国家拆分 · 🇨🇳台 · 3 节点 · 2026-12-13 20:08
 
 'port': 7890
 'socks-port': 7891
@@ -7,27 +7,30 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇨🇳台 TW Taipei 511ms #251'
-  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+- 'name': '🇨🇳台 TW SanchongDistrict 275ms #01'
+  'server': 'a54ge.df6h451rh.xin'
   'port': 443
-  'server': '103.115.109.49'
+  'type': 'anytls'
+  'password': '0324fbc29561'
+  'udp': true
   'skip-cert-verify': true
-  'sni': 't.me'
-  'type': 'hysteria2'
-- 'name': '🇨🇳台 TW Taipei 515ms #254'
-  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+- 'name': '🇨🇳台 TW Taichung 969ms #22'
+  'server': 'er8u54dh.df6h451rh.xin'
   'port': 443
-  'server': '160.187.100.109'
+  'type': 'anytls'
+  'password': '2902c46c8493'
+  'udp': true
+  'sni': 'px.ads.linkedin.com'
   'skip-cert-verify': true
-  'sni': 'vpn-tw-002.fastervpn.world'
-  'type': 'hysteria2'
-- 'name': '🇨🇳台 TW Taipei 564ms #273'
-  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+- 'name': '🇨🇳台 TW Hsinchu 1239ms #32'
+  'server': 'mfjh645drfj1dr6j5.df6h451rh.xin'
   'port': 443
-  'server': 'vpn-tw-002.fastervpn.world'
+  'type': 'anytls'
+  'password': '0324fbc29561'
+  'client-fingerprint': 'chrome'
+  'udp': true
+  'sni': 'px.ads.linkedin.com'
   'skip-cert-verify': true
-  'sni': 'whatsapp.com'
-  'type': 'hysteria2'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -35,18 +38,17 @@
   - '♻️ 自动选择'
   - '⚡ 低延迟'
   - '🔒 加密节点'
-  - '⚠️ 明文代理'
   - '🇨🇳 台湾池'
   - 'DIRECT'
-  - '🇨🇳台 TW Taipei 511ms #251'
-  - '🇨🇳台 TW Taipei 515ms #254'
-  - '🇨🇳台 TW Taipei 564ms #273'
+  - '🇨🇳台 TW SanchongDistrict 275ms #01'
+  - '🇨🇳台 TW Taichung 969ms #22'
+  - '🇨🇳台 TW Hsinchu 1239ms #32'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW Taipei 511ms #251'
-  - '🇨🇳台 TW Taipei 515ms #254'
-  - '🇨🇳台 TW Taipei 564ms #273'
+  - '🇨🇳台 TW SanchongDistrict 275ms #01'
+  - '🇨🇳台 TW Taichung 969ms #22'
+  - '🇨🇳台 TW Hsinchu 1239ms #32'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -55,9 +57,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW Taipei 511ms #251'
-  - '🇨🇳台 TW Taipei 515ms #254'
-  - '🇨🇳台 TW Taipei 564ms #273'
+  - '🇨🇳台 TW SanchongDistrict 275ms #01'
+  - '🇨🇳台 TW Taichung 969ms #22'
+  - '🇨🇳台 TW Hsinchu 1239ms #32'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -66,9 +68,9 @@
 - 'name': '🇨🇳 台湾池'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW Taipei 511ms #251'
-  - '🇨🇳台 TW Taipei 515ms #254'
-  - '🇨🇳台 TW Taipei 564ms #273'
+  - '🇨🇳台 TW SanchongDistrict 275ms #01'
+  - '🇨🇳台 TW Taichung 969ms #22'
+  - '🇨🇳台 TW Hsinchu 1239ms #32'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -78,15 +80,15 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇨🇳台 TW Taipei 511ms #251'
-  - '🇨🇳台 TW Taipei 515ms #254'
-  - '🇨🇳台 TW Taipei 564ms #273'
+  - '🇨🇳台 TW SanchongDistrict 275ms #01'
+  - '🇨🇳台 TW Taichung 969ms #22'
+  - '🇨🇳台 TW Hsinchu 1239ms #32'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW Taipei 511ms #251'
-  - '🇨🇳台 TW Taipei 515ms #254'
-  - '🇨🇳台 TW Taipei 564ms #273'
+  - '🇨🇳台 TW SanchongDistrict 275ms #01'
+  - '🇨🇳台 TW Taichung 969ms #22'
+  - '🇨🇳台 TW Hsinchu 1239ms #32'
   'url': 'https://www.openai.com/cdn-cgi/trace'
   'interval': 180
   'tolerance': 50
@@ -112,9 +114,16 @@
 'rules':
 - 'DOMAIN-SUFFIX,openai.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,api.openai.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
 - 'DOMAIN-KEYWORD,telegram,📲 电报消息'
@@ -124,6 +133,11 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,objects.githubusercontent.com,🚀 节点选择'
 - 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'
