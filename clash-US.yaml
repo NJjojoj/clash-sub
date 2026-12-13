@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇺🇸 · 72 节点 · 2026-12-13 01:02
+# 按国家拆分 · 🇺🇸 · 14 节点 · 2026-12-13 17:26
 
 'port': 7890
 'socks-port': 7891
@@ -7,906 +7,153 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🇺🇸 US NewYork 38ms #02'
-  'password': 'eDfN7SODQceIOmIAbtJJtK'
-  'port': 443
-  'server': '198.98.53.130'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇺🇸 US Reston 44ms #05'
-  'password': 'pKEW8JPByTVTLtM'
-  'port': 4444
-  'server': '15.204.247.244'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇺🇸 US Reston 46ms #06'
-  'password': 'FoOiGlkAA9yPEGP'
-  'port': 7307
-  'server': '15.204.246.132'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇺🇸 US Reston 47ms #07'
-  'password': 'Y6R9pAtvxxzmGC'
-  'port': 8888
-  'server': '15.204.246.107'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇺🇸 US Reston 52ms #09'
-  'password': 'kDWvXYZoTBcGkC4'
-  'port': 8881
-  'server': '15.204.246.108'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇺🇸 US Reston 56ms #10'
-  'password': 'lGqs95QkFHo2NV'
-  'port': 5498
-  'server': '15.204.246.111'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇺🇸 US Chicago 58ms #11'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '38.128.66.32'
-  'type': 'ss'
-- 'client-fingerprint': 'chrome'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇺🇸 US Chicago 78ms #14'
-  'network': 'tcp'
-  'port': 16016
-  'reality-opts':
-    'public-key': 'k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0'
-    'short-id': '48050fab'
-  'server': '67.220.73.204'
-  'servername': 'www.apple.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': '814bd064-544d-4255-a070-5705c03f6da9'
-- 'client-fingerprint': 'chrome'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇺🇸 US NorthBergen 80ms #15'
-  'network': 'tcp'
-  'port': 28190
-  'reality-opts':
-    'public-key': 'ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno'
-    'short-id': ''
-  'server': '159.89.87.21'
-  'servername': 'aws.amazon.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': '14c80e0e-f7ce-4991-94fc-99a1db4a9b1e'
-- 'client-fingerprint': 'safari'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇺🇸 US NewYork 84ms #17'
-  'network': 'tcp'
-  'port': 443
-  'reality-opts':
-    'public-key': 'LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8'
-    'short-id': '472c65f5eb2cec18'
-  'server': '38.125.120.177'
-  'servername': 'www.apple.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': '58c71bfc-ec29-4b4a-b255-b32d9bc4b125'
-- 'client-fingerprint': 'chrome'
-  'name': '🇺🇸 US NewYork 84ms #18'
-  'network': 'tcp'
-  'port': 27393
-  'reality-opts':
-    'public-key': 'QNCSQOamj8nmYHLUNfsQ9ZhwexU5eGUW3TiNGzCxl3w'
-    'short-id': 'a827c5c49e9bcf48'
-  'server': '199.195.254.136'
-  'servername': 'www.apple.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': 'a3d18bab-1760-4002-8d81-41cb3b9fa77a'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇺🇸 US Atlanta 85ms #20'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '149.40.57.134'
-  'type': 'ss'
-- 'client-fingerprint': 'chrome'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇺🇸 US Charlottesville 91ms #21'
-  'network': 'tcp'
-  'port': 443
-  'reality-opts':
-    'public-key': 'Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc'
-    'short-id': ''
-  'server': '47.253.226.114'
-  'servername': 'www.cloudflare.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': '055a1ce8-2a16-4a0d-a2c2-22826c9b2413'
-- 'client-fingerprint': 'chrome'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇺🇸 US Secaucus 91ms #22'
-  'network': 'tcp'
-  'port': 443
-  'reality-opts':
-    'public-key': '8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To'
-    'short-id': 'a3a578ab'
-  'server': '185.95.231.156'
-  'servername': 'www.apple.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': '1f8cf47a-b66a-4916-979f-26edfcf44eea'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇺🇸 US Miami 128ms #32'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '38.91.107.188'
-  'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇺🇸 US LosAngeles 133ms #35'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '23.150.152.38'
-  'type': 'ss'
-- 'name': '🇺🇸 US Durham 145ms #37'
-  'type': 'http'
-  'server': '162.217.114.50'
-  'port': 443
-  'tls': true
+- 'name': '🇺🇸 US Buffalo 629ms #07'
+  'server': '172.245.106.236'
+  'port': 52080
+  'type': 'vmess'
+  'uuid': '069b590d-895b-4707-bf71-7c204c3f6e77'
+  'alterId': 0
+  'cipher': 'auto'
+  'tls': false
+  'alpn':
+  - ''
   'skip-cert-verify': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇺🇸 US SantaClara 155ms #38'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '137.184.89.151'
-  'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇺🇸 US Reston 156ms #39'
-  'password': 'kDWvXYZoTBcGkC4'
-  'port': 8882
-  'server': '15.204.233.41'
-  'type': 'ss'
+  'network': 'http'
+  'http-opts':
+    'method': 'GET'
+    'path':
+    - '/x'
+    'headers':
+      'Host':
+      - 'down-cdn.dingtalk.com'
   'udp': true
-- 'cipher': 'aes-128-gcm'
-  'name': '🇺🇸 US Phoenix 165ms #43'
-  'password': 'shadowsocks'
-  'port': 443
-  'server': '173.244.56.6'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇺🇸 US Reston 165ms #44'
-  'password': 'pKEW8JPByTVTLtM'
-  'port': 4444
-  'server': '15.204.247.206'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-128-gcm'
-  'name': '🇺🇸 US Phoenix 171ms #45'
-  'password': 'shadowsocks'
-  'port': 443
-  'server': '173.244.56.9'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🇺🇸 US SantaClara 192ms #62'
-  'password': 'ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu'
-  'port': 42878
-  'server': '23.230.52.119'
-  'type': 'ss'
-- 'name': '🇺🇸 US LosAngeles 200ms #68'
-  'server': 'u2.y29o.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': '4507fa10-4fca-4cb8-aee5-2179c9379ef0'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'u2.y29o.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/7JCNrYdyH1JXmb7BlELm'
-    'host': 'u2.y29o.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US ElkGroveVillage 222ms #138'
-  'server': 's5.huangshang.hidns.co'
-  'port': 443
-  'type': 'vless'
-  'uuid': '5f58b3f5-e785-4d4f-8090-69b7780b5464'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 's5.huangshang.hidns.co'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/WDMA3B0FCV2VBmPsG2pT88pEi1'
-    'host': 's5.huangshang.hidns.co'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US ElkGroveVillage 241ms #157'
-  'server': 'm3.taipei101.cv'
-  'port': 443
-  'type': 'vless'
-  'uuid': '5f58b3f5-e785-4d4f-8090-69b7780b5464'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'm3.taipei101.cv'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/WDMA3B0FCV2VBmPsG2pT88pEi1'
-    'host': 'm3.taipei101.cv'
-    'mode': 'auto'
-  'udp': true
-- 'client-fingerprint': 'chrome'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇺🇸 US Minkler 252ms #158'
-  'network': 'tcp'
-  'port': 443
-  'reality-opts':
-    'public-key': 'SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs'
-    'short-id': '896f52ba2cfca903'
-  'server': '47.251.108.158'
-  'servername': 'www.cloudflare.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': '975fc322-6e38-434b-a53c-d39fed49b9a9'
-- 'name': '🇺🇸 US NewYork 255ms #161'
-  'server': 'r2.xxd-8.ccwu.cc'
-  'port': 443
-  'type': 'vless'
-  'uuid': '0f82ba4b-3a55-468d-bb89-ec2e25e21699'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'r2.xxd-8.ccwu.cc'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/n62obVJjMAsZQoBeO7w'
-    'host': 'r2.xxd-8.ccwu.cc'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US NewYork 255ms #162'
-  'server': 's3.taiwan-3.ccwu.cc'
-  'port': 443
-  'type': 'vless'
-  'uuid': '0f82ba4b-3a55-468d-bb89-ec2e25e21699'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 's3.taiwan-3.ccwu.cc'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/n62obVJjMAsZQoBeO7w'
-    'host': 's3.taiwan-3.ccwu.cc'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US ElkGroveVillage 261ms #163'
-  'server': 's8.huangshang.hidns.co'
-  'port': 443
-  'type': 'vless'
-  'uuid': '5f58b3f5-e785-4d4f-8090-69b7780b5464'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 's8.huangshang.hidns.co'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/WDMA3B0FCV2VBmPsG2pT88pEi1'
-    'host': 's8.huangshang.hidns.co'
-    'mode': 'auto'
-  'udp': true
-- 'client-fingerprint': 'chrome'
-  'name': '🇺🇸 US LosAngeles 268ms #165'
-  'network': 'raw'
-  'port': 443
-  'reality-opts':
-    'public-key': 'QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw'
-    'short-id': '85338d3f6157600a'
-  'server': '142.111.17.243'
-  'servername': 'www.microsoft.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': 'a0cbcae7-53b0-5972-a140-c896694207c2'
-- 'client-fingerprint': 'chrome'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇺🇸 US NewYork 278ms #172'
-  'network': 'tcp'
-  'port': 443
-  'reality-opts':
-    'public-key': 'e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg'
-    'short-id': 'c39cc7310a'
-  'server': 'leviko-us9606.shopingggg.ir'
-  'servername': 'yahoo.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': 'd65cc14c-f53f-4fe2-b262-97856601319c'
-- 'cipher': 'rc4-md5'
-  'name': '🇺🇸 US Chicago 284ms #176'
-  'password': '14fFPrbezE3HDZzsMOr6'
-  'port': 8080
-  'server': '138.199.42.68'
-  'type': 'ss'
-  'udp': true
-- 'name': '🇺🇸 US ElkGroveVillage 284ms #177'
-  'server': 'h7.y3o.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': '5f58b3f5-e785-4d4f-8090-69b7780b5464'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'h7.y3o.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/WDMA3B0FCV2VBmPsG2pT88pEi1'
-    'host': 'h7.y3o.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US NewYork 290ms #178'
-  'server': 's0.taiwan-3.ccwu.cc'
-  'port': 443
-  'type': 'vless'
-  'uuid': '7f7170aa-567b-49d6-af23-9b9eec82a0bb'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 's0.taiwan-3.ccwu.cc'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/n62obVJjMAsZQoBeO7w'
-    'host': 's0.taiwan-3.ccwu.cc'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US ElkGroveVillage 296ms #184'
-  'server': 'v8.x99999999x-i.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': '5f58b3f5-e785-4d4f-8090-69b7780b5464'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'v8.x99999999x-i.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/WDMA3B0FCV2VBmPsG2pT88pEi1'
-    'host': 'v8.x99999999x-i.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US ElkGroveVillage 305ms #190'
-  'server': 'b2.000097x.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': '5f58b3f5-e785-4d4f-8090-69b7780b5464'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'b2.000097x.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/WDMA3B0FCV2VBmPsG2pT88pEi1'
-    'host': 'b2.000097x.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US LosAngeles 312ms #191'
-  'server': '179.254.94.184'
-  'port': 8443
-  'type': 'hysteria2'
-  'password': '0b396097d052915ef304b40d2bda6a2d'
-  'auth': '0b396097d052915ef304b40d2bda6a2d'
-  'sni': '179.254.94.184'
-  'skip-cert-verify': true
-  'udp': true
-- 'name': '🇺🇸 US ElkGroveVillage 314ms #193'
-  'server': 'v9.x99999999x-i.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': '5f58b3f5-e785-4d4f-8090-69b7780b5464'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'v9.x99999999x-i.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/WDMA3B0FCV2VBmPsG2pT88pEi1'
-    'host': 'v9.x99999999x-i.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US LosAngeles 317ms #196'
+- 'name': '🇺🇸 US Ashburn 746ms #11'
   'type': 'http'
-  'server': '138.199.35.214'
-  'port': 9002
+  'server': '35.233.232.48'
+  'port': 443
   'tls': true
+  'sni': '35.233.232.48'
   'skip-cert-verify': true
-- 'name': '🇺🇸 US ElkGroveVillage 319ms #197'
-  'server': 's2.huangshang.hidns.co'
-  'port': 443
-  'type': 'vless'
-  'uuid': '5f58b3f5-e785-4d4f-8090-69b7780b5464'
-  'tls': true
+- 'name': '🇺🇸 US SanJose 759ms #12'
+  'server': '198.247.70.193'
+  'port': 33556
+  'type': 'tuic'
+  'password': 'alvin9999.com'
+  'uuid': '4aa8b639-21ab-45df-acf3-1b9f9a605e35'
+  'sni': 'quick2.634570.xyz'
+  'skip-cert-verify': true
   'alpn':
-  - 'http/1.1'
-  'servername': 's2.huangshang.hidns.co'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/WDMA3B0FCV2VBmPsG2pT88pEi1'
-    'host': 's2.huangshang.hidns.co'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US ElkGroveVillage 320ms #199'
-  'server': 'b8.000097x.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': '5f58b3f5-e785-4d4f-8090-69b7780b5464'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'b8.000097x.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/WDMA3B0FCV2VBmPsG2pT88pEi1'
-    'host': 'b8.000097x.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US LosAngeles 322ms #200'
+  - 'h3'
+  'disable-sni': false
+  'reduce-rtt': false
+  'request-timeout': 0
+  'udp-relay-mode': 'native'
+  'congestion-controller': 'bbr'
+- 'name': '🇺🇸 US LosAngeles 958ms #17'
   'type': 'http'
-  'server': '138.199.35.206'
+  'server': '138.199.35.216'
   'port': 9002
   'username': 'null'
   'password': 'null'
   'tls': true
   'skip-cert-verify': true
-- 'name': '🇺🇸 US ElkGroveVillage 331ms #205'
-  'server': 'r1.0000888.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': '116f751f-7c98-4186-a6be-56e78694c5f2'
+- 'name': '🇺🇸 US LosAngeles 965ms #18'
+  'type': 'http'
+  'server': '138.199.35.216'
+  'port': 9002
+  'username': 'null'
+  'password': 'None'
   'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'r1.0000888.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/wdt9SVZlWv6Yk8xQ2Htpy'
-    'host': 'r1.0000888.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US NewYork 338ms #214'
-  'server': 's1.taiwan-3.ccwu.cc'
-  'port': 443
-  'type': 'vless'
-  'uuid': '0f82ba4b-3a55-468d-bb89-ec2e25e21699'
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 1222ms #22'
+  'type': 'http'
+  'server': '138.199.35.195'
+  'port': 9002
+  'username': 'null'
+  'password': 'null'
   'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 's1.taiwan-3.ccwu.cc'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/n62obVJjMAsZQoBeO7w'
-    'host': 's1.taiwan-3.ccwu.cc'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US ElkGroveVillage 339ms #219'
-  'server': 'y7.0000097x.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': '116f751f-7c98-4186-a6be-56e78694c5f2'
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 1284ms #24'
+  'type': 'http'
+  'server': '138.199.35.217'
+  'port': 9002
+  'username': 'null'
+  'password': 'null'
   'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'y7.0000097x.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/wdt9SVZlWv6Yk8xQ2Htpy'
-    'host': 'y7.0000097x.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US ElkGroveVillage 341ms #228'
-  'server': 'h9.y3o.kdns.fr'
+  'sni': '138.199.35.217'
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US SanJose 1772ms #35'
+  'type': 'http'
+  'server': '38.28.185.166'
   'port': 443
-  'type': 'vless'
-  'uuid': '5f58b3f5-e785-4d4f-8090-69b7780b5464'
   'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'h9.y3o.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/WDMA3B0FCV2VBmPsG2pT88pEi1'
-    'host': 'h9.y3o.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US ElkGroveVillage 342ms #230'
-  'server': 'r7.0000888.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': '116f751f-7c98-4186-a6be-56e78694c5f2'
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 1967ms #37'
+  'type': 'http'
+  'server': '138.199.35.196'
+  'port': 9002
   'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'r7.0000888.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/wdt9SVZlWv6Yk8xQ2Htpy'
-    'host': 'r7.0000888.kdns.fr'
-    'mode': 'auto'
-  'udp': true
+  'sni': '138.199.35.196'
+  'skip-cert-verify': true
 - 'alpn':
   - 'h3'
-  'congestion-controller': 'bbr'
-  'disable-sni': false
-  'name': '🇺🇸 US SanJose 343ms #234'
-  'password': 'alvin9999.com'
-  'port': 33556
-  'reduce-rtt': false
-  'request-timeout': 0
-  'server': '198.247.70.193'
+  'auth-str': 'dongtaiwang.com'
+  'auth_str': 'dongtaiwang.com'
+  'down': 55
+  'name': '🇺🇸 US SanJose 2052ms #38'
+  'port': 11008
+  'protocol': 'udp'
+  'server': '38.6.222.132'
   'skip-cert-verify': true
-  'sni': 'quick2.634570.xyz'
-  'type': 'tuic'
-  'udp-relay-mode': 'native'
-  'uuid': '4aa8b639-21ab-45df-acf3-1b9f9a605e35'
-- 'name': '🇺🇸 US Buffalo 356ms #241'
-  'server': 't6.iran.xyz.ci'
-  'port': 443
-  'type': 'vless'
-  'uuid': '9f0ae76a-6afb-4ac4-b545-1a25f01d594e'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 't6.iran.xyz.ci'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/FFgiB9ysBc3lhy3G4OSbb2Z9DxA'
-    'host': 't6.iran.xyz.ci'
-    'mode': 'auto'
+  'sni': 'bing.com'
+  'type': 'hysteria'
   'udp': true
-- 'name': '🇺🇸 US ElkGroveVillage 357ms #242'
-  'server': 'm1.taipei101.cv'
-  'port': 443
-  'type': 'vless'
-  'uuid': '5f58b3f5-e785-4d4f-8090-69b7780b5464'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'm1.taipei101.cv'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/WDMA3B0FCV2VBmPsG2pT88pEi1'
-    'host': 'm1.taipei101.cv'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US LosAngeles 357ms #243'
-  'type': 'vless'
-  'server': '179.254.94.184'
-  'port': 443
-  'uuid': '2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60'
-  'flow': 'xtls-rprx-vision'
-  'udp': true
-  'tls': true
-  'client-fingerprint': 'random'
-  'servername': 'www.bing.com'
-  'reality-opts':
-    'public-key': 'q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc'
-    'short-id': 'e6052385636f0700'
-- 'name': '🇺🇸 US ElkGroveVillage 358ms #245'
-  'server': 'r2.0000888.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': '116f751f-7c98-4186-a6be-56e78694c5f2'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'r2.0000888.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/wdt9SVZlWv6Yk8xQ2Htpy'
-    'host': 'r2.0000888.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US ElkGroveVillage 370ms #249'
-  'server': 'b1.060237fe-e25f-4b24-826e-2f536bc29147.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': '116f751f-7c98-4186-a6be-56e78694c5f2'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'b1.060237fe-e25f-4b24-826e-2f536bc29147.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/wdt9SVZlWv6Yk8xQ2Htpy'
-    'host': 'b1.060237fe-e25f-4b24-826e-2f536bc29147.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US ElkGroveVillage 390ms #262'
-  'server': 'y0.0000097x.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': '116f751f-7c98-4186-a6be-56e78694c5f2'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'y0.0000097x.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/wdt9SVZlWv6Yk8xQ2Htpy'
-    'host': 'y0.0000097x.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US ElkGroveVillage 393ms #267'
-  'server': 'u8.0000xx.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': '116f751f-7c98-4186-a6be-56e78694c5f2'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'u8.0000xx.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/wdt9SVZlWv6Yk8xQ2Htpy'
-    'host': 'u8.0000xx.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US LosAngeles 405ms #273'
-  'server': 'd2.20260922-7.ccwu.cc'
-  'port': 443
-  'type': 'vless'
-  'uuid': '4507fa10-4fca-4cb8-aee5-2179c9379ef0'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'd2.20260922-7.ccwu.cc'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/7JCNrYdyH1JXmb7BlELm'
-    'host': 'd2.20260922-7.ccwu.cc'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US ElkGroveVillage 415ms #278'
-  'server': 'f4.04444444.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': '116f751f-7c98-4186-a6be-56e78694c5f2'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'f4.04444444.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/wdt9SVZlWv6Yk8xQ2Htpy'
-    'host': 'f4.04444444.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US SanJose 416ms #279'
+  'up': 11
+- 'name': '🇺🇸 US LosAngeles 2124ms #40'
   'type': 'http'
-  'server': '137.175.22.85'
+  'server': '138.199.35.202'
+  'port': 9002
+  'username': 'null'
+  'password': 'null'
+  'tls': true
+  'sni': '138.199.35.202'
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US SanJose 2174ms #41'
+  'type': 'http'
+  'server': '38.28.185.247'
   'port': 443
   'tls': true
   'skip-cert-verify': true
-- 'name': '🇺🇸 US ElkGroveVillage 417ms #281'
-  'server': 'g3.0000p.kdns.fr'
+- 'alpn':
+  - 'h3'
+  'auth-str': 'dongtaiwang.com'
+  'auth_str': 'dongtaiwang.com'
+  'down': 55
+  'name': '🇺🇸 US SanJose 2354ms #47'
+  'port': 20022
+  'protocol': 'udp'
+  'server': '137.175.82.41'
+  'skip-cert-verify': true
+  'sni': 'bing.com'
+  'type': 'hysteria'
+  'udp': true
+  'up': 11
+- 'type': 'vless'
+  'name': '🇺🇸 US SulphurSprings 2393ms #48'
+  'server': '188.164.248.143'
   'port': 443
-  'type': 'vless'
-  'uuid': '116f751f-7c98-4186-a6be-56e78694c5f2'
+  'uuid': '49788819-8727-41dc-8b9d-221e45e8ef3c'
+  'udp': true
   'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'g3.0000p.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/wdt9SVZlWv6Yk8xQ2Htpy'
-    'host': 'g3.0000p.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'client-fingerprint': 'random'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇺🇸 US LosAngeles 424ms #285'
-  'network': 'tcp'
-  'port': 443
-  'reality-opts':
-    'public-key': 'MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0'
-    'short-id': 'c5265be9bcd5c30c'
-  'server': '186.244.245.117'
-  'servername': 'gateway.icloud.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': '753c69a3-c2c5-42fc-b212-d65be44eff11'
-- 'name': '🇺🇸 US ElkGroveVillage 424ms #286'
-  'server': 'f7.04444444.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': '116f751f-7c98-4186-a6be-56e78694c5f2'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'f7.04444444.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/wdt9SVZlWv6Yk8xQ2Htpy'
-    'host': 'f7.04444444.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'client-fingerprint': 'chrome'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇺🇸 US SantaClara 442ms #292'
-  'network': 'tcp'
-  'port': 443
-  'reality-opts':
-    'public-key': 'H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8'
-    'short-id': ''
-  'server': '47.251.25.74'
-  'servername': 'www.amazon.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': '18805ff3-b420-45de-af18-93be14024ae8'
-- 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🇺🇸 US Dallas 450ms #294'
-  'password': '6yzcGxLalx0T'
-  'port': 443
-  'server': 'leviko-us0525.shopingggg.ir'
-  'type': 'ss'
-  'udp': true
-- 'client-fingerprint': 'firefox'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇺🇸 US LosAngeles 479ms #307'
-  'network': 'tcp'
-  'port': 443
-  'reality-opts':
-    'public-key': 'MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0'
-    'short-id': 'c5265be9bcd5c30c'
-  'server': 'clash.zehh.de5.net'
-  'servername': 'gateway.icloud.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': '753c69a3-c2c5-42fc-b212-d65be44eff11'
-- 'name': '🇺🇸 US ElkGroveVillage 483ms #310'
-  'server': 'r2.000000803.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': '116f751f-7c98-4186-a6be-56e78694c5f2'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'r2.000000803.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/wdt9SVZlWv6Yk8xQ2Htpy'
-    'host': 'r2.000000803.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US LosAngeles 487ms #313'
-  'server': 'u6.y29o.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': '4507fa10-4fca-4cb8-aee5-2179c9379ef0'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'u6.y29o.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/7JCNrYdyH1JXmb7BlELm'
-    'host': 'u6.y29o.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US NewYork 503ms #319'
-  'server': 'r2.xxd-8.ccwu.cc'
-  'port': 443
-  'type': 'vless'
-  'uuid': '7f7170aa-567b-49d6-af23-9b9eec82a0bb'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'r2.xxd-8.ccwu.cc'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/n62obVJjMAsZQoBeO7w'
-    'host': 'r2.xxd-8.ccwu.cc'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US ElkGroveVillage 548ms #329'
-  'server': 'r8.000000803.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': '116f751f-7c98-4186-a6be-56e78694c5f2'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'r8.000000803.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/wdt9SVZlWv6Yk8xQ2Htpy'
-    'host': 'r8.000000803.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US Dallas 557ms #331'
-  'server': 't4.000oo.kdns.fr'
-  'port': 443
-  'type': 'vless'
-  'uuid': 'cdadc682-9df7-430e-98be-783e2ca69e1d'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 't4.000oo.kdns.fr'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/W57AJg5JgeeXFs547gb2fitct'
-    'host': 't4.000oo.kdns.fr'
-    'mode': 'auto'
-  'udp': true
-- 'name': '🇺🇸 US ElkGroveVillage 611ms #341'
-  'server': 'v7.taipei1.xyz.ci'
-  'port': 443
-  'type': 'vless'
-  'uuid': '5f58b3f5-e785-4d4f-8090-69b7780b5464'
-  'tls': true
-  'alpn':
-  - 'http/1.1'
-  'servername': 'v7.taipei1.xyz.ci'
-  'client-fingerprint': 'android'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/WDMA3B0FCV2VBmPsG2pT88pEi1'
-    'host': 'v7.taipei1.xyz.ci'
-    'mode': 'auto'
-  'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇺🇸 US Reston 649ms #347'
-  'password': 'faBAoD54k87UJG7'
-  'port': 2375
-  'server': '15.204.247.124'
-  'type': 'ss'
-  'udp': true
+  'servername': 'youtube-user1980ai.894565.xyz'
+  'sni': 'youtube-user1980ai.894565.xyz'
+  'skip-cert-verify': false
+  'client-fingerprint': 'chrome'
+  'network': 'ws'
+  'ws-opts':
+    'path': '/youtube-user1980ai'
+    'headers':
+      'Host': 'youtube-user1980ai.894565.xyz'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -917,145 +164,19 @@
   - '⚠️ 明文代理'
   - '🇺🇸 美国池'
   - 'DIRECT'
-  - '🇺🇸 US NewYork 38ms #02'
-  - '🇺🇸 US Reston 44ms #05'
-  - '🇺🇸 US Reston 46ms #06'
-  - '🇺🇸 US Reston 47ms #07'
-  - '🇺🇸 US Reston 52ms #09'
-  - '🇺🇸 US Reston 56ms #10'
-  - '🇺🇸 US Chicago 58ms #11'
-  - '🇺🇸 US Chicago 78ms #14'
-  - '🇺🇸 US NorthBergen 80ms #15'
-  - '🇺🇸 US NewYork 84ms #17'
-  - '🇺🇸 US NewYork 84ms #18'
-  - '🇺🇸 US Atlanta 85ms #20'
-  - '🇺🇸 US Charlottesville 91ms #21'
-  - '🇺🇸 US Secaucus 91ms #22'
-  - '🇺🇸 US Miami 128ms #32'
-  - '🇺🇸 US LosAngeles 133ms #35'
-  - '🇺🇸 US SantaClara 155ms #38'
-  - '🇺🇸 US Reston 156ms #39'
-  - '🇺🇸 US Phoenix 165ms #43'
-  - '🇺🇸 US Reston 165ms #44'
-  - '🇺🇸 US Phoenix 171ms #45'
-  - '🇺🇸 US SantaClara 192ms #62'
-  - '🇺🇸 US LosAngeles 200ms #68'
-  - '🇺🇸 US ElkGroveVillage 222ms #138'
-  - '🇺🇸 US ElkGroveVillage 241ms #157'
-  - '🇺🇸 US Minkler 252ms #158'
-  - '🇺🇸 US NewYork 255ms #161'
-  - '🇺🇸 US NewYork 255ms #162'
-  - '🇺🇸 US ElkGroveVillage 261ms #163'
-  - '🇺🇸 US LosAngeles 268ms #165'
-  - '🇺🇸 US NewYork 278ms #172'
-  - '🇺🇸 US Chicago 284ms #176'
-  - '🇺🇸 US ElkGroveVillage 284ms #177'
-  - '🇺🇸 US NewYork 290ms #178'
-  - '🇺🇸 US ElkGroveVillage 296ms #184'
-  - '🇺🇸 US ElkGroveVillage 305ms #190'
-  - '🇺🇸 US LosAngeles 312ms #191'
-  - '🇺🇸 US ElkGroveVillage 314ms #193'
-  - '🇺🇸 US ElkGroveVillage 319ms #197'
-  - '🇺🇸 US ElkGroveVillage 320ms #199'
-  - '🇺🇸 US ElkGroveVillage 331ms #205'
-  - '🇺🇸 US NewYork 338ms #214'
-  - '🇺🇸 US ElkGroveVillage 339ms #219'
-  - '🇺🇸 US ElkGroveVillage 341ms #228'
-  - '🇺🇸 US ElkGroveVillage 342ms #230'
-  - '🇺🇸 US SanJose 343ms #234'
-  - '🇺🇸 US Buffalo 356ms #241'
-  - '🇺🇸 US ElkGroveVillage 357ms #242'
-  - '🇺🇸 US LosAngeles 357ms #243'
-  - '🇺🇸 US ElkGroveVillage 358ms #245'
-  - '🇺🇸 US ElkGroveVillage 370ms #249'
-  - '🇺🇸 US ElkGroveVillage 390ms #262'
-  - '🇺🇸 US ElkGroveVillage 393ms #267'
-  - '🇺🇸 US LosAngeles 405ms #273'
-  - '🇺🇸 US ElkGroveVillage 415ms #278'
-  - '🇺🇸 US ElkGroveVillage 417ms #281'
-  - '🇺🇸 US LosAngeles 424ms #285'
-  - '🇺🇸 US ElkGroveVillage 424ms #286'
-  - '🇺🇸 US SantaClara 442ms #292'
-  - '🇺🇸 US Dallas 450ms #294'
-  - '🇺🇸 US LosAngeles 479ms #307'
-  - '🇺🇸 US ElkGroveVillage 483ms #310'
-  - '🇺🇸 US LosAngeles 487ms #313'
-  - '🇺🇸 US NewYork 503ms #319'
-  - '🇺🇸 US ElkGroveVillage 548ms #329'
-  - '🇺🇸 US Dallas 557ms #331'
-  - '🇺🇸 US ElkGroveVillage 611ms #341'
-  - '🇺🇸 US Reston 649ms #347'
+  - '🇺🇸 US Buffalo 629ms #07'
+  - '🇺🇸 US SanJose 759ms #12'
+  - '🇺🇸 US SanJose 2052ms #38'
+  - '🇺🇸 US SanJose 2354ms #47'
+  - '🇺🇸 US SulphurSprings 2393ms #48'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇺🇸 US NewYork 38ms #02'
-  - '🇺🇸 US Reston 44ms #05'
-  - '🇺🇸 US Reston 46ms #06'
-  - '🇺🇸 US Reston 47ms #07'
-  - '🇺🇸 US Reston 52ms #09'
-  - '🇺🇸 US Reston 56ms #10'
-  - '🇺🇸 US Chicago 58ms #11'
-  - '🇺🇸 US Chicago 78ms #14'
-  - '🇺🇸 US NorthBergen 80ms #15'
-  - '🇺🇸 US NewYork 84ms #17'
-  - '🇺🇸 US NewYork 84ms #18'
-  - '🇺🇸 US Atlanta 85ms #20'
-  - '🇺🇸 US Charlottesville 91ms #21'
-  - '🇺🇸 US Secaucus 91ms #22'
-  - '🇺🇸 US Miami 128ms #32'
-  - '🇺🇸 US LosAngeles 133ms #35'
-  - '🇺🇸 US SantaClara 155ms #38'
-  - '🇺🇸 US Reston 156ms #39'
-  - '🇺🇸 US Phoenix 165ms #43'
-  - '🇺🇸 US Reston 165ms #44'
-  - '🇺🇸 US Phoenix 171ms #45'
-  - '🇺🇸 US SantaClara 192ms #62'
-  - '🇺🇸 US LosAngeles 200ms #68'
-  - '🇺🇸 US ElkGroveVillage 222ms #138'
-  - '🇺🇸 US ElkGroveVillage 241ms #157'
-  - '🇺🇸 US Minkler 252ms #158'
-  - '🇺🇸 US NewYork 255ms #161'
-  - '🇺🇸 US NewYork 255ms #162'
-  - '🇺🇸 US ElkGroveVillage 261ms #163'
-  - '🇺🇸 US LosAngeles 268ms #165'
-  - '🇺🇸 US NewYork 278ms #172'
-  - '🇺🇸 US Chicago 284ms #176'
-  - '🇺🇸 US ElkGroveVillage 284ms #177'
-  - '🇺🇸 US NewYork 290ms #178'
-  - '🇺🇸 US ElkGroveVillage 296ms #184'
-  - '🇺🇸 US ElkGroveVillage 305ms #190'
-  - '🇺🇸 US LosAngeles 312ms #191'
-  - '🇺🇸 US ElkGroveVillage 314ms #193'
-  - '🇺🇸 US ElkGroveVillage 319ms #197'
-  - '🇺🇸 US ElkGroveVillage 320ms #199'
-  - '🇺🇸 US ElkGroveVillage 331ms #205'
-  - '🇺🇸 US NewYork 338ms #214'
-  - '🇺🇸 US ElkGroveVillage 339ms #219'
-  - '🇺🇸 US ElkGroveVillage 341ms #228'
-  - '🇺🇸 US ElkGroveVillage 342ms #230'
-  - '🇺🇸 US SanJose 343ms #234'
-  - '🇺🇸 US Buffalo 356ms #241'
-  - '🇺🇸 US ElkGroveVillage 357ms #242'
-  - '🇺🇸 US LosAngeles 357ms #243'
-  - '🇺🇸 US ElkGroveVillage 358ms #245'
-  - '🇺🇸 US ElkGroveVillage 370ms #249'
-  - '🇺🇸 US ElkGroveVillage 390ms #262'
-  - '🇺🇸 US ElkGroveVillage 393ms #267'
-  - '🇺🇸 US LosAngeles 405ms #273'
-  - '🇺🇸 US ElkGroveVillage 415ms #278'
-  - '🇺🇸 US ElkGroveVillage 417ms #281'
-  - '🇺🇸 US LosAngeles 424ms #285'
-  - '🇺🇸 US ElkGroveVillage 424ms #286'
-  - '🇺🇸 US SantaClara 442ms #292'
-  - '🇺🇸 US Dallas 450ms #294'
-  - '🇺🇸 US LosAngeles 479ms #307'
-  - '🇺🇸 US ElkGroveVillage 483ms #310'
-  - '🇺🇸 US LosAngeles 487ms #313'
-  - '🇺🇸 US NewYork 503ms #319'
-  - '🇺🇸 US ElkGroveVillage 548ms #329'
-  - '🇺🇸 US Dallas 557ms #331'
-  - '🇺🇸 US ElkGroveVillage 611ms #341'
-  - '🇺🇸 US Reston 649ms #347'
+  - '🇺🇸 US Buffalo 629ms #07'
+  - '🇺🇸 US SanJose 759ms #12'
+  - '🇺🇸 US SanJose 2052ms #38'
+  - '🇺🇸 US SanJose 2354ms #47'
+  - '🇺🇸 US SulphurSprings 2393ms #48'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -1064,18 +185,11 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇺🇸 US NewYork 38ms #02'
-  - '🇺🇸 US Reston 44ms #05'
-  - '🇺🇸 US Reston 46ms #06'
-  - '🇺🇸 US Reston 47ms #07'
-  - '🇺🇸 US Reston 52ms #09'
-  - '🇺🇸 US Reston 56ms #10'
-  - '🇺🇸 US Chicago 58ms #11'
-  - '🇺🇸 US Chicago 78ms #14'
-  - '🇺🇸 US NorthBergen 80ms #15'
-  - '🇺🇸 US NewYork 84ms #17'
-  - '🇺🇸 US NewYork 84ms #18'
-  - '🇺🇸 US Atlanta 85ms #20'
+  - '🇺🇸 US Buffalo 629ms #07'
+  - '🇺🇸 US SanJose 759ms #12'
+  - '🇺🇸 US SanJose 2052ms #38'
+  - '🇺🇸 US SanJose 2354ms #47'
+  - '🇺🇸 US SulphurSprings 2393ms #48'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -1084,78 +198,20 @@
 - 'name': '🇺🇸 美国池'
   'type': 'url-test'
   'proxies':
-  - '🇺🇸 US NewYork 38ms #02'
-  - '🇺🇸 US Reston 44ms #05'
-  - '🇺🇸 US Reston 46ms #06'
-  - '🇺🇸 US Reston 47ms #07'
-  - '🇺🇸 US Reston 52ms #09'
-  - '🇺🇸 US Reston 56ms #10'
-  - '🇺🇸 US Chicago 58ms #11'
-  - '🇺🇸 US Chicago 78ms #14'
-  - '🇺🇸 US NorthBergen 80ms #15'
-  - '🇺🇸 US NewYork 84ms #17'
-  - '🇺🇸 US NewYork 84ms #18'
-  - '🇺🇸 US Atlanta 85ms #20'
-  - '🇺🇸 US Charlottesville 91ms #21'
-  - '🇺🇸 US Secaucus 91ms #22'
-  - '🇺🇸 US Miami 128ms #32'
-  - '🇺🇸 US LosAngeles 133ms #35'
-  - '🇺🇸 US Durham 145ms #37'
-  - '🇺🇸 US SantaClara 155ms #38'
-  - '🇺🇸 US Reston 156ms #39'
-  - '🇺🇸 US Phoenix 165ms #43'
-  - '🇺🇸 US Reston 165ms #44'
-  - '🇺🇸 US Phoenix 171ms #45'
-  - '🇺🇸 US SantaClara 192ms #62'
-  - '🇺🇸 US LosAngeles 200ms #68'
-  - '🇺🇸 US ElkGroveVillage 222ms #138'
-  - '🇺🇸 US ElkGroveVillage 241ms #157'
-  - '🇺🇸 US Minkler 252ms #158'
-  - '🇺🇸 US NewYork 255ms #161'
-  - '🇺🇸 US NewYork 255ms #162'
-  - '🇺🇸 US ElkGroveVillage 261ms #163'
-  - '🇺🇸 US LosAngeles 268ms #165'
-  - '🇺🇸 US NewYork 278ms #172'
-  - '🇺🇸 US Chicago 284ms #176'
-  - '🇺🇸 US ElkGroveVillage 284ms #177'
-  - '🇺🇸 US NewYork 290ms #178'
-  - '🇺🇸 US ElkGroveVillage 296ms #184'
-  - '🇺🇸 US ElkGroveVillage 305ms #190'
-  - '🇺🇸 US LosAngeles 312ms #191'
-  - '🇺🇸 US ElkGroveVillage 314ms #193'
-  - '🇺🇸 US LosAngeles 317ms #196'
-  - '🇺🇸 US ElkGroveVillage 319ms #197'
-  - '🇺🇸 US ElkGroveVillage 320ms #199'
-  - '🇺🇸 US LosAngeles 322ms #200'
-  - '🇺🇸 US ElkGroveVillage 331ms #205'
-  - '🇺🇸 US NewYork 338ms #214'
-  - '🇺🇸 US ElkGroveVillage 339ms #219'
-  - '🇺🇸 US ElkGroveVillage 341ms #228'
-  - '🇺🇸 US ElkGroveVillage 342ms #230'
-  - '🇺🇸 US SanJose 343ms #234'
-  - '🇺🇸 US Buffalo 356ms #241'
-  - '🇺🇸 US ElkGroveVillage 357ms #242'
-  - '🇺🇸 US LosAngeles 357ms #243'
-  - '🇺🇸 US ElkGroveVillage 358ms #245'
-  - '🇺🇸 US ElkGroveVillage 370ms #249'
-  - '🇺🇸 US ElkGroveVillage 390ms #262'
-  - '🇺🇸 US ElkGroveVillage 393ms #267'
-  - '🇺🇸 US LosAngeles 405ms #273'
-  - '🇺🇸 US ElkGroveVillage 415ms #278'
-  - '🇺🇸 US SanJose 416ms #279'
-  - '🇺🇸 US ElkGroveVillage 417ms #281'
-  - '🇺🇸 US LosAngeles 424ms #285'
-  - '🇺🇸 US ElkGroveVillage 424ms #286'
-  - '🇺🇸 US SantaClara 442ms #292'
-  - '🇺🇸 US Dallas 450ms #294'
-  - '🇺🇸 US LosAngeles 479ms #307'
-  - '🇺🇸 US ElkGroveVillage 483ms #310'
-  - '🇺🇸 US LosAngeles 487ms #313'
-  - '🇺🇸 US NewYork 503ms #319'
-  - '🇺🇸 US ElkGroveVillage 548ms #329'
-  - '🇺🇸 US Dallas 557ms #331'
-  - '🇺🇸 US ElkGroveVillage 611ms #341'
-  - '🇺🇸 US Reston 649ms #347'
+  - '🇺🇸 US Buffalo 629ms #07'
+  - '🇺🇸 US Ashburn 746ms #11'
+  - '🇺🇸 US SanJose 759ms #12'
+  - '🇺🇸 US LosAngeles 958ms #17'
+  - '🇺🇸 US LosAngeles 965ms #18'
+  - '🇺🇸 US LosAngeles 1222ms #22'
+  - '🇺🇸 US LosAngeles 1284ms #24'
+  - '🇺🇸 US SanJose 1772ms #35'
+  - '🇺🇸 US LosAngeles 1967ms #37'
+  - '🇺🇸 US SanJose 2052ms #38'
+  - '🇺🇸 US LosAngeles 2124ms #40'
+  - '🇺🇸 US SanJose 2174ms #41'
+  - '🇺🇸 US SanJose 2354ms #47'
+  - '🇺🇸 US SulphurSprings 2393ms #48'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -1165,145 +221,32 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇺🇸 US NewYork 38ms #02'
-  - '🇺🇸 US Reston 44ms #05'
-  - '🇺🇸 US Reston 46ms #06'
-  - '🇺🇸 US Reston 47ms #07'
-  - '🇺🇸 US Reston 52ms #09'
-  - '🇺🇸 US Reston 56ms #10'
-  - '🇺🇸 US Chicago 58ms #11'
-  - '🇺🇸 US Chicago 78ms #14'
-  - '🇺🇸 US NorthBergen 80ms #15'
-  - '🇺🇸 US NewYork 84ms #17'
-  - '🇺🇸 US NewYork 84ms #18'
-  - '🇺🇸 US Atlanta 85ms #20'
-  - '🇺🇸 US Charlottesville 91ms #21'
-  - '🇺🇸 US Secaucus 91ms #22'
-  - '🇺🇸 US Miami 128ms #32'
-  - '🇺🇸 US LosAngeles 133ms #35'
-  - '🇺🇸 US SantaClara 155ms #38'
-  - '🇺🇸 US Reston 156ms #39'
-  - '🇺🇸 US Phoenix 165ms #43'
-  - '🇺🇸 US Reston 165ms #44'
-  - '🇺🇸 US Phoenix 171ms #45'
-  - '🇺🇸 US SantaClara 192ms #62'
-  - '🇺🇸 US LosAngeles 200ms #68'
-  - '🇺🇸 US ElkGroveVillage 222ms #138'
-  - '🇺🇸 US ElkGroveVillage 241ms #157'
-  - '🇺🇸 US Minkler 252ms #158'
-  - '🇺🇸 US NewYork 255ms #161'
-  - '🇺🇸 US NewYork 255ms #162'
-  - '🇺🇸 US ElkGroveVillage 261ms #163'
-  - '🇺🇸 US LosAngeles 268ms #165'
-  - '🇺🇸 US NewYork 278ms #172'
-  - '🇺🇸 US Chicago 284ms #176'
-  - '🇺🇸 US ElkGroveVillage 284ms #177'
-  - '🇺🇸 US NewYork 290ms #178'
-  - '🇺🇸 US ElkGroveVillage 296ms #184'
-  - '🇺🇸 US ElkGroveVillage 305ms #190'
-  - '🇺🇸 US LosAngeles 312ms #191'
-  - '🇺🇸 US ElkGroveVillage 314ms #193'
-  - '🇺🇸 US ElkGroveVillage 319ms #197'
-  - '🇺🇸 US ElkGroveVillage 320ms #199'
-  - '🇺🇸 US ElkGroveVillage 331ms #205'
-  - '🇺🇸 US NewYork 338ms #214'
-  - '🇺🇸 US ElkGroveVillage 339ms #219'
-  - '🇺🇸 US ElkGroveVillage 341ms #228'
-  - '🇺🇸 US ElkGroveVillage 342ms #230'
-  - '🇺🇸 US SanJose 343ms #234'
-  - '🇺🇸 US Buffalo 356ms #241'
-  - '🇺🇸 US ElkGroveVillage 357ms #242'
-  - '🇺🇸 US LosAngeles 357ms #243'
-  - '🇺🇸 US ElkGroveVillage 358ms #245'
-  - '🇺🇸 US ElkGroveVillage 370ms #249'
-  - '🇺🇸 US ElkGroveVillage 390ms #262'
-  - '🇺🇸 US ElkGroveVillage 393ms #267'
-  - '🇺🇸 US LosAngeles 405ms #273'
-  - '🇺🇸 US ElkGroveVillage 415ms #278'
-  - '🇺🇸 US ElkGroveVillage 417ms #281'
-  - '🇺🇸 US LosAngeles 424ms #285'
-  - '🇺🇸 US ElkGroveVillage 424ms #286'
-  - '🇺🇸 US SantaClara 442ms #292'
-  - '🇺🇸 US Dallas 450ms #294'
-  - '🇺🇸 US LosAngeles 479ms #307'
-  - '🇺🇸 US ElkGroveVillage 483ms #310'
-  - '🇺🇸 US LosAngeles 487ms #313'
-  - '🇺🇸 US NewYork 503ms #319'
-  - '🇺🇸 US ElkGroveVillage 548ms #329'
-  - '🇺🇸 US Dallas 557ms #331'
-  - '🇺🇸 US ElkGroveVillage 611ms #341'
-  - '🇺🇸 US Reston 649ms #347'
+  - '🇺🇸 US Buffalo 629ms #07'
+  - '🇺🇸 US SanJose 759ms #12'
+  - '🇺🇸 US SanJose 2052ms #38'
+  - '🇺🇸 US SanJose 2354ms #47'
+  - '🇺🇸 US SulphurSprings 2393ms #48'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇺🇸 US Durham 145ms #37'
-  - '🇺🇸 US LosAngeles 317ms #196'
-  - '🇺🇸 US LosAngeles 322ms #200'
-  - '🇺🇸 US SanJose 416ms #279'
+  - '🇺🇸 US Ashburn 746ms #11'
+  - '🇺🇸 US LosAngeles 958ms #17'
+  - '🇺🇸 US LosAngeles 965ms #18'
+  - '🇺🇸 US LosAngeles 1222ms #22'
+  - '🇺🇸 US LosAngeles 1284ms #24'
+  - '🇺🇸 US SanJose 1772ms #35'
+  - '🇺🇸 US LosAngeles 1967ms #37'
+  - '🇺🇸 US LosAngeles 2124ms #40'
+  - '🇺🇸 US SanJose 2174ms #41'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies':
-  - '🇺🇸 US NewYork 38ms #02'
-  - '🇺🇸 US Reston 44ms #05'
-  - '🇺🇸 US Reston 46ms #06'
-  - '🇺🇸 US Reston 47ms #07'
-  - '🇺🇸 US Reston 52ms #09'
-  - '🇺🇸 US Reston 56ms #10'
-  - '🇺🇸 US Chicago 58ms #11'
-  - '🇺🇸 US Chicago 78ms #14'
-  - '🇺🇸 US NorthBergen 80ms #15'
-  - '🇺🇸 US NewYork 84ms #17'
-  - '🇺🇸 US NewYork 84ms #18'
-  - '🇺🇸 US Atlanta 85ms #20'
-  - '🇺🇸 US Charlottesville 91ms #21'
-  - '🇺🇸 US Secaucus 91ms #22'
-  - '🇺🇸 US Miami 128ms #32'
-  - '🇺🇸 US LosAngeles 133ms #35'
-  - '🇺🇸 US SantaClara 155ms #38'
-  - '🇺🇸 US Reston 156ms #39'
-  - '🇺🇸 US Phoenix 165ms #43'
-  - '🇺🇸 US Reston 165ms #44'
-  - '🇺🇸 US Phoenix 171ms #45'
-  - '🇺🇸 US SantaClara 192ms #62'
-  - '🇺🇸 US LosAngeles 200ms #68'
-  - '🇺🇸 US ElkGroveVillage 222ms #138'
-  - '🇺🇸 US ElkGroveVillage 241ms #157'
-  - '🇺🇸 US Minkler 252ms #158'
-  - '🇺🇸 US NewYork 255ms #161'
-  - '🇺🇸 US NewYork 255ms #162'
-  - '🇺🇸 US ElkGroveVillage 261ms #163'
-  - '🇺🇸 US LosAngeles 268ms #165'
-  - '🇺🇸 US NewYork 278ms #172'
-  - '🇺🇸 US Chicago 284ms #176'
-  - '🇺🇸 US ElkGroveVillage 284ms #177'
-  - '🇺🇸 US NewYork 290ms #178'
-  - '🇺🇸 US ElkGroveVillage 296ms #184'
-  - '🇺🇸 US ElkGroveVillage 305ms #190'
-  - '🇺🇸 US LosAngeles 312ms #191'
-  - '🇺🇸 US ElkGroveVillage 314ms #193'
-  - '🇺🇸 US ElkGroveVillage 319ms #197'
-  - '🇺🇸 US ElkGroveVillage 320ms #199'
-  - '🇺🇸 US ElkGroveVillage 331ms #205'
-  - '🇺🇸 US NewYork 338ms #214'
-  - '🇺🇸 US ElkGroveVillage 339ms #219'
-  - '🇺🇸 US ElkGroveVillage 341ms #228'
-  - '🇺🇸 US ElkGroveVillage 342ms #230'
-  - '🇺🇸 US SanJose 343ms #234'
-  - '🇺🇸 US Buffalo 356ms #241'
-  - '🇺🇸 US ElkGroveVillage 357ms #242'
-  - '🇺🇸 US LosAngeles 357ms #243'
-  - '🇺🇸 US ElkGroveVillage 358ms #245'
-  - '🇺🇸 US ElkGroveVillage 370ms #249'
-  - '🇺🇸 US ElkGroveVillage 390ms #262'
-  - '🇺🇸 US ElkGroveVillage 393ms #267'
-  - '🇺🇸 US LosAngeles 405ms #273'
-  - '🇺🇸 US ElkGroveVillage 415ms #278'
-  - '🇺🇸 US ElkGroveVillage 417ms #281'
-  - '🇺🇸 US LosAngeles 424ms #285'
-  - '🇺🇸 US ElkGroveVillage 424ms #286'
-  - '🇺🇸 US SantaClara 442ms #292'
-  - '🇺🇸 US Dallas 450ms #294'
+  - '🇺🇸 US Buffalo 629ms #07'
+  - '🇺🇸 US SanJose 759ms #12'
+  - '🇺🇸 US SanJose 2052ms #38'
+  - '🇺🇸 US SanJose 2354ms #47'
+  - '🇺🇸 US SulphurSprings 2393ms #48'
   'url': 'https://www.openai.com/cdn-cgi/trace'
   'interval': 180
   'tolerance': 50
