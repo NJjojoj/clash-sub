@@ -327,6 +327,62 @@ def build_groups(enc_names, plain_names, cc_names):
     return [g for g in groups if g.get("proxies")]
 
 
+def build_rules():
+    """分流规则：自上而下首个匹配生效，顺序即优先级。
+
+    AI 域名置顶走 🤖 AI 服务：Google/OpenAI/Anthropic 国内不可达，且必须排在
+    GEOIP,CN 之前——否则被 DNS 污染的域名解析到国内 IP 会误判直连而打不开。
+    紧随其后国内域名/IP/内网与 GitHub 国内镜像全部 DIRECT，保证国内连接不走代理。
+    """
+    return [
+        # 1) AI/模型 API：置顶走代理，国内直连打不开
+        "DOMAIN-SUFFIX,openai.com,🤖 AI 服务", "DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,api.openai.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务", "DOMAIN-SUFFIX,claude.ai,🤖 AI 服务",
+        "DOMAIN-SUFFIX,claude.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,aiplatform.googleapis.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,cursor.com,🤖 AI 服务", "DOMAIN-SUFFIX,x.ai,🤖 AI 服务",
+        "DOMAIN-SUFFIX,devin.ai,🤖 AI 服务", "DOMAIN-SUFFIX,devin.com,🤖 AI 服务",
+        # 2) 国内全部直连（AI 域名已置顶，不会被这里误伤）
+        "GEOIP,LAN,DIRECT,no-resolve", "GEOSITE,cn,DIRECT", "GEOIP,CN,DIRECT",
+        # 3) GitHub 国内镜像/加速域名直连：软件内置镜像落代理会绕远变慢，失效域名留着无害
+        "DOMAIN-SUFFIX,ghproxy.com,DIRECT", "DOMAIN-SUFFIX,gh-proxy.com,DIRECT",
+        "DOMAIN-SUFFIX,ghproxy.net,DIRECT", "DOMAIN-SUFFIX,ghproxy.link,DIRECT",
+        "DOMAIN-SUFFIX,ghfast.top,DIRECT", "DOMAIN-SUFFIX,ghproxy.homeboyc.cn,DIRECT",
+        "DOMAIN-SUFFIX,github.akams.cn,DIRECT", "DOMAIN-SUFFIX,gitmirror.com,DIRECT",
+        "DOMAIN-SUFFIX,gh.llkk.cc,DIRECT", "DOMAIN-SUFFIX,gitclone.com,DIRECT",
+        "DOMAIN-SUFFIX,bgithub.xyz,DIRECT", "DOMAIN-SUFFIX,kkgithub.com,DIRECT",
+        "DOMAIN-SUFFIX,github.ur1.fun,DIRECT", "DOMAIN-SUFFIX,git.bdnb.cn,DIRECT",
+        "DOMAIN-SUFFIX,gitee.com,DIRECT", "DOMAIN-SUFFIX,gitcode.com,DIRECT",
+        # 4) 国外域名按用途分流
+        "DOMAIN-KEYWORD,telegram,📲 电报消息", "DOMAIN-SUFFIX,t.me,📲 电报消息",
+        "DOMAIN-SUFFIX,youtube.com,🌍 国外媒体", "DOMAIN-SUFFIX,googlevideo.com,🌍 国外媒体",
+        "DOMAIN-SUFFIX,netflix.com,🌍 国外媒体", "DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体",
+        "DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体",
+        "DOMAIN-SUFFIX,reddit.com,🌍 国外媒体", "DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体",
+        "DOMAIN-SUFFIX,gitlab.com,🚀 节点选择",
+        "DOMAIN-SUFFIX,github.com,🐙 GitHub", "DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub",
+        "DOMAIN-SUFFIX,gist.github.com,🐙 GitHub", "DOMAIN-SUFFIX,github.io,🐙 GitHub",
+        "DOMAIN-SUFFIX,github.dev,🐙 GitHub", "DOMAIN-SUFFIX,githubassets.com,🐙 GitHub",
+        "DOMAIN-SUFFIX,docker.com,🚀 节点选择", "DOMAIN-SUFFIX,docker.io,🚀 节点选择",
+        "DOMAIN-SUFFIX,ghcr.io,🚀 节点选择", "DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择",
+        "DOMAIN-SUFFIX,nodejs.org,🚀 节点选择", "DOMAIN-SUFFIX,pypi.org,🚀 节点选择",
+        "DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择",
+        "DOMAIN-SUFFIX,huggingface.co,🚀 节点选择", "DOMAIN-SUFFIX,hf.co,🚀 节点选择",
+        "DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体", "DOMAIN-SUFFIX,discord.com,🌍 国外媒体",
+        "DOMAIN-SUFFIX,spotify.com,🌍 国外媒体", "DOMAIN-SUFFIX,steampowered.com,🚀 节点选择",
+        "DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择",
+        "DOMAIN-SUFFIX,google.com,🚀 节点选择", "DOMAIN-SUFFIX,gstatic.com,🚀 节点选择",
+        "DOMAIN-SUFFIX,googleapis.com,🚀 节点选择",
+        # 5) 兜底
+        "MATCH,🐟 漏网之鱼",
+    ]
+
+
 def validate(fn):
     """生成后自校验：mihomo -t 语法检查 + 关键结构检查。
     -t 遇到 GEOIP 规则会找 geoip.metadb，找不到就联网下载（会超时），
@@ -536,55 +592,7 @@ def main():
     enc = [p["name"] for p in out if p["type"] in ENC]
     plain = [p["name"] for p in out if p["type"] not in ENC]
 
-    rules = ["DOMAIN-SUFFIX,openai.com,🤖 AI 服务", "DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务",
-             "DOMAIN-SUFFIX,api.openai.com,🤖 AI 服务",
-             "DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务", "DOMAIN-SUFFIX,claude.ai,🤖 AI 服务",
-             "DOMAIN-SUFFIX,claude.com,🤖 AI 服务",
-             # Google 系 AI：gemini.google.com / aistudio.google.com 实测国内直连 12s 超时
-             # （此前设 DIRECT 是个 bug，表现为网页一直转圈打不开），必须走 AI 分组；
-             # 只有 API 端点 generativelanguage.googleapis.com 也走同一组，三处统一。
-             "DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务",
-             "DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务",
-             "DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务",
-             "DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务",
-             "DOMAIN-SUFFIX,cursor.com,🤖 AI 服务", "DOMAIN-SUFFIX,x.ai,🤖 AI 服务",
-             # Devin AI IDE（历史记录：之前无规则、误走漏网之鱼）
-             "DOMAIN-SUFFIX,devin.ai,🤖 AI 服务", "DOMAIN-SUFFIX,devin.com,🤖 AI 服务",
-             "DOMAIN-KEYWORD,telegram,📲 电报消息", "DOMAIN-SUFFIX,t.me,📲 电报消息",
-             "DOMAIN-SUFFIX,youtube.com,🌍 国外媒体", "DOMAIN-SUFFIX,googlevideo.com,🌍 国外媒体",
-             "DOMAIN-SUFFIX,netflix.com,🌍 国外媒体", "DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体",
-             "DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体",
-             "DOMAIN-SUFFIX,reddit.com,🌍 国外媒体", "DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体",
-             # 常被墙的开发/办公站点补全（不补会掉进 MATCH 漏网之鱼，靠运气）
-             "DOMAIN-SUFFIX,gitlab.com,🚀 节点选择",
-             # GitHub 主站与 raw / gist / pages / dev / assets 统一走 🐙 GitHub。
-             # 注意：软件内置的国内 GitHub 镜像域名在下面单独 DIRECT，避免被代理绕远拖慢。
-             "DOMAIN-SUFFIX,github.com,🐙 GitHub", "DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub",
-             "DOMAIN-SUFFIX,gist.github.com,🐙 GitHub", "DOMAIN-SUFFIX,github.io,🐙 GitHub",
-             "DOMAIN-SUFFIX,github.dev,🐙 GitHub", "DOMAIN-SUFFIX,githubassets.com,🐙 GitHub",
-             "DOMAIN-SUFFIX,docker.com,🚀 节点选择", "DOMAIN-SUFFIX,docker.io,🚀 节点选择",
-             "DOMAIN-SUFFIX,ghcr.io,🚀 节点选择", "DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择",
-             "DOMAIN-SUFFIX,nodejs.org,🚀 节点选择", "DOMAIN-SUFFIX,pypi.org,🚀 节点选择",
-             "DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择",
-             "DOMAIN-SUFFIX,huggingface.co,🚀 节点选择", "DOMAIN-SUFFIX,hf.co,🚀 节点选择",
-             "DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体", "DOMAIN-SUFFIX,discord.com,🌍 国外媒体",
-             "DOMAIN-SUFFIX,spotify.com,🌍 国外媒体", "DOMAIN-SUFFIX,steampowered.com,🚀 节点选择",
-             "DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择",
-             "DOMAIN-SUFFIX,google.com,🚀 节点选择", "DOMAIN-SUFFIX,gstatic.com,🚀 节点选择",
-             "DOMAIN-SUFFIX,googleapis.com,🚀 节点选择",
-             # 软件内置的 GitHub 国内镜像/加速域名必须直连：这些域名本身在国内，
-             # 落进 MATCH 会被代理绕一圈，下载反而变慢。失效域名留着无害。
-             "DOMAIN-SUFFIX,ghproxy.com,DIRECT", "DOMAIN-SUFFIX,gh-proxy.com,DIRECT",
-             "DOMAIN-SUFFIX,ghproxy.net,DIRECT", "DOMAIN-SUFFIX,ghproxy.link,DIRECT",
-             "DOMAIN-SUFFIX,ghfast.top,DIRECT", "DOMAIN-SUFFIX,ghproxy.homeboyc.cn,DIRECT",
-             "DOMAIN-SUFFIX,github.akams.cn,DIRECT", "DOMAIN-SUFFIX,gitmirror.com,DIRECT",
-             "DOMAIN-SUFFIX,gh.llkk.cc,DIRECT", "DOMAIN-SUFFIX,gitclone.com,DIRECT",
-             "DOMAIN-SUFFIX,bgithub.xyz,DIRECT", "DOMAIN-SUFFIX,kkgithub.com,DIRECT",
-             "DOMAIN-SUFFIX,github.ur1.fun,DIRECT", "DOMAIN-SUFFIX,git.bdnb.cn,DIRECT",
-             "DOMAIN-SUFFIX,gitee.com,DIRECT", "DOMAIN-SUFFIX,gitcode.com,DIRECT",
-             # 域名级国内直连：防 DNS 污染把国内域名解析到境外后误走代理（Geosite cn）
-             "GEOSITE,cn,DIRECT",
-             "GEOIP,LAN,DIRECT,no-resolve", "GEOIP,CN,DIRECT", "MATCH,🐟 漏网之鱼"]
+    rules = build_rules()
 
     today = time.strftime("%Y-%m-%d")
     os.makedirs(REPO, exist_ok=True)
@@ -611,8 +619,10 @@ def main():
     # 为什么不是纯按延迟取前 N：纯延迟排序会让近处的港/荷/意把名额吃满（实测 60 个里
     # NL 12 / DE 9 / IT 8 / HK 6），美国只剩 10 个、新加坡 1 个，AI 组排掉香港后就没有
     # 可用的美/新节点。加单国上限后每个国家都有代表，AI 组才挑得出货。
-    CURATED_N = 80
-    PER_CC_MAX = 12
+    # 2026-12-14 扩池：全量实测 359 个节点，原精选只留 80 个，大量已验证节点被浪费。
+    # 上限提到 160、单国 24；AI 组仍是 select 静态排序（台→日→新→美），不因扩池改变出口。
+    CURATED_N = 160
+    PER_CC_MAX = 24
     name2cc = {n: cc for cc, ns in cc_names.items() for n in ns}
     # AI 保底名额：Gemini 只有台/日/新出口稳定 200，美国出口一律 400「地区不支持」。
     # Actions 从美国探测时亚洲节点延迟 320ms+，纯按延迟排序会被欧美节点（9-289ms）全部挤出
