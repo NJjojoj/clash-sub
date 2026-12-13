@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-verified.yaml
 https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-full.yaml
 ```
 
-Clash Verge → 订阅 → 粘贴 → 启用即可。AI 服务（ChatGPT / Claude / Gemini / OpenAI API / Cursor / xAI / Devin）分流、国内直连（GEOSITE,cn）与 GitHub/Steam 分流规则由 `refresh.py` 直接生成在产物里，不依赖 Verge override 层。
+Clash Verge → 订阅 → 粘贴 → 启用即可。AI 服务（ChatGPT / Claude / Gemini / OpenAI API / Cursor / xAI / Devin）分流、GitHub 走 `🐙 GitHub` 低延迟组、软件内置的 GitHub 国内镜像域名直连（避免被代理拖慢）、国内直连（GEOSITE,cn）与 Steam 分流规则由 `refresh.py` 直接生成在产物里，不依赖 Verge override 层。
 
 **AI 服务组不含香港节点**：Google（Gemini 网页/API）、OpenAI、Anthropic 都对香港出口返回 `400 User location is not supported`，而港节点延迟最低、最容易被 url-test 选中，选中即失败。组内只保留 JP / TW / SG / US，按国家均衡取样各 15 个。
 

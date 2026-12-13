@@ -312,6 +312,15 @@ def build_groups(enc_names, plain_names, cc_names):
         return (cc_idx, _ms(name))
     ai = sorted(ai, key=_ai_key)
     groups.append({"name": "🤖 AI 服务", "type": "select", "proxies": ai})
+    # GitHub 单独分流：默认走低延迟池，避免和 AI 出口共用同一组后被手动切到日/新节点
+    # 拖慢拉仓库；节点不可用时仍可从组内切回主选择或 DIRECT。
+    gh = []
+    if fast:
+        gh.append("⚡ 低延迟")
+    gh += ["🚀 节点选择", "♻️ 自动选择"]
+    gh += [p for p in ("🇺🇸 美国池", "🇯🇵 日本池", "🇸🇬 新加坡池") if p in pools]
+    gh.append("DIRECT")
+    groups.append({"name": "🐙 GitHub", "type": "select", "proxies": gh})
     groups.append({"name": "🌍 国外媒体", "type": "select", "proxies": ["🚀 节点选择", "♻️ 自动选择", "DIRECT"]})
     groups.append({"name": "📲 电报消息", "type": "select", "proxies": ["🚀 节点选择", "♻️ 自动选择", "DIRECT"]})
     groups.append({"name": "🐟 漏网之鱼", "type": "select", "proxies": ["🚀 节点选择", "DIRECT"]})
@@ -547,8 +556,12 @@ def main():
              "DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体",
              "DOMAIN-SUFFIX,reddit.com,🌍 国外媒体", "DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体",
              # 常被墙的开发/办公站点补全（不补会掉进 MATCH 漏网之鱼，靠运气）
-             "DOMAIN-SUFFIX,gitlab.com,🚀 节点选择", "DOMAIN-SUFFIX,gist.github.com,🚀 节点选择",
-             "DOMAIN-SUFFIX,github.io,🚀 节点选择", "DOMAIN-SUFFIX,githubusercontent.com,🚀 节点选择",
+             "DOMAIN-SUFFIX,gitlab.com,🚀 节点选择",
+             # GitHub 主站与 raw / gist / pages / dev / assets 统一走 🐙 GitHub。
+             # 注意：软件内置的国内 GitHub 镜像域名在下面单独 DIRECT，避免被代理绕远拖慢。
+             "DOMAIN-SUFFIX,github.com,🐙 GitHub", "DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub",
+             "DOMAIN-SUFFIX,gist.github.com,🐙 GitHub", "DOMAIN-SUFFIX,github.io,🐙 GitHub",
+             "DOMAIN-SUFFIX,github.dev,🐙 GitHub", "DOMAIN-SUFFIX,githubassets.com,🐙 GitHub",
              "DOMAIN-SUFFIX,docker.com,🚀 节点选择", "DOMAIN-SUFFIX,docker.io,🚀 节点选择",
              "DOMAIN-SUFFIX,ghcr.io,🚀 节点选择", "DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择",
              "DOMAIN-SUFFIX,nodejs.org,🚀 节点选择", "DOMAIN-SUFFIX,pypi.org,🚀 节点选择",
@@ -559,6 +572,16 @@ def main():
              "DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择",
              "DOMAIN-SUFFIX,google.com,🚀 节点选择", "DOMAIN-SUFFIX,gstatic.com,🚀 节点选择",
              "DOMAIN-SUFFIX,googleapis.com,🚀 节点选择",
+             # 软件内置的 GitHub 国内镜像/加速域名必须直连：这些域名本身在国内，
+             # 落进 MATCH 会被代理绕一圈，下载反而变慢。失效域名留着无害。
+             "DOMAIN-SUFFIX,ghproxy.com,DIRECT", "DOMAIN-SUFFIX,gh-proxy.com,DIRECT",
+             "DOMAIN-SUFFIX,ghproxy.net,DIRECT", "DOMAIN-SUFFIX,ghproxy.link,DIRECT",
+             "DOMAIN-SUFFIX,ghfast.top,DIRECT", "DOMAIN-SUFFIX,ghproxy.homeboyc.cn,DIRECT",
+             "DOMAIN-SUFFIX,github.akams.cn,DIRECT", "DOMAIN-SUFFIX,gitmirror.com,DIRECT",
+             "DOMAIN-SUFFIX,gh.llkk.cc,DIRECT", "DOMAIN-SUFFIX,gitclone.com,DIRECT",
+             "DOMAIN-SUFFIX,bgithub.xyz,DIRECT", "DOMAIN-SUFFIX,kkgithub.com,DIRECT",
+             "DOMAIN-SUFFIX,github.ur1.fun,DIRECT", "DOMAIN-SUFFIX,git.bdnb.cn,DIRECT",
+             "DOMAIN-SUFFIX,gitee.com,DIRECT", "DOMAIN-SUFFIX,gitcode.com,DIRECT",
              # 域名级国内直连：防 DNS 污染把国内域名解析到境外后误走代理（Geosite cn）
              "GEOSITE,cn,DIRECT",
              "GEOIP,LAN,DIRECT,no-resolve", "GEOIP,CN,DIRECT", "MATCH,🐟 漏网之鱼"]
@@ -619,8 +642,8 @@ def main():
     cur_cc = {cc: ns for cc, ns in cur_cc.items() if ns}
     main_fn = os.path.join(REPO, "clash-verified.yaml")
     dump_sub(main_fn, cur, [p["name"] for p in cur], [], cur_cc,
-             f"# 免费节点精选订阅 · {time.strftime('%Y-%m-%d %H:%M')}\n"
-             f"# 加密节点 {len(cur)} 个（按延迟精选）· 全量见 clash-full.yaml")
+             f"# 免费节点精选订阅 · AI 服务按地区优选（台→日→新→美）\n"
+             f"# 加密节点 {len(cur)} 个 · AI 出口固定 select（可手动切换）· GitHub 走 🐙 GitHub · 全量见 clash-full.yaml")
 
     # 按国家拆分
     cc_files = {}
