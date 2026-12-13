@@ -1,4 +1,4 @@
-# 按国家拆分 · LT · 5 节点 · 2026-12-12 07:59
+# 按国家拆分 · LT · 3 节点 · 2026-12-13 01:02
 
 'port': 7890
 'socks-port': 7891
@@ -8,46 +8,26 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-cfb'
-  'name': '🏴 LT Vilnius 326ms #116'
-  'password': 'M3t2ZEQcMGRWBjRa'
-  'port': 9011
+  'name': '🏴 LT Vilnius 268ms #166'
+  'password': 'qYEN5HX4JKeVCdEC'
+  'port': 9039
+  'server': '195.238.126.84'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-cfb'
+  'name': '🏴 LT Vilnius 269ms #167'
+  'password': 'mwgRg9hRq3b4Qnwb'
+  'port': 9068
   'server': '195.238.126.20'
   'type': 'ss'
   'udp': true
 - 'cipher': 'aes-256-cfb'
-  'name': '🏴 LT Vilnius 329ms #117'
-  'password': 'b8KkNDjEd5QqFyRm'
-  'port': 9002
+  'name': '🏴 LT Vilnius 274ms #168'
+  'password': '37Z4TFCYhfxcpc9Q'
+  'port': 9086
   'server': '195.238.126.20'
   'type': 'ss'
   'udp': true
-- 'cipher': 'aes-256-cfb'
-  'name': '🏴 LT Vilnius 334ms #120'
-  'password': 'Lp27rqyJq72bZsqX'
-  'port': 9045
-  'server': '195.238.126.20'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-cfb'
-  'name': '🏴 LT Vilnius 337ms #121'
-  'password': 'UkXRsXvR6buDMG2Y'
-  'port': 9001
-  'server': '195.238.126.20'
-  'type': 'ss'
-  'udp': true
-- 'name': '🏴 LT Vilnius 1053ms #256'
-  'type': 'vless'
-  'server': '45.15.179.54'
-  'port': 443
-  'uuid': '891f0db1-7a8c-40b5-9c47-39f540e12c64'
-  'udp': true
-  'network': 'tcp'
-  'tls': true
-  'servername': 'bdc5a0t.lt4.h1clayd.click'
-  'client-fingerprint': 'firefox'
-  'reality-opts':
-    'public-key': 'I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo'
-    'short-id': '0b7a02ad3ef5b4e3'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -57,19 +37,15 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🏴 LT Vilnius 326ms #116'
-  - '🏴 LT Vilnius 329ms #117'
-  - '🏴 LT Vilnius 334ms #120'
-  - '🏴 LT Vilnius 337ms #121'
-  - '🏴 LT Vilnius 1053ms #256'
+  - '🏴 LT Vilnius 268ms #166'
+  - '🏴 LT Vilnius 269ms #167'
+  - '🏴 LT Vilnius 274ms #168'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🏴 LT Vilnius 326ms #116'
-  - '🏴 LT Vilnius 329ms #117'
-  - '🏴 LT Vilnius 334ms #120'
-  - '🏴 LT Vilnius 337ms #121'
-  - '🏴 LT Vilnius 1053ms #256'
+  - '🏴 LT Vilnius 268ms #166'
+  - '🏴 LT Vilnius 269ms #167'
+  - '🏴 LT Vilnius 274ms #168'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -78,11 +54,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🏴 LT Vilnius 326ms #116'
-  - '🏴 LT Vilnius 329ms #117'
-  - '🏴 LT Vilnius 334ms #120'
-  - '🏴 LT Vilnius 337ms #121'
-  - '🏴 LT Vilnius 1053ms #256'
+  - '🏴 LT Vilnius 268ms #166'
+  - '🏴 LT Vilnius 269ms #167'
+  - '🏴 LT Vilnius 274ms #168'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -92,11 +66,9 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🏴 LT Vilnius 326ms #116'
-  - '🏴 LT Vilnius 329ms #117'
-  - '🏴 LT Vilnius 334ms #120'
-  - '🏴 LT Vilnius 337ms #121'
-  - '🏴 LT Vilnius 1053ms #256'
+  - '🏴 LT Vilnius 268ms #166'
+  - '🏴 LT Vilnius 269ms #167'
+  - '🏴 LT Vilnius 274ms #168'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001

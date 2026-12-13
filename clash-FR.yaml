@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇫🇷 · 4 节点 · 2026-12-12 22:16
+# 按国家拆分 · 🇫🇷 · 17 节点 · 2026-12-13 01:02
 
 'port': 7890
 'socks-port': 7891
@@ -7,7 +7,79 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇫🇷 FR Gravelines 997ms #23'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇫🇷 FR Paris 199ms #65'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '167.17.64.22'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇫🇷 FR Paris 205ms #71'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '23.162.152.22'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇫🇷 FR Paris 205ms #72'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '38.109.228.110'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇫🇷 FR Paris 205ms #73'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '167.17.64.175'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇫🇷 FR Paris 206ms #74'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '167.17.64.27'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇫🇷 FR Paris 211ms #89'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '172.99.189.142'
+  'type': 'ss'
+- 'name': '🇫🇷 FR Paris 275ms #169'
+  'password': 'github.com/Alvin9999-newpac/fanqiang'
+  'port': 43115
+  'server': '62.210.147.2'
+  'skip-cert-verify': true
+  'sni': 'www.microsoft.com'
+  'type': 'hysteria2'
+- 'name': '🇫🇷 FR Paris 276ms #171'
+  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+  'port': 443
+  'server': '13.36.234.11'
+  'skip-cert-verify': true
+  'sni': 'vpn-fr-001.fastervpn.world'
+  'type': 'hysteria2'
+- 'name': '🇫🇷 FR Paris 278ms #173'
+  'password': 'dongtaiwang.com'
+  'port': 22000
+  'server': '62.210.124.146'
+  'skip-cert-verify': true
+  'sni': 'www.microsoft.com'
+  'type': 'hysteria2'
+- 'alpn':
+  - 'h2'
+  'client-fingerprint': 'chrome'
+  'grpc-opts':
+    'grpc-mode': 'gun'
+    'grpc-service-name': '3fa1cdac1830d911'
+  'name': '🇫🇷 FR Paris 302ms #188'
+  'network': 'grpc'
+  'port': 443
+  'server': '222.167.237.236'
+  'servername': 'tansy-crest.cdn.cachefleet.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': 'ec1df061-d747-4624-9bc6-439ddc5fa945'
+- 'name': '🇫🇷 FR Gravelines 366ms #246'
   'type': 'http'
   'server': '87.98.174.157'
   'port': 6103
@@ -15,31 +87,68 @@
   'password': 'null'
   'tls': true
   'skip-cert-verify': true
-- 'name': '🇫🇷 FR Gravelines 1705ms #40'
+- 'name': '🇫🇷 FR Gravelines 377ms #253'
   'port': 6103
   'server': '87.98.174.157'
   'skip-cert-verify': true
   'tls': true
   'type': 'http'
   'udp': true
-- 'name': '🇫🇷 FR Angers 1877ms #44'
+- 'name': '🇫🇷 FR Paris 390ms #261'
+  'server': '177.1.187.228'
+  'port': 8443
+  'type': 'vless'
+  'uuid': '9a97725d-12f6-4b67-9153-37d7130799f7'
+  'tls': true
+  'packet-encoding': 'xudp'
+  'flow': 'xtls-rprx-vision'
+  'reality-opts':
+    'public-key': '8QllTLlQlOvZ6K6gJX6uSlhXQ-4jkPa_EmNnPQ2yGVs'
+  'servername': 'partners.gosuslugi.ru'
+  'client-fingerprint': 'firefox'
+  'network': 'tcp'
+  'udp': true
+- 'name': '🇫🇷 FR Angers 406ms #274'
   'type': 'http'
   'server': '80.124.109.22'
   'port': 8090
   'tls': true
   'skip-cert-verify': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇫🇷 FR Paris 417ms #280'
+  'password': 'ySGkGhr2sKHV'
+  'port': 443
+  'server': 'leviko-fr4843.shopingggg.ir'
+  'type': 'ss'
+  'udp': true
 - 'alpn':
-  - 'h3'
-  'auth-str': 'dongtaiwang.com'
-  'down': '55 Mbps'
-  'name': '🇫🇷 FR Paris 3418ms #67'
-  'port': 24667
-  'protocol': 'udp'
-  'server': '62.210.70.191'
+  - 'http/1.1'
+  'name': '🇫🇷 FR Aulnay-sous-Bois 458ms #300'
+  'network': 'ws'
+  'password': '790c6741-ea40-4af2-99e5-8eaf193d8acc'
+  'port': 2053
+  'server': '159.69.25.32'
   'skip-cert-verify': true
-  'sni': 'bing.com'
-  'type': 'hysteria'
-  'up': '11 Mbps'
+  'sni': 'wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id'
+  'type': 'trojan'
+  'ws-opts':
+    'headers':
+      'Host': 'wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id'
+    'path': '/tr/xgIpW572ghv1vWk0aW9?ed=2560'
+- 'client-fingerprint': 'chrome'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇫🇷 FR Lauterbourg 703ms #358'
+  'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': '33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0'
+    'short-id': 'e6'
+  'server': '161.97.160.224'
+  'servername': 'passport.yandex.ru'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': 'b81b4d1b-7f20-48f1-82dc-d24bef898cab'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -49,11 +158,37 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇫🇷 FR Paris 3418ms #67'
+  - '🇫🇷 FR Paris 199ms #65'
+  - '🇫🇷 FR Paris 205ms #71'
+  - '🇫🇷 FR Paris 205ms #72'
+  - '🇫🇷 FR Paris 205ms #73'
+  - '🇫🇷 FR Paris 206ms #74'
+  - '🇫🇷 FR Paris 211ms #89'
+  - '🇫🇷 FR Paris 275ms #169'
+  - '🇫🇷 FR Paris 276ms #171'
+  - '🇫🇷 FR Paris 278ms #173'
+  - '🇫🇷 FR Paris 302ms #188'
+  - '🇫🇷 FR Paris 390ms #261'
+  - '🇫🇷 FR Paris 417ms #280'
+  - '🇫🇷 FR Aulnay-sous-Bois 458ms #300'
+  - '🇫🇷 FR Lauterbourg 703ms #358'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇫🇷 FR Paris 3418ms #67'
+  - '🇫🇷 FR Paris 199ms #65'
+  - '🇫🇷 FR Paris 205ms #71'
+  - '🇫🇷 FR Paris 205ms #72'
+  - '🇫🇷 FR Paris 205ms #73'
+  - '🇫🇷 FR Paris 206ms #74'
+  - '🇫🇷 FR Paris 211ms #89'
+  - '🇫🇷 FR Paris 275ms #169'
+  - '🇫🇷 FR Paris 276ms #171'
+  - '🇫🇷 FR Paris 278ms #173'
+  - '🇫🇷 FR Paris 302ms #188'
+  - '🇫🇷 FR Paris 390ms #261'
+  - '🇫🇷 FR Paris 417ms #280'
+  - '🇫🇷 FR Aulnay-sous-Bois 458ms #300'
+  - '🇫🇷 FR Lauterbourg 703ms #358'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -62,7 +197,18 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇫🇷 FR Paris 3418ms #67'
+  - '🇫🇷 FR Paris 199ms #65'
+  - '🇫🇷 FR Paris 205ms #71'
+  - '🇫🇷 FR Paris 205ms #72'
+  - '🇫🇷 FR Paris 205ms #73'
+  - '🇫🇷 FR Paris 206ms #74'
+  - '🇫🇷 FR Paris 211ms #89'
+  - '🇫🇷 FR Paris 275ms #169'
+  - '🇫🇷 FR Paris 276ms #171'
+  - '🇫🇷 FR Paris 278ms #173'
+  - '🇫🇷 FR Paris 302ms #188'
+  - '🇫🇷 FR Paris 390ms #261'
+  - '🇫🇷 FR Paris 417ms #280'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -72,14 +218,27 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇫🇷 FR Paris 3418ms #67'
+  - '🇫🇷 FR Paris 199ms #65'
+  - '🇫🇷 FR Paris 205ms #71'
+  - '🇫🇷 FR Paris 205ms #72'
+  - '🇫🇷 FR Paris 205ms #73'
+  - '🇫🇷 FR Paris 206ms #74'
+  - '🇫🇷 FR Paris 211ms #89'
+  - '🇫🇷 FR Paris 275ms #169'
+  - '🇫🇷 FR Paris 276ms #171'
+  - '🇫🇷 FR Paris 278ms #173'
+  - '🇫🇷 FR Paris 302ms #188'
+  - '🇫🇷 FR Paris 390ms #261'
+  - '🇫🇷 FR Paris 417ms #280'
+  - '🇫🇷 FR Aulnay-sous-Bois 458ms #300'
+  - '🇫🇷 FR Lauterbourg 703ms #358'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇫🇷 FR Gravelines 997ms #23'
-  - '🇫🇷 FR Gravelines 1705ms #40'
-  - '🇫🇷 FR Angers 1877ms #44'
+  - '🇫🇷 FR Gravelines 366ms #246'
+  - '🇫🇷 FR Gravelines 377ms #253'
+  - '🇫🇷 FR Angers 406ms #274'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001

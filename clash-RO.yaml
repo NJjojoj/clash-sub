@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇷🇴 · 2 节点 · 2026-12-12 07:59
+# 按国家拆分 · 🇷🇴 · 3 节点 · 2026-12-13 01:02
 
 'port': 7890
 'socks-port': 7891
@@ -7,17 +7,16 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇷🇴 RO Bucharest 609ms #210'
-  'password': 'None'
-  'port': 9002
-  'server': '193.176.84.24'
+- 'name': '🇷🇴 RO Bucharest 374ms #251'
+  'password': 'gf1:gfhysteria2024'
+  'port': 443
+  'server': '185.156.44.99'
   'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
+  'sni': 'css.rbxcdn.com'
+  'type': 'hysteria2'
 - 'client-fingerprint': 'chrome'
   'flow': 'xtls-rprx-vision'
-  'name': '🇷🇴 RO Bucharest 841ms #238'
+  'name': '🇷🇴 RO Bucharest 402ms #272'
   'network': 'tcp'
   'port': 443
   'reality-opts':
@@ -29,6 +28,14 @@
   'type': 'vless'
   'udp': true
   'uuid': 'd1a6a033-fdbd-46a6-a177-3370ba042b9f'
+- 'name': '🇷🇴 RO Bucharest 538ms #327'
+  'password': 'None'
+  'port': 9002
+  'server': '193.176.84.24'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'udp': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -38,11 +45,13 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇷🇴 RO Bucharest 841ms #238'
+  - '🇷🇴 RO Bucharest 374ms #251'
+  - '🇷🇴 RO Bucharest 402ms #272'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇷🇴 RO Bucharest 841ms #238'
+  - '🇷🇴 RO Bucharest 374ms #251'
+  - '🇷🇴 RO Bucharest 402ms #272'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -51,7 +60,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇷🇴 RO Bucharest 841ms #238'
+  - '🇷🇴 RO Bucharest 374ms #251'
+  - '🇷🇴 RO Bucharest 402ms #272'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -61,12 +71,13 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇷🇴 RO Bucharest 841ms #238'
+  - '🇷🇴 RO Bucharest 374ms #251'
+  - '🇷🇴 RO Bucharest 402ms #272'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇷🇴 RO Bucharest 609ms #210'
+  - '🇷🇴 RO Bucharest 538ms #327'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001

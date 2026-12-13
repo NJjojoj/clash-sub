@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇸🇬 · 13 节点 · 2026-12-12 07:59
+# 按国家拆分 · 🇸🇬 · 11 节点 · 2026-12-13 01:02
 
 'port': 7890
 'socks-port': 7891
@@ -7,62 +7,64 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'cipher': 'rc4-md5'
-  'name': '🇸🇬 SG Singapore 398ms #134'
-  'password': '14fFPrbezE3HDZzsMOr6'
-  'port': 8080
-  'server': '128.1.186.73'
-  'type': 'ss'
-  'udp': true
 - 'cipher': 'aes-256-gcm'
-  'name': '🇸🇬 SG Singapore 400ms #137'
+  'name': '🇸🇬 SG Singapore 455ms #297'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
-  'server': '149.88.106.73'
+  'server': '149.88.107.74'
   'type': 'ss'
-  'udp': true
 - 'cipher': 'aes-256-gcm'
-  'name': '🇸🇬 SG Singapore 401ms #138'
+  'name': '🇸🇬 SG Singapore 456ms #299'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '149.88.107.47'
   'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇸🇬 SG Singapore 461ms #303'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '149.88.106.74'
+  'type': 'ss'
 - 'cipher': '2022-blake3-aes-256-gcm'
-  'name': '🇸🇬 SG Singapore 407ms #139'
+  'name': '🇸🇬 SG Singapore 463ms #304'
   'password': 'sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA='
   'port': 14384
   'server': '129.150.59.74'
   'type': 'ss'
   'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇸🇬 SG Singapore 415ms #142'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '149.88.107.74'
+- 'cipher': 'rc4-md5'
+  'name': '🇸🇬 SG Singapore 465ms #305'
+  'password': '14fFPrbezE3HDZzsMOr6'
+  'port': 8080
+  'server': '68.183.227.4'
   'type': 'ss'
-- 'name': '🇸🇬 SG Singapore 604ms #207'
-  'password': 'sshs8_6481354771'
-  'port': 2087
-  'server': '86.38.247.109'
-  'skip-cert-verify': false
-  'sni': 'ul-singapore1.09vpn.com'
+  'udp': true
+- 'name': '🇸🇬 SG Singapore 677ms #349'
+  'server': '43.163.97.118'
+  'port': 8443
+  'type': 'vless'
+  'uuid': 'e64815c8-fb92-47aa-874c-fe34fa750ae7'
+  'tls': true
+  'packet-encoding': 'xudp'
+  'flow': 'xtls-rprx-vision'
+  'reality-opts':
+    'public-key': 'TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc'
+    'short-id': '0123456789abcdef'
+  'servername': 'www.apple.com'
+  'client-fingerprint': 'chrome'
+  'network': 'tcp'
+  'udp': true
+- 'name': '🇸🇬 SG Singapore 684ms #352'
+  'password': 'UX82473651'
+  'port': 443
+  'server': '45.135.228.80'
+  'skip-cert-verify': true
+  'sni': 'faithful-lemming.otter826.click'
   'type': 'trojan'
   'udp': true
-- 'alterId': 0
-  'cipher': 'auto'
-  'name': '🇸🇬 SG Singapore 607ms #209'
-  'network': 'tcp'
-  'port': 1270
-  'server': '149.88.107.51'
-  'servername': ''
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'vmess'
-  'udp': true
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-- 'client-fingerprint': 'firefox'
+- 'client-fingerprint': 'chrome'
   'flow': 'xtls-rprx-vision'
-  'name': '🇸🇬 SG Singapore 611ms #211'
+  'name': '🇸🇬 SG Singapore 686ms #353'
   'network': 'tcp'
   'port': 443
   'reality-opts':
@@ -74,58 +76,34 @@
   'type': 'vless'
   'udp': true
   'uuid': '08e8f802-15b1-4874-8ed5-724a869a359e'
-- 'alpn':
-  - 'h3'
-  'name': '🇸🇬 SG Singapore 624ms #216'
-  'password': 'ff7af332-575f-4078-b4cc-0c6945a90fa6'
-  'port': 443
-  'server': '66.90.116.144'
-  'sni': 'app.streamru30.net'
-  'tls': false
+- 'name': '🇸🇬 SG Singapore 700ms #357'
+  'password': 'f87376e17da040ed04c9665ce8972930'
+  'port': 50160
+  'server': '138.2.73.238'
+  'skip-cert-verify': true
+  'sni': '138.2.73.238'
   'type': 'hysteria2'
-- 'client-fingerprint': 'safari'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇸🇬 SG Singapore 710ms #360'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': 'leviko-sg9462.shopingggg.ir'
+  'type': 'ss'
+  'udp': true
+- 'client-fingerprint': 'chrome'
   'flow': 'xtls-rprx-vision'
-  'name': '🇸🇬 SG Singapore 628ms #218'
+  'name': '🇸🇬 SG Singapore 730ms #364'
   'network': 'tcp'
   'port': 443
   'reality-opts':
-    'public-key': 'lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI'
-    'short-id': '3694f3a8e358a29d'
-  'server': '66.90.116.135'
+    'public-key': '2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I'
+    'short-id': 'e148f71a25c7f167'
+  'server': '66.90.116.78'
   'servername': 'www.apple.com'
   'tls': true
   'type': 'vless'
   'udp': true
-  'uuid': '6b9aec02-7ea9-4760-bbfa-738341571e01'
-- 'name': '🇸🇬 SG Singapore 798ms #235'
-  'type': 'http'
-  'server': '66.42.49.247'
-  'port': 8443
-  'tls': true
-  'sni': '66.42.49.247'
-  'skip-cert-verify': true
-- 'type': 'vless'
-  'name': '🇸🇬 SG Singapore 1255ms #263'
-  'server': '170.114.52.2'
-  'port': 443
-  'uuid': 'b19c62cc-f2c2-4895-aee1-978a0f58f8c8'
-  'udp': true
-  'tls': true
-  'servername': 'matrix.phonicsindia.mobi'
-  'sni': 'matrix.phonicsindia.mobi'
-  'skip-cert-verify': false
-  'client-fingerprint': 'chrome'
-  'network': 'ws'
-  'ws-opts':
-    'path': '/'
-    'headers':
-      'Host': 'matrix.phonicsindia.mobi'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇸🇬 SG Singapore 1398ms #270'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '149.88.106.74'
-  'type': 'ss'
+  'uuid': '29fa207c-e157-4aac-b0fb-1eda28031788'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -136,33 +114,31 @@
   - '⚠️ 明文代理'
   - '🇸🇬 新加坡池'
   - 'DIRECT'
-  - '🇸🇬 SG Singapore 398ms #134'
-  - '🇸🇬 SG Singapore 400ms #137'
-  - '🇸🇬 SG Singapore 401ms #138'
-  - '🇸🇬 SG Singapore 407ms #139'
-  - '🇸🇬 SG Singapore 415ms #142'
-  - '🇸🇬 SG Singapore 604ms #207'
-  - '🇸🇬 SG Singapore 607ms #209'
-  - '🇸🇬 SG Singapore 611ms #211'
-  - '🇸🇬 SG Singapore 624ms #216'
-  - '🇸🇬 SG Singapore 628ms #218'
-  - '🇸🇬 SG Singapore 1255ms #263'
-  - '🇸🇬 SG Singapore 1398ms #270'
+  - '🇸🇬 SG Singapore 455ms #297'
+  - '🇸🇬 SG Singapore 456ms #299'
+  - '🇸🇬 SG Singapore 461ms #303'
+  - '🇸🇬 SG Singapore 463ms #304'
+  - '🇸🇬 SG Singapore 465ms #305'
+  - '🇸🇬 SG Singapore 677ms #349'
+  - '🇸🇬 SG Singapore 684ms #352'
+  - '🇸🇬 SG Singapore 686ms #353'
+  - '🇸🇬 SG Singapore 700ms #357'
+  - '🇸🇬 SG Singapore 710ms #360'
+  - '🇸🇬 SG Singapore 730ms #364'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇸🇬 SG Singapore 398ms #134'
-  - '🇸🇬 SG Singapore 400ms #137'
-  - '🇸🇬 SG Singapore 401ms #138'
-  - '🇸🇬 SG Singapore 407ms #139'
-  - '🇸🇬 SG Singapore 415ms #142'
-  - '🇸🇬 SG Singapore 604ms #207'
-  - '🇸🇬 SG Singapore 607ms #209'
-  - '🇸🇬 SG Singapore 611ms #211'
-  - '🇸🇬 SG Singapore 624ms #216'
-  - '🇸🇬 SG Singapore 628ms #218'
-  - '🇸🇬 SG Singapore 1255ms #263'
-  - '🇸🇬 SG Singapore 1398ms #270'
+  - '🇸🇬 SG Singapore 455ms #297'
+  - '🇸🇬 SG Singapore 456ms #299'
+  - '🇸🇬 SG Singapore 461ms #303'
+  - '🇸🇬 SG Singapore 463ms #304'
+  - '🇸🇬 SG Singapore 465ms #305'
+  - '🇸🇬 SG Singapore 677ms #349'
+  - '🇸🇬 SG Singapore 684ms #352'
+  - '🇸🇬 SG Singapore 686ms #353'
+  - '🇸🇬 SG Singapore 700ms #357'
+  - '🇸🇬 SG Singapore 710ms #360'
+  - '🇸🇬 SG Singapore 730ms #364'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -171,18 +147,17 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇸🇬 SG Singapore 398ms #134'
-  - '🇸🇬 SG Singapore 400ms #137'
-  - '🇸🇬 SG Singapore 401ms #138'
-  - '🇸🇬 SG Singapore 407ms #139'
-  - '🇸🇬 SG Singapore 415ms #142'
-  - '🇸🇬 SG Singapore 604ms #207'
-  - '🇸🇬 SG Singapore 607ms #209'
-  - '🇸🇬 SG Singapore 611ms #211'
-  - '🇸🇬 SG Singapore 624ms #216'
-  - '🇸🇬 SG Singapore 628ms #218'
-  - '🇸🇬 SG Singapore 1255ms #263'
-  - '🇸🇬 SG Singapore 1398ms #270'
+  - '🇸🇬 SG Singapore 455ms #297'
+  - '🇸🇬 SG Singapore 456ms #299'
+  - '🇸🇬 SG Singapore 461ms #303'
+  - '🇸🇬 SG Singapore 463ms #304'
+  - '🇸🇬 SG Singapore 465ms #305'
+  - '🇸🇬 SG Singapore 677ms #349'
+  - '🇸🇬 SG Singapore 684ms #352'
+  - '🇸🇬 SG Singapore 686ms #353'
+  - '🇸🇬 SG Singapore 700ms #357'
+  - '🇸🇬 SG Singapore 710ms #360'
+  - '🇸🇬 SG Singapore 730ms #364'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -191,19 +166,17 @@
 - 'name': '🇸🇬 新加坡池'
   'type': 'url-test'
   'proxies':
-  - '🇸🇬 SG Singapore 398ms #134'
-  - '🇸🇬 SG Singapore 400ms #137'
-  - '🇸🇬 SG Singapore 401ms #138'
-  - '🇸🇬 SG Singapore 407ms #139'
-  - '🇸🇬 SG Singapore 415ms #142'
-  - '🇸🇬 SG Singapore 604ms #207'
-  - '🇸🇬 SG Singapore 607ms #209'
-  - '🇸🇬 SG Singapore 611ms #211'
-  - '🇸🇬 SG Singapore 624ms #216'
-  - '🇸🇬 SG Singapore 628ms #218'
-  - '🇸🇬 SG Singapore 798ms #235'
-  - '🇸🇬 SG Singapore 1255ms #263'
-  - '🇸🇬 SG Singapore 1398ms #270'
+  - '🇸🇬 SG Singapore 455ms #297'
+  - '🇸🇬 SG Singapore 456ms #299'
+  - '🇸🇬 SG Singapore 461ms #303'
+  - '🇸🇬 SG Singapore 463ms #304'
+  - '🇸🇬 SG Singapore 465ms #305'
+  - '🇸🇬 SG Singapore 677ms #349'
+  - '🇸🇬 SG Singapore 684ms #352'
+  - '🇸🇬 SG Singapore 686ms #353'
+  - '🇸🇬 SG Singapore 700ms #357'
+  - '🇸🇬 SG Singapore 710ms #360'
+  - '🇸🇬 SG Singapore 730ms #364'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -213,38 +186,31 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇸🇬 SG Singapore 398ms #134'
-  - '🇸🇬 SG Singapore 400ms #137'
-  - '🇸🇬 SG Singapore 401ms #138'
-  - '🇸🇬 SG Singapore 407ms #139'
-  - '🇸🇬 SG Singapore 415ms #142'
-  - '🇸🇬 SG Singapore 604ms #207'
-  - '🇸🇬 SG Singapore 607ms #209'
-  - '🇸🇬 SG Singapore 611ms #211'
-  - '🇸🇬 SG Singapore 624ms #216'
-  - '🇸🇬 SG Singapore 628ms #218'
-  - '🇸🇬 SG Singapore 1255ms #263'
-  - '🇸🇬 SG Singapore 1398ms #270'
-- 'name': '⚠️ 明文代理'
-  'type': 'select'
-  'proxies':
-  - 'DIRECT'
-  - '🇸🇬 SG Singapore 798ms #235'
+  - '🇸🇬 SG Singapore 455ms #297'
+  - '🇸🇬 SG Singapore 456ms #299'
+  - '🇸🇬 SG Singapore 461ms #303'
+  - '🇸🇬 SG Singapore 463ms #304'
+  - '🇸🇬 SG Singapore 465ms #305'
+  - '🇸🇬 SG Singapore 677ms #349'
+  - '🇸🇬 SG Singapore 684ms #352'
+  - '🇸🇬 SG Singapore 686ms #353'
+  - '🇸🇬 SG Singapore 700ms #357'
+  - '🇸🇬 SG Singapore 710ms #360'
+  - '🇸🇬 SG Singapore 730ms #364'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies':
-  - '🇸🇬 SG Singapore 398ms #134'
-  - '🇸🇬 SG Singapore 400ms #137'
-  - '🇸🇬 SG Singapore 401ms #138'
-  - '🇸🇬 SG Singapore 407ms #139'
-  - '🇸🇬 SG Singapore 415ms #142'
-  - '🇸🇬 SG Singapore 604ms #207'
-  - '🇸🇬 SG Singapore 607ms #209'
-  - '🇸🇬 SG Singapore 611ms #211'
-  - '🇸🇬 SG Singapore 624ms #216'
-  - '🇸🇬 SG Singapore 628ms #218'
-  - '🇸🇬 SG Singapore 1255ms #263'
-  - '🇸🇬 SG Singapore 1398ms #270'
+  - '🇸🇬 SG Singapore 455ms #297'
+  - '🇸🇬 SG Singapore 456ms #299'
+  - '🇸🇬 SG Singapore 461ms #303'
+  - '🇸🇬 SG Singapore 463ms #304'
+  - '🇸🇬 SG Singapore 465ms #305'
+  - '🇸🇬 SG Singapore 677ms #349'
+  - '🇸🇬 SG Singapore 684ms #352'
+  - '🇸🇬 SG Singapore 686ms #353'
+  - '🇸🇬 SG Singapore 700ms #357'
+  - '🇸🇬 SG Singapore 710ms #360'
+  - '🇸🇬 SG Singapore 730ms #364'
   'url': 'https://www.openai.com/cdn-cgi/trace'
   'interval': 180
   'tolerance': 50

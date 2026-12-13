@@ -1,4 +1,4 @@
-# 按国家拆分 · NG · 2 节点 · 2026-12-12 07:59
+# 按国家拆分 · NG · 3 节点 · 2026-12-13 01:02
 
 'port': 7890
 'socks-port': 7891
@@ -7,35 +7,47 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🏴 NG Abuja 731ms #230'
+- 'name': '🏴 NG Abuja 443ms #293'
+  'type': 'vless'
   'server': '169.40.37.218'
   'port': 25330
-  'type': 'vless'
   'uuid': '53a44f0c-a480-4042-802c-92e796ed77c9'
-  'tls': true
-  'packet-encoding': 'xudp'
   'flow': 'xtls-rprx-vision'
+  'udp': true
+  'tls': true
+  'client-fingerprint': 'firefox'
+  'servername': '35752dr.es1.hopnode.icu'
   'reality-opts':
     'public-key': '-F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8'
     'short-id': 'd5ecb7f638c7d229'
-  'servername': '35752dr.es1.hopnode.icu'
-  'client-fingerprint': 'firefox'
-  'network': 'tcp'
+- 'type': 'vless'
+  'name': '🏴 NG Abuja 592ms #336'
+  'server': '199.19.77.70'
+  'port': 443
+  'uuid': '55bd4521-3f45-4749-9855-6f37d0140984'
+  'flow': 'xtls-rprx-vision'
   'udp': true
-- 'name': '🏴 NG Abuja 783ms #234'
+  'tls': true
+  'servername': 'da1c91t.es2.hopnode.icu'
+  'sni': 'da1c91t.es2.hopnode.icu'
+  'skip-cert-verify': false
+  'client-fingerprint': 'firefox'
+  'reality-opts':
+    'public-key': 'DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ'
+    'short-id': '495b02e4ce9bacd3'
+- 'name': '🏴 NG Abuja 686ms #354'
+  'type': 'vless'
   'server': '35752dr.es1.hopnode.icu'
   'port': 25330
-  'type': 'vless'
   'uuid': '53a44f0c-a480-4042-802c-92e796ed77c9'
-  'tls': true
   'flow': 'xtls-rprx-vision'
+  'udp': true
+  'tls': true
+  'client-fingerprint': 'firefox'
+  'servername': '35752dr.es1.hopnode.icu'
   'reality-opts':
     'public-key': '-F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8'
     'short-id': 'd5ecb7f638c7d229'
-  'servername': '35752dr.es1.hopnode.icu'
-  'client-fingerprint': 'firefox'
-  'network': 'tcp'
-  'udp': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -45,13 +57,15 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🏴 NG Abuja 731ms #230'
-  - '🏴 NG Abuja 783ms #234'
+  - '🏴 NG Abuja 443ms #293'
+  - '🏴 NG Abuja 592ms #336'
+  - '🏴 NG Abuja 686ms #354'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🏴 NG Abuja 731ms #230'
-  - '🏴 NG Abuja 783ms #234'
+  - '🏴 NG Abuja 443ms #293'
+  - '🏴 NG Abuja 592ms #336'
+  - '🏴 NG Abuja 686ms #354'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -60,8 +74,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🏴 NG Abuja 731ms #230'
-  - '🏴 NG Abuja 783ms #234'
+  - '🏴 NG Abuja 443ms #293'
+  - '🏴 NG Abuja 592ms #336'
+  - '🏴 NG Abuja 686ms #354'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -71,8 +86,9 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🏴 NG Abuja 731ms #230'
-  - '🏴 NG Abuja 783ms #234'
+  - '🏴 NG Abuja 443ms #293'
+  - '🏴 NG Abuja 592ms #336'
+  - '🏴 NG Abuja 686ms #354'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001

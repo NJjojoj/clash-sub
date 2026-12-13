@@ -1,0 +1,103 @@
+# 按国家拆分 · IL · 2 节点 · 2026-12-13 01:02
+
+'port': 7890
+'socks-port': 7891
+'allow-lan': false
+'mode': 'rule'
+'log-level': 'info'
+'ipv6': false
+'proxies':
+- 'name': '🏴 IL Jerusalem 440ms #290'
+  'password': 'f25f19f29ce3fb53a35bf1b35b452a43'
+  'port': 50160
+  'server': '129.159.156.109'
+  'skip-cert-verify': true
+  'sni': 'www.bing.com'
+  'tls': false
+  'type': 'hysteria2'
+- 'name': '🏴 IL TelAviv 500ms #317'
+  'type': 'http'
+  'server': '62.90.77.30'
+  'port': 443
+  'tls': true
+  'sni': '62.90.77.30'
+  'skip-cert-verify': true
+'proxy-groups':
+- 'name': '🚀 节点选择'
+  'type': 'select'
+  'proxies':
+  - '♻️ 自动选择'
+  - '⚡ 低延迟'
+  - '🔒 加密节点'
+  - '⚠️ 明文代理'
+  - 'DIRECT'
+  - '🏴 IL Jerusalem 440ms #290'
+- 'name': '♻️ 自动选择'
+  'type': 'url-test'
+  'proxies': &id001
+  - '🏴 IL Jerusalem 440ms #290'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 90
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '⚡ 低延迟'
+  'type': 'url-test'
+  'proxies':
+  - '🏴 IL Jerusalem 440ms #290'
+  'url': 'http://www.gstatic.com/generate_204'
+  'interval': 60
+  'tolerance': 30
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '🔒 加密节点'
+  'type': 'select'
+  'proxies':
+  - '♻️ 自动选择'
+  - '🏴 IL Jerusalem 440ms #290'
+- 'name': '⚠️ 明文代理'
+  'type': 'select'
+  'proxies':
+  - 'DIRECT'
+  - '🏴 IL TelAviv 500ms #317'
+- 'name': '🤖 AI 服务'
+  'type': 'url-test'
+  'proxies': *id001
+  'url': 'https://www.openai.com/cdn-cgi/trace'
+  'interval': 180
+  'tolerance': 50
+  'lazy': false
+  'max-failed-times': 3
+- 'name': '🌍 国外媒体'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - '♻️ 自动选择'
+  - 'DIRECT'
+- 'name': '📲 电报消息'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - '♻️ 自动选择'
+  - 'DIRECT'
+- 'name': '🐟 漏网之鱼'
+  'type': 'select'
+  'proxies':
+  - '🚀 节点选择'
+  - 'DIRECT'
+'rules':
+- 'DOMAIN-SUFFIX,openai.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-KEYWORD,telegram,📲 电报消息'
+- 'DOMAIN-SUFFIX,t.me,📲 电报消息'
+- 'DOMAIN-SUFFIX,youtube.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,googlevideo.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
+- 'GEOIP,LAN,DIRECT,no-resolve'
+- 'GEOIP,CN,DIRECT'
+- 'MATCH,🐟 漏网之鱼'

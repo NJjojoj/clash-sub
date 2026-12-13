@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇸🇪 · 5 节点 · 2026-12-12 07:59
+# 按国家拆分 · 🇸🇪 · 3 节点 · 2026-12-13 01:02
 
 'port': 7890
 'socks-port': 7891
@@ -8,15 +8,30 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-gcm'
-  'name': '🇸🇪 SE Stockholm 293ms #109'
+  'name': '🇸🇪 SE Stockholm 236ms #154'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '138.199.55.243'
   'type': 'ss'
+- 'type': 'vless'
+  'name': '🇸🇪 SE Stockholm 328ms #204'
+  'server': '5.178.109.69'
+  'port': 443
+  'uuid': '47316ab0-1d3c-4d73-bc55-9ca9ccfde361'
+  'flow': 'xtls-rprx-vision'
+  'udp': true
+  'tls': true
+  'servername': 'www.tetrapak.com'
+  'sni': 'www.tetrapak.com'
+  'skip-cert-verify': false
+  'client-fingerprint': 'firefox'
+  'reality-opts':
+    'public-key': '6AIyGxXjBSWg9T4VTfneMZWgZjQrPVY6u9SdAHyouUw'
+    'short-id': 'af6daddea82034a1'
 - 'client-fingerprint': 'firefox'
   'grpc-opts':
     'grpc-service-name': '138-124-86-230-sslip-io'
-  'name': '🇸🇪 SE Stockholm 420ms #148'
+  'name': '🇸🇪 SE Stockholm 347ms #237'
   'network': 'grpc'
   'port': 48115
   'server': '138.124.86.230'
@@ -24,44 +39,6 @@
   'tls': true
   'type': 'vless'
   'uuid': 'b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b'
-- 'name': '🇸🇪 SE Stockholm 1365ms #268'
-  'type': 'vless'
-  'server': '212.2.36.103'
-  'port': 443
-  'uuid': '6b15d456-3843-411d-9812-da7a57df4e0a'
-  'flow': 'xtls-rprx-vision'
-  'udp': true
-  'tls': true
-  'client-fingerprint': 'firefox'
-  'servername': 'e9cc2et.se-p1.hopnode.icu'
-  'reality-opts':
-    'public-key': 'UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8'
-    'short-id': 'a712c20c9ae9fc24'
-- 'name': '🇸🇪 SE Stockholm 2065ms #287'
-  'type': 'vless'
-  'server': '6d0d3ct.se5.h1clayd.shop'
-  'port': 443
-  'uuid': '2d0e52a0-2600-46a2-9b98-14ac868ce341'
-  'udp': true
-  'tls': true
-  'client-fingerprint': 'chrome'
-  'servername': '6d0d3ct.se5.h1clayd.shop'
-  'reality-opts':
-    'public-key': 'N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k'
-    'short-id': '5d790b096b251cd7'
-- 'name': '🇸🇪 SE Stockholm 3843ms #308'
-  'server': '196.196.148.227'
-  'port': 443
-  'type': 'vless'
-  'uuid': '2d0e52a0-2600-46a2-9b98-14ac868ce341'
-  'tls': true
-  'reality-opts':
-    'public-key': 'N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k'
-    'short-id': '5d790b096b251cd7'
-  'servername': '6d0d3ct.se5.h1clayd.shop'
-  'client-fingerprint': 'firefox'
-  'network': 'tcp'
-  'udp': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -71,19 +48,15 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇸🇪 SE Stockholm 293ms #109'
-  - '🇸🇪 SE Stockholm 420ms #148'
-  - '🇸🇪 SE Stockholm 1365ms #268'
-  - '🇸🇪 SE Stockholm 2065ms #287'
-  - '🇸🇪 SE Stockholm 3843ms #308'
+  - '🇸🇪 SE Stockholm 236ms #154'
+  - '🇸🇪 SE Stockholm 328ms #204'
+  - '🇸🇪 SE Stockholm 347ms #237'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇸🇪 SE Stockholm 293ms #109'
-  - '🇸🇪 SE Stockholm 420ms #148'
-  - '🇸🇪 SE Stockholm 1365ms #268'
-  - '🇸🇪 SE Stockholm 2065ms #287'
-  - '🇸🇪 SE Stockholm 3843ms #308'
+  - '🇸🇪 SE Stockholm 236ms #154'
+  - '🇸🇪 SE Stockholm 328ms #204'
+  - '🇸🇪 SE Stockholm 347ms #237'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -92,11 +65,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇸🇪 SE Stockholm 293ms #109'
-  - '🇸🇪 SE Stockholm 420ms #148'
-  - '🇸🇪 SE Stockholm 1365ms #268'
-  - '🇸🇪 SE Stockholm 2065ms #287'
-  - '🇸🇪 SE Stockholm 3843ms #308'
+  - '🇸🇪 SE Stockholm 236ms #154'
+  - '🇸🇪 SE Stockholm 328ms #204'
+  - '🇸🇪 SE Stockholm 347ms #237'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -106,11 +77,9 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇸🇪 SE Stockholm 293ms #109'
-  - '🇸🇪 SE Stockholm 420ms #148'
-  - '🇸🇪 SE Stockholm 1365ms #268'
-  - '🇸🇪 SE Stockholm 2065ms #287'
-  - '🇸🇪 SE Stockholm 3843ms #308'
+  - '🇸🇪 SE Stockholm 236ms #154'
+  - '🇸🇪 SE Stockholm 328ms #204'
+  - '🇸🇪 SE Stockholm 347ms #237'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001

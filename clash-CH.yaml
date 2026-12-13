@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇨🇭 · 4 节点 · 2026-12-12 07:59
+# 按国家拆分 · 🇨🇭 · 4 节点 · 2026-12-13 01:02
 
 'port': 7890
 'socks-port': 7891
@@ -8,32 +8,26 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-gcm'
-  'name': '🇨🇭 CH Zurich 258ms #75'
+  'name': '🇨🇭 CH Zurich 218ms #123'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
-  'server': '23.166.88.127'
+  'server': '79.127.184.75'
   'type': 'ss'
 - 'cipher': 'aes-256-gcm'
-  'name': '🇨🇭 CH Zurich 290ms #108'
+  'name': '🇨🇭 CH Zurich 218ms #124'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '79.127.184.104'
   'type': 'ss'
-- 'name': '🇨🇭 CH Zurich 481ms #170'
-  'type': 'vless'
-  'server': '153.56.229.45'
-  'port': 443
-  'uuid': 'e3a5bf36-5607-4fc7-bd56-a11d335e204b'
-  'udp': true
-  'tls': true
-  'client-fingerprint': 'firefox'
-  'servername': 'db66aft.ch1.h1clayd.click'
-  'reality-opts':
-    'public-key': 'a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY'
-    'short-id': '8e80a263986b5eac'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇨🇭 CH Zurich 224ms #142'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '23.166.88.127'
+  'type': 'ss'
 - 'client-fingerprint': 'firefox'
   'flow': 'xtls-rprx-vision'
-  'name': '🇨🇭 CH Geneva 1439ms #271'
+  'name': '🇨🇭 CH Geneva 304ms #189'
   'network': 'tcp'
   'port': 443
   'reality-opts':
@@ -54,17 +48,17 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇨🇭 CH Zurich 258ms #75'
-  - '🇨🇭 CH Zurich 290ms #108'
-  - '🇨🇭 CH Zurich 481ms #170'
-  - '🇨🇭 CH Geneva 1439ms #271'
+  - '🇨🇭 CH Zurich 218ms #123'
+  - '🇨🇭 CH Zurich 218ms #124'
+  - '🇨🇭 CH Zurich 224ms #142'
+  - '🇨🇭 CH Geneva 304ms #189'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🇨🇭 CH Zurich 258ms #75'
-  - '🇨🇭 CH Zurich 290ms #108'
-  - '🇨🇭 CH Zurich 481ms #170'
-  - '🇨🇭 CH Geneva 1439ms #271'
+  - '🇨🇭 CH Zurich 218ms #123'
+  - '🇨🇭 CH Zurich 218ms #124'
+  - '🇨🇭 CH Zurich 224ms #142'
+  - '🇨🇭 CH Geneva 304ms #189'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -73,10 +67,10 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇨🇭 CH Zurich 258ms #75'
-  - '🇨🇭 CH Zurich 290ms #108'
-  - '🇨🇭 CH Zurich 481ms #170'
-  - '🇨🇭 CH Geneva 1439ms #271'
+  - '🇨🇭 CH Zurich 218ms #123'
+  - '🇨🇭 CH Zurich 218ms #124'
+  - '🇨🇭 CH Zurich 224ms #142'
+  - '🇨🇭 CH Geneva 304ms #189'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -86,10 +80,10 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇨🇭 CH Zurich 258ms #75'
-  - '🇨🇭 CH Zurich 290ms #108'
-  - '🇨🇭 CH Zurich 481ms #170'
-  - '🇨🇭 CH Geneva 1439ms #271'
+  - '🇨🇭 CH Zurich 218ms #123'
+  - '🇨🇭 CH Zurich 218ms #124'
+  - '🇨🇭 CH Zurich 224ms #142'
+  - '🇨🇭 CH Geneva 304ms #189'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001

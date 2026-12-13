@@ -1,4 +1,4 @@
-# 按国家拆分 · BG · 3 节点 · 2026-12-12 07:59
+# 按国家拆分 · BG · 2 节点 · 2026-12-13 01:02
 
 'port': 7890
 'socks-port': 7891
@@ -8,26 +8,26 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-cfb'
-  'name': '🏴 BG Sofia 275ms #93'
+  'name': '🏴 BG Sofia 339ms #215'
   'password': '4R3hUfZ2FHhDmNcP'
   'port': 9061
   'server': '213.183.63.60'
   'type': 'ss'
   'udp': true
-- 'cipher': 'aes-256-cfb'
-  'name': '🏴 BG Sofia 280ms #96'
-  'password': '9ej82EKe2gq7gLAM'
-  'port': 9085
-  'server': '213.183.63.60'
-  'type': 'ss'
+- 'client-fingerprint': 'chrome'
+  'flow': 'xtls-rprx-vision'
+  'name': '🏴 BG Sofia 411ms #276'
+  'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': 'rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo'
+    'short-id': '77bb0d07bddbc832'
+  'server': '195.123.226.21'
+  'servername': 'gateway.icloud.com'
+  'tls': true
+  'type': 'vless'
   'udp': true
-- 'cipher': 'aes-256-cfb'
-  'name': '🏴 BG Sofia 333ms #118'
-  'password': 'cp8pRSUAyLhTfVWH'
-  'port': 9064
-  'server': '213.183.63.60'
-  'type': 'ss'
-  'udp': true
+  'uuid': '6589c320-db68-43cd-a273-b46299bab355'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -37,15 +37,13 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🏴 BG Sofia 275ms #93'
-  - '🏴 BG Sofia 280ms #96'
-  - '🏴 BG Sofia 333ms #118'
+  - '🏴 BG Sofia 339ms #215'
+  - '🏴 BG Sofia 411ms #276'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies': &id001
-  - '🏴 BG Sofia 275ms #93'
-  - '🏴 BG Sofia 280ms #96'
-  - '🏴 BG Sofia 333ms #118'
+  - '🏴 BG Sofia 339ms #215'
+  - '🏴 BG Sofia 411ms #276'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -54,9 +52,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🏴 BG Sofia 275ms #93'
-  - '🏴 BG Sofia 280ms #96'
-  - '🏴 BG Sofia 333ms #118'
+  - '🏴 BG Sofia 339ms #215'
+  - '🏴 BG Sofia 411ms #276'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -66,9 +63,8 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🏴 BG Sofia 275ms #93'
-  - '🏴 BG Sofia 280ms #96'
-  - '🏴 BG Sofia 333ms #118'
+  - '🏴 BG Sofia 339ms #215'
+  - '🏴 BG Sofia 411ms #276'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies': *id001

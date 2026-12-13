@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇭🇰 · 3 节点 · 2026-12-12 22:16
+# 按国家拆分 · 🇭🇰 · 4 节点 · 2026-12-13 01:02
 
 'port': 7890
 'socks-port': 7891
@@ -7,32 +7,50 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇭🇰 HK TsingYi 293ms #03'
-  'type': 'http'
-  'server': 'fan.240104.xyz'
-  'port': 443
-  'username': 'null'
-  'password': 'null'
+- 'client-fingerprint': 'chrome'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇭🇰 HK HongKong 624ms #342'
+  'network': 'raw'
+  'port': 35193
+  'reality-opts':
+    'public-key': 'd_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE'
+    'short-id': 'e8daed2d'
+  'server': '156.226.168.221'
+  'servername': 'www.apple.com'
   'tls': true
-  'sni': 'fan.240104.xyz'
-  'skip-cert-verify': true
-- 'name': '🇭🇰 HK ShekKipMei 612ms #11'
-  'server': 'f01.fzvip1.com'
-  'port': 27100
-  'type': 'trojan'
-  'password': '13ad57a3-0db2-417d-9da3-85c6842c2534'
-  'sni': 'www.biliimg.com'
-  'skip-cert-verify': true
+  'type': 'vless'
   'udp': true
-- 'name': '🇭🇰 HK Central 1375ms #34'
-  'server': 'ibsdsf.df6h451rh.xin'
+  'uuid': '35cbae61-ee10-4cb9-abb8-4950b35e9851'
+- 'client-fingerprint': 'chrome'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇭🇰 HK HongKong 666ms #348'
+  'network': 'tcp'
+  'port': 35193
+  'reality-opts':
+    'public-key': 'd_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE'
+    'short-id': 'e8daed2d'
+  'server': 'hk3n.wxgqlfx.vip'
+  'servername': 'www.apple.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '35cbae61-ee10-4cb9-abb8-4950b35e9851'
+- 'name': '🇭🇰 HK FoTan 679ms #350'
+  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
   'port': 443
-  'type': 'anytls'
-  'password': '2902c46c8493'
-  'client-fingerprint': 'chrome'
-  'udp': true
-  'sni': 'docs.microsoft.com'
+  'server': '202.146.222.29'
   'skip-cert-verify': true
+  'sni': '202.146.222.29'
+  'type': 'hysteria2'
+- 'alterId': 0
+  'cipher': 'auto'
+  'name': '🇭🇰 HK HongKong 693ms #356'
+  'network': 'ws'
+  'port': 35043
+  'server': '156.245.232.239'
+  'type': 'vmess'
+  'udp': true
+  'uuid': 'b15e481d-17e4-41a8-84c2-23d4f0514d9a'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -43,13 +61,17 @@
   - '⚠️ 明文代理'
   - '🇭🇰 香港池'
   - 'DIRECT'
-  - '🇭🇰 HK ShekKipMei 612ms #11'
-  - '🇭🇰 HK Central 1375ms #34'
+  - '🇭🇰 HK HongKong 624ms #342'
+  - '🇭🇰 HK HongKong 666ms #348'
+  - '🇭🇰 HK FoTan 679ms #350'
+  - '🇭🇰 HK HongKong 693ms #356'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇭🇰 HK ShekKipMei 612ms #11'
-  - '🇭🇰 HK Central 1375ms #34'
+  - '🇭🇰 HK HongKong 624ms #342'
+  - '🇭🇰 HK HongKong 666ms #348'
+  - '🇭🇰 HK FoTan 679ms #350'
+  - '🇭🇰 HK HongKong 693ms #356'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -58,8 +80,10 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇭🇰 HK ShekKipMei 612ms #11'
-  - '🇭🇰 HK Central 1375ms #34'
+  - '🇭🇰 HK HongKong 624ms #342'
+  - '🇭🇰 HK HongKong 666ms #348'
+  - '🇭🇰 HK FoTan 679ms #350'
+  - '🇭🇰 HK HongKong 693ms #356'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -68,9 +92,10 @@
 - 'name': '🇭🇰 香港池'
   'type': 'url-test'
   'proxies':
-  - '🇭🇰 HK TsingYi 293ms #03'
-  - '🇭🇰 HK ShekKipMei 612ms #11'
-  - '🇭🇰 HK Central 1375ms #34'
+  - '🇭🇰 HK HongKong 624ms #342'
+  - '🇭🇰 HK HongKong 666ms #348'
+  - '🇭🇰 HK FoTan 679ms #350'
+  - '🇭🇰 HK HongKong 693ms #356'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -80,18 +105,17 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇭🇰 HK ShekKipMei 612ms #11'
-  - '🇭🇰 HK Central 1375ms #34'
-- 'name': '⚠️ 明文代理'
-  'type': 'select'
-  'proxies':
-  - 'DIRECT'
-  - '🇭🇰 HK TsingYi 293ms #03'
+  - '🇭🇰 HK HongKong 624ms #342'
+  - '🇭🇰 HK HongKong 666ms #348'
+  - '🇭🇰 HK FoTan 679ms #350'
+  - '🇭🇰 HK HongKong 693ms #356'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies':
-  - '🇭🇰 HK ShekKipMei 612ms #11'
-  - '🇭🇰 HK Central 1375ms #34'
+  - '🇭🇰 HK HongKong 624ms #342'
+  - '🇭🇰 HK HongKong 666ms #348'
+  - '🇭🇰 HK FoTan 679ms #350'
+  - '🇭🇰 HK HongKong 693ms #356'
   'url': 'https://www.openai.com/cdn-cgi/trace'
   'interval': 180
   'tolerance': 50

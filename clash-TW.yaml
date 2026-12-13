@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇨🇳台 · 4 节点 · 2026-12-12 22:16
+# 按国家拆分 · 🇨🇳台 · 3 节点 · 2026-12-13 01:02
 
 'port': 7890
 'socks-port': 7891
@@ -7,38 +7,27 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇨🇳台 TW Taichung 230ms #02'
-  'password': '2902c46c8493'
+- 'name': '🇨🇳台 TW Taipei 593ms #337'
+  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
   'port': 443
-  'server': 'rtifgjdr.df6h451rh.xin'
+  'server': '160.187.100.109'
   'skip-cert-verify': true
-  'sni': 'docs.microsoft.com'
-  'type': 'anytls'
-  'udp': true
-- 'name': '🇨🇳台 TW Hsinchu 617ms #12'
-  'server': 'mfjh645drfj1dr6j5.df6h451rh.xin'
+  'sni': 'vpn-tw-002.fastervpn.world'
+  'type': 'hysteria2'
+- 'name': '🇨🇳台 TW Taipei 595ms #338'
+  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
   'port': 443
-  'type': 'anytls'
-  'password': '0324fbc29561'
-  'sni': 'px.ads.linkedin.com'
+  'server': '103.115.109.49'
   'skip-cert-verify': true
-- 'name': '🇨🇳台 TW Taichung 719ms #13'
-  'server': 'er8u54dh.df6h451rh.xin'
+  'sni': 't.me'
+  'type': 'hysteria2'
+- 'name': '🇨🇳台 TW Taipei 627ms #345'
+  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
   'port': 443
-  'type': 'anytls'
-  'password': '2902c46c8493'
-  'udp': true
-  'sni': 'px.ads.linkedin.com'
+  'server': 'vpn-tw-002.fastervpn.world'
   'skip-cert-verify': true
-- 'name': '🇨🇳台 TW SanchongDistrict 2562ms #57'
-  'server': 'a54ge.df6h451rh.xin'
-  'port': 443
-  'type': 'anytls'
-  'password': '0324fbc29561'
-  'client-fingerprint': 'chrome'
-  'udp': true
-  'sni': 'docs.microsoft.com'
-  'skip-cert-verify': true
+  'sni': 'whatsapp.com'
+  'type': 'hysteria2'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -49,17 +38,15 @@
   - '⚠️ 明文代理'
   - '🇨🇳 台湾池'
   - 'DIRECT'
-  - '🇨🇳台 TW Taichung 230ms #02'
-  - '🇨🇳台 TW Hsinchu 617ms #12'
-  - '🇨🇳台 TW Taichung 719ms #13'
-  - '🇨🇳台 TW SanchongDistrict 2562ms #57'
+  - '🇨🇳台 TW Taipei 593ms #337'
+  - '🇨🇳台 TW Taipei 595ms #338'
+  - '🇨🇳台 TW Taipei 627ms #345'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW Taichung 230ms #02'
-  - '🇨🇳台 TW Hsinchu 617ms #12'
-  - '🇨🇳台 TW Taichung 719ms #13'
-  - '🇨🇳台 TW SanchongDistrict 2562ms #57'
+  - '🇨🇳台 TW Taipei 593ms #337'
+  - '🇨🇳台 TW Taipei 595ms #338'
+  - '🇨🇳台 TW Taipei 627ms #345'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -68,10 +55,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW Taichung 230ms #02'
-  - '🇨🇳台 TW Hsinchu 617ms #12'
-  - '🇨🇳台 TW Taichung 719ms #13'
-  - '🇨🇳台 TW SanchongDistrict 2562ms #57'
+  - '🇨🇳台 TW Taipei 593ms #337'
+  - '🇨🇳台 TW Taipei 595ms #338'
+  - '🇨🇳台 TW Taipei 627ms #345'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -80,10 +66,9 @@
 - 'name': '🇨🇳 台湾池'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW Taichung 230ms #02'
-  - '🇨🇳台 TW Hsinchu 617ms #12'
-  - '🇨🇳台 TW Taichung 719ms #13'
-  - '🇨🇳台 TW SanchongDistrict 2562ms #57'
+  - '🇨🇳台 TW Taipei 593ms #337'
+  - '🇨🇳台 TW Taipei 595ms #338'
+  - '🇨🇳台 TW Taipei 627ms #345'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -93,17 +78,15 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇨🇳台 TW Taichung 230ms #02'
-  - '🇨🇳台 TW Hsinchu 617ms #12'
-  - '🇨🇳台 TW Taichung 719ms #13'
-  - '🇨🇳台 TW SanchongDistrict 2562ms #57'
+  - '🇨🇳台 TW Taipei 593ms #337'
+  - '🇨🇳台 TW Taipei 595ms #338'
+  - '🇨🇳台 TW Taipei 627ms #345'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW Taichung 230ms #02'
-  - '🇨🇳台 TW Hsinchu 617ms #12'
-  - '🇨🇳台 TW Taichung 719ms #13'
-  - '🇨🇳台 TW SanchongDistrict 2562ms #57'
+  - '🇨🇳台 TW Taipei 593ms #337'
+  - '🇨🇳台 TW Taipei 595ms #338'
+  - '🇨🇳台 TW Taipei 627ms #345'
   'url': 'https://www.openai.com/cdn-cgi/trace'
   'interval': 180
   'tolerance': 50
