@@ -1992,4 +1992,5 @@
 - 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
-- 'MATCH,🐟 漏网之鱼'
+- 'GEOSITE,geolocation-!cn,🚀 节点选择'
+- 'MATCH,DIRECT'

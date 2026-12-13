@@ -339,6 +339,8 @@ def build_rules():
     AI 域名置顶走 🤖 AI 服务：Google/OpenAI/Anthropic 国内不可达，且必须排在
     GEOIP,CN 之前——否则被 DNS 污染的域名解析到国内 IP 会误判直连而打不开。
     紧随其后国内域名/IP/内网与 GitHub 国内镜像全部 DIRECT，保证国内连接不走代理。
+    末段用 GEOSITE,geolocation-!cn 覆盖长尾外网域名走代理，MATCH 收尾为 DIRECT，
+    即「订阅只管外网与模型」，其余软件/国内连接一律直连。
     """
     return [
         # 1) AI/模型 API：置顶走代理，国内直连打不开
@@ -391,8 +393,12 @@ def build_rules():
         "DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择",
         "DOMAIN-SUFFIX,google.com,🚀 节点选择", "DOMAIN-SUFFIX,gstatic.com,🚀 节点选择",
         "DOMAIN-SUFFIX,googleapis.com,🚀 节点选择",
-        # 5) 兜底
-        "MATCH,🐟 漏网之鱼",
+        # 5) 兜底：订阅只管「外网 + 模型」，其余（国内软件/IP/内网）一律直连
+        # geolocation-!cn 覆盖非中国大陆域名，放到 MATCH 之前让长尾外网也走代理，
+        # 不依赖 DNS 解析结果（域名匹配，不受污染影响）；MATCH 改 DIRECT 后，
+        # 未被任何规则命中的国内软件/微信/未知连接不再被兜底成代理。
+        "GEOSITE,geolocation-!cn,🚀 节点选择",
+        "MATCH,DIRECT",
     ]
 
 
