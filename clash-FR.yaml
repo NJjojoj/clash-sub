@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇫🇷 · 2 节点 · 2026-12-13 20:23
+# 按国家拆分 · 🇫🇷 · 4 节点 · 2026-12-13 22:59
 
 'port': 7890
 'socks-port': 7891
@@ -7,27 +7,47 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'client-fingerprint': 'firefox'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇫🇷 FR Saint-Denis 1099ms #23'
-  'network': 'tcp'
-  'port': 443
-  'reality-opts':
-    'public-key': 'r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs'
-    'short-id': 'a8'
-  'server': 'api.videodolina.cc'
-  'servername': 'api.riveatlas.cc'
-  'tls': true
-  'type': 'vless'
+- 'name': '🇫🇷 FR Paris 936ms #25'
+  'server': 'ip5.934618.xyz'
+  'port': 36650
+  'type': 'anytls'
+  'password': 'dongtaiwang.com'
   'udp': true
-  'uuid': 'c833fdae-5e94-4528-98a9-69d6e72fdf6f'
-- 'name': '🇫🇷 FR Gravelines 2537ms #65'
+  'sni': 'ip5.934618.xyz'
+  'skip-cert-verify': true
+- 'name': '🇫🇷 FR Paris 1936ms #67'
+  'server': '163.172.117.163'
+  'port': 36699
+  'type': 'hysteria'
+  'auth_str': 'dongtaiwang.com'
+  'auth-str': 'dongtaiwang.com'
+  'up': 11
+  'down': 55
+  'protocol': 'udp'
+  'sni': 'bing.com'
+  'skip-cert-verify': true
+  'alpn':
+  - 'h3'
+  'udp': true
+- 'name': '🇫🇷 FR Gravelines 2123ms #74'
   'port': 6103
   'server': '87.98.174.157'
   'skip-cert-verify': true
   'tls': true
   'type': 'http'
   'udp': true
+- 'alpn':
+  - 'h3'
+  'auth-str': 'dongtaiwang.com'
+  'down': '55 Mbps'
+  'name': '🇫🇷 FR Paris 3463ms #102'
+  'port': 24667
+  'protocol': 'udp'
+  'server': '62.210.70.191'
+  'skip-cert-verify': true
+  'sni': 'bing.com'
+  'type': 'hysteria'
+  'up': '11 Mbps'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -37,11 +57,15 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇫🇷 FR Saint-Denis 1099ms #23'
+  - '🇫🇷 FR Paris 936ms #25'
+  - '🇫🇷 FR Paris 1936ms #67'
+  - '🇫🇷 FR Paris 3463ms #102'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
-  'proxies': &id001
-  - '🇫🇷 FR Saint-Denis 1099ms #23'
+  'proxies':
+  - '🇫🇷 FR Paris 936ms #25'
+  - '🇫🇷 FR Paris 1936ms #67'
+  - '🇫🇷 FR Paris 3463ms #102'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -50,7 +74,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇫🇷 FR Saint-Denis 1099ms #23'
+  - '🇫🇷 FR Paris 936ms #25'
+  - '🇫🇷 FR Paris 1936ms #67'
+  - '🇫🇷 FR Paris 3463ms #102'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -60,15 +86,20 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇫🇷 FR Saint-Denis 1099ms #23'
+  - '🇫🇷 FR Paris 936ms #25'
+  - '🇫🇷 FR Paris 1936ms #67'
+  - '🇫🇷 FR Paris 3463ms #102'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇫🇷 FR Gravelines 2537ms #65'
+  - '🇫🇷 FR Gravelines 2123ms #74'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
-  'proxies': *id001
+  'proxies':
+  - '🇫🇷 FR Paris 936ms #25'
+  - '🇫🇷 FR Paris 1936ms #67'
+  - '🇫🇷 FR Paris 3463ms #102'
   'url': 'https://www.openai.com/cdn-cgi/trace'
   'interval': 180
   'tolerance': 50
@@ -98,9 +129,9 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
-- 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
-- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,DIRECT'
+- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
@@ -115,9 +146,27 @@
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gist.github.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,discord.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,github.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,objects.githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'

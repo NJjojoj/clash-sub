@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇩🇪 · 9 节点 · 2026-12-13 22:20
+# 按国家拆分 · 🇩🇪 · 13 节点 · 2026-12-13 22:59
 
 'port': 7890
 'socks-port': 7891
@@ -7,56 +7,45 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇩🇪 DE FrankfurtamMain 744ms #14'
-  'password': 'None'
+- 'name': '🇩🇪 DE FrankfurtAmMain 620ms #15'
+  'server': '91.107.181.45'
+  'port': 47936
+  'type': 'vless'
+  'uuid': '4cee6452-fc52-4fbb-b45a-b44831dbba3a'
+  'tls': false
+  'encryption': 'mlkem768x25519plus.native.0rtt.MVGeBQnnWrFUL83Oc5z551B4O1qMRrA0VO09WrnegD0'
+  'network': 'tcp'
+  'udp': true
+- 'name': '🇩🇪 DE Frankfurt 784ms #22'
   'port': 443
-  'server': '149.36.50.1'
+  'server': '172.64.68.89'
   'skip-cert-verify': true
   'tls': true
   'type': 'http'
-  'udp': true
-- 'name': '🇩🇪 DE FrankfurtamMain 860ms #19'
-  'port': 9002
-  'server': '158.173.154.5'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
-- 'name': '🇩🇪 DE Frankfurt 888ms #22'
+- 'name': '🇩🇪 DE Frankfurt 993ms #28'
   'port': 443
   'server': '172.64.69.89'
   'skip-cert-verify': true
   'tls': true
   'type': 'http'
   'udp': true
-- 'name': '🇩🇪 DE FrankfurtamMain 947ms #25'
+- 'name': '🇩🇪 DE FrankfurtamMain 1185ms #36'
   'port': 9002
-  'server': '158.173.154.1'
+  'server': '158.173.154.5'
   'skip-cert-verify': true
   'tls': true
   'type': 'http'
   'udp': true
-- 'name': '🇩🇪 DE Berlin 1825ms #42'
-  'server': '31.58.118.183'
-  'port': 443
-  'type': 'hysteria2'
-  'password': 'cf4bb54a-7b88-4edf-962b-8068c7ecfffa'
-  'auth': 'cf4bb54a-7b88-4edf-962b-8068c7ecfffa'
-  'sni': 'dc1.evilnet.lat'
-  'skip-cert-verify': true
-- 'name': '🇩🇪 DE FrankfurtamMain 1934ms #43'
-  'type': 'http'
-  'server': '158.173.154.3'
-  'port': 9002
-  'tls': true
-  'skip-cert-verify': true
-- 'name': '🇩🇪 DE Frankfurt 2563ms #57'
-  'port': 443
-  'server': '172.64.68.89'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-- 'name': '🇩🇪 DE BadSodenamTaunus 2646ms #59'
+- 'name': '🇩🇪 DE FrankfurtamMain 1273ms #38'
+  'server': '86.54.42.183'
+  'port': 49345
+  'type': 'vless'
+  'uuid': '553479fc-6eef-463c-af8d-fb988324c4b7'
+  'tls': false
+  'encryption': 'mlkem768x25519plus.native.0rtt.WFh4FoFWbzlEhG2dPo0enynOVnf2rgeUAiNFy654Vws'
+  'network': 'tcp'
+  'udp': true
+- 'name': '🇩🇪 DE BadSodenamTaunus 1606ms #52'
   'server': 'jpaws.5560721.xyz'
   'port': 49993
   'type': 'anytls'
@@ -64,7 +53,39 @@
   'udp': true
   'sni': 'dean.5560721.xyz'
   'skip-cert-verify': true
-- 'name': '🇩🇪 DE FrankfurtamMain 3235ms #65'
+- 'name': '🇩🇪 DE FrankfurtAmMain 2109ms #73'
+  'server': 'raaz.vsida.ir'
+  'port': 22
+  'type': 'vless'
+  'uuid': '609d0ec2-8a51-00ff-aef3-c6a7ed7be273'
+  'tls': false
+  'encryption': 'mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g'
+  'network': 'http'
+  'http-opts':
+    'method': 'GET'
+    'path':
+    - '/'
+    'headers':
+      'Host':
+      - 'chess.com'
+  'udp': true
+- 'name': '🇩🇪 DE FrankfurtAmMain 2438ms #80'
+  'server': 'static.231.249.109.65.clients.your-server.de'
+  'port': 443
+  'type': 'vless'
+  'uuid': '609d0ec2-8a51-43b4-aef3-c6a7ed7be273'
+  'tls': true
+  'alpn':
+  - 'h2'
+  'servername': 'static.231.249.109.65.clients.your-server.de'
+  'client-fingerprint': 'chrome'
+  'network': 'xhttp'
+  'xhttp-opts':
+    'path': '/gxh'
+    'host': 'dediextern.your-server.de'
+    'mode': 'auto'
+  'udp': true
+- 'name': '🇩🇪 DE FrankfurtamMain 2712ms #85'
   'password': 'None'
   'port': 9002
   'server': '158.173.154.4'
@@ -72,6 +93,42 @@
   'tls': true
   'type': 'http'
   'udp': true
+- 'name': '🇩🇪 DE FrankfurtamMain 2775ms #86'
+  'type': 'http'
+  'server': '158.173.154.3'
+  'port': 9002
+  'tls': true
+  'skip-cert-verify': true
+- 'name': '🇩🇪 DE Berlin 2809ms #87'
+  'server': '31.58.118.183'
+  'port': 443
+  'type': 'hysteria2'
+  'password': 'cf4bb54a-7b88-4edf-962b-8068c7ecfffa'
+  'auth': 'cf4bb54a-7b88-4edf-962b-8068c7ecfffa'
+  'sni': 'dc1.evilnet.lat'
+  'skip-cert-verify': true
+- 'name': '🇩🇪 DE FrankfurtamMain 2829ms #88'
+  'type': 'vless'
+  'server': '196.196.148.187'
+  'port': 443
+  'uuid': '55bd4521-3f45-4749-9855-6f37d0140984'
+  'flow': 'xtls-rprx-vision'
+  'udp': true
+  'tls': true
+  'client-fingerprint': 'chrome'
+  'servername': '33999at.de22.hopnode.icu'
+  'reality-opts':
+    'public-key': 'HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q'
+    'short-id': '217d9020b82aa769'
+- 'alterId': 0
+  'cipher': 'auto'
+  'name': '🇩🇪 DE FrankfurtamMain 2996ms #91'
+  'network': 'tcp'
+  'port': 110
+  'server': 'riality-germany4-cc.gamelip.ir'
+  'type': 'vmess'
+  'udp': true
+  'uuid': '4ee7fb31-f719-42ef-86c2-f482b701e53d'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -81,13 +138,25 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇩🇪 DE Berlin 1825ms #42'
-  - '🇩🇪 DE BadSodenamTaunus 2646ms #59'
+  - '🇩🇪 DE FrankfurtAmMain 620ms #15'
+  - '🇩🇪 DE FrankfurtamMain 1273ms #38'
+  - '🇩🇪 DE BadSodenamTaunus 1606ms #52'
+  - '🇩🇪 DE FrankfurtAmMain 2109ms #73'
+  - '🇩🇪 DE FrankfurtAmMain 2438ms #80'
+  - '🇩🇪 DE Berlin 2809ms #87'
+  - '🇩🇪 DE FrankfurtamMain 2829ms #88'
+  - '🇩🇪 DE FrankfurtamMain 2996ms #91'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
-  'proxies': &id001
-  - '🇩🇪 DE Berlin 1825ms #42'
-  - '🇩🇪 DE BadSodenamTaunus 2646ms #59'
+  'proxies':
+  - '🇩🇪 DE FrankfurtAmMain 620ms #15'
+  - '🇩🇪 DE FrankfurtamMain 1273ms #38'
+  - '🇩🇪 DE BadSodenamTaunus 1606ms #52'
+  - '🇩🇪 DE FrankfurtAmMain 2109ms #73'
+  - '🇩🇪 DE FrankfurtAmMain 2438ms #80'
+  - '🇩🇪 DE Berlin 2809ms #87'
+  - '🇩🇪 DE FrankfurtamMain 2829ms #88'
+  - '🇩🇪 DE FrankfurtamMain 2996ms #91'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -96,8 +165,14 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇩🇪 DE Berlin 1825ms #42'
-  - '🇩🇪 DE BadSodenamTaunus 2646ms #59'
+  - '🇩🇪 DE FrankfurtAmMain 620ms #15'
+  - '🇩🇪 DE FrankfurtamMain 1273ms #38'
+  - '🇩🇪 DE BadSodenamTaunus 1606ms #52'
+  - '🇩🇪 DE FrankfurtAmMain 2109ms #73'
+  - '🇩🇪 DE FrankfurtAmMain 2438ms #80'
+  - '🇩🇪 DE Berlin 2809ms #87'
+  - '🇩🇪 DE FrankfurtamMain 2829ms #88'
+  - '🇩🇪 DE FrankfurtamMain 2996ms #91'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -107,22 +182,34 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇩🇪 DE Berlin 1825ms #42'
-  - '🇩🇪 DE BadSodenamTaunus 2646ms #59'
+  - '🇩🇪 DE FrankfurtAmMain 620ms #15'
+  - '🇩🇪 DE FrankfurtamMain 1273ms #38'
+  - '🇩🇪 DE BadSodenamTaunus 1606ms #52'
+  - '🇩🇪 DE FrankfurtAmMain 2109ms #73'
+  - '🇩🇪 DE FrankfurtAmMain 2438ms #80'
+  - '🇩🇪 DE Berlin 2809ms #87'
+  - '🇩🇪 DE FrankfurtamMain 2829ms #88'
+  - '🇩🇪 DE FrankfurtamMain 2996ms #91'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇩🇪 DE FrankfurtamMain 744ms #14'
-  - '🇩🇪 DE FrankfurtamMain 860ms #19'
-  - '🇩🇪 DE Frankfurt 888ms #22'
-  - '🇩🇪 DE FrankfurtamMain 947ms #25'
-  - '🇩🇪 DE FrankfurtamMain 1934ms #43'
-  - '🇩🇪 DE Frankfurt 2563ms #57'
-  - '🇩🇪 DE FrankfurtamMain 3235ms #65'
+  - '🇩🇪 DE Frankfurt 784ms #22'
+  - '🇩🇪 DE Frankfurt 993ms #28'
+  - '🇩🇪 DE FrankfurtamMain 1185ms #36'
+  - '🇩🇪 DE FrankfurtamMain 2712ms #85'
+  - '🇩🇪 DE FrankfurtamMain 2775ms #86'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
-  'proxies': *id001
+  'proxies':
+  - '🇩🇪 DE FrankfurtAmMain 620ms #15'
+  - '🇩🇪 DE FrankfurtamMain 1273ms #38'
+  - '🇩🇪 DE BadSodenamTaunus 1606ms #52'
+  - '🇩🇪 DE FrankfurtAmMain 2109ms #73'
+  - '🇩🇪 DE FrankfurtAmMain 2438ms #80'
+  - '🇩🇪 DE Berlin 2809ms #87'
+  - '🇩🇪 DE FrankfurtamMain 2829ms #88'
+  - '🇩🇪 DE FrankfurtamMain 2996ms #91'
   'url': 'https://www.openai.com/cdn-cgi/trace'
   'interval': 180
   'tolerance': 50
@@ -152,8 +239,8 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
-- 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'

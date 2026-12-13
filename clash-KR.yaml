@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇰🇷 · 2 节点 · 2026-12-13 22:20
+# 按国家拆分 · 🇰🇷 · 5 节点 · 2026-12-13 22:59
 
 'port': 7890
 'socks-port': 7891
@@ -7,19 +7,55 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇰🇷 KR Suwon 343ms #03'
+- 'name': '🇰🇷 KR Incheon 670ms #17'
+  'server': 'vl.002.node-for-bigairport.com'
+  'port': 443
+  'type': 'vless'
+  'uuid': 'b4f9985b-2809-4e20-89d0-9255107ee4a1'
+  'tls': true
+  'flow': 'xtls-rprx-vision'
+  'reality-opts':
+    'public-key': 'PgUKnvZFh0RSWqXgwGP-EYKoZnu2K6nV5VKZbyMmNyI'
+    'short-id': '2f82f0c667d62d62'
+  'servername': 'ap-northeast-2.console.aws.amazon.com'
+  'client-fingerprint': 'firefox'
+  'network': 'tcp'
+  'udp': true
+- 'name': '🇰🇷 KR Suwon 1779ms #61'
   'type': 'socks5'
   'server': '121.169.46.116'
   'port': 1090
-  'username': 'Og%3D%3D'
-  'password': 'Og%3D%3D'
-- 'name': '🇰🇷 KR Gangbuk-gu 886ms #21'
+  'username': 'VDJjbE0wUWxNMFE2Og=='
+- 'name': '🇰🇷 KR Gangbuk-gu 1880ms #64'
   'password': 'c06066fd-e1d4-4bbc-9b7d-b8933d7476c5'
   'port': 55014
   'server': 'h1.woyaosongwaimai.top'
   'skip-cert-verify': true
   'sni': 'atlkr1.jueduibupao.top'
   'type': 'anytls'
+- 'name': '🇰🇷 KR Incheon 1922ms #66'
+  'server': '43.201.61.137'
+  'port': 443
+  'type': 'hysteria2'
+  'password': '7e68e32f-8015-4f37-9082-70e8b0b58043'
+  'auth': '7e68e32f-8015-4f37-9082-70e8b0b58043'
+  'fingerprint': '89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69'
+  'sni': 'www.bing.com'
+  'skip-cert-verify': true
+- 'name': '🇰🇷 KR Incheon 2321ms #79'
+  'server': '43.201.61.137'
+  'port': 443
+  'type': 'vless'
+  'uuid': '7e68e32f-8015-4f37-9082-70e8b0b58043'
+  'tls': true
+  'flow': 'xtls-rprx-vision'
+  'reality-opts':
+    'public-key': 'DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE'
+    'short-id': 'e04a526b0b09c765'
+  'servername': 'dev.pos-middleware.torder.co.kr'
+  'client-fingerprint': 'chrome'
+  'network': 'tcp'
+  'udp': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -29,11 +65,17 @@
   - '🔒 加密节点'
   - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇰🇷 KR Gangbuk-gu 886ms #21'
+  - '🇰🇷 KR Incheon 670ms #17'
+  - '🇰🇷 KR Gangbuk-gu 1880ms #64'
+  - '🇰🇷 KR Incheon 1922ms #66'
+  - '🇰🇷 KR Incheon 2321ms #79'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
-  'proxies': &id001
-  - '🇰🇷 KR Gangbuk-gu 886ms #21'
+  'proxies':
+  - '🇰🇷 KR Incheon 670ms #17'
+  - '🇰🇷 KR Gangbuk-gu 1880ms #64'
+  - '🇰🇷 KR Incheon 1922ms #66'
+  - '🇰🇷 KR Incheon 2321ms #79'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -42,7 +84,10 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇰🇷 KR Gangbuk-gu 886ms #21'
+  - '🇰🇷 KR Incheon 670ms #17'
+  - '🇰🇷 KR Gangbuk-gu 1880ms #64'
+  - '🇰🇷 KR Incheon 1922ms #66'
+  - '🇰🇷 KR Incheon 2321ms #79'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -52,15 +97,22 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇰🇷 KR Gangbuk-gu 886ms #21'
+  - '🇰🇷 KR Incheon 670ms #17'
+  - '🇰🇷 KR Gangbuk-gu 1880ms #64'
+  - '🇰🇷 KR Incheon 1922ms #66'
+  - '🇰🇷 KR Incheon 2321ms #79'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇰🇷 KR Suwon 343ms #03'
+  - '🇰🇷 KR Suwon 1779ms #61'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
-  'proxies': *id001
+  'proxies':
+  - '🇰🇷 KR Incheon 670ms #17'
+  - '🇰🇷 KR Gangbuk-gu 1880ms #64'
+  - '🇰🇷 KR Incheon 1922ms #66'
+  - '🇰🇷 KR Incheon 2321ms #79'
   'url': 'https://www.openai.com/cdn-cgi/trace'
   'interval': 180
   'tolerance': 50
@@ -90,8 +142,8 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
-- 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'

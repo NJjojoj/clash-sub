@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇸🇬 · 2 节点 · 2026-12-13 20:23
+# 按国家拆分 · 🇸🇬 · 6 节点 · 2026-12-13 22:59
 
 'port': 7890
 'socks-port': 7891
@@ -7,23 +7,67 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇸🇬 SG Singapore 716ms #16'
-  'server': 'vl.028.node-for-bigairport.com'
+- 'name': '🇸🇬 SG Singapore 724ms #19'
+  'server': 'wokgdap4.509821.xyz'
+  'port': 32541
+  'type': 'vless'
+  'uuid': '708865d4-2268-4350-9403-6f8451a03225'
+  'tls': true
+  'flow': 'xtls-rprx-vision'
+  'reality-opts':
+    'public-key': 'GILOXPoeqQSp7hRGm0SPkgt0nu39h2sROC1NKo4GNj8'
+    'short-id': '8a01f2f8c1cf5cec'
+  'servername': 'www.hoyoverse.com'
+  'client-fingerprint': 'chrome'
+  'network': 'tcp'
+  'udp': true
+- 'name': '🇸🇬 SG Singapore 1515ms #47'
+  'password': 'e76ae55a-8118-452f-86c9-abe0a39e8232'
+  'port': 8080
+  'server': 'sgm1.473221.xyz'
+  'sni': 'sgm1.473221.xyz'
+  'tls': false
+  'type': 'hysteria2'
+- 'name': '🇸🇬 SG Singapore 1756ms #58'
+  'server': 'vl.003.node-for-bigairport.com'
   'port': 443
   'type': 'vless'
   'uuid': 'b4f9985b-2809-4e20-89d0-9255107ee4a1'
   'tls': true
   'flow': 'xtls-rprx-vision'
   'reality-opts':
-    'public-key': 'D3a_NnikQ-57lNkBoJfq1KriMbG_GHHZi6Vj_LXdYVA'
-    'short-id': 'd796e1154e'
+    'public-key': 'KmmZZzr5A4q44IshA9ut-dmk_a4rj-tsdqWoheFs2jg'
+    'short-id': '0b0dd3c7'
   'servername': 'ap-southeast-1.console.aws.amazon.com'
-  'client-fingerprint': 'firefox'
+  'client-fingerprint': 'chrome'
   'network': 'tcp'
   'udp': true
+- 'name': '🇸🇬 SG Singapore 2488ms #81'
+  'server': '13.212.57.11'
+  'port': 443
+  'type': 'vless'
+  'uuid': '7e68e32f-8015-4f37-9082-70e8b0b58043'
+  'tls': true
+  'flow': 'xtls-rprx-vision'
+  'reality-opts':
+    'public-key': 'x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g'
+    'short-id': '819a87bf1651bf44'
+  'servername': 'task.tunai.io'
+  'client-fingerprint': 'chrome'
+  'network': 'tcp'
+  'udp': true
+- 'name': '🇸🇬 SG Singapore 3096ms #94'
+  'server': '13.212.57.11'
+  'port': 443
+  'type': 'hysteria2'
+  'password': '7e68e32f-8015-4f37-9082-70e8b0b58043'
+  'auth': '7e68e32f-8015-4f37-9082-70e8b0b58043'
+  'fingerprint': 'C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2'
+  'sni': 'www.bing.com'
+  'skip-cert-verify': true
 - 'client-fingerprint': 'firefox'
   'flow': 'xtls-rprx-vision'
-  'name': '🇸🇬 SG Singapore 3864ms #77'
+  'name': '🇸🇬 SG Singapore 3568ms #103'
   'network': 'tcp'
   'port': 443
   'reality-opts':
@@ -44,13 +88,21 @@
   - '🔒 加密节点'
   - '🇸🇬 新加坡池'
   - 'DIRECT'
-  - '🇸🇬 SG Singapore 716ms #16'
-  - '🇸🇬 SG Singapore 3864ms #77'
+  - '🇸🇬 SG Singapore 724ms #19'
+  - '🇸🇬 SG Singapore 1515ms #47'
+  - '🇸🇬 SG Singapore 1756ms #58'
+  - '🇸🇬 SG Singapore 2488ms #81'
+  - '🇸🇬 SG Singapore 3096ms #94'
+  - '🇸🇬 SG Singapore 3568ms #103'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇸🇬 SG Singapore 716ms #16'
-  - '🇸🇬 SG Singapore 3864ms #77'
+  - '🇸🇬 SG Singapore 724ms #19'
+  - '🇸🇬 SG Singapore 1515ms #47'
+  - '🇸🇬 SG Singapore 1756ms #58'
+  - '🇸🇬 SG Singapore 2488ms #81'
+  - '🇸🇬 SG Singapore 3096ms #94'
+  - '🇸🇬 SG Singapore 3568ms #103'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -59,8 +111,12 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇸🇬 SG Singapore 716ms #16'
-  - '🇸🇬 SG Singapore 3864ms #77'
+  - '🇸🇬 SG Singapore 724ms #19'
+  - '🇸🇬 SG Singapore 1515ms #47'
+  - '🇸🇬 SG Singapore 1756ms #58'
+  - '🇸🇬 SG Singapore 2488ms #81'
+  - '🇸🇬 SG Singapore 3096ms #94'
+  - '🇸🇬 SG Singapore 3568ms #103'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -69,8 +125,12 @@
 - 'name': '🇸🇬 新加坡池'
   'type': 'url-test'
   'proxies':
-  - '🇸🇬 SG Singapore 716ms #16'
-  - '🇸🇬 SG Singapore 3864ms #77'
+  - '🇸🇬 SG Singapore 724ms #19'
+  - '🇸🇬 SG Singapore 1515ms #47'
+  - '🇸🇬 SG Singapore 1756ms #58'
+  - '🇸🇬 SG Singapore 2488ms #81'
+  - '🇸🇬 SG Singapore 3096ms #94'
+  - '🇸🇬 SG Singapore 3568ms #103'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -80,13 +140,21 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇸🇬 SG Singapore 716ms #16'
-  - '🇸🇬 SG Singapore 3864ms #77'
+  - '🇸🇬 SG Singapore 724ms #19'
+  - '🇸🇬 SG Singapore 1515ms #47'
+  - '🇸🇬 SG Singapore 1756ms #58'
+  - '🇸🇬 SG Singapore 2488ms #81'
+  - '🇸🇬 SG Singapore 3096ms #94'
+  - '🇸🇬 SG Singapore 3568ms #103'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies':
-  - '🇸🇬 SG Singapore 716ms #16'
-  - '🇸🇬 SG Singapore 3864ms #77'
+  - '🇸🇬 SG Singapore 724ms #19'
+  - '🇸🇬 SG Singapore 1515ms #47'
+  - '🇸🇬 SG Singapore 1756ms #58'
+  - '🇸🇬 SG Singapore 2488ms #81'
+  - '🇸🇬 SG Singapore 3096ms #94'
+  - '🇸🇬 SG Singapore 3568ms #103'
   'url': 'https://www.openai.com/cdn-cgi/trace'
   'interval': 180
   'tolerance': 50
@@ -116,9 +184,9 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
-- 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
-- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,DIRECT'
+- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
@@ -133,9 +201,27 @@
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gist.github.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,discord.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,github.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,objects.githubusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,cn,DIRECT'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOIP,CN,DIRECT'

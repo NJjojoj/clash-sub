@@ -82,11 +82,15 @@ SOURCES = {
     # 2026-12-12 20:35 新增：myfree=my-free-nodes（6h 更新，高质）；subspeed=sub-speedtest front.yaml（vless ws，带延迟名）
     "myfree":      "https://raw.githubusercontent.com/yugezhang27-bit/my-free-nodes/main/clash.yaml",
     "subspeed":    "https://raw.githubusercontent.com/evangrubb/sub-speedtest/main/front.yaml",
+    # 2026-12-13 22:40 新增（本机实测取得到、非 404）：
+    #   tssfly=ts-sf/fly 243KB/约 210 节点；autoproxy=Auto_proxy 长期订阅 167KB/base64 约 560 节点
+    "tssfly":      "https://raw.githubusercontent.com/ts-sf/fly/main/clash",
+    "autoproxy":   "https://raw.githubusercontent.com/w1770946466/Auto_proxy/main/Long_term_subscription_num",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
     "barabama": 300, "anaer": 300, "rad_all": 300, "au1rxx": 250, "ermaozi": 250,
-    "free18": 150, "myfree": 200, "subspeed": 150,
+    "free18": 150, "myfree": 200, "subspeed": 150, "tssfly": 200, "autoproxy": 250,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
@@ -289,7 +293,14 @@ def build_groups(enc_names, plain_names, cc_names):
     groups.append({"name": "🔒 加密节点", "type": "select", "proxies": ["♻️ 自动选择"] + enc_names})
     if plain_names:
         groups.append({"name": "⚠️ 明文代理", "type": "select", "proxies": ["DIRECT"] + plain_names})
-    ai = [n for n in enc_names if any(c in n for c in ("US", "JP", "TW", "SG", "HK"))][:60] or enc_names
+    # AI 组必须排除香港：Google（Gemini/generativelanguage）、OpenAI、Anthropic 对香港出口
+    # 一律返回 400 "User location is not supported"，港节点延迟最低、最容易被 url-test 选中，
+    # 选中即失败，等于白占名额。按国家均衡取样，避免日本/美国把名额吃满后新加坡没有代表。
+    enc_set = set(enc_names)
+    ai = []
+    for cc in ("JP", "TW", "SG", "US"):
+        ai += [n for n in cc_names.get(cc, []) if n in enc_set][:15]
+    ai = ai[:60] or [n for n in enc_names if "HK" not in n][:60] or enc_names
     groups.append({"name": "🤖 AI 服务", "type": "url-test", "proxies": ai,
                    "url": "https://www.openai.com/cdn-cgi/trace", "interval": 180, "tolerance": 50,
                    "lazy": False, "max-failed-times": 3})
@@ -370,11 +381,11 @@ def main():
                 break
         stat[k] = kept
         print(f"  ✅ {k:<12} {len(raw)/1024:>7.0f}KB  去重保留 {kept}{'（配额截断）' if kept >= cap else ''}")
-    # 探测池封顶 1000：高质小源在前（kooker/snakem982/ripaojiedian/au1rxx_all/zhuhaiuk/datiya/xrayfree/vxiaov/ermaozi
-    # 已占 ~830），尾部 free18/au1rxx/barabama/anaer/rad_all 可用率 5–27%，不值得花探测时间
-    if len(allp) > 1000:
-        print(f"  ⚠️ 入池 {len(allp)}，探测池封顶 1000（丢弃尾部低质源）")
-        allp = allp[:1000]
+    # 探测池封顶 1400（原 1000）：新增 tssfly / autoproxy 后有效配额总和超过 1000，
+    # 不抬额的话新源会被直接截断，等于白加。24 并发测 1400 个约多花 1.5 分钟，45 分钟上限够用。
+    if len(allp) > 1400:
+        print(f"  ⚠️ 入池 {len(allp)}，探测池封顶 1400（丢弃尾部低质源）")
+        allp = allp[:1400]
 
     print(f"[2/5] 启动内核测试 {len(allp)} 个节点")
     # 清端口：上一次运行的临时内核若没退干净，新内核绑不上 9094/7894，API 探测会拿到 502
@@ -512,10 +523,11 @@ def main():
              "DOMAIN-SUFFIX,api.openai.com,🤖 AI 服务",
              "DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务", "DOMAIN-SUFFIX,claude.ai,🤖 AI 服务",
              "DOMAIN-SUFFIX,claude.com,🤖 AI 服务",
-             # Google 系 AI：网页版（gemini.google.com / aistudio.google.com）国内可直连，
-             # API 端点 generativelanguage.googleapis.com 直连受限，仍走 AI 分组
-             "DOMAIN-SUFFIX,gemini.google.com,DIRECT",
-             "DOMAIN-SUFFIX,aistudio.google.com,DIRECT",
+             # Google 系 AI：gemini.google.com / aistudio.google.com 实测国内直连 12s 超时
+             # （此前设 DIRECT 是个 bug，表现为网页一直转圈打不开），必须走 AI 分组；
+             # 只有 API 端点 generativelanguage.googleapis.com 也走同一组，三处统一。
+             "DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务",
+             "DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务",
              "DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务",
              "DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务",
              "DOMAIN-SUFFIX,cursor.com,🤖 AI 服务", "DOMAIN-SUFFIX,x.ai,🤖 AI 服务",
@@ -564,9 +576,22 @@ def main():
              f"# 抓取 {len(allp)} 个节点 → 测延迟通过 {len(alive)} → 真实外网复验通过 {len(out)}\n"
              f"# 加密节点 {len(enc)} 个（推荐）· 明文代理 {len(plain)} 个（勿用于登录/支付）")
 
-    # 精选版：只留加密、按延迟取前 CURATED_N，作为 clash-verified.yaml 默认订阅
-    CURATED_N = 60
-    cur = sorted([p for p in out if p["type"] in ENC], key=lambda p: _ms(p["name"]))[:CURATED_N]
+    # 精选版：只留加密，按延迟排序 + 单国配额取样，作为 clash-verified.yaml 默认订阅。
+    # 为什么不是纯按延迟取前 N：纯延迟排序会让近处的港/荷/意把名额吃满（实测 60 个里
+    # NL 12 / DE 9 / IT 8 / HK 6），美国只剩 10 个、新加坡 1 个，AI 组排掉香港后就没有
+    # 可用的美/新节点。加单国上限后每个国家都有代表，AI 组才挑得出货。
+    CURATED_N = 80
+    PER_CC_MAX = 12
+    name2cc = {n: cc for cc, ns in cc_names.items() for n in ns}
+    cur, cc_cnt = [], {}
+    for p in sorted([p for p in out if p["type"] in ENC], key=lambda p: _ms(p["name"])):
+        cc = name2cc.get(p["name"], "XX")
+        if cc_cnt.get(cc, 0) >= PER_CC_MAX:
+            continue
+        cur.append(p)
+        cc_cnt[cc] = cc_cnt.get(cc, 0) + 1
+        if len(cur) >= CURATED_N:
+            break
     cur_names = {p["name"] for p in cur}
     cur_cc = {cc: [n for n in ns if n in cur_names] for cc, ns in cc_names.items()}
     cur_cc = {cc: ns for cc, ns in cur_cc.items() if ns}

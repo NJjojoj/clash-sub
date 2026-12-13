@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇯🇵 · 4 节点 · 2026-12-13 22:20
+# 按国家拆分 · 🇯🇵 · 5 节点 · 2026-12-13 22:59
 
 'port': 7890
 'socks-port': 7891
@@ -7,7 +7,7 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇯🇵 JP ChiyodaCity 290ms #02'
+- 'name': '🇯🇵 JP ChiyodaCity 384ms #03'
   'server': '116.206.92.180'
   'port': 443
   'type': 'vmess'
@@ -17,30 +17,70 @@
   'tls': false
   'skip-cert-verify': true
   'udp': true
-- 'client-fingerprint': 'random'
-  'name': '🇯🇵 JP Tokyo 519ms #08'
-  'network': 'tcp'
-  'port': 13779
-  'reality-opts':
-    'public-key': 'llTyp52oRXnJmQ3I9UUrmlwbMA79B-wLCRHCu-8dLGg'
-    'short-id': 'af1bdd293097b664'
-  'server': '202.144.192.76'
-  'servername': 'tesla.com'
-  'tls': true
+- 'name': '🇯🇵 JP Tokyo 518ms #07'
+  'server': 'vl.001.node-for-bigairport.com'
+  'port': 443
   'type': 'vless'
+  'uuid': 'b4f9985b-2809-4e20-89d0-9255107ee4a1'
+  'tls': true
+  'flow': 'xtls-rprx-vision'
+  'reality-opts':
+    'public-key': 'VL5j9kQhFLzOJPGFe-E9Oa7ltcsv5ist9T5b8S4ePxQ'
+    'short-id': '1d9611f4d99ed34f'
+  'servername': 'ap-northeast-1.console.aws.amazon.com'
+  'client-fingerprint': 'safari'
+  'network': 'tcp'
   'udp': true
-  'uuid': '928e6cce-8ced-4243-9a48-a6642edd09b0'
-- 'name': '🇯🇵 JP Tokyo 756ms #16'
-  'password': 'c06066fd-e1d4-4bbc-9b7d-b8933d7476c5'
-  'port': 55004
-  'server': 'h1.woyaosongwaimai.top'
+- 'name': '🇯🇵 JP Nagawa 1999ms #69'
+  'server': 'JP032011.ssgreen.org'
+  'port': 443
+  'type': 'vmess'
+  'uuid': '6bf2115b-3e69-43bb-9e83-6c27f62b7a71'
+  'alterId': 0
+  'cipher': 'auto'
+  'tls': true
+  'alpn':
+  - ''
   'skip-cert-verify': true
-  'sni': 'atljp1.jueduibupao.top'
-  'type': 'anytls'
-- 'name': '🇯🇵 JP Tokyo 2686ms #60'
-  'type': 'socks5'
-  'server': '101.36.104.46'
-  'port': 10808
+  'network': 'ws'
+  'ws-opts':
+    'path': '/wes'
+    'headers':
+      'Host': 'JP032011.ssgreen.org'
+  'udp': true
+- 'name': '🇯🇵 JP Shinagawa 3085ms #93'
+  'server': 'dtu.toe.qd.je'
+  'port': 26351
+  'type': 'vless'
+  'uuid': '8da1a1f9-eb72-4807-94d0-b48f0bba11f4'
+  'tls': true
+  'packet-encoding': 'xudp'
+  'flow': 'xtls-rprx-vision'
+  'reality-opts':
+    'public-key': '9S_C2iPVkWxxGjYN5xUZ7tzbD7vl18mLg9j7qsC_DzY'
+    'short-id': 'cdba94063c08331c'
+  'servername': 'www.microsoft.com'
+  'client-fingerprint': 'chrome'
+  'network': 'tcp'
+  'udp': true
+- 'name': '🇯🇵 JP Nagawa 3240ms #98'
+  'server': 'JP032007.ssgreen.org'
+  'port': 443
+  'type': 'vmess'
+  'uuid': 'e029b04a-411f-4ab6-be52-a69ae6c5f749'
+  'alterId': 0
+  'cipher': 'auto'
+  'tls': true
+  'alpn':
+  - ''
+  'skip-cert-verify': true
+  'servername': 'JP032007.ssgreen.org'
+  'network': 'ws'
+  'ws-opts':
+    'path': '/wes'
+    'headers':
+      'Host': 'JP032007.ssgreen.org'
+  'udp': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -48,18 +88,21 @@
   - '♻️ 自动选择'
   - '⚡ 低延迟'
   - '🔒 加密节点'
-  - '⚠️ 明文代理'
   - '🇯🇵 日本池'
   - 'DIRECT'
-  - '🇯🇵 JP ChiyodaCity 290ms #02'
-  - '🇯🇵 JP Tokyo 519ms #08'
-  - '🇯🇵 JP Tokyo 756ms #16'
+  - '🇯🇵 JP ChiyodaCity 384ms #03'
+  - '🇯🇵 JP Tokyo 518ms #07'
+  - '🇯🇵 JP Nagawa 1999ms #69'
+  - '🇯🇵 JP Shinagawa 3085ms #93'
+  - '🇯🇵 JP Nagawa 3240ms #98'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇯🇵 JP ChiyodaCity 290ms #02'
-  - '🇯🇵 JP Tokyo 519ms #08'
-  - '🇯🇵 JP Tokyo 756ms #16'
+  - '🇯🇵 JP ChiyodaCity 384ms #03'
+  - '🇯🇵 JP Tokyo 518ms #07'
+  - '🇯🇵 JP Nagawa 1999ms #69'
+  - '🇯🇵 JP Shinagawa 3085ms #93'
+  - '🇯🇵 JP Nagawa 3240ms #98'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -68,9 +111,11 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇯🇵 JP ChiyodaCity 290ms #02'
-  - '🇯🇵 JP Tokyo 519ms #08'
-  - '🇯🇵 JP Tokyo 756ms #16'
+  - '🇯🇵 JP ChiyodaCity 384ms #03'
+  - '🇯🇵 JP Tokyo 518ms #07'
+  - '🇯🇵 JP Nagawa 1999ms #69'
+  - '🇯🇵 JP Shinagawa 3085ms #93'
+  - '🇯🇵 JP Nagawa 3240ms #98'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -79,10 +124,11 @@
 - 'name': '🇯🇵 日本池'
   'type': 'url-test'
   'proxies':
-  - '🇯🇵 JP ChiyodaCity 290ms #02'
-  - '🇯🇵 JP Tokyo 519ms #08'
-  - '🇯🇵 JP Tokyo 756ms #16'
-  - '🇯🇵 JP Tokyo 2686ms #60'
+  - '🇯🇵 JP ChiyodaCity 384ms #03'
+  - '🇯🇵 JP Tokyo 518ms #07'
+  - '🇯🇵 JP Nagawa 1999ms #69'
+  - '🇯🇵 JP Shinagawa 3085ms #93'
+  - '🇯🇵 JP Nagawa 3240ms #98'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -92,20 +138,19 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇯🇵 JP ChiyodaCity 290ms #02'
-  - '🇯🇵 JP Tokyo 519ms #08'
-  - '🇯🇵 JP Tokyo 756ms #16'
-- 'name': '⚠️ 明文代理'
-  'type': 'select'
-  'proxies':
-  - 'DIRECT'
-  - '🇯🇵 JP Tokyo 2686ms #60'
+  - '🇯🇵 JP ChiyodaCity 384ms #03'
+  - '🇯🇵 JP Tokyo 518ms #07'
+  - '🇯🇵 JP Nagawa 1999ms #69'
+  - '🇯🇵 JP Shinagawa 3085ms #93'
+  - '🇯🇵 JP Nagawa 3240ms #98'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies':
-  - '🇯🇵 JP ChiyodaCity 290ms #02'
-  - '🇯🇵 JP Tokyo 519ms #08'
-  - '🇯🇵 JP Tokyo 756ms #16'
+  - '🇯🇵 JP ChiyodaCity 384ms #03'
+  - '🇯🇵 JP Tokyo 518ms #07'
+  - '🇯🇵 JP Nagawa 1999ms #69'
+  - '🇯🇵 JP Shinagawa 3085ms #93'
+  - '🇯🇵 JP Nagawa 3240ms #98'
   'url': 'https://www.openai.com/cdn-cgi/trace'
   'interval': 180
   'tolerance': 50
@@ -135,8 +180,8 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
-- 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'

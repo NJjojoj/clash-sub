@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇺🇸 · 10 节点 · 2026-12-13 22:20
+# 按国家拆分 · 🇺🇸 · 28 节点 · 2026-12-13 22:59
 
 'port': 7890
 'socks-port': 7891
@@ -7,7 +7,27 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇺🇸 US SanJose 517ms #07'
+- 'name': '🇺🇸 US Buffalo 501ms #05'
+  'server': '172.245.106.236'
+  'port': 52080
+  'type': 'vmess'
+  'uuid': '069b590d-895b-4707-bf71-7c204c3f6e77'
+  'alterId': 0
+  'cipher': 'auto'
+  'tls': false
+  'alpn':
+  - ''
+  'skip-cert-verify': true
+  'network': 'http'
+  'http-opts':
+    'method': 'GET'
+    'path':
+    - '/x'
+    'headers':
+      'Host':
+      - 'down-cdn.dingtalk.com'
+  'udp': true
+- 'name': '🇺🇸 US SanJose 550ms #10'
   'server': '198.247.70.193'
   'port': 33556
   'type': 'tuic'
@@ -22,17 +42,79 @@
   'request-timeout': 0
   'udp-relay-mode': 'native'
   'congestion-controller': 'bbr'
-- 'name': '🇺🇸 US SanJose 934ms #24'
-  'server': 'ssr2.762988.xyz'
-  'port': 33336
-  'type': 'ssr'
-  'cipher': 'chacha20-ietf'
-  'password': 'dongtaiwang.com'
-  'protocol': 'auth_chain_a'
-  'obfs': 'tls1.2_ticket_auth'
-  'protocolparam': ''
-  'obfsparam': ''
-- 'name': '🇺🇸 US Buffalo 1048ms #28'
+- 'name': '🇺🇸 US Ashburn 868ms #23'
+  'type': 'http'
+  'server': '35.233.232.48'
+  'port': 443
+  'tls': true
+  'sni': '35.233.232.48'
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 971ms #26'
+  'type': 'http'
+  'server': '138.199.35.216'
+  'port': 9002
+  'username': 'null'
+  'password': 'None'
+  'tls': true
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 990ms #27'
+  'type': 'http'
+  'server': '138.199.35.195'
+  'port': 9002
+  'username': 'null'
+  'password': 'null'
+  'tls': true
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 1052ms #29'
+  'type': 'http'
+  'server': '138.199.35.202'
+  'port': 9002
+  'username': 'null'
+  'password': 'null'
+  'tls': true
+  'sni': '138.199.35.202'
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 1075ms #31'
+  'type': 'anytls'
+  'server': 'sdf65h46wr.df6h451rh.xin'
+  'port': 443
+  'password': '0324fbc29561'
+  'udp': true
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 1100ms #32'
+  'type': 'http'
+  'server': '138.199.35.215'
+  'port': 9002
+  'tls': true
+  'sni': '138.199.35.215'
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US LosAngeles 1235ms #37'
+  'password': ''
+  'port': 9002
+  'server': '138.199.35.203'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'http'
+  'username': ''
+  'udp': true
+- 'name': '🇺🇸 US Hillsboro 1406ms #43'
+  'server': 'US122208.ssgreen.org'
+  'port': 443
+  'type': 'vmess'
+  'uuid': 'f88f838a-b5b3-4f43-b04e-477cfbfdb0ed'
+  'alterId': 0
+  'cipher': 'auto'
+  'tls': true
+  'alpn':
+  - ''
+  'skip-cert-verify': true
+  'network': 'ws'
+  'ws-opts':
+    'path': '/wes'
+    'headers':
+      'Host': 'US122208.ssgreen.org'
+  'udp': true
+- 'name': '🇺🇸 US Buffalo 1455ms #46'
   'server': '172.245.106.236'
   'port': 23567
   'type': 'vmess'
@@ -52,63 +134,231 @@
       'Host':
       - 'down-cdn.dingtalk.com'
   'udp': true
-- 'name': '🇺🇸 US LosAngeles 1220ms #30'
+- 'name': '🇺🇸 US Hillsboro 1534ms #49'
+  'server': 'US122206.ssgreen.org'
+  'port': 443
+  'type': 'vmess'
+  'uuid': '1e098421-14bc-4ec7-abea-fb846e9d8b61'
+  'alterId': 0
+  'cipher': 'auto'
+  'tls': true
+  'alpn':
+  - ''
+  'skip-cert-verify': true
+  'network': 'ws'
+  'ws-opts':
+    'path': '/wes'
+    'headers':
+      'Host': 'US122206.ssgreen.org'
+  'udp': true
+- 'name': '🇺🇸 US Hillsboro 1589ms #51'
+  'server': 'US122202.ssgreen.org'
+  'port': 443
+  'type': 'vmess'
+  'uuid': '8c11be8d-8226-4965-ac32-6a85d43cb4be'
+  'alterId': 0
+  'cipher': 'auto'
+  'tls': true
+  'alpn':
+  - ''
+  'skip-cert-verify': true
+  'network': 'ws'
+  'ws-opts':
+    'path': '/wes'
+    'headers':
+      'Host': 'US122202.ssgreen.org'
+  'udp': true
+- 'name': '🇺🇸 US LosAngeles 1674ms #56'
   'type': 'http'
   'server': '138.199.35.216'
   'port': 9002
   'username': 'null'
-  'password': 'None'
-  'tls': true
-  'skip-cert-verify': true
-- 'name': '🇺🇸 US LosAngeles 1462ms #35'
-  'type': 'http'
-  'server': '138.199.35.195'
-  'port': 9002
-  'username': 'null'
   'password': 'null'
   'tls': true
   'skip-cert-verify': true
-- 'name': '🇺🇸 US LosAngeles 1511ms #37'
-  'type': 'http'
-  'server': '138.199.35.217'
-  'port': 9002
-  'username': 'null'
-  'password': 'null'
-  'tls': true
-  'sni': '138.199.35.217'
-  'skip-cert-verify': true
-- 'name': '🇺🇸 US LosAngeles 2087ms #47'
-  'type': 'http'
-  'server': '138.199.35.202'
-  'port': 9002
-  'username': 'null'
-  'password': 'null'
-  'tls': true
-  'sni': '138.199.35.202'
-  'skip-cert-verify': true
-- 'name': '🇺🇸 US Ashburn 2163ms #48'
-  'type': 'http'
-  'server': '35.233.232.48'
+- 'name': '🇺🇸 US Hillsboro 1689ms #57'
+  'server': 'US032020.ssgreen.org'
   'port': 443
+  'type': 'vmess'
+  'uuid': '440d8821-5ea0-4627-9e0b-f5401dec0c26'
+  'alterId': 0
+  'cipher': 'auto'
   'tls': true
-  'sni': '35.233.232.48'
   'skip-cert-verify': true
-- 'name': '🇺🇸 US NewYork 2400ms #52'
+  'servername': 'US032020.ssgreen.org'
+  'network': 'ws'
+  'ws-opts':
+    'path': '/wes'
+    'headers':
+      'Host': 'US032020.ssgreen.org'
+  'udp': true
+- 'type': 'vless'
+  'name': '🇺🇸 US Secaucus 1795ms #62'
+  'server': '153.56.230.6'
+  'port': 443
+  'uuid': 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
+  'udp': true
+  'tls': true
+  'servername': '0592efg.us8.h1clayd.click'
+  'sni': '0592efg.us8.h1clayd.click'
+  'skip-cert-verify': false
+  'client-fingerprint': 'edge'
+  'reality-opts':
+    'public-key': 'cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk'
+    'short-id': 'bd8f712209a9c283'
+  'network': 'grpc'
+  'grpc-opts':
+    'grpc-service-name': '99f2107b03f8'
+- 'name': '🇺🇸 US Dallas 2027ms #70'
   'type': 'http'
   'server': 'brd.superproxy.io'
   'port': 44445
-  'username': 'brd-customer-hl_9221adb1-zone-isp_proxy1-ip-158.46.209.96'
-  'password': 'd0rfia3gczd6'
+  'username': 'brd-customer-hl_2285d03b-zone-isp_proxy1-ip-178.171.7.163'
+  'password': '467ze9ytmwif'
   'tls': true
   'sni': 'brd.superproxy.io'
-- 'name': '🇺🇸 US LosAngeles 2521ms #54'
+- 'name': '🇺🇸 US Secaucus 2048ms #71'
+  'type': 'vless'
+  'server': 'cdn-usa.peregrine-sub.net'
+  'port': 25323
+  'uuid': '53a44f0c-a480-4042-802c-92e796ed77c9'
+  'flow': 'xtls-rprx-vision'
+  'udp': true
+  'tls': true
+  'client-fingerprint': 'ios'
+  'servername': 'cdn-usa.peregrine-sub.net'
+  'reality-opts':
+    'public-key': 'MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4'
+    'short-id': '9b4f3c3936a17085'
+- 'name': '🇺🇸 US LosAngeles 2075ms #72'
   'type': 'http'
-  'server': '138.199.35.216'
+  'server': '138.199.35.196'
   'port': 9002
-  'username': 'null'
-  'password': 'null'
+  'tls': true
+  'sni': '138.199.35.196'
+  'skip-cert-verify': true
+- 'client-fingerprint': 'chrome'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇺🇸 US Ashburn 2173ms #75'
+  'network': 'raw'
+  'port': 25360
+  'reality-opts':
+    'public-key': 'pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k'
+    'short-id': '4a32765e4de4cfc9'
+  'server': 'bd09cbr.nl10.hopnode.icu'
+  'servername': ''
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '53a44f0c-a480-4042-802c-92e796ed77c9'
+- 'name': '🇺🇸 US Richardson 2587ms #83'
+  'type': 'vless'
+  'server': '196.196.148.234'
+  'port': 443
+  'uuid': '45e66283-51ea-4184-8104-bef27b73b989'
+  'flow': 'xtls-rprx-vision'
+  'udp': true
+  'tls': true
+  'client-fingerprint': 'firefox'
+  'servername': '8cc3e3t.us12.safetunn.shop'
+  'reality-opts':
+    'public-key': '7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI'
+    'short-id': '0fce982486ad9e62'
+- 'name': '🇺🇸 US SanJose 2630ms #84'
+  'server': '38.6.222.131'
+  'port': 11008
+  'type': 'hysteria'
+  'auth_str': 'dongtaiwang.com'
+  'auth-str': 'dongtaiwang.com'
+  'up': 11
+  'down': 55
+  'protocol': 'udp'
+  'sni': 'bing.com'
+  'skip-cert-verify': true
+  'alpn':
+  - 'h3'
+  'udp': true
+- 'alpn':
+  - 'http/1.1'
+  'client-fingerprint': 'android'
+  'name': '🇺🇸 US Dallas 2883ms #90'
+  'network': 'xhttp'
+  'port': 443
+  'server': 'b0.iran.pvf.cc'
+  'servername': 'b0.iran.pvf.cc'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': 'cdadc682-9df7-430e-98be-783e2ca69e1d'
+  'xhttp-opts':
+    'host': 'b0.iran.pvf.cc'
+    'mode': 'auto'
+    'path': '/W57AJg5JgeeXFs547gb2fitct'
+- 'name': '🇺🇸 US SanJose 3159ms #96'
+  'server': '137.175.82.43'
+  'port': 20022
+  'type': 'hysteria'
+  'auth_str': 'dongtaiwang.com'
+  'auth-str': 'dongtaiwang.com'
+  'up': 20
+  'down': 20
+  'protocol': 'udp'
+  'sni': 'bing.com'
+  'skip-cert-verify': true
+  'alpn':
+  - 'h3'
+  'udp': true
+- 'alpn':
+  - 'http/1.1'
+  'client-fingerprint': 'android'
+  'name': '🇺🇸 US Dallas 3168ms #97'
+  'network': 'xhttp'
+  'port': 443
+  'server': 'u3.000000801.kdns.fr'
+  'servername': 'u3.000000801.kdns.fr'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': 'cdadc682-9df7-430e-98be-783e2ca69e1d'
+  'xhttp-opts':
+    'host': 'u3.000000801.kdns.fr'
+    'mode': 'auto'
+    'path': '/W57AJg5JgeeXFs547gb2fitct'
+- 'name': '🇺🇸 US Hillsboro 3250ms #99'
+  'server': 'US122207.ssgreen.org'
+  'port': 443
+  'type': 'vmess'
+  'uuid': '54f956c6-46f5-4f63-a677-25f9ae9d47cb'
+  'alterId': 0
+  'cipher': 'auto'
   'tls': true
   'skip-cert-verify': true
+  'servername': 'US122207.ssgreen.org'
+  'network': 'ws'
+  'ws-opts':
+    'path': '/wes'
+    'headers':
+      'Host': 'US122207.ssgreen.org'
+  'udp': true
+- 'name': '🇺🇸 US SanJose 3265ms #100'
+  'type': 'http'
+  'server': '38.28.185.166'
+  'port': 443
+  'tls': true
+  'skip-cert-verify': true
+- 'name': '🇺🇸 US Richardson 3775ms #108'
+  'type': 'vless'
+  'server': '8cc3e3t.us12.safetunn.shop'
+  'port': 443
+  'uuid': '45e66283-51ea-4184-8104-bef27b73b989'
+  'flow': 'xtls-rprx-vision'
+  'udp': true
+  'tls': true
+  'client-fingerprint': 'firefox'
+  'servername': '8cc3e3t.us12.safetunn.shop'
+  'reality-opts':
+    'public-key': '7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI'
+    'short-id': '0fce982486ad9e62'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -119,13 +369,45 @@
   - '⚠️ 明文代理'
   - '🇺🇸 美国池'
   - 'DIRECT'
-  - '🇺🇸 US SanJose 517ms #07'
-  - '🇺🇸 US Buffalo 1048ms #28'
+  - '🇺🇸 US Buffalo 501ms #05'
+  - '🇺🇸 US SanJose 550ms #10'
+  - '🇺🇸 US LosAngeles 1075ms #31'
+  - '🇺🇸 US Hillsboro 1406ms #43'
+  - '🇺🇸 US Buffalo 1455ms #46'
+  - '🇺🇸 US Hillsboro 1534ms #49'
+  - '🇺🇸 US Hillsboro 1589ms #51'
+  - '🇺🇸 US Hillsboro 1689ms #57'
+  - '🇺🇸 US Secaucus 1795ms #62'
+  - '🇺🇸 US Secaucus 2048ms #71'
+  - '🇺🇸 US Ashburn 2173ms #75'
+  - '🇺🇸 US Richardson 2587ms #83'
+  - '🇺🇸 US SanJose 2630ms #84'
+  - '🇺🇸 US Dallas 2883ms #90'
+  - '🇺🇸 US SanJose 3159ms #96'
+  - '🇺🇸 US Dallas 3168ms #97'
+  - '🇺🇸 US Hillsboro 3250ms #99'
+  - '🇺🇸 US Richardson 3775ms #108'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇺🇸 US SanJose 517ms #07'
-  - '🇺🇸 US Buffalo 1048ms #28'
+  - '🇺🇸 US Buffalo 501ms #05'
+  - '🇺🇸 US SanJose 550ms #10'
+  - '🇺🇸 US LosAngeles 1075ms #31'
+  - '🇺🇸 US Hillsboro 1406ms #43'
+  - '🇺🇸 US Buffalo 1455ms #46'
+  - '🇺🇸 US Hillsboro 1534ms #49'
+  - '🇺🇸 US Hillsboro 1589ms #51'
+  - '🇺🇸 US Hillsboro 1689ms #57'
+  - '🇺🇸 US Secaucus 1795ms #62'
+  - '🇺🇸 US Secaucus 2048ms #71'
+  - '🇺🇸 US Ashburn 2173ms #75'
+  - '🇺🇸 US Richardson 2587ms #83'
+  - '🇺🇸 US SanJose 2630ms #84'
+  - '🇺🇸 US Dallas 2883ms #90'
+  - '🇺🇸 US SanJose 3159ms #96'
+  - '🇺🇸 US Dallas 3168ms #97'
+  - '🇺🇸 US Hillsboro 3250ms #99'
+  - '🇺🇸 US Richardson 3775ms #108'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -134,8 +416,18 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇺🇸 US SanJose 517ms #07'
-  - '🇺🇸 US Buffalo 1048ms #28'
+  - '🇺🇸 US Buffalo 501ms #05'
+  - '🇺🇸 US SanJose 550ms #10'
+  - '🇺🇸 US LosAngeles 1075ms #31'
+  - '🇺🇸 US Hillsboro 1406ms #43'
+  - '🇺🇸 US Buffalo 1455ms #46'
+  - '🇺🇸 US Hillsboro 1534ms #49'
+  - '🇺🇸 US Hillsboro 1589ms #51'
+  - '🇺🇸 US Hillsboro 1689ms #57'
+  - '🇺🇸 US Secaucus 1795ms #62'
+  - '🇺🇸 US Secaucus 2048ms #71'
+  - '🇺🇸 US Ashburn 2173ms #75'
+  - '🇺🇸 US Richardson 2587ms #83'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -144,16 +436,34 @@
 - 'name': '🇺🇸 美国池'
   'type': 'url-test'
   'proxies':
-  - '🇺🇸 US SanJose 517ms #07'
-  - '🇺🇸 US SanJose 934ms #24'
-  - '🇺🇸 US Buffalo 1048ms #28'
-  - '🇺🇸 US LosAngeles 1220ms #30'
-  - '🇺🇸 US LosAngeles 1462ms #35'
-  - '🇺🇸 US LosAngeles 1511ms #37'
-  - '🇺🇸 US LosAngeles 2087ms #47'
-  - '🇺🇸 US Ashburn 2163ms #48'
-  - '🇺🇸 US NewYork 2400ms #52'
-  - '🇺🇸 US LosAngeles 2521ms #54'
+  - '🇺🇸 US Buffalo 501ms #05'
+  - '🇺🇸 US SanJose 550ms #10'
+  - '🇺🇸 US Ashburn 868ms #23'
+  - '🇺🇸 US LosAngeles 971ms #26'
+  - '🇺🇸 US LosAngeles 990ms #27'
+  - '🇺🇸 US LosAngeles 1052ms #29'
+  - '🇺🇸 US LosAngeles 1075ms #31'
+  - '🇺🇸 US LosAngeles 1100ms #32'
+  - '🇺🇸 US LosAngeles 1235ms #37'
+  - '🇺🇸 US Hillsboro 1406ms #43'
+  - '🇺🇸 US Buffalo 1455ms #46'
+  - '🇺🇸 US Hillsboro 1534ms #49'
+  - '🇺🇸 US Hillsboro 1589ms #51'
+  - '🇺🇸 US LosAngeles 1674ms #56'
+  - '🇺🇸 US Hillsboro 1689ms #57'
+  - '🇺🇸 US Secaucus 1795ms #62'
+  - '🇺🇸 US Dallas 2027ms #70'
+  - '🇺🇸 US Secaucus 2048ms #71'
+  - '🇺🇸 US LosAngeles 2075ms #72'
+  - '🇺🇸 US Ashburn 2173ms #75'
+  - '🇺🇸 US Richardson 2587ms #83'
+  - '🇺🇸 US SanJose 2630ms #84'
+  - '🇺🇸 US Dallas 2883ms #90'
+  - '🇺🇸 US SanJose 3159ms #96'
+  - '🇺🇸 US Dallas 3168ms #97'
+  - '🇺🇸 US Hillsboro 3250ms #99'
+  - '🇺🇸 US SanJose 3265ms #100'
+  - '🇺🇸 US Richardson 3775ms #108'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -163,25 +473,56 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇺🇸 US SanJose 517ms #07'
-  - '🇺🇸 US Buffalo 1048ms #28'
+  - '🇺🇸 US Buffalo 501ms #05'
+  - '🇺🇸 US SanJose 550ms #10'
+  - '🇺🇸 US LosAngeles 1075ms #31'
+  - '🇺🇸 US Hillsboro 1406ms #43'
+  - '🇺🇸 US Buffalo 1455ms #46'
+  - '🇺🇸 US Hillsboro 1534ms #49'
+  - '🇺🇸 US Hillsboro 1589ms #51'
+  - '🇺🇸 US Hillsboro 1689ms #57'
+  - '🇺🇸 US Secaucus 1795ms #62'
+  - '🇺🇸 US Secaucus 2048ms #71'
+  - '🇺🇸 US Ashburn 2173ms #75'
+  - '🇺🇸 US Richardson 2587ms #83'
+  - '🇺🇸 US SanJose 2630ms #84'
+  - '🇺🇸 US Dallas 2883ms #90'
+  - '🇺🇸 US SanJose 3159ms #96'
+  - '🇺🇸 US Dallas 3168ms #97'
+  - '🇺🇸 US Hillsboro 3250ms #99'
+  - '🇺🇸 US Richardson 3775ms #108'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇺🇸 US SanJose 934ms #24'
-  - '🇺🇸 US LosAngeles 1220ms #30'
-  - '🇺🇸 US LosAngeles 1462ms #35'
-  - '🇺🇸 US LosAngeles 1511ms #37'
-  - '🇺🇸 US LosAngeles 2087ms #47'
-  - '🇺🇸 US Ashburn 2163ms #48'
-  - '🇺🇸 US NewYork 2400ms #52'
-  - '🇺🇸 US LosAngeles 2521ms #54'
+  - '🇺🇸 US Ashburn 868ms #23'
+  - '🇺🇸 US LosAngeles 971ms #26'
+  - '🇺🇸 US LosAngeles 990ms #27'
+  - '🇺🇸 US LosAngeles 1052ms #29'
+  - '🇺🇸 US LosAngeles 1100ms #32'
+  - '🇺🇸 US LosAngeles 1235ms #37'
+  - '🇺🇸 US LosAngeles 1674ms #56'
+  - '🇺🇸 US Dallas 2027ms #70'
+  - '🇺🇸 US LosAngeles 2075ms #72'
+  - '🇺🇸 US SanJose 3265ms #100'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
   'proxies':
-  - '🇺🇸 US SanJose 517ms #07'
-  - '🇺🇸 US Buffalo 1048ms #28'
+  - '🇺🇸 US Buffalo 501ms #05'
+  - '🇺🇸 US SanJose 550ms #10'
+  - '🇺🇸 US LosAngeles 1075ms #31'
+  - '🇺🇸 US Hillsboro 1406ms #43'
+  - '🇺🇸 US Buffalo 1455ms #46'
+  - '🇺🇸 US Hillsboro 1534ms #49'
+  - '🇺🇸 US Hillsboro 1589ms #51'
+  - '🇺🇸 US Hillsboro 1689ms #57'
+  - '🇺🇸 US Secaucus 1795ms #62'
+  - '🇺🇸 US Secaucus 2048ms #71'
+  - '🇺🇸 US Ashburn 2173ms #75'
+  - '🇺🇸 US Richardson 2587ms #83'
+  - '🇺🇸 US SanJose 2630ms #84'
+  - '🇺🇸 US Dallas 2883ms #90'
+  - '🇺🇸 US SanJose 3159ms #96'
   'url': 'https://www.openai.com/cdn-cgi/trace'
   'interval': 180
   'tolerance': 50
@@ -211,8 +552,8 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
-- 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'

@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇭🇰 · 6 节点 · 2026-12-13 22:20
+# 按国家拆分 · 🇭🇰 · 4 节点 · 2026-12-13 22:59
 
 'port': 7890
 'socks-port': 7891
@@ -7,49 +7,33 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇭🇰 HK KwuTung 398ms #04'
-  'server': '5641sdds.df6h451rh.xin'
-  'port': 443
-  'type': 'anytls'
-  'password': '0324fbc29561'
-  'client-fingerprint': 'chrome'
-  'udp': true
-  'sni': 'images.ctfassets.net'
-  'skip-cert-verify': true
-- 'name': '🇭🇰 HK TsingYi 1274ms #32'
+- 'name': '🇭🇰 HK TsingYi 276ms #01'
   'type': 'http'
   'server': '202.85.53.25'
   'port': 443
   'tls': true
   'skip-cert-verify': true
-- 'name': '🇭🇰 HK Central 2342ms #51'
+- 'name': '🇭🇰 HK Central 673ms #18'
   'password': 'c06066fd-e1d4-4bbc-9b7d-b8933d7476c5'
   'port': 55102
   'server': 'h1.woyaosongwaimai.top'
   'skip-cert-verify': true
   'sni': 'atlhk2.jueduibupao.top'
   'type': 'anytls'
-- 'name': '🇭🇰 HK Central 2478ms #53'
-  'server': 'ibsdsf.df6h451rh.xin'
-  'port': 443
-  'type': 'anytls'
-  'password': '2902c46c8493'
-  'client-fingerprint': 'chrome'
-  'udp': true
-  'sni': 'docs.microsoft.com'
-  'skip-cert-verify': true
-- 'name': '🇭🇰 HK TsingYi 2591ms #58'
+- 'name': '🇭🇰 HK TsingYi 1608ms #53'
   'type': 'http'
   'server': 'fan.240104.xyz'
   'port': 443
   'tls': true
   'sni': 'fan.240104.xyz'
   'skip-cert-verify': true
-- 'name': '🇭🇰 HK KwuTung 2868ms #63'
-  'server': '56481.df6h451rh.xin'
+- 'name': '🇭🇰 HK TinShuiWai 2268ms #77'
+  'server': '5641sdds.df6h451rh.xin'
   'port': 443
   'type': 'anytls'
-  'password': '2902c46c8493'
+  'password': '0324fbc29561'
+  'client-fingerprint': 'chrome'
+  'udp': true
   'sni': 'images.ctfassets.net'
   'skip-cert-verify': true
 'proxy-groups':
@@ -62,17 +46,13 @@
   - '⚠️ 明文代理'
   - '🇭🇰 香港池'
   - 'DIRECT'
-  - '🇭🇰 HK KwuTung 398ms #04'
-  - '🇭🇰 HK Central 2342ms #51'
-  - '🇭🇰 HK Central 2478ms #53'
-  - '🇭🇰 HK KwuTung 2868ms #63'
+  - '🇭🇰 HK Central 673ms #18'
+  - '🇭🇰 HK TinShuiWai 2268ms #77'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
-  'proxies':
-  - '🇭🇰 HK KwuTung 398ms #04'
-  - '🇭🇰 HK Central 2342ms #51'
-  - '🇭🇰 HK Central 2478ms #53'
-  - '🇭🇰 HK KwuTung 2868ms #63'
+  'proxies': &id001
+  - '🇭🇰 HK Central 673ms #18'
+  - '🇭🇰 HK TinShuiWai 2268ms #77'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -81,10 +61,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇭🇰 HK KwuTung 398ms #04'
-  - '🇭🇰 HK Central 2342ms #51'
-  - '🇭🇰 HK Central 2478ms #53'
-  - '🇭🇰 HK KwuTung 2868ms #63'
+  - '🇭🇰 HK Central 673ms #18'
+  - '🇭🇰 HK TinShuiWai 2268ms #77'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -93,12 +71,10 @@
 - 'name': '🇭🇰 香港池'
   'type': 'url-test'
   'proxies':
-  - '🇭🇰 HK KwuTung 398ms #04'
-  - '🇭🇰 HK TsingYi 1274ms #32'
-  - '🇭🇰 HK Central 2342ms #51'
-  - '🇭🇰 HK Central 2478ms #53'
-  - '🇭🇰 HK TsingYi 2591ms #58'
-  - '🇭🇰 HK KwuTung 2868ms #63'
+  - '🇭🇰 HK TsingYi 276ms #01'
+  - '🇭🇰 HK Central 673ms #18'
+  - '🇭🇰 HK TsingYi 1608ms #53'
+  - '🇭🇰 HK TinShuiWai 2268ms #77'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -108,23 +84,17 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇭🇰 HK KwuTung 398ms #04'
-  - '🇭🇰 HK Central 2342ms #51'
-  - '🇭🇰 HK Central 2478ms #53'
-  - '🇭🇰 HK KwuTung 2868ms #63'
+  - '🇭🇰 HK Central 673ms #18'
+  - '🇭🇰 HK TinShuiWai 2268ms #77'
 - 'name': '⚠️ 明文代理'
   'type': 'select'
   'proxies':
   - 'DIRECT'
-  - '🇭🇰 HK TsingYi 1274ms #32'
-  - '🇭🇰 HK TsingYi 2591ms #58'
+  - '🇭🇰 HK TsingYi 276ms #01'
+  - '🇭🇰 HK TsingYi 1608ms #53'
 - 'name': '🤖 AI 服务'
   'type': 'url-test'
-  'proxies':
-  - '🇭🇰 HK KwuTung 398ms #04'
-  - '🇭🇰 HK Central 2342ms #51'
-  - '🇭🇰 HK Central 2478ms #53'
-  - '🇭🇰 HK KwuTung 2868ms #63'
+  'proxies': *id001
   'url': 'https://www.openai.com/cdn-cgi/trace'
   'interval': 180
   'tolerance': 50
@@ -154,8 +124,8 @@
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,gemini.google.com,DIRECT'
-- 'DOMAIN-SUFFIX,aistudio.google.com,DIRECT'
+- 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
