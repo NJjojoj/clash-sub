@@ -11,13 +11,13 @@
 
 ## 使用
 
-订阅 URL（仓库私有，需带 token）：
+订阅 URL（仓库公开，直连即可拉取）：
 
 ```
-https://NJjojoj:<token>@raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-verified.yaml
+https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-verified.yaml
 ```
 
-Clash Verge → 订阅 → 粘贴 → 启用即可。AI 服务（ChatGPT / Claude / Gemini）分流由 Verge 的 override 层维护，不在本仓库产物里。
+Clash Verge → 订阅 → 粘贴 → 启用即可。AI 服务（ChatGPT / Claude / Gemini / Devin）分流与国内域名直连（GEOSITE,cn）规则由 `refresh.py` 直接生成在产物里，不依赖 Verge override 层。
 
 ## 文件说明
 
@@ -34,7 +34,7 @@ Clash Verge → 订阅 → 粘贴 → 启用即可。AI 服务（ChatGPT / Claud
 
 - 免费节点寿命以小时计，订阅里节点名的延迟是抓取那刻的值，导入后以 Verge 实测为准。
 - 本机全量刷新：`python refresh.py`（跑完自动 push）。
-- 仓库私有后 CI 不受影响（GitHub Actions 用自带 GITHUB_TOKEN），订阅 URL 带 token 照常拉取。
+- 规则段（AI 分流 + GEOSITE,cn 国内直连）由 refresh.py 生成在产物里，改规则改 `refresh.py` 的 `rules` 列表。
 
 ## 当前状态（2026-12-12 22:15）
 

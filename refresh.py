@@ -510,10 +510,14 @@ def main():
     rules = ["DOMAIN-SUFFIX,openai.com,🤖 AI 服务", "DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务",
              "DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务", "DOMAIN-SUFFIX,claude.ai,🤖 AI 服务",
              "DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务",
+             # Devin AI IDE（历史记录：之前无规则、误走漏网之鱼）
+             "DOMAIN-SUFFIX,devin.ai,🤖 AI 服务", "DOMAIN-SUFFIX,devin.com,🤖 AI 服务",
              "DOMAIN-KEYWORD,telegram,📲 电报消息", "DOMAIN-SUFFIX,t.me,📲 电报消息",
              "DOMAIN-SUFFIX,youtube.com,🌍 国外媒体", "DOMAIN-SUFFIX,googlevideo.com,🌍 国外媒体",
              "DOMAIN-SUFFIX,netflix.com,🌍 国外媒体", "DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体",
              "DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体",
+             # 域名级国内直连：防 DNS 污染把国内域名解析到境外后误走代理（Geosite cn）
+             "GEOSITE,cn,DIRECT",
              "GEOIP,LAN,DIRECT,no-resolve", "GEOIP,CN,DIRECT", "MATCH,🐟 漏网之鱼"]
 
     today = time.strftime("%Y-%m-%d")
