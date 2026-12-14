@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇦🇹 · 2 节点 · 2026-12-14 01:41
+# 按国家拆分 · 🇦🇹 · 2 节点 · 2026-12-14 03:34
 
 'port': 7890
 'socks-port': 7891
@@ -8,14 +8,14 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-gcm'
-  'name': '🇦🇹 AT Vienna 330ms #327'
+  'name': '🇦🇹 AT Vienna 269ms #248'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '82.110.60.9'
   'type': 'ss'
   'udp': true
 - 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🇦🇹 AT Vienna 331ms #329'
+  'name': '🇦🇹 AT Vienna 274ms #255'
   'password': 'AdawffFMHymlasRb0VOP3HFf7sTG5sJx'
   'port': 8388
   'server': '152.53.1.57'
@@ -28,13 +28,13 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇦🇹 AT Vienna 330ms #327'
-  - '🇦🇹 AT Vienna 331ms #329'
+  - '🇦🇹 AT Vienna 269ms #248'
+  - '🇦🇹 AT Vienna 274ms #255'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇦🇹 AT Vienna 330ms #327'
-  - '🇦🇹 AT Vienna 331ms #329'
+  - '🇦🇹 AT Vienna 269ms #248'
+  - '🇦🇹 AT Vienna 274ms #255'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -43,8 +43,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇦🇹 AT Vienna 330ms #327'
-  - '🇦🇹 AT Vienna 331ms #329'
+  - '🇦🇹 AT Vienna 269ms #248'
+  - '🇦🇹 AT Vienna 274ms #255'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -54,13 +54,13 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇦🇹 AT Vienna 330ms #327'
-  - '🇦🇹 AT Vienna 331ms #329'
+  - '🇦🇹 AT Vienna 269ms #248'
+  - '🇦🇹 AT Vienna 274ms #255'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇦🇹 AT Vienna 330ms #327'
-  - '🇦🇹 AT Vienna 331ms #329'
+  - '🇦🇹 AT Vienna 269ms #248'
+  - '🇦🇹 AT Vienna 274ms #255'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
@@ -140,9 +140,9 @@
 - 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
 - 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
-- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,DIRECT'
+- 'DOMAIN-SUFFIX,nodejs.org,DIRECT'
+- 'DOMAIN-SUFFIX,pypi.org,DIRECT'
 - 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
 - 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
@@ -154,7 +154,7 @@
 - 'DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamusercontent.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择'
-- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,geolocation-!cn,🚀 节点选择'

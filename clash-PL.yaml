@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇵🇱 · 5 节点 · 2026-12-13 17:12
+# 按国家拆分 · 🇵🇱 · 3 节点 · 2026-12-14 03:34
 
 'port': 7890
 'socks-port': 7891
@@ -7,35 +7,9 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇵🇱 PL Warsaw 314ms #226'
-  'server': '185.138.90.76'
-  'port': 443
-  'type': 'vless'
-  'uuid': '2a30e0a3-ec32-4524-b928-5a0d44da3b1e'
-  'tls': true
-  'servername': 'pl1.efv.me'
-  'client-fingerprint': 'firefox'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/api/v2/upload/498aee2dc35eba90cf437ae8'
-    'mode': 'stream-one'
-  'udp': true
 - 'client-fingerprint': 'chrome'
-  'name': '🇵🇱 PL Wroclaw 323ms #242'
-  'network': 'tcp'
-  'port': 2053
-  'reality-opts':
-    'public-key': 'pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8'
-    'short-id': 'c11f8da39d01266b'
-  'server': '54.37.136.194'
-  'servername': 'www.apple.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': '9958519e-fd0b-4e73-8169-68d807f35c69'
-- 'client-fingerprint': 'randomized'
   'flow': 'xtls-rprx-vision'
-  'name': '🇵🇱 PL Warsaw 336ms #263'
+  'name': '🇵🇱 PL Warsaw 384ms #334'
   'network': 'tcp'
   'port': 2224
   'reality-opts':
@@ -49,32 +23,31 @@
   'uuid': 'a6730fb5-a88f-4e9d-992d-e11d19c370d9'
 - 'client-fingerprint': 'edge'
   'flow': 'xtls-rprx-vision'
-  'name': '🇵🇱 PL Warsaw 522ms #335'
+  'name': '🇵🇱 PL Warsaw 398ms #348'
   'network': 'tcp'
   'port': 443
   'reality-opts':
     'public-key': 'PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM'
     'short-id': ''
-  'server': 'pl3.omgcloud.ru'
-  'servername': ''
+  'server': '91.196.161.76'
+  'servername': 'pl3.omgcloud.ru'
   'tls': true
   'type': 'vless'
   'udp': true
   'uuid': '7f595d0e-3400-40f3-b375-75dc9bc23f73'
-- 'client-fingerprint': 'random'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇵🇱 PL Warsaw 528ms #336'
+- 'client-fingerprint': 'chrome'
+  'name': '🇵🇱 PL Wroclaw 412ms #359'
   'network': 'tcp'
-  'port': 443
+  'port': 2053
   'reality-opts':
-    'public-key': 'GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE'
-    'short-id': '2e3656d5425ca623'
-  'server': 'lesson7.schoolpizorbz.xyz'
-  'servername': ''
+    'public-key': 'pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8'
+    'short-id': 'c11f8da39d01266b'
+  'server': '54.37.136.194'
+  'servername': 'www.apple.com'
   'tls': true
   'type': 'vless'
   'udp': true
-  'uuid': 'e894c08a-fecc-46f5-bf03-c95d0274c79d'
+  'uuid': '9958519e-fd0b-4e73-8169-68d807f35c69'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -83,19 +56,15 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇵🇱 PL Warsaw 314ms #226'
-  - '🇵🇱 PL Wroclaw 323ms #242'
-  - '🇵🇱 PL Warsaw 336ms #263'
-  - '🇵🇱 PL Warsaw 522ms #335'
-  - '🇵🇱 PL Warsaw 528ms #336'
+  - '🇵🇱 PL Warsaw 384ms #334'
+  - '🇵🇱 PL Warsaw 398ms #348'
+  - '🇵🇱 PL Wroclaw 412ms #359'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇵🇱 PL Warsaw 314ms #226'
-  - '🇵🇱 PL Wroclaw 323ms #242'
-  - '🇵🇱 PL Warsaw 336ms #263'
-  - '🇵🇱 PL Warsaw 522ms #335'
-  - '🇵🇱 PL Warsaw 528ms #336'
+  - '🇵🇱 PL Warsaw 384ms #334'
+  - '🇵🇱 PL Warsaw 398ms #348'
+  - '🇵🇱 PL Wroclaw 412ms #359'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -104,11 +73,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇵🇱 PL Warsaw 314ms #226'
-  - '🇵🇱 PL Wroclaw 323ms #242'
-  - '🇵🇱 PL Warsaw 336ms #263'
-  - '🇵🇱 PL Warsaw 522ms #335'
-  - '🇵🇱 PL Warsaw 528ms #336'
+  - '🇵🇱 PL Warsaw 384ms #334'
+  - '🇵🇱 PL Warsaw 398ms #348'
+  - '🇵🇱 PL Wroclaw 412ms #359'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -118,25 +85,15 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇵🇱 PL Warsaw 314ms #226'
-  - '🇵🇱 PL Wroclaw 323ms #242'
-  - '🇵🇱 PL Warsaw 336ms #263'
-  - '🇵🇱 PL Warsaw 522ms #335'
-  - '🇵🇱 PL Warsaw 528ms #336'
+  - '🇵🇱 PL Warsaw 384ms #334'
+  - '🇵🇱 PL Warsaw 398ms #348'
+  - '🇵🇱 PL Wroclaw 412ms #359'
 - 'name': '🤖 AI 服务'
-  'type': 'url-test'
+  'type': 'select'
   'proxies':
-  - '🇵🇱 PL Warsaw 314ms #226'
-  - '🇵🇱 PL Wroclaw 323ms #242'
-  - '🇵🇱 PL Warsaw 336ms #263'
-  - '🇵🇱 PL Warsaw 522ms #335'
-  - '🇵🇱 PL Warsaw 528ms #336'
-  'url': 'https://www.openai.com/cdn-cgi/trace'
-  'expected-status': '200'
-  'interval': 180
-  'tolerance': 50
-  'lazy': false
-  'max-failed-times': 3
+  - '🇵🇱 PL Warsaw 384ms #334'
+  - '🇵🇱 PL Warsaw 398ms #348'
+  - '🇵🇱 PL Wroclaw 412ms #359'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
@@ -171,14 +128,16 @@
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aiplatform.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,github.com,🐙 GitHub'
-- 'DOMAIN-SUFFIX,github.dev,🐙 GitHub'
-- 'DOMAIN-SUFFIX,githubassets.com,🐙 GitHub'
+- 'GEOIP,LAN,DIRECT,no-resolve'
+- 'GEOSITE,cn,DIRECT'
+- 'GEOIP,CN,DIRECT'
+- 'DOMAIN-SUFFIX,steamchina.cn,DIRECT'
 - 'DOMAIN-SUFFIX,ghproxy.com,DIRECT'
 - 'DOMAIN-SUFFIX,gh-proxy.com,DIRECT'
 - 'DOMAIN-SUFFIX,ghproxy.net,DIRECT'
@@ -205,15 +164,18 @@
 - 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,gist.github.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,github.io,🐙 GitHub'
-- 'DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,github.dev,🐙 GitHub'
+- 'DOMAIN-SUFFIX,githubassets.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
 - 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
-- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,DIRECT'
+- 'DOMAIN-SUFFIX,nodejs.org,DIRECT'
+- 'DOMAIN-SUFFIX,pypi.org,DIRECT'
 - 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
 - 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
@@ -222,10 +184,11 @@
 - 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
-- 'GEOSITE,cn,DIRECT'
-- 'GEOIP,LAN,DIRECT,no-resolve'
-- 'GEOIP,CN,DIRECT'
-- 'MATCH,🐟 漏网之鱼'
+- 'GEOSITE,geolocation-!cn,🚀 节点选择'
+- 'MATCH,DIRECT'

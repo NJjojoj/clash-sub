@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇨🇭 · 3 节点 · 2026-12-14 01:41
+# 按国家拆分 · 🇨🇭 · 4 节点 · 2026-12-14 03:34
 
 'port': 7890
 'socks-port': 7891
@@ -8,23 +8,37 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-gcm'
-  'name': '🇨🇭 CH Zurich 317ms #283'
+  'name': '🇨🇭 CH Zurich 254ms #217'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '79.127.184.104'
   'type': 'ss'
 - 'cipher': 'aes-256-gcm'
-  'name': '🇨🇭 CH Zurich 319ms #288'
+  'name': '🇨🇭 CH Zurich 269ms #249'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '79.127.184.75'
   'type': 'ss'
 - 'cipher': 'aes-256-gcm'
-  'name': '🇨🇭 CH Zurich 335ms #333'
+  'name': '🇨🇭 CH Zurich 269ms #250'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '23.166.88.127'
   'type': 'ss'
+- 'client-fingerprint': 'firefox'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇨🇭 CH Geneva 398ms #350'
+  'network': 'tcp'
+  'port': 443
+  'reality-opts':
+    'public-key': 'P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY'
+    'short-id': '19253fae84102271'
+  'server': '45.90.59.15'
+  'servername': 'www.cloudflare.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '3950b45e-740d-4dca-ac95-505ec8534592'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -33,15 +47,17 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇨🇭 CH Zurich 317ms #283'
-  - '🇨🇭 CH Zurich 319ms #288'
-  - '🇨🇭 CH Zurich 335ms #333'
+  - '🇨🇭 CH Zurich 254ms #217'
+  - '🇨🇭 CH Zurich 269ms #249'
+  - '🇨🇭 CH Zurich 269ms #250'
+  - '🇨🇭 CH Geneva 398ms #350'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇨🇭 CH Zurich 317ms #283'
-  - '🇨🇭 CH Zurich 319ms #288'
-  - '🇨🇭 CH Zurich 335ms #333'
+  - '🇨🇭 CH Zurich 254ms #217'
+  - '🇨🇭 CH Zurich 269ms #249'
+  - '🇨🇭 CH Zurich 269ms #250'
+  - '🇨🇭 CH Geneva 398ms #350'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -50,9 +66,10 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇨🇭 CH Zurich 317ms #283'
-  - '🇨🇭 CH Zurich 319ms #288'
-  - '🇨🇭 CH Zurich 335ms #333'
+  - '🇨🇭 CH Zurich 254ms #217'
+  - '🇨🇭 CH Zurich 269ms #249'
+  - '🇨🇭 CH Zurich 269ms #250'
+  - '🇨🇭 CH Geneva 398ms #350'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -62,15 +79,17 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇨🇭 CH Zurich 317ms #283'
-  - '🇨🇭 CH Zurich 319ms #288'
-  - '🇨🇭 CH Zurich 335ms #333'
+  - '🇨🇭 CH Zurich 254ms #217'
+  - '🇨🇭 CH Zurich 269ms #249'
+  - '🇨🇭 CH Zurich 269ms #250'
+  - '🇨🇭 CH Geneva 398ms #350'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇨🇭 CH Zurich 317ms #283'
-  - '🇨🇭 CH Zurich 319ms #288'
-  - '🇨🇭 CH Zurich 335ms #333'
+  - '🇨🇭 CH Zurich 254ms #217'
+  - '🇨🇭 CH Zurich 269ms #249'
+  - '🇨🇭 CH Zurich 269ms #250'
+  - '🇨🇭 CH Geneva 398ms #350'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
@@ -150,9 +169,9 @@
 - 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
 - 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
-- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,DIRECT'
+- 'DOMAIN-SUFFIX,nodejs.org,DIRECT'
+- 'DOMAIN-SUFFIX,pypi.org,DIRECT'
 - 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
 - 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
@@ -164,7 +183,7 @@
 - 'DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamusercontent.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择'
-- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,geolocation-!cn,🚀 节点选择'

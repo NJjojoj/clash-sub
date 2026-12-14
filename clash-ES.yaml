@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇪🇸 · 4 节点 · 2026-12-14 01:41
+# 按国家拆分 · 🇪🇸 · 5 节点 · 2026-12-14 03:34
 
 'port': 7890
 'socks-port': 7891
@@ -8,32 +8,45 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-cfb'
-  'name': '🇪🇸 ES Madrid 286ms #206'
-  'password': 'JdmRK9gMEqFgs8nP'
-  'port': 9003
+  'name': '🇪🇸 ES Madrid 213ms #131'
+  'password': 'p9z5BVADH2YFs3MN'
+  'port': 9040
   'server': '5.188.181.201'
   'type': 'ss'
   'udp': true
 - 'cipher': 'aes-256-cfb'
-  'name': '🇪🇸 ES Madrid 293ms #210'
+  'name': '🇪🇸 ES Madrid 214ms #132'
   'password': 'S7KwUu7yBy58S3Ga'
   'port': 9042
   'server': '5.188.181.201'
   'type': 'ss'
   'udp': true
 - 'cipher': 'aes-256-cfb'
-  'name': '🇪🇸 ES Madrid 294ms #212'
-  'password': 'p9z5BVADH2YFs3MN'
-  'port': 9040
+  'name': '🇪🇸 ES Madrid 268ms #245'
+  'password': 'JdmRK9gMEqFgs8nP'
+  'port': 9003
   'server': '5.188.181.201'
   'type': 'ss'
   'udp': true
 - 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🇪🇸 ES Barcelona 367ms #352'
+  'name': '🇪🇸 ES Barcelona 286ms #298'
   'password': 'qItG8SueYQcP'
   'port': 443
   'server': '108.181.121.170'
   'type': 'ss'
+- 'client-fingerprint': 'firefox'
+  'name': '🇪🇸 ES Madrid 423ms #370'
+  'network': 'tcp'
+  'port': 2053
+  'reality-opts':
+    'public-key': 'vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU'
+    'short-id': '385366c80310403d'
+  'server': '212.227.235.66'
+  'servername': 'www.apple.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '06b21aa9-65fe-4896-b0b6-a72182e1ed8a'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -42,17 +55,19 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇪🇸 ES Madrid 286ms #206'
-  - '🇪🇸 ES Madrid 293ms #210'
-  - '🇪🇸 ES Madrid 294ms #212'
-  - '🇪🇸 ES Barcelona 367ms #352'
+  - '🇪🇸 ES Madrid 213ms #131'
+  - '🇪🇸 ES Madrid 214ms #132'
+  - '🇪🇸 ES Madrid 268ms #245'
+  - '🇪🇸 ES Barcelona 286ms #298'
+  - '🇪🇸 ES Madrid 423ms #370'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇪🇸 ES Madrid 286ms #206'
-  - '🇪🇸 ES Madrid 293ms #210'
-  - '🇪🇸 ES Madrid 294ms #212'
-  - '🇪🇸 ES Barcelona 367ms #352'
+  - '🇪🇸 ES Madrid 213ms #131'
+  - '🇪🇸 ES Madrid 214ms #132'
+  - '🇪🇸 ES Madrid 268ms #245'
+  - '🇪🇸 ES Barcelona 286ms #298'
+  - '🇪🇸 ES Madrid 423ms #370'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -61,10 +76,11 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇪🇸 ES Madrid 286ms #206'
-  - '🇪🇸 ES Madrid 293ms #210'
-  - '🇪🇸 ES Madrid 294ms #212'
-  - '🇪🇸 ES Barcelona 367ms #352'
+  - '🇪🇸 ES Madrid 213ms #131'
+  - '🇪🇸 ES Madrid 214ms #132'
+  - '🇪🇸 ES Madrid 268ms #245'
+  - '🇪🇸 ES Barcelona 286ms #298'
+  - '🇪🇸 ES Madrid 423ms #370'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -74,17 +90,19 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇪🇸 ES Madrid 286ms #206'
-  - '🇪🇸 ES Madrid 293ms #210'
-  - '🇪🇸 ES Madrid 294ms #212'
-  - '🇪🇸 ES Barcelona 367ms #352'
+  - '🇪🇸 ES Madrid 213ms #131'
+  - '🇪🇸 ES Madrid 214ms #132'
+  - '🇪🇸 ES Madrid 268ms #245'
+  - '🇪🇸 ES Barcelona 286ms #298'
+  - '🇪🇸 ES Madrid 423ms #370'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇪🇸 ES Madrid 286ms #206'
-  - '🇪🇸 ES Madrid 293ms #210'
-  - '🇪🇸 ES Madrid 294ms #212'
-  - '🇪🇸 ES Barcelona 367ms #352'
+  - '🇪🇸 ES Madrid 213ms #131'
+  - '🇪🇸 ES Madrid 214ms #132'
+  - '🇪🇸 ES Madrid 268ms #245'
+  - '🇪🇸 ES Barcelona 286ms #298'
+  - '🇪🇸 ES Madrid 423ms #370'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
@@ -164,9 +182,9 @@
 - 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
 - 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
-- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,DIRECT'
+- 'DOMAIN-SUFFIX,nodejs.org,DIRECT'
+- 'DOMAIN-SUFFIX,pypi.org,DIRECT'
 - 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
 - 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
@@ -178,7 +196,7 @@
 - 'DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamusercontent.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择'
-- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,geolocation-!cn,🚀 节点选择'

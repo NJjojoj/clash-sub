@@ -1,4 +1,4 @@
-# 按国家拆分 · LT · 3 节点 · 2026-12-14 01:41
+# 按国家拆分 · LT · 3 节点 · 2026-12-14 03:34
 
 'port': 7890
 'socks-port': 7891
@@ -8,24 +8,24 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-cfb'
-  'name': '🏴 LT Vilnius 383ms #356'
+  'name': '🏴 LT Vilnius 314ms #311'
   'password': '37Z4TFCYhfxcpc9Q'
   'port': 9086
   'server': '195.238.126.20'
   'type': 'ss'
   'udp': true
 - 'cipher': 'aes-256-cfb'
-  'name': '🏴 LT Vilnius 386ms #357'
-  'password': 'mwgRg9hRq3b4Qnwb'
-  'port': 9068
-  'server': '195.238.126.20'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-cfb'
-  'name': '🏴 LT Vilnius 388ms #359'
+  'name': '🏴 LT Vilnius 325ms #312'
   'password': 'qYEN5HX4JKeVCdEC'
   'port': 9039
   'server': '195.238.126.84'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-cfb'
+  'name': '🏴 LT Vilnius 334ms #317'
+  'password': 'mwgRg9hRq3b4Qnwb'
+  'port': 9068
+  'server': '195.238.126.20'
   'type': 'ss'
   'udp': true
 'proxy-groups':
@@ -36,15 +36,15 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🏴 LT Vilnius 383ms #356'
-  - '🏴 LT Vilnius 386ms #357'
-  - '🏴 LT Vilnius 388ms #359'
+  - '🏴 LT Vilnius 314ms #311'
+  - '🏴 LT Vilnius 325ms #312'
+  - '🏴 LT Vilnius 334ms #317'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🏴 LT Vilnius 383ms #356'
-  - '🏴 LT Vilnius 386ms #357'
-  - '🏴 LT Vilnius 388ms #359'
+  - '🏴 LT Vilnius 314ms #311'
+  - '🏴 LT Vilnius 325ms #312'
+  - '🏴 LT Vilnius 334ms #317'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -53,9 +53,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🏴 LT Vilnius 383ms #356'
-  - '🏴 LT Vilnius 386ms #357'
-  - '🏴 LT Vilnius 388ms #359'
+  - '🏴 LT Vilnius 314ms #311'
+  - '🏴 LT Vilnius 325ms #312'
+  - '🏴 LT Vilnius 334ms #317'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -65,15 +65,15 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🏴 LT Vilnius 383ms #356'
-  - '🏴 LT Vilnius 386ms #357'
-  - '🏴 LT Vilnius 388ms #359'
+  - '🏴 LT Vilnius 314ms #311'
+  - '🏴 LT Vilnius 325ms #312'
+  - '🏴 LT Vilnius 334ms #317'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🏴 LT Vilnius 383ms #356'
-  - '🏴 LT Vilnius 386ms #357'
-  - '🏴 LT Vilnius 388ms #359'
+  - '🏴 LT Vilnius 314ms #311'
+  - '🏴 LT Vilnius 325ms #312'
+  - '🏴 LT Vilnius 334ms #317'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
@@ -153,9 +153,9 @@
 - 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
 - 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
-- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,DIRECT'
+- 'DOMAIN-SUFFIX,nodejs.org,DIRECT'
+- 'DOMAIN-SUFFIX,pypi.org,DIRECT'
 - 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
 - 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
@@ -167,7 +167,7 @@
 - 'DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamusercontent.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择'
-- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,geolocation-!cn,🚀 节点选择'
