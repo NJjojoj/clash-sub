@@ -2,7 +2,7 @@ name: Refresh Clash Subscription
 
 on:
   schedule:
-    # 每 6 小时刷新一次（免费额度内，Pawdroid 同款节奏）
+    # 每 3 小时刷新一次（与 cron 一致；免费额度内）
     - cron: "0 */3 * * *"
   workflow_dispatch:  # 支持手动触发
 
@@ -38,7 +38,7 @@ jobs:
         run: |
           test -s clash-verified.yaml
           python - <<'PY'
-          import yaml, json
+          import yaml, json, subprocess
           data = yaml.safe_load(open("clash-verified.yaml", encoding="utf-8"))
           for key in ("proxies", "proxy-groups", "rules"):
               if not data.get(key):
@@ -51,8 +51,18 @@ jobs:
               if name not in groups:
                   raise SystemExit(f"missing group: {name}")
           m = json.load(open("manifest.json", encoding="utf-8"))
-          print(f"OK: {m['total']} nodes, {m['encrypted']} encrypted, "
-                f"{len(m['by_country'])} countries, updated {m['updated_at']}")
+          # 保底：与线上 HEAD 版本比较，精选节点数不得低于 60%。
+          # 低于则判定本次探测召回异常，Validate 失败 -> 后续 Commit 步骤不执行 -> 线上保留旧版。
+          prev = yaml.safe_load(subprocess.check_output(
+              ["git", "show", "HEAD:clash-verified.yaml"], text=True))
+          prev_n = len(prev["proxies"])
+          cur_n = len(data["proxies"])
+          if cur_n < prev_n * 0.6:
+              raise SystemExit(
+                  f"node pool shrank too much: {cur_n} < 60% of {prev_n}, abort to keep online config")
+          print(f"OK: {cur_n} curated nodes (prev {prev_n}), {m['total']} total, "
+                f"{m['encrypted']} encrypted, {len(m['by_country'])} countries, "
+                f"updated {m['updated_at']}")
           PY
 
       - name: Commit output
