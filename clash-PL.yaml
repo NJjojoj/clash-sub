@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇵🇱 · 3 节点 · 2026-12-14 03:34
+# 按国家拆分 · 🇵🇱 · 2 节点 · 2026-12-14 07:31
 
 'port': 7890
 'socks-port': 7891
@@ -7,9 +7,23 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
+- 'type': 'vless'
+  'name': '🇵🇱 PL Warsaw 510ms #355'
+  'server': '109.66.98.204'
+  'port': 443
+  'uuid': '66a442a6-7ad5-4152-a946-310728902292'
+  'udp': true
+  'tls': true
+  'servername': 'e82d71t.pl10.hopnode.icu'
+  'sni': 'e82d71t.pl10.hopnode.icu'
+  'skip-cert-verify': false
+  'client-fingerprint': 'firefox'
+  'reality-opts':
+    'public-key': 'cc2DBdRHmoQWaND5HxZrvHIys81R2T3Jc_jJ6FIJBzA'
+    'short-id': '9c698194d4fe48f4'
 - 'client-fingerprint': 'chrome'
   'flow': 'xtls-rprx-vision'
-  'name': '🇵🇱 PL Warsaw 384ms #334'
+  'name': '🇵🇱 PL Warsaw 516ms #359'
   'network': 'tcp'
   'port': 2224
   'reality-opts':
@@ -21,33 +35,6 @@
   'type': 'vless'
   'udp': true
   'uuid': 'a6730fb5-a88f-4e9d-992d-e11d19c370d9'
-- 'client-fingerprint': 'edge'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇵🇱 PL Warsaw 398ms #348'
-  'network': 'tcp'
-  'port': 443
-  'reality-opts':
-    'public-key': 'PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM'
-    'short-id': ''
-  'server': '91.196.161.76'
-  'servername': 'pl3.omgcloud.ru'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': '7f595d0e-3400-40f3-b375-75dc9bc23f73'
-- 'client-fingerprint': 'chrome'
-  'name': '🇵🇱 PL Wroclaw 412ms #359'
-  'network': 'tcp'
-  'port': 2053
-  'reality-opts':
-    'public-key': 'pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8'
-    'short-id': 'c11f8da39d01266b'
-  'server': '54.37.136.194'
-  'servername': 'www.apple.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': '9958519e-fd0b-4e73-8169-68d807f35c69'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -56,15 +43,13 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇵🇱 PL Warsaw 384ms #334'
-  - '🇵🇱 PL Warsaw 398ms #348'
-  - '🇵🇱 PL Wroclaw 412ms #359'
+  - '🇵🇱 PL Warsaw 510ms #355'
+  - '🇵🇱 PL Warsaw 516ms #359'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇵🇱 PL Warsaw 384ms #334'
-  - '🇵🇱 PL Warsaw 398ms #348'
-  - '🇵🇱 PL Wroclaw 412ms #359'
+  - '🇵🇱 PL Warsaw 510ms #355'
+  - '🇵🇱 PL Warsaw 516ms #359'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -73,9 +58,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇵🇱 PL Warsaw 384ms #334'
-  - '🇵🇱 PL Warsaw 398ms #348'
-  - '🇵🇱 PL Wroclaw 412ms #359'
+  - '🇵🇱 PL Warsaw 510ms #355'
+  - '🇵🇱 PL Warsaw 516ms #359'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -85,15 +69,13 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇵🇱 PL Warsaw 384ms #334'
-  - '🇵🇱 PL Warsaw 398ms #348'
-  - '🇵🇱 PL Wroclaw 412ms #359'
+  - '🇵🇱 PL Warsaw 510ms #355'
+  - '🇵🇱 PL Warsaw 516ms #359'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇵🇱 PL Warsaw 384ms #334'
-  - '🇵🇱 PL Warsaw 398ms #348'
-  - '🇵🇱 PL Wroclaw 412ms #359'
+  - '🇵🇱 PL Warsaw 510ms #355'
+  - '🇵🇱 PL Warsaw 516ms #359'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':

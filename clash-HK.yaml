@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇭🇰 · 4 节点 · 2026-12-13 22:59
+# 按国家拆分 · 🇭🇰 · 9 节点 · 2026-12-14 07:31
 
 'port': 7890
 'socks-port': 7891
@@ -7,35 +7,84 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇭🇰 HK TsingYi 276ms #01'
-  'type': 'http'
-  'server': '202.85.53.25'
-  'port': 443
-  'tls': true
-  'skip-cert-verify': true
-- 'name': '🇭🇰 HK Central 673ms #18'
-  'password': 'c06066fd-e1d4-4bbc-9b7d-b8933d7476c5'
-  'port': 55102
-  'server': 'h1.woyaosongwaimai.top'
-  'skip-cert-verify': true
-  'sni': 'atlhk2.jueduibupao.top'
-  'type': 'anytls'
-- 'name': '🇭🇰 HK TsingYi 1608ms #53'
-  'type': 'http'
-  'server': 'fan.240104.xyz'
-  'port': 443
-  'tls': true
-  'sni': 'fan.240104.xyz'
-  'skip-cert-verify': true
-- 'name': '🇭🇰 HK TinShuiWai 2268ms #77'
-  'server': '5641sdds.df6h451rh.xin'
-  'port': 443
-  'type': 'anytls'
-  'password': '0324fbc29561'
-  'client-fingerprint': 'chrome'
+- 'name': '🇭🇰 HK HongKong 298ms #181'
+  'network': 'tcp'
+  'port': 56045
+  'server': '156.226.168.118'
+  'type': 'vless'
   'udp': true
-  'sni': 'images.ctfassets.net'
+  'uuid': 'd482e657-ef11-45d1-8fc9-1533a26ae35a'
+- 'name': '🇭🇰 HK HongKong 300ms #182'
+  'server': '47.242.116.137'
+  'port': 10612
+  'type': 'ss'
+  'cipher': 'aes-256-gcm'
+  'password': 'DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8='
+  'udp': true
+- 'name': '🇭🇰 HK FoTan 473ms #337'
+  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+  'port': 443
+  'server': '202.146.222.89'
   'skip-cert-verify': true
+  'sni': 'https%253a%252f%252ft.me%252fclashv8%25f0%259f%2587%25a8%25f0%259f%2587%25b3'
+  'type': 'hysteria2'
+- 'name': '🇭🇰 HK FoTan 474ms #340'
+  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+  'port': 443
+  'server': '202.146.222.174'
+  'skip-cert-verify': true
+  'sni': 'https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3'
+  'type': 'hysteria2'
+- 'name': '🇭🇰 HK FoTan 485ms #345'
+  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+  'port': 443
+  'server': '202.146.222.29'
+  'skip-cert-verify': true
+  'sni': '202.146.222.29'
+  'type': 'hysteria2'
+- 'type': 'vless'
+  'name': '🇭🇰 HK HongKong 489ms #346'
+  'server': 'fanasdhj.fajksvle12.fandjlsadhlkadhlkqwdsadasjhas.com'
+  'port': 22612
+  'uuid': '874c5e39-3a9d-44c4-bc3e-8425e798adc8'
+  'flow': 'xtls-rprx-vision'
+  'udp': true
+  'tls': true
+  'servername': 'www.cloudflare.com'
+  'sni': 'www.cloudflare.com'
+  'skip-cert-verify': false
+  'client-fingerprint': 'chrome'
+  'reality-opts':
+    'public-key': 'aCMX1OLSOnNbaZoo6IIW6K93jMjCWaJRyJu1gOw-ig8'
+    'short-id': '4654f9b4'
+- 'name': '🇭🇰 HK HongKong 497ms #350'
+  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
+  'port': 443
+  'server': '192.253.229.199'
+  'skip-cert-verify': true
+  'sni': 'vpn-hk-004.fastervpn.world'
+  'type': 'hysteria2'
+- 'name': '🇭🇰 HK HongKong 502ms #351'
+  'server': 'gcmmyo11e.hk-node.552213.xyz'
+  'port': 30000
+  'type': 'hysteria2'
+  'password': '604e63be-a4bc-45da-a6c0-d7910f304f2f'
+  'auth': '604e63be-a4bc-45da-a6c0-d7910f304f2f'
+  'sni': 'hk-ssl.552213.xyz'
+  'skip-cert-verify': true
+- 'type': 'vless'
+  'name': '🇭🇰 HK TaiPo 524ms #364'
+  'server': '3ae7b69c-toq2o0-tpolhi-1rgxu.hk2.hyhuawei.com'
+  'port': 443
+  'uuid': 'ea93064c-176c-11f0-885d-f23c91cfbbc9'
+  'udp': true
+  'tls': true
+  'servername': 'download.windowsupdate.com'
+  'sni': 'download.windowsupdate.com'
+  'skip-cert-verify': false
+  'client-fingerprint': 'chrome'
+  'reality-opts':
+    'public-key': 'c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -43,16 +92,29 @@
   - '♻️ 自动选择'
   - '⚡ 低延迟'
   - '🔒 加密节点'
-  - '⚠️ 明文代理'
   - '🇭🇰 香港池'
   - 'DIRECT'
-  - '🇭🇰 HK Central 673ms #18'
-  - '🇭🇰 HK TinShuiWai 2268ms #77'
+  - '🇭🇰 HK HongKong 298ms #181'
+  - '🇭🇰 HK HongKong 300ms #182'
+  - '🇭🇰 HK FoTan 473ms #337'
+  - '🇭🇰 HK FoTan 474ms #340'
+  - '🇭🇰 HK FoTan 485ms #345'
+  - '🇭🇰 HK HongKong 489ms #346'
+  - '🇭🇰 HK HongKong 497ms #350'
+  - '🇭🇰 HK HongKong 502ms #351'
+  - '🇭🇰 HK TaiPo 524ms #364'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
-  'proxies': &id001
-  - '🇭🇰 HK Central 673ms #18'
-  - '🇭🇰 HK TinShuiWai 2268ms #77'
+  'proxies':
+  - '🇭🇰 HK HongKong 298ms #181'
+  - '🇭🇰 HK HongKong 300ms #182'
+  - '🇭🇰 HK FoTan 473ms #337'
+  - '🇭🇰 HK FoTan 474ms #340'
+  - '🇭🇰 HK FoTan 485ms #345'
+  - '🇭🇰 HK HongKong 489ms #346'
+  - '🇭🇰 HK HongKong 497ms #350'
+  - '🇭🇰 HK HongKong 502ms #351'
+  - '🇭🇰 HK TaiPo 524ms #364'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -61,8 +123,15 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇭🇰 HK Central 673ms #18'
-  - '🇭🇰 HK TinShuiWai 2268ms #77'
+  - '🇭🇰 HK HongKong 298ms #181'
+  - '🇭🇰 HK HongKong 300ms #182'
+  - '🇭🇰 HK FoTan 473ms #337'
+  - '🇭🇰 HK FoTan 474ms #340'
+  - '🇭🇰 HK FoTan 485ms #345'
+  - '🇭🇰 HK HongKong 489ms #346'
+  - '🇭🇰 HK HongKong 497ms #350'
+  - '🇭🇰 HK HongKong 502ms #351'
+  - '🇭🇰 HK TaiPo 524ms #364'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -71,10 +140,15 @@
 - 'name': '🇭🇰 香港池'
   'type': 'url-test'
   'proxies':
-  - '🇭🇰 HK TsingYi 276ms #01'
-  - '🇭🇰 HK Central 673ms #18'
-  - '🇭🇰 HK TsingYi 1608ms #53'
-  - '🇭🇰 HK TinShuiWai 2268ms #77'
+  - '🇭🇰 HK HongKong 298ms #181'
+  - '🇭🇰 HK HongKong 300ms #182'
+  - '🇭🇰 HK FoTan 473ms #337'
+  - '🇭🇰 HK FoTan 474ms #340'
+  - '🇭🇰 HK FoTan 485ms #345'
+  - '🇭🇰 HK HongKong 489ms #346'
+  - '🇭🇰 HK HongKong 497ms #350'
+  - '🇭🇰 HK HongKong 502ms #351'
+  - '🇭🇰 HK TaiPo 524ms #364'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -84,22 +158,27 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇭🇰 HK Central 673ms #18'
-  - '🇭🇰 HK TinShuiWai 2268ms #77'
-- 'name': '⚠️ 明文代理'
+  - '🇭🇰 HK HongKong 298ms #181'
+  - '🇭🇰 HK HongKong 300ms #182'
+  - '🇭🇰 HK FoTan 473ms #337'
+  - '🇭🇰 HK FoTan 474ms #340'
+  - '🇭🇰 HK FoTan 485ms #345'
+  - '🇭🇰 HK HongKong 489ms #346'
+  - '🇭🇰 HK HongKong 497ms #350'
+  - '🇭🇰 HK HongKong 502ms #351'
+  - '🇭🇰 HK TaiPo 524ms #364'
+- 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - 'DIRECT'
-  - '🇭🇰 HK TsingYi 276ms #01'
-  - '🇭🇰 HK TsingYi 1608ms #53'
-- 'name': '🤖 AI 服务'
-  'type': 'url-test'
-  'proxies': *id001
-  'url': 'https://www.openai.com/cdn-cgi/trace'
-  'interval': 180
-  'tolerance': 50
-  'lazy': false
-  'max-failed-times': 3
+  - '🇭🇰 HK HongKong 298ms #181'
+  - '🇭🇰 HK HongKong 300ms #182'
+  - '🇭🇰 HK FoTan 473ms #337'
+  - '🇭🇰 HK FoTan 474ms #340'
+  - '🇭🇰 HK FoTan 485ms #345'
+  - '🇭🇰 HK HongKong 489ms #346'
+  - '🇭🇰 HK HongKong 497ms #350'
+  - '🇭🇰 HK HongKong 502ms #351'
+  - '🇭🇰 HK TaiPo 524ms #364'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
@@ -134,14 +213,16 @@
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aiplatform.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,github.com,🐙 GitHub'
-- 'DOMAIN-SUFFIX,github.dev,🐙 GitHub'
-- 'DOMAIN-SUFFIX,githubassets.com,🐙 GitHub'
+- 'GEOIP,LAN,DIRECT,no-resolve'
+- 'GEOSITE,cn,DIRECT'
+- 'GEOIP,CN,DIRECT'
+- 'DOMAIN-SUFFIX,steamchina.cn,DIRECT'
 - 'DOMAIN-SUFFIX,ghproxy.com,DIRECT'
 - 'DOMAIN-SUFFIX,gh-proxy.com,DIRECT'
 - 'DOMAIN-SUFFIX,ghproxy.net,DIRECT'
@@ -168,15 +249,18 @@
 - 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,gist.github.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,github.io,🐙 GitHub'
-- 'DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,github.dev,🐙 GitHub'
+- 'DOMAIN-SUFFIX,githubassets.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
 - 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
-- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,DIRECT'
+- 'DOMAIN-SUFFIX,nodejs.org,DIRECT'
+- 'DOMAIN-SUFFIX,pypi.org,DIRECT'
 - 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
 - 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
@@ -185,10 +269,11 @@
 - 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
-- 'GEOSITE,cn,DIRECT'
-- 'GEOIP,LAN,DIRECT,no-resolve'
-- 'GEOIP,CN,DIRECT'
-- 'MATCH,🐟 漏网之鱼'
+- 'GEOSITE,geolocation-!cn,🚀 节点选择'
+- 'MATCH,DIRECT'

@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇨🇳台 · 3 节点 · 2026-12-14 01:41
+# 按国家拆分 · 🇨🇳台 · 3 节点 · 2026-12-14 07:31
 
 'port': 7890
 'socks-port': 7891
@@ -7,21 +7,21 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇨🇳台 TW Taipei 406ms #361'
+- 'name': '🇨🇳台 TW Taipei 427ms #311'
   'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
   'port': 443
   'server': '160.187.100.109'
   'skip-cert-verify': true
   'sni': 'vpn-tw-002.fastervpn.world'
   'type': 'hysteria2'
-- 'name': '🇨🇳台 TW Taipei 410ms #362'
+- 'name': '🇨🇳台 TW Taipei 439ms #317'
   'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
   'port': 443
   'server': '103.115.109.49'
   'skip-cert-verify': true
   'sni': 't.me'
   'type': 'hysteria2'
-- 'name': '🇨🇳台 TW Taipei 445ms #371'
+- 'name': '🇨🇳台 TW Taipei 490ms #347'
   'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
   'port': 443
   'server': 'vpn-tw-002.fastervpn.world'
@@ -37,15 +37,15 @@
   - '🔒 加密节点'
   - '🇨🇳 台湾池'
   - 'DIRECT'
-  - '🇨🇳台 TW Taipei 406ms #361'
-  - '🇨🇳台 TW Taipei 410ms #362'
-  - '🇨🇳台 TW Taipei 445ms #371'
+  - '🇨🇳台 TW Taipei 427ms #311'
+  - '🇨🇳台 TW Taipei 439ms #317'
+  - '🇨🇳台 TW Taipei 490ms #347'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW Taipei 406ms #361'
-  - '🇨🇳台 TW Taipei 410ms #362'
-  - '🇨🇳台 TW Taipei 445ms #371'
+  - '🇨🇳台 TW Taipei 427ms #311'
+  - '🇨🇳台 TW Taipei 439ms #317'
+  - '🇨🇳台 TW Taipei 490ms #347'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -54,9 +54,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW Taipei 406ms #361'
-  - '🇨🇳台 TW Taipei 410ms #362'
-  - '🇨🇳台 TW Taipei 445ms #371'
+  - '🇨🇳台 TW Taipei 427ms #311'
+  - '🇨🇳台 TW Taipei 439ms #317'
+  - '🇨🇳台 TW Taipei 490ms #347'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -65,9 +65,9 @@
 - 'name': '🇨🇳 台湾池'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW Taipei 406ms #361'
-  - '🇨🇳台 TW Taipei 410ms #362'
-  - '🇨🇳台 TW Taipei 445ms #371'
+  - '🇨🇳台 TW Taipei 427ms #311'
+  - '🇨🇳台 TW Taipei 439ms #317'
+  - '🇨🇳台 TW Taipei 490ms #347'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -77,15 +77,15 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇨🇳台 TW Taipei 406ms #361'
-  - '🇨🇳台 TW Taipei 410ms #362'
-  - '🇨🇳台 TW Taipei 445ms #371'
+  - '🇨🇳台 TW Taipei 427ms #311'
+  - '🇨🇳台 TW Taipei 439ms #317'
+  - '🇨🇳台 TW Taipei 490ms #347'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇨🇳台 TW Taipei 406ms #361'
-  - '🇨🇳台 TW Taipei 410ms #362'
-  - '🇨🇳台 TW Taipei 445ms #371'
+  - '🇨🇳台 TW Taipei 427ms #311'
+  - '🇨🇳台 TW Taipei 439ms #317'
+  - '🇨🇳台 TW Taipei 490ms #347'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
@@ -165,9 +165,9 @@
 - 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
 - 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
-- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,DIRECT'
+- 'DOMAIN-SUFFIX,nodejs.org,DIRECT'
+- 'DOMAIN-SUFFIX,pypi.org,DIRECT'
 - 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
 - 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
@@ -179,7 +179,7 @@
 - 'DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamusercontent.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择'
-- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,geolocation-!cn,🚀 节点选择'

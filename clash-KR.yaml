@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇰🇷 · 2 节点 · 2026-12-14 03:34
+# 按国家拆分 · 🇰🇷 · 5 节点 · 2026-12-14 07:31
 
 'port': 7890
 'socks-port': 7891
@@ -8,19 +8,40 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-cfb'
-  'name': '🇰🇷 KR Incheon 387ms #338'
+  'name': '🇰🇷 KR Incheon 363ms #283'
   'password': 'amazonskr05'
   'port': 443
   'server': '3.38.108.70'
   'type': 'ss'
   'udp': true
 - 'cipher': 'aes-256-cfb'
-  'name': '🇰🇷 KR Gwangmyeong 424ms #372'
+  'name': '🇰🇷 KR Gwangmyeong 403ms #300'
   'password': '1234!@#$'
   'port': 1774
   'server': '49.254.204.134'
   'type': 'ss'
   'udp': true
+- 'name': '🇰🇷 KR Chuncheon 495ms #348'
+  'password': '1beb216e3f60aea9555dae60d219a5ca'
+  'port': 50160
+  'server': '152.69.231.175'
+  'skip-cert-verify': true
+  'sni': '152.69.231.175'
+  'type': 'hysteria2'
+- 'name': '🇰🇷 KR Chuncheon 497ms #349'
+  'password': '3d7634af8cb2c6cb4bac1c0efad8b43d'
+  'port': 50160
+  'server': '152.67.200.82'
+  'skip-cert-verify': true
+  'sni': 'speedtest.tinkoff.ru'
+  'type': 'hysteria2'
+- 'name': '🇰🇷 KR Seoul 503ms #352'
+  'password': 'maintell'
+  'port': 2053
+  'server': '152.70.237.123'
+  'skip-cert-verify': true
+  'sni': 'off'
+  'type': 'hysteria2'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -29,13 +50,19 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇰🇷 KR Incheon 387ms #338'
-  - '🇰🇷 KR Gwangmyeong 424ms #372'
+  - '🇰🇷 KR Incheon 363ms #283'
+  - '🇰🇷 KR Gwangmyeong 403ms #300'
+  - '🇰🇷 KR Chuncheon 495ms #348'
+  - '🇰🇷 KR Chuncheon 497ms #349'
+  - '🇰🇷 KR Seoul 503ms #352'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇰🇷 KR Incheon 387ms #338'
-  - '🇰🇷 KR Gwangmyeong 424ms #372'
+  - '🇰🇷 KR Incheon 363ms #283'
+  - '🇰🇷 KR Gwangmyeong 403ms #300'
+  - '🇰🇷 KR Chuncheon 495ms #348'
+  - '🇰🇷 KR Chuncheon 497ms #349'
+  - '🇰🇷 KR Seoul 503ms #352'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -44,8 +71,11 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇰🇷 KR Incheon 387ms #338'
-  - '🇰🇷 KR Gwangmyeong 424ms #372'
+  - '🇰🇷 KR Incheon 363ms #283'
+  - '🇰🇷 KR Gwangmyeong 403ms #300'
+  - '🇰🇷 KR Chuncheon 495ms #348'
+  - '🇰🇷 KR Chuncheon 497ms #349'
+  - '🇰🇷 KR Seoul 503ms #352'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -55,13 +85,19 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇰🇷 KR Incheon 387ms #338'
-  - '🇰🇷 KR Gwangmyeong 424ms #372'
+  - '🇰🇷 KR Incheon 363ms #283'
+  - '🇰🇷 KR Gwangmyeong 403ms #300'
+  - '🇰🇷 KR Chuncheon 495ms #348'
+  - '🇰🇷 KR Chuncheon 497ms #349'
+  - '🇰🇷 KR Seoul 503ms #352'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇰🇷 KR Incheon 387ms #338'
-  - '🇰🇷 KR Gwangmyeong 424ms #372'
+  - '🇰🇷 KR Incheon 363ms #283'
+  - '🇰🇷 KR Gwangmyeong 403ms #300'
+  - '🇰🇷 KR Chuncheon 495ms #348'
+  - '🇰🇷 KR Chuncheon 497ms #349'
+  - '🇰🇷 KR Seoul 503ms #352'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
