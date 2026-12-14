@@ -391,7 +391,7 @@ def build_rules():
         "DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择",
         "DOMAIN-SUFFIX,steamusercontent.com,🚀 节点选择",
         "DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择",
-        "DOMAIN-SUFFIX,google.com,🚀 节点选择", "DOMAIN-SUFFIX,gstatic.com,🚀 节点选择",
+        "DOMAIN-SUFFIX,google.com,🤖 AI 服务", "DOMAIN-SUFFIX,gstatic.com,🚀 节点选择",
         "DOMAIN-SUFFIX,googleapis.com,🚀 节点选择",
         # 5) 兜底：订阅只管「外网 + 模型」，其余（国内软件/IP/内网）一律直连
         # geolocation-!cn 覆盖非中国大陆域名，放到 MATCH 之前让长尾外网也走代理，
