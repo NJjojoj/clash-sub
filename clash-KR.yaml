@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇰🇷 · 2 节点 · 2026-12-13 17:12
+# 按国家拆分 · 🇰🇷 · 3 节点 · 2026-12-14 01:41
 
 'port': 7890
 'socks-port': 7891
@@ -7,24 +7,29 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'alterId': 0
-  'cipher': 'auto'
-  'name': '🇰🇷 KR Chuncheon 447ms #313'
-  'network': 'raw'
-  'port': 800
-  'server': '129.154.61.196'
-  'type': 'vmess'
+- 'cipher': 'aes-256-cfb'
+  'name': '🇰🇷 KR Incheon 310ms #261'
+  'password': 'amazonskr05'
+  'port': 443
+  'server': '3.38.108.70'
+  'type': 'ss'
   'udp': true
-  'uuid': 'a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0'
 - 'alterId': 0
   'cipher': 'auto'
-  'name': '🇰🇷 KR Chuncheon 456ms #322'
+  'name': '🇰🇷 KR Chuncheon 361ms #349'
   'network': 'tcp'
   'port': 8888
   'server': '146.56.112.110'
   'type': 'vmess'
   'udp': true
   'uuid': 'e7c302f3-90d6-42dd-9d7d-94a3683a3707'
+- 'cipher': 'aes-256-cfb'
+  'name': '🇰🇷 KR Gwangmyeong 367ms #351'
+  'password': '1234!@#$'
+  'port': 1774
+  'server': '49.254.204.134'
+  'type': 'ss'
+  'udp': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -33,13 +38,15 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇰🇷 KR Chuncheon 447ms #313'
-  - '🇰🇷 KR Chuncheon 456ms #322'
+  - '🇰🇷 KR Incheon 310ms #261'
+  - '🇰🇷 KR Chuncheon 361ms #349'
+  - '🇰🇷 KR Gwangmyeong 367ms #351'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇰🇷 KR Chuncheon 447ms #313'
-  - '🇰🇷 KR Chuncheon 456ms #322'
+  - '🇰🇷 KR Incheon 310ms #261'
+  - '🇰🇷 KR Chuncheon 361ms #349'
+  - '🇰🇷 KR Gwangmyeong 367ms #351'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -48,8 +55,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇰🇷 KR Chuncheon 447ms #313'
-  - '🇰🇷 KR Chuncheon 456ms #322'
+  - '🇰🇷 KR Incheon 310ms #261'
+  - '🇰🇷 KR Chuncheon 361ms #349'
+  - '🇰🇷 KR Gwangmyeong 367ms #351'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -59,19 +67,15 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇰🇷 KR Chuncheon 447ms #313'
-  - '🇰🇷 KR Chuncheon 456ms #322'
+  - '🇰🇷 KR Incheon 310ms #261'
+  - '🇰🇷 KR Chuncheon 361ms #349'
+  - '🇰🇷 KR Gwangmyeong 367ms #351'
 - 'name': '🤖 AI 服务'
-  'type': 'url-test'
+  'type': 'select'
   'proxies':
-  - '🇰🇷 KR Chuncheon 447ms #313'
-  - '🇰🇷 KR Chuncheon 456ms #322'
-  'url': 'https://www.openai.com/cdn-cgi/trace'
-  'expected-status': '200'
-  'interval': 180
-  'tolerance': 50
-  'lazy': false
-  'max-failed-times': 3
+  - '🇰🇷 KR Incheon 310ms #261'
+  - '🇰🇷 KR Chuncheon 361ms #349'
+  - '🇰🇷 KR Gwangmyeong 367ms #351'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
@@ -106,14 +110,16 @@
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aiplatform.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,github.com,🐙 GitHub'
-- 'DOMAIN-SUFFIX,github.dev,🐙 GitHub'
-- 'DOMAIN-SUFFIX,githubassets.com,🐙 GitHub'
+- 'GEOIP,LAN,DIRECT,no-resolve'
+- 'GEOSITE,cn,DIRECT'
+- 'GEOIP,CN,DIRECT'
+- 'DOMAIN-SUFFIX,steamchina.cn,DIRECT'
 - 'DOMAIN-SUFFIX,ghproxy.com,DIRECT'
 - 'DOMAIN-SUFFIX,gh-proxy.com,DIRECT'
 - 'DOMAIN-SUFFIX,ghproxy.net,DIRECT'
@@ -140,9 +146,12 @@
 - 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,gist.github.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,github.io,🐙 GitHub'
-- 'DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,github.dev,🐙 GitHub'
+- 'DOMAIN-SUFFIX,githubassets.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
 - 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
@@ -157,10 +166,11 @@
 - 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择'
 - 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
-- 'GEOSITE,cn,DIRECT'
-- 'GEOIP,LAN,DIRECT,no-resolve'
-- 'GEOIP,CN,DIRECT'
-- 'MATCH,🐟 漏网之鱼'
+- 'GEOSITE,geolocation-!cn,🚀 节点选择'
+- 'MATCH,DIRECT'

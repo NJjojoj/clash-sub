@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇫🇮 · 2 节点 · 2026-12-13 10:51
+# 按国家拆分 · 🇫🇮 · 2 节点 · 2026-12-14 01:41
 
 'port': 7890
 'socks-port': 7891
@@ -8,25 +8,22 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-gcm'
-  'name': '🇫🇮 FI Helsinki 333ms #169'
+  'name': '🇫🇮 FI Helsinki 341ms #340'
   'password': 'DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY='
   'port': 40647
   'server': '213.176.92.148'
   'type': 'ss'
-- 'name': '🇫🇮 FI Helsinki 695ms #316'
-  'server': 'storage-finland.peregrine-sub.net'
-  'port': 25353
-  'type': 'vless'
-  'uuid': '53a44f0c-a480-4042-802c-92e796ed77c9'
+- 'client-fingerprint': 'qq'
+  'grpc-opts':
+    'grpc-service-name': 'lqf494l6wg00q71y'
+  'name': '🇫🇮 FI Helsinki 442ms #370'
+  'network': 'grpc'
+  'port': 443
+  'server': '187.55.160.179'
+  'servername': 'alder-fen.cdn.cachefleet.com'
   'tls': true
-  'flow': 'xtls-rprx-vision'
-  'reality-opts':
-    'public-key': 'lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY'
-    'short-id': '664b92f5168dd1b4'
-  'servername': 'storage-finland.peregrine-sub.net'
-  'client-fingerprint': 'chrome'
-  'network': 'tcp'
-  'udp': true
+  'type': 'vless'
+  'uuid': '7335723e-8a3e-450e-a192-8c6164c10b97'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -34,15 +31,14 @@
   - '♻️ 自动选择'
   - '⚡ 低延迟'
   - '🔒 加密节点'
-  - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇫🇮 FI Helsinki 333ms #169'
-  - '🇫🇮 FI Helsinki 695ms #316'
+  - '🇫🇮 FI Helsinki 341ms #340'
+  - '🇫🇮 FI Helsinki 442ms #370'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
-  'proxies': &id001
-  - '🇫🇮 FI Helsinki 333ms #169'
-  - '🇫🇮 FI Helsinki 695ms #316'
+  'proxies':
+  - '🇫🇮 FI Helsinki 341ms #340'
+  - '🇫🇮 FI Helsinki 442ms #370'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -51,8 +47,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇫🇮 FI Helsinki 333ms #169'
-  - '🇫🇮 FI Helsinki 695ms #316'
+  - '🇫🇮 FI Helsinki 341ms #340'
+  - '🇫🇮 FI Helsinki 442ms #370'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -62,16 +58,13 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇫🇮 FI Helsinki 333ms #169'
-  - '🇫🇮 FI Helsinki 695ms #316'
+  - '🇫🇮 FI Helsinki 341ms #340'
+  - '🇫🇮 FI Helsinki 442ms #370'
 - 'name': '🤖 AI 服务'
-  'type': 'url-test'
-  'proxies': *id001
-  'url': 'https://www.openai.com/cdn-cgi/trace'
-  'interval': 180
-  'tolerance': 50
-  'lazy': false
-  'max-failed-times': 3
+  'type': 'select'
+  'proxies':
+  - '🇫🇮 FI Helsinki 341ms #340'
+  - '🇫🇮 FI Helsinki 442ms #370'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
@@ -99,17 +92,23 @@
 'rules':
 - 'DOMAIN-SUFFIX,openai.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,api.openai.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,claude.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,claude.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aiplatform.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,github.com,🐙 GitHub'
-- 'DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub'
-- 'DOMAIN-SUFFIX,gist.github.com,🐙 GitHub'
-- 'DOMAIN-SUFFIX,github.io,🐙 GitHub'
-- 'DOMAIN-SUFFIX,github.dev,🐙 GitHub'
-- 'DOMAIN-SUFFIX,githubassets.com,🐙 GitHub'
+- 'GEOIP,LAN,DIRECT,no-resolve'
+- 'GEOSITE,cn,DIRECT'
+- 'GEOIP,CN,DIRECT'
+- 'DOMAIN-SUFFIX,steamchina.cn,DIRECT'
 - 'DOMAIN-SUFFIX,ghproxy.com,DIRECT'
 - 'DOMAIN-SUFFIX,gh-proxy.com,DIRECT'
 - 'DOMAIN-SUFFIX,ghproxy.net,DIRECT'
@@ -133,7 +132,34 @@
 - 'DOMAIN-SUFFIX,netflix.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,nflxvideo.net,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,disneyplus.com,🌍 国外媒体'
-- 'GEOSITE,cn,DIRECT'
-- 'GEOIP,LAN,DIRECT,no-resolve'
-- 'GEOIP,CN,DIRECT'
-- 'MATCH,🐟 漏网之鱼'
+- 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,gist.github.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,github.io,🐙 GitHub'
+- 'DOMAIN-SUFFIX,github.dev,🐙 GitHub'
+- 'DOMAIN-SUFFIX,githubassets.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
+- 'DOMAIN-SUFFIX,pixiv.net,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,discord.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
+- 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
+- 'GEOSITE,geolocation-!cn,🚀 节点选择'
+- 'MATCH,DIRECT'

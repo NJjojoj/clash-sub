@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇨🇭 · 6 节点 · 2026-12-13 17:12
+# 按国家拆分 · 🇨🇭 · 3 节点 · 2026-12-14 01:41
 
 'port': 7890
 'socks-port': 7891
@@ -8,51 +8,23 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-gcm'
-  'name': '🇨🇭 CH Zurich 209ms #159'
+  'name': '🇨🇭 CH Zurich 317ms #283'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
-  'server': '23.166.88.127'
+  'server': '79.127.184.104'
   'type': 'ss'
 - 'cipher': 'aes-256-gcm'
-  'name': '🇨🇭 CH Zurich 264ms #192'
+  'name': '🇨🇭 CH Zurich 319ms #288'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '79.127.184.75'
   'type': 'ss'
-- 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🇨🇭 CH Zurich 300ms #215'
-  'password': 'ncIkubmoDGslAA'
-  'port': 443
-  'server': 'leviko-ch6289.shopingggg.ir'
-  'type': 'ss'
-  'udp': true
-- 'client-fingerprint': 'edge'
-  'name': '🇨🇭 CH Zurich 304ms #220'
-  'network': 'tcp'
-  'port': 2053
-  'reality-opts':
-    'public-key': 'Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU'
-    'short-id': 'e5bf7369f94cab43'
-  'server': '208.69.78.217'
-  'servername': 'www.apple.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': 'd29d7c7e-3dc0-4f21-9861-501ffbf936ae'
-- 'name': '🇨🇭 CH Zurich 311ms #223'
-  'password': '84a506ca5aca505696a454d828420b3f'
-  'port': 50160
-  'server': '140.238.213.114'
-  'skip-cert-verify': true
-  'sni': 'www.bing.com'
-  'type': 'hysteria2'
 - 'cipher': 'aes-256-gcm'
-  'name': '🇨🇭 CH Zurich 359ms #271'
+  'name': '🇨🇭 CH Zurich 335ms #333'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
-  'server': 'leviko-ch3479.shopingggg.ir'
+  'server': '23.166.88.127'
   'type': 'ss'
-  'udp': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -61,21 +33,15 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇨🇭 CH Zurich 209ms #159'
-  - '🇨🇭 CH Zurich 264ms #192'
-  - '🇨🇭 CH Zurich 300ms #215'
-  - '🇨🇭 CH Zurich 304ms #220'
-  - '🇨🇭 CH Zurich 311ms #223'
-  - '🇨🇭 CH Zurich 359ms #271'
+  - '🇨🇭 CH Zurich 317ms #283'
+  - '🇨🇭 CH Zurich 319ms #288'
+  - '🇨🇭 CH Zurich 335ms #333'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇨🇭 CH Zurich 209ms #159'
-  - '🇨🇭 CH Zurich 264ms #192'
-  - '🇨🇭 CH Zurich 300ms #215'
-  - '🇨🇭 CH Zurich 304ms #220'
-  - '🇨🇭 CH Zurich 311ms #223'
-  - '🇨🇭 CH Zurich 359ms #271'
+  - '🇨🇭 CH Zurich 317ms #283'
+  - '🇨🇭 CH Zurich 319ms #288'
+  - '🇨🇭 CH Zurich 335ms #333'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -84,12 +50,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇨🇭 CH Zurich 209ms #159'
-  - '🇨🇭 CH Zurich 264ms #192'
-  - '🇨🇭 CH Zurich 300ms #215'
-  - '🇨🇭 CH Zurich 304ms #220'
-  - '🇨🇭 CH Zurich 311ms #223'
-  - '🇨🇭 CH Zurich 359ms #271'
+  - '🇨🇭 CH Zurich 317ms #283'
+  - '🇨🇭 CH Zurich 319ms #288'
+  - '🇨🇭 CH Zurich 335ms #333'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -99,27 +62,15 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇨🇭 CH Zurich 209ms #159'
-  - '🇨🇭 CH Zurich 264ms #192'
-  - '🇨🇭 CH Zurich 300ms #215'
-  - '🇨🇭 CH Zurich 304ms #220'
-  - '🇨🇭 CH Zurich 311ms #223'
-  - '🇨🇭 CH Zurich 359ms #271'
+  - '🇨🇭 CH Zurich 317ms #283'
+  - '🇨🇭 CH Zurich 319ms #288'
+  - '🇨🇭 CH Zurich 335ms #333'
 - 'name': '🤖 AI 服务'
-  'type': 'url-test'
+  'type': 'select'
   'proxies':
-  - '🇨🇭 CH Zurich 209ms #159'
-  - '🇨🇭 CH Zurich 264ms #192'
-  - '🇨🇭 CH Zurich 300ms #215'
-  - '🇨🇭 CH Zurich 304ms #220'
-  - '🇨🇭 CH Zurich 311ms #223'
-  - '🇨🇭 CH Zurich 359ms #271'
-  'url': 'https://www.openai.com/cdn-cgi/trace'
-  'expected-status': '200'
-  'interval': 180
-  'tolerance': 50
-  'lazy': false
-  'max-failed-times': 3
+  - '🇨🇭 CH Zurich 317ms #283'
+  - '🇨🇭 CH Zurich 319ms #288'
+  - '🇨🇭 CH Zurich 335ms #333'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
@@ -154,14 +105,16 @@
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aiplatform.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,github.com,🐙 GitHub'
-- 'DOMAIN-SUFFIX,github.dev,🐙 GitHub'
-- 'DOMAIN-SUFFIX,githubassets.com,🐙 GitHub'
+- 'GEOIP,LAN,DIRECT,no-resolve'
+- 'GEOSITE,cn,DIRECT'
+- 'GEOIP,CN,DIRECT'
+- 'DOMAIN-SUFFIX,steamchina.cn,DIRECT'
 - 'DOMAIN-SUFFIX,ghproxy.com,DIRECT'
 - 'DOMAIN-SUFFIX,gh-proxy.com,DIRECT'
 - 'DOMAIN-SUFFIX,ghproxy.net,DIRECT'
@@ -188,9 +141,12 @@
 - 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,gist.github.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,github.io,🐙 GitHub'
-- 'DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,github.dev,🐙 GitHub'
+- 'DOMAIN-SUFFIX,githubassets.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
 - 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
@@ -205,10 +161,11 @@
 - 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择'
 - 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
-- 'GEOSITE,cn,DIRECT'
-- 'GEOIP,LAN,DIRECT,no-resolve'
-- 'GEOIP,CN,DIRECT'
-- 'MATCH,🐟 漏网之鱼'
+- 'GEOSITE,geolocation-!cn,🚀 节点选择'
+- 'MATCH,DIRECT'

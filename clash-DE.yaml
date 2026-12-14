@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇩🇪 · 28 节点 · 2026-12-13 17:12
+# 按国家拆分 · 🇩🇪 · 17 节点 · 2026-12-14 01:41
 
 'port': 7890
 'socks-port': 7891
@@ -8,239 +8,125 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-gcm'
-  'name': '🇩🇪 DE Düsseldorf 181ms #93'
+  'name': '🇩🇪 DE Düsseldorf 286ms #207'
   'password': 'Y6R9pAtvxxzmGC'
   'port': 5000
   'server': '213.202.208.199'
   'type': 'ss'
   'udp': true
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇩🇪 DE Frankfurt 288ms #208'
+  'password': 'SWBJ2eOCrLJkAAA'
+  'port': 443
+  'server': '136.176.66.193'
+  'type': 'ss'
+- 'cipher': '2022-blake3-chacha20-poly1305'
+  'name': '🇩🇪 DE FrankfurtamMain 294ms #211'
+  'password': '0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE='
+  'port': 443
+  'server': '54.154.184.35'
+  'type': 'ss'
+  'udp': true
 - 'cipher': 'aes-256-gcm'
-  'name': '🇩🇪 DE Frankfurt 181ms #94'
+  'name': '🇩🇪 DE Frankfurt 297ms #213'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '185.176.204.18'
   'type': 'ss'
-- 'name': '🇩🇪 DE Nuremberg 202ms #139'
+- 'cipher': '2022-blake3-chacha20-poly1305'
+  'name': '🇩🇪 DE FrankfurtamMain 300ms #218'
+  'password': '0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE='
+  'port': 443
+  'server': '54.247.223.133'
+  'type': 'ss'
+  'udp': true
+- 'cipher': '2022-blake3-chacha20-poly1305'
+  'name': '🇩🇪 DE FrankfurtamMain 300ms #219'
+  'password': '0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE='
+  'port': 443
+  'server': '54.194.37.36'
+  'type': 'ss'
+  'udp': true
+- 'cipher': '2022-blake3-chacha20-poly1305'
+  'name': '🇩🇪 DE FrankfurtamMain 301ms #221'
+  'password': '0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE='
+  'port': 443
+  'server': '54.217.18.186'
+  'type': 'ss'
+  'udp': true
+- 'cipher': '2022-blake3-chacha20-poly1305'
+  'name': '🇩🇪 DE FrankfurtamMain 305ms #241'
+  'password': '8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y='
+  'port': 443
+  'server': '3.79.231.35'
+  'type': 'ss'
+  'udp': true
+- 'cipher': '2022-blake3-chacha20-poly1305'
+  'name': '🇩🇪 DE FrankfurtamMain 305ms #242'
+  'password': '8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y='
+  'port': 443
+  'server': '18.199.144.87'
+  'type': 'ss'
+  'udp': true
+- 'name': '🇩🇪 DE Nuremberg 305ms #244'
   'port': 49313
   'server': '159.195.207.238'
   'tls': false
   'type': 'vless'
   'uuid': '855c7aaa-e7d6-463e-971e-d36032744428'
 - 'cipher': '2022-blake3-chacha20-poly1305'
-  'name': '🇩🇪 DE FrankfurtamMain 243ms #179'
-  'password': 'Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4='
+  'name': '🇩🇪 DE FrankfurtamMain 309ms #254'
+  'password': '8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y='
   'port': 443
-  'server': '35.177.221.187'
+  'server': '3.70.70.220'
   'type': 'ss'
   'udp': true
 - 'cipher': '2022-blake3-chacha20-poly1305'
-  'name': '🇩🇪 DE FrankfurtamMain 276ms #201'
+  'name': '🇩🇪 DE FrankfurtamMain 311ms #266'
   'password': '+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg='
   'port': 443
-  'server': '51.44.168.156'
+  'server': '15.237.142.154'
   'type': 'ss'
   'udp': true
 - 'cipher': '2022-blake3-chacha20-poly1305'
-  'name': '🇩🇪 DE FrankfurtamMain 279ms #202'
-  'password': 'Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4='
+  'name': '🇩🇪 DE FrankfurtamMain 314ms #273'
+  'password': '+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg='
   'port': 443
-  'server': '18.170.74.192'
+  'server': '13.37.225.213'
   'type': 'ss'
   'udp': true
-- 'alterId': 0
-  'cipher': 'auto'
-  'name': '🇩🇪 DE Frankfurt 282ms #203'
-  'network': 'tcp'
-  'port': 1270
-  'server': '193.108.119.87'
-  'servername': '193.108.119.87'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'vmess'
-  'udp': true
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
 - 'cipher': '2022-blake3-chacha20-poly1305'
-  'name': '🇩🇪 DE FrankfurtamMain 284ms #205'
-  'password': '0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE='
-  'port': 443
-  'server': '54.194.198.81'
-  'type': 'ss'
-  'udp': true
-- 'name': '🇩🇪 DE FrankfurtamMain 291ms #208'
-  'password': 'ca71cf46-cebd-42f1-8c1f-42f60dac6246'
-  'port': 20003
-  'server': '217.217.222.230'
-  'skip-cert-verify': false
-  'sni': 'hk.catxstar.com'
-  'type': 'trojan'
-  'udp': true
-- 'name': '🇩🇪 DE FrankfurtamMain 293ms #210'
-  'obfs': 'salamander'
-  'obfs-password': 'Telegram@vpnjey'
-  'password': 'vPNjEy'
-  'port': 36264
-  'server': '179.61.138.145'
-  'skip-cert-verify': true
-  'sni': 'de2.jey.cc.cd'
-  'tls': false
-  'type': 'hysteria2'
-- 'name': '🇩🇪 DE FrankfurtAmMain 301ms #216'
-  'network': 'ws'
-  'port': 443
-  'server': '91.107.246.183'
-  'type': 'vless'
-  'udp': true
-  'uuid': '05c1e0ae-20b2-497e-b3fb-4ec61d80c005'
-- 'client-fingerprint': 'randomized'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇩🇪 DE FrankfurtamMain 308ms #222'
-  'network': 'tcp'
-  'port': 8443
-  'reality-opts':
-    'public-key': '8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc'
-    'short-id': 'fbcbe39a1765a63d'
-  'server': '2.27.202.110'
-  'servername': 'qqq.oxaeprivett.online'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': 'a6730fb5-a88f-4e9d-992d-e11d19c370d9'
-- 'name': '🇩🇪 DE FrankfurtAmMain 313ms #224'
-  'network': 'ws'
-  'port': 443
-  'server': 'london1.herfeishoo20.com'
-  'type': 'vless'
-  'udp': true
-  'uuid': '05c1e0ae-20b2-497e-b3fb-4ec61d80c005'
-- 'name': '🇩🇪 DE FrankfurtAmMain 333ms #262'
-  'server': '91.107.181.45'
-  'port': 47936
-  'type': 'vless'
-  'uuid': '4cee6452-fc52-4fbb-b45a-b44831dbba3a'
-  'tls': false
-  'encryption': 'mlkem768x25519plus.native.0rtt.MVGeBQnnWrFUL83Oc5z551B4O1qMRrA0VO09WrnegD0'
-  'network': 'tcp'
-  'udp': true
-- 'cipher': '2022-blake3-chacha20-poly1305'
-  'name': '🇩🇪 DE FrankfurtamMain 366ms #273'
+  'name': '🇩🇪 DE FrankfurtamMain 316ms #278'
   'password': '+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg='
   'port': 443
   'server': '51.44.166.110'
   'type': 'ss'
   'udp': true
-- 'cipher': '2022-blake3-chacha20-poly1305'
-  'name': '🇩🇪 DE FrankfurtamMain 371ms #277'
-  'password': '8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y='
-  'port': 443
-  'server': '3.79.231.35'
-  'type': 'ss'
-  'udp': true
 - 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🇩🇪 DE FrankfurtamMain 371ms #278'
+  'name': '🇩🇪 DE FrankfurtamMain 322ms #294'
   'password': 'NcAXc0UZI6yQJE1p8QmOv8'
   'port': 8388
   'server': '57.129.113.16'
   'type': 'ss'
   'udp': true
-- 'client-fingerprint': 'firefox'
-  'grpc-opts':
-    'grpc-service-name': '/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/'
-  'name': '🇩🇪 DE FrankfurtamMain 377ms #280'
-  'network': 'grpc'
-  'port': 443
-  'server': '179.254.166.8'
-  'servername': 'rankbackoff.cleanfoodshop.org'
-  'tls': true
-  'type': 'vless'
-  'uuid': 'ae63fc82-33cf-4e57-abf1-431067ee54ff'
-- 'client-fingerprint': 'firefox'
-  'grpc-opts':
-    'grpc-service-name': '/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/'
-  'name': '🇩🇪 DE FrankfurtamMain 390ms #285'
-  'network': 'grpc'
-  'port': 443
-  'server': '179.254.166.3'
-  'servername': 'graphregion.cleanfoodshop.org'
-  'tls': true
-  'type': 'vless'
-  'uuid': '1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2'
-- 'name': '🇩🇪 DE FrankfurtamMain 425ms #299'
-  'port': 9002
-  'server': '158.173.154.5'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
-- 'name': '🇩🇪 DE FrankfurtamMain 425ms #300'
-  'type': 'http'
-  'server': '158.173.154.3'
-  'port': 9002
-  'tls': true
-  'skip-cert-verify': true
-- 'name': '🇩🇪 DE FrankfurtamMain 427ms #301'
-  'network': 'tcp'
-  'port': 8443
-  'server': '89.34.219.222'
-  'servername': 'ge.flen-service.biz'
-  'skip-cert-verify': false
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': '06d371b4-84d5-46a6-8e9c-b12c88bd78ca'
-- 'name': '🇩🇪 DE FrankfurtamMain 433ms #304'
-  'port': 9002
-  'server': '158.173.154.1'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
-- 'name': '🇩🇪 DE FrankfurtamMain 436ms #305'
-  'password': 'None'
-  'port': 9002
-  'server': '158.173.154.4'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
 - 'cipher': '2022-blake3-chacha20-poly1305'
-  'name': '🇩🇪 DE FrankfurtamMain 449ms #315'
+  'name': '🇩🇪 DE FrankfurtamMain 327ms #313'
   'password': '+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg='
   'port': 443
   'server': '13.38.75.169'
   'type': 'ss'
   'udp': true
-- 'cipher': '2022-blake3-chacha20-poly1305'
-  'name': '🇩🇪 DE FrankfurtamMain 463ms #325'
-  'password': '0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE='
-  'port': 443
-  'server': '54.217.18.186'
-  'type': 'ss'
-  'udp': true
-- 'client-fingerprint': 'firefox'
-  'grpc-opts':
-    'grpc-service-name': '/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/'
-  'name': '🇩🇪 DE FrankfurtamMain 472ms #326'
-  'network': 'grpc'
-  'port': 443
-  'server': '179.254.166.6'
-  'servername': 'voucherportal.cleanfoodshop.org'
-  'tls': true
+- 'name': '🇩🇪 DE FrankfurtamMain 453ms #377'
+  'network': 'ws'
+  'port': 80
+  'server': '57.129.41.216'
+  'tls': false
   'type': 'vless'
-  'uuid': 'adbd32cd-5086-413b-bb93-66b01ac33f7c'
-- 'client-fingerprint': 'chrome'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇩🇪 DE FrankfurtamMain 541ms #342'
-  'network': 'tcp'
-  'port': 443
-  'reality-opts':
-    'public-key': 'e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg'
-    'short-id': 'c39cc7310a'
-  'server': '82.39.171.12'
-  'servername': 'yahoo.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': 'd65cc14c-f53f-4fe2-b262-97856601319c'
+  'uuid': '7d90f043-ed7f-40c9-ac2f-352987904958'
+  'ws-opts':
+    'headers':
+      'Host': 'ov-germany1.09vpn.com'
+    'path': '/vless/'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -248,59 +134,44 @@
   - '♻️ 自动选择'
   - '⚡ 低延迟'
   - '🔒 加密节点'
-  - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇩🇪 DE Düsseldorf 181ms #93'
-  - '🇩🇪 DE Frankfurt 181ms #94'
-  - '🇩🇪 DE Nuremberg 202ms #139'
-  - '🇩🇪 DE FrankfurtamMain 243ms #179'
-  - '🇩🇪 DE FrankfurtamMain 276ms #201'
-  - '🇩🇪 DE FrankfurtamMain 279ms #202'
-  - '🇩🇪 DE Frankfurt 282ms #203'
-  - '🇩🇪 DE FrankfurtamMain 284ms #205'
-  - '🇩🇪 DE FrankfurtamMain 291ms #208'
-  - '🇩🇪 DE FrankfurtamMain 293ms #210'
-  - '🇩🇪 DE FrankfurtAmMain 301ms #216'
-  - '🇩🇪 DE FrankfurtamMain 308ms #222'
-  - '🇩🇪 DE FrankfurtAmMain 313ms #224'
-  - '🇩🇪 DE FrankfurtAmMain 333ms #262'
-  - '🇩🇪 DE FrankfurtamMain 366ms #273'
-  - '🇩🇪 DE FrankfurtamMain 371ms #277'
-  - '🇩🇪 DE FrankfurtamMain 371ms #278'
-  - '🇩🇪 DE FrankfurtamMain 377ms #280'
-  - '🇩🇪 DE FrankfurtamMain 390ms #285'
-  - '🇩🇪 DE FrankfurtamMain 427ms #301'
-  - '🇩🇪 DE FrankfurtamMain 449ms #315'
-  - '🇩🇪 DE FrankfurtamMain 463ms #325'
-  - '🇩🇪 DE FrankfurtamMain 472ms #326'
-  - '🇩🇪 DE FrankfurtamMain 541ms #342'
+  - '🇩🇪 DE Düsseldorf 286ms #207'
+  - '🇩🇪 DE Frankfurt 288ms #208'
+  - '🇩🇪 DE FrankfurtamMain 294ms #211'
+  - '🇩🇪 DE Frankfurt 297ms #213'
+  - '🇩🇪 DE FrankfurtamMain 300ms #218'
+  - '🇩🇪 DE FrankfurtamMain 300ms #219'
+  - '🇩🇪 DE FrankfurtamMain 301ms #221'
+  - '🇩🇪 DE FrankfurtamMain 305ms #241'
+  - '🇩🇪 DE FrankfurtamMain 305ms #242'
+  - '🇩🇪 DE Nuremberg 305ms #244'
+  - '🇩🇪 DE FrankfurtamMain 309ms #254'
+  - '🇩🇪 DE FrankfurtamMain 311ms #266'
+  - '🇩🇪 DE FrankfurtamMain 314ms #273'
+  - '🇩🇪 DE FrankfurtamMain 316ms #278'
+  - '🇩🇪 DE FrankfurtamMain 322ms #294'
+  - '🇩🇪 DE FrankfurtamMain 327ms #313'
+  - '🇩🇪 DE FrankfurtamMain 453ms #377'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇩🇪 DE Düsseldorf 181ms #93'
-  - '🇩🇪 DE Frankfurt 181ms #94'
-  - '🇩🇪 DE Nuremberg 202ms #139'
-  - '🇩🇪 DE FrankfurtamMain 243ms #179'
-  - '🇩🇪 DE FrankfurtamMain 276ms #201'
-  - '🇩🇪 DE FrankfurtamMain 279ms #202'
-  - '🇩🇪 DE Frankfurt 282ms #203'
-  - '🇩🇪 DE FrankfurtamMain 284ms #205'
-  - '🇩🇪 DE FrankfurtamMain 291ms #208'
-  - '🇩🇪 DE FrankfurtamMain 293ms #210'
-  - '🇩🇪 DE FrankfurtAmMain 301ms #216'
-  - '🇩🇪 DE FrankfurtamMain 308ms #222'
-  - '🇩🇪 DE FrankfurtAmMain 313ms #224'
-  - '🇩🇪 DE FrankfurtAmMain 333ms #262'
-  - '🇩🇪 DE FrankfurtamMain 366ms #273'
-  - '🇩🇪 DE FrankfurtamMain 371ms #277'
-  - '🇩🇪 DE FrankfurtamMain 371ms #278'
-  - '🇩🇪 DE FrankfurtamMain 377ms #280'
-  - '🇩🇪 DE FrankfurtamMain 390ms #285'
-  - '🇩🇪 DE FrankfurtamMain 427ms #301'
-  - '🇩🇪 DE FrankfurtamMain 449ms #315'
-  - '🇩🇪 DE FrankfurtamMain 463ms #325'
-  - '🇩🇪 DE FrankfurtamMain 472ms #326'
-  - '🇩🇪 DE FrankfurtamMain 541ms #342'
+  - '🇩🇪 DE Düsseldorf 286ms #207'
+  - '🇩🇪 DE Frankfurt 288ms #208'
+  - '🇩🇪 DE FrankfurtamMain 294ms #211'
+  - '🇩🇪 DE Frankfurt 297ms #213'
+  - '🇩🇪 DE FrankfurtamMain 300ms #218'
+  - '🇩🇪 DE FrankfurtamMain 300ms #219'
+  - '🇩🇪 DE FrankfurtamMain 301ms #221'
+  - '🇩🇪 DE FrankfurtamMain 305ms #241'
+  - '🇩🇪 DE FrankfurtamMain 305ms #242'
+  - '🇩🇪 DE Nuremberg 305ms #244'
+  - '🇩🇪 DE FrankfurtamMain 309ms #254'
+  - '🇩🇪 DE FrankfurtamMain 311ms #266'
+  - '🇩🇪 DE FrankfurtamMain 314ms #273'
+  - '🇩🇪 DE FrankfurtamMain 316ms #278'
+  - '🇩🇪 DE FrankfurtamMain 322ms #294'
+  - '🇩🇪 DE FrankfurtamMain 327ms #313'
+  - '🇩🇪 DE FrankfurtamMain 453ms #377'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -309,18 +180,18 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇩🇪 DE Düsseldorf 181ms #93'
-  - '🇩🇪 DE Frankfurt 181ms #94'
-  - '🇩🇪 DE Nuremberg 202ms #139'
-  - '🇩🇪 DE FrankfurtamMain 243ms #179'
-  - '🇩🇪 DE FrankfurtamMain 276ms #201'
-  - '🇩🇪 DE FrankfurtamMain 279ms #202'
-  - '🇩🇪 DE Frankfurt 282ms #203'
-  - '🇩🇪 DE FrankfurtamMain 284ms #205'
-  - '🇩🇪 DE FrankfurtamMain 291ms #208'
-  - '🇩🇪 DE FrankfurtamMain 293ms #210'
-  - '🇩🇪 DE FrankfurtAmMain 301ms #216'
-  - '🇩🇪 DE FrankfurtamMain 308ms #222'
+  - '🇩🇪 DE Düsseldorf 286ms #207'
+  - '🇩🇪 DE Frankfurt 288ms #208'
+  - '🇩🇪 DE FrankfurtamMain 294ms #211'
+  - '🇩🇪 DE Frankfurt 297ms #213'
+  - '🇩🇪 DE FrankfurtamMain 300ms #218'
+  - '🇩🇪 DE FrankfurtamMain 300ms #219'
+  - '🇩🇪 DE FrankfurtamMain 301ms #221'
+  - '🇩🇪 DE FrankfurtamMain 305ms #241'
+  - '🇩🇪 DE FrankfurtamMain 305ms #242'
+  - '🇩🇪 DE Nuremberg 305ms #244'
+  - '🇩🇪 DE FrankfurtamMain 309ms #254'
+  - '🇩🇪 DE FrankfurtamMain 311ms #266'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -330,71 +201,43 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇩🇪 DE Düsseldorf 181ms #93'
-  - '🇩🇪 DE Frankfurt 181ms #94'
-  - '🇩🇪 DE Nuremberg 202ms #139'
-  - '🇩🇪 DE FrankfurtamMain 243ms #179'
-  - '🇩🇪 DE FrankfurtamMain 276ms #201'
-  - '🇩🇪 DE FrankfurtamMain 279ms #202'
-  - '🇩🇪 DE Frankfurt 282ms #203'
-  - '🇩🇪 DE FrankfurtamMain 284ms #205'
-  - '🇩🇪 DE FrankfurtamMain 291ms #208'
-  - '🇩🇪 DE FrankfurtamMain 293ms #210'
-  - '🇩🇪 DE FrankfurtAmMain 301ms #216'
-  - '🇩🇪 DE FrankfurtamMain 308ms #222'
-  - '🇩🇪 DE FrankfurtAmMain 313ms #224'
-  - '🇩🇪 DE FrankfurtAmMain 333ms #262'
-  - '🇩🇪 DE FrankfurtamMain 366ms #273'
-  - '🇩🇪 DE FrankfurtamMain 371ms #277'
-  - '🇩🇪 DE FrankfurtamMain 371ms #278'
-  - '🇩🇪 DE FrankfurtamMain 377ms #280'
-  - '🇩🇪 DE FrankfurtamMain 390ms #285'
-  - '🇩🇪 DE FrankfurtamMain 427ms #301'
-  - '🇩🇪 DE FrankfurtamMain 449ms #315'
-  - '🇩🇪 DE FrankfurtamMain 463ms #325'
-  - '🇩🇪 DE FrankfurtamMain 472ms #326'
-  - '🇩🇪 DE FrankfurtamMain 541ms #342'
-- 'name': '⚠️ 明文代理'
+  - '🇩🇪 DE Düsseldorf 286ms #207'
+  - '🇩🇪 DE Frankfurt 288ms #208'
+  - '🇩🇪 DE FrankfurtamMain 294ms #211'
+  - '🇩🇪 DE Frankfurt 297ms #213'
+  - '🇩🇪 DE FrankfurtamMain 300ms #218'
+  - '🇩🇪 DE FrankfurtamMain 300ms #219'
+  - '🇩🇪 DE FrankfurtamMain 301ms #221'
+  - '🇩🇪 DE FrankfurtamMain 305ms #241'
+  - '🇩🇪 DE FrankfurtamMain 305ms #242'
+  - '🇩🇪 DE Nuremberg 305ms #244'
+  - '🇩🇪 DE FrankfurtamMain 309ms #254'
+  - '🇩🇪 DE FrankfurtamMain 311ms #266'
+  - '🇩🇪 DE FrankfurtamMain 314ms #273'
+  - '🇩🇪 DE FrankfurtamMain 316ms #278'
+  - '🇩🇪 DE FrankfurtamMain 322ms #294'
+  - '🇩🇪 DE FrankfurtamMain 327ms #313'
+  - '🇩🇪 DE FrankfurtamMain 453ms #377'
+- 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - 'DIRECT'
-  - '🇩🇪 DE FrankfurtamMain 425ms #299'
-  - '🇩🇪 DE FrankfurtamMain 425ms #300'
-  - '🇩🇪 DE FrankfurtamMain 433ms #304'
-  - '🇩🇪 DE FrankfurtamMain 436ms #305'
-- 'name': '🤖 AI 服务'
-  'type': 'url-test'
-  'proxies':
-  - '🇩🇪 DE Düsseldorf 181ms #93'
-  - '🇩🇪 DE Frankfurt 181ms #94'
-  - '🇩🇪 DE Nuremberg 202ms #139'
-  - '🇩🇪 DE FrankfurtamMain 243ms #179'
-  - '🇩🇪 DE FrankfurtamMain 276ms #201'
-  - '🇩🇪 DE FrankfurtamMain 279ms #202'
-  - '🇩🇪 DE Frankfurt 282ms #203'
-  - '🇩🇪 DE FrankfurtamMain 284ms #205'
-  - '🇩🇪 DE FrankfurtamMain 291ms #208'
-  - '🇩🇪 DE FrankfurtamMain 293ms #210'
-  - '🇩🇪 DE FrankfurtAmMain 301ms #216'
-  - '🇩🇪 DE FrankfurtamMain 308ms #222'
-  - '🇩🇪 DE FrankfurtAmMain 313ms #224'
-  - '🇩🇪 DE FrankfurtAmMain 333ms #262'
-  - '🇩🇪 DE FrankfurtamMain 366ms #273'
-  - '🇩🇪 DE FrankfurtamMain 371ms #277'
-  - '🇩🇪 DE FrankfurtamMain 371ms #278'
-  - '🇩🇪 DE FrankfurtamMain 377ms #280'
-  - '🇩🇪 DE FrankfurtamMain 390ms #285'
-  - '🇩🇪 DE FrankfurtamMain 427ms #301'
-  - '🇩🇪 DE FrankfurtamMain 449ms #315'
-  - '🇩🇪 DE FrankfurtamMain 463ms #325'
-  - '🇩🇪 DE FrankfurtamMain 472ms #326'
-  - '🇩🇪 DE FrankfurtamMain 541ms #342'
-  'url': 'https://www.openai.com/cdn-cgi/trace'
-  'expected-status': '200'
-  'interval': 180
-  'tolerance': 50
-  'lazy': false
-  'max-failed-times': 3
+  - '🇩🇪 DE Düsseldorf 286ms #207'
+  - '🇩🇪 DE Frankfurt 288ms #208'
+  - '🇩🇪 DE FrankfurtamMain 294ms #211'
+  - '🇩🇪 DE Frankfurt 297ms #213'
+  - '🇩🇪 DE FrankfurtamMain 300ms #218'
+  - '🇩🇪 DE FrankfurtamMain 300ms #219'
+  - '🇩🇪 DE FrankfurtamMain 301ms #221'
+  - '🇩🇪 DE FrankfurtamMain 305ms #241'
+  - '🇩🇪 DE FrankfurtamMain 305ms #242'
+  - '🇩🇪 DE Nuremberg 305ms #244'
+  - '🇩🇪 DE FrankfurtamMain 309ms #254'
+  - '🇩🇪 DE FrankfurtamMain 311ms #266'
+  - '🇩🇪 DE FrankfurtamMain 314ms #273'
+  - '🇩🇪 DE FrankfurtamMain 316ms #278'
+  - '🇩🇪 DE FrankfurtamMain 322ms #294'
+  - '🇩🇪 DE FrankfurtamMain 327ms #313'
+  - '🇩🇪 DE FrankfurtamMain 453ms #377'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
@@ -429,14 +272,16 @@
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aiplatform.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,github.com,🐙 GitHub'
-- 'DOMAIN-SUFFIX,github.dev,🐙 GitHub'
-- 'DOMAIN-SUFFIX,githubassets.com,🐙 GitHub'
+- 'GEOIP,LAN,DIRECT,no-resolve'
+- 'GEOSITE,cn,DIRECT'
+- 'GEOIP,CN,DIRECT'
+- 'DOMAIN-SUFFIX,steamchina.cn,DIRECT'
 - 'DOMAIN-SUFFIX,ghproxy.com,DIRECT'
 - 'DOMAIN-SUFFIX,gh-proxy.com,DIRECT'
 - 'DOMAIN-SUFFIX,ghproxy.net,DIRECT'
@@ -463,9 +308,12 @@
 - 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,gist.github.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,github.io,🐙 GitHub'
-- 'DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,github.dev,🐙 GitHub'
+- 'DOMAIN-SUFFIX,githubassets.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
 - 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
@@ -480,10 +328,11 @@
 - 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择'
 - 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
-- 'GEOSITE,cn,DIRECT'
-- 'GEOIP,LAN,DIRECT,no-resolve'
-- 'GEOIP,CN,DIRECT'
-- 'MATCH,🐟 漏网之鱼'
+- 'GEOSITE,geolocation-!cn,🚀 节点选择'
+- 'MATCH,DIRECT'

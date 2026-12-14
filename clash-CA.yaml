@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇨🇦 · 4 节点 · 2026-12-13 17:12
+# 按国家拆分 · 🇨🇦 · 7 节点 · 2026-12-14 01:41
 
 'port': 7890
 'socks-port': 7891
@@ -7,35 +7,57 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'cipher': 'rc4-md5'
-  'name': '🇨🇦 CA Toronto 54ms #22'
-  'password': '14fFPrbezE3HDZzsMOr6'
-  'port': 8080
-  'server': '137.184.174.93'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇨🇦 CA Montreal 133ms #76'
+  'password': 'zDNVedRFPQexG9v'
+  'port': 445
+  'server': '51.222.141.125'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇨🇦 CA Montreal 133ms #77'
+  'password': 'cdBIDV42DCwnfIN'
+  'port': 8119
+  'server': '51.79.64.198'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇨🇦 CA Beauharnois 134ms #79'
+  'password': 'cdBIDV42DCwnfIN'
+  'port': 8118
+  'server': '51.79.85.185'
   'type': 'ss'
   'udp': true
 - 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🇨🇦 CA Montreal 56ms #23'
+  'name': '🇨🇦 CA Montreal 145ms #90'
   'password': 'PmCqK98WqhSC'
   'port': 443
   'server': '134.195.198.163'
   'type': 'ss'
   'udp': true
-- 'client-fingerprint': 'firefox'
-  'name': '🇨🇦 CA Montreal 66ms #27'
-  'network': 'tcp'
-  'port': 2053
+- 'cipher': 'rc4-md5'
+  'name': '🇨🇦 CA Toronto 170ms #107'
+  'password': '14fFPrbezE3HDZzsMOr6'
+  'port': 8080
+  'server': '137.184.174.93'
+  'type': 'ss'
+  'udp': true
+- 'client-fingerprint': 'chrome'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇨🇦 CA Toronto 227ms #182'
+  'network': 'raw'
+  'port': 443
   'reality-opts':
-    'public-key': 'M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU'
-    'short-id': 'd9706edfd06bbdd1'
-  'server': '66.70.179.198'
-  'servername': 'www.google.com'
+    'public-key': 'uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk'
+    'short-id': 'f98843107912e782'
+  'server': '209.200.246.148'
+  'servername': 'www.cloudflare.com'
   'tls': true
   'type': 'vless'
   'udp': true
-  'uuid': '54e63e71-e69e-4955-ad51-20b8dcb23587'
+  'uuid': 'ca52e2b6-fb9f-4dac-b6dc-49da9923f251'
 - 'cipher': 'aes-256-gcm'
-  'name': '🇨🇦 CA Montreal 86ms #45'
+  'name': '🇨🇦 CA Montreal 327ms #316'
   'password': 'kDWvXYZoTBcGkC4'
   'port': 8882
   'server': '51.222.136.236'
@@ -49,17 +71,23 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇨🇦 CA Toronto 54ms #22'
-  - '🇨🇦 CA Montreal 56ms #23'
-  - '🇨🇦 CA Montreal 66ms #27'
-  - '🇨🇦 CA Montreal 86ms #45'
+  - '🇨🇦 CA Montreal 133ms #76'
+  - '🇨🇦 CA Montreal 133ms #77'
+  - '🇨🇦 CA Beauharnois 134ms #79'
+  - '🇨🇦 CA Montreal 145ms #90'
+  - '🇨🇦 CA Toronto 170ms #107'
+  - '🇨🇦 CA Toronto 227ms #182'
+  - '🇨🇦 CA Montreal 327ms #316'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇨🇦 CA Toronto 54ms #22'
-  - '🇨🇦 CA Montreal 56ms #23'
-  - '🇨🇦 CA Montreal 66ms #27'
-  - '🇨🇦 CA Montreal 86ms #45'
+  - '🇨🇦 CA Montreal 133ms #76'
+  - '🇨🇦 CA Montreal 133ms #77'
+  - '🇨🇦 CA Beauharnois 134ms #79'
+  - '🇨🇦 CA Montreal 145ms #90'
+  - '🇨🇦 CA Toronto 170ms #107'
+  - '🇨🇦 CA Toronto 227ms #182'
+  - '🇨🇦 CA Montreal 327ms #316'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -68,10 +96,13 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇨🇦 CA Toronto 54ms #22'
-  - '🇨🇦 CA Montreal 56ms #23'
-  - '🇨🇦 CA Montreal 66ms #27'
-  - '🇨🇦 CA Montreal 86ms #45'
+  - '🇨🇦 CA Montreal 133ms #76'
+  - '🇨🇦 CA Montreal 133ms #77'
+  - '🇨🇦 CA Beauharnois 134ms #79'
+  - '🇨🇦 CA Montreal 145ms #90'
+  - '🇨🇦 CA Toronto 170ms #107'
+  - '🇨🇦 CA Toronto 227ms #182'
+  - '🇨🇦 CA Montreal 327ms #316'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -81,23 +112,23 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇨🇦 CA Toronto 54ms #22'
-  - '🇨🇦 CA Montreal 56ms #23'
-  - '🇨🇦 CA Montreal 66ms #27'
-  - '🇨🇦 CA Montreal 86ms #45'
+  - '🇨🇦 CA Montreal 133ms #76'
+  - '🇨🇦 CA Montreal 133ms #77'
+  - '🇨🇦 CA Beauharnois 134ms #79'
+  - '🇨🇦 CA Montreal 145ms #90'
+  - '🇨🇦 CA Toronto 170ms #107'
+  - '🇨🇦 CA Toronto 227ms #182'
+  - '🇨🇦 CA Montreal 327ms #316'
 - 'name': '🤖 AI 服务'
-  'type': 'url-test'
+  'type': 'select'
   'proxies':
-  - '🇨🇦 CA Toronto 54ms #22'
-  - '🇨🇦 CA Montreal 56ms #23'
-  - '🇨🇦 CA Montreal 66ms #27'
-  - '🇨🇦 CA Montreal 86ms #45'
-  'url': 'https://www.openai.com/cdn-cgi/trace'
-  'expected-status': '200'
-  'interval': 180
-  'tolerance': 50
-  'lazy': false
-  'max-failed-times': 3
+  - '🇨🇦 CA Montreal 133ms #76'
+  - '🇨🇦 CA Montreal 133ms #77'
+  - '🇨🇦 CA Beauharnois 134ms #79'
+  - '🇨🇦 CA Montreal 145ms #90'
+  - '🇨🇦 CA Toronto 170ms #107'
+  - '🇨🇦 CA Toronto 227ms #182'
+  - '🇨🇦 CA Montreal 327ms #316'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
@@ -132,14 +163,16 @@
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aiplatform.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,github.com,🐙 GitHub'
-- 'DOMAIN-SUFFIX,github.dev,🐙 GitHub'
-- 'DOMAIN-SUFFIX,githubassets.com,🐙 GitHub'
+- 'GEOIP,LAN,DIRECT,no-resolve'
+- 'GEOSITE,cn,DIRECT'
+- 'GEOIP,CN,DIRECT'
+- 'DOMAIN-SUFFIX,steamchina.cn,DIRECT'
 - 'DOMAIN-SUFFIX,ghproxy.com,DIRECT'
 - 'DOMAIN-SUFFIX,gh-proxy.com,DIRECT'
 - 'DOMAIN-SUFFIX,ghproxy.net,DIRECT'
@@ -166,9 +199,12 @@
 - 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,gist.github.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,github.io,🐙 GitHub'
-- 'DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,github.dev,🐙 GitHub'
+- 'DOMAIN-SUFFIX,githubassets.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
 - 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
@@ -183,10 +219,11 @@
 - 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择'
 - 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
-- 'GEOSITE,cn,DIRECT'
-- 'GEOIP,LAN,DIRECT,no-resolve'
-- 'GEOIP,CN,DIRECT'
-- 'MATCH,🐟 漏网之鱼'
+- 'GEOSITE,geolocation-!cn,🚀 节点选择'
+- 'MATCH,DIRECT'
