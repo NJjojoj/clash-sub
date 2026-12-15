@@ -1,4 +1,4 @@
-# 按国家拆分 · LV · 3 节点 · 2026-12-13 17:12
+# 按国家拆分 · LV · 2 节点 · 2026-12-15 06:17
 
 'port': 7890
 'socks-port': 7891
@@ -7,32 +7,21 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'cipher': 'aes-256-cfb'
-  'name': '🏴 LV Riga 302ms #218'
-  'password': '37Z4TFCYhfxcpc9Q'
-  'port': 9086
+- 'name': '🏴 LV Riga 365ms #305'
+  'cipher': 'aes-256-cfb'
+  'password': 'Yg4MbdXFQ9HFFVY6'
+  'port': 9034
   'server': '185.135.86.175'
+  'sub_tag': 'M003-260806'
   'type': 'ss'
   'udp': true
-- 'cipher': 'aes-256-cfb'
-  'name': '🏴 LV Riga 302ms #219'
-  'password': 'rpgbNnU9rDDU4aWZ'
-  'port': 9094
+- 'name': '🏴 LV Riga 389ms #313'
+  'cipher': 'aes-256-cfb'
+  'password': 'kSPmvwdFzGMMW5pY'
+  'port': 9007
   'server': '185.135.86.175'
+  'sub_tag': 'M003-260806'
   'type': 'ss'
-  'udp': true
-- 'name': '🏴 LV Riga 436ms #306'
-  'server': '196.240.6.122'
-  'port': 443
-  'type': 'vless'
-  'uuid': '96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50'
-  'tls': true
-  'servername': '96c7d0b7.ferrin.uk'
-  'client-fingerprint': 'firefox'
-  'network': 'xhttp'
-  'xhttp-opts':
-    'path': '/lv'
-    'mode': 'auto'
   'udp': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
@@ -42,15 +31,13 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🏴 LV Riga 302ms #218'
-  - '🏴 LV Riga 302ms #219'
-  - '🏴 LV Riga 436ms #306'
+  - '🏴 LV Riga 365ms #305'
+  - '🏴 LV Riga 389ms #313'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🏴 LV Riga 302ms #218'
-  - '🏴 LV Riga 302ms #219'
-  - '🏴 LV Riga 436ms #306'
+  - '🏴 LV Riga 365ms #305'
+  - '🏴 LV Riga 389ms #313'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -59,9 +46,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🏴 LV Riga 302ms #218'
-  - '🏴 LV Riga 302ms #219'
-  - '🏴 LV Riga 436ms #306'
+  - '🏴 LV Riga 365ms #305'
+  - '🏴 LV Riga 389ms #313'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -71,21 +57,13 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🏴 LV Riga 302ms #218'
-  - '🏴 LV Riga 302ms #219'
-  - '🏴 LV Riga 436ms #306'
+  - '🏴 LV Riga 365ms #305'
+  - '🏴 LV Riga 389ms #313'
 - 'name': '🤖 AI 服务'
-  'type': 'url-test'
+  'type': 'select'
   'proxies':
-  - '🏴 LV Riga 302ms #218'
-  - '🏴 LV Riga 302ms #219'
-  - '🏴 LV Riga 436ms #306'
-  'url': 'https://www.openai.com/cdn-cgi/trace'
-  'expected-status': '200'
-  'interval': 180
-  'tolerance': 50
-  'lazy': false
-  'max-failed-times': 3
+  - '🏴 LV Riga 365ms #305'
+  - '🏴 LV Riga 389ms #313'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
@@ -120,14 +98,16 @@
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aiplatform.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,github.com,🐙 GitHub'
-- 'DOMAIN-SUFFIX,github.dev,🐙 GitHub'
-- 'DOMAIN-SUFFIX,githubassets.com,🐙 GitHub'
+- 'GEOIP,LAN,DIRECT,no-resolve'
+- 'GEOSITE,cn,DIRECT'
+- 'GEOIP,CN,DIRECT'
+- 'DOMAIN-SUFFIX,steamchina.cn,DIRECT'
 - 'DOMAIN-SUFFIX,ghproxy.com,DIRECT'
 - 'DOMAIN-SUFFIX,gh-proxy.com,DIRECT'
 - 'DOMAIN-SUFFIX,ghproxy.net,DIRECT'
@@ -154,15 +134,18 @@
 - 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,gist.github.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,github.io,🐙 GitHub'
-- 'DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,github.dev,🐙 GitHub'
+- 'DOMAIN-SUFFIX,githubassets.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
 - 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
-- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,DIRECT'
+- 'DOMAIN-SUFFIX,nodejs.org,DIRECT'
+- 'DOMAIN-SUFFIX,pypi.org,DIRECT'
 - 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
 - 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
@@ -171,10 +154,11 @@
 - 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
-- 'GEOSITE,cn,DIRECT'
-- 'GEOIP,LAN,DIRECT,no-resolve'
-- 'GEOIP,CN,DIRECT'
-- 'MATCH,🐟 漏网之鱼'
+- 'GEOSITE,geolocation-!cn,🚀 节点选择'
+- 'MATCH,DIRECT'

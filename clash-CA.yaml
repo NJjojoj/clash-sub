@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇨🇦 · 7 节点 · 2026-12-14 07:31
+# 按国家拆分 · 🇨🇦 · 6 节点 · 2026-12-15 06:17
 
 'port': 7890
 'socks-port': 7891
@@ -7,62 +7,52 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'cipher': 'aes-256-gcm'
-  'name': '🇨🇦 CA Montreal 139ms #63'
-  'password': 'cdBIDV42DCwnfIN'
-  'port': 8119
-  'server': '51.79.64.198'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇨🇦 CA Montreal 144ms #68'
-  'password': 'kDWvXYZoTBcGkC4'
-  'port': 8882
-  'server': '51.222.136.236'
-  'type': 'ss'
-  'udp': true
-- 'type': 'ss'
-  'name': '🇨🇦 CA Montreal 151ms #76'
-  'server': '134.195.198.163'
-  'port': 443
-  'password': 'PmCqK98WqhSC'
-  'cipher': 'chacha20-ietf-poly1305'
-  'udp': true
-  'tls': false
+- 'name': '🇨🇦 CA Montreal 45ms #02'
+  'password': 'ZdckBHkteo9SFxcbcz7dVPw1'
+  'port': 34433
+  'server': '38.75.194.235'
   'skip-cert-verify': false
+  'sni': 'sync.lvregina.top'
+  'type': 'hysteria2'
 - 'cipher': 'rc4-md5'
-  'name': '🇨🇦 CA Toronto 163ms #85'
+  'name': '🇨🇦 CA Toronto 54ms #04'
   'password': '14fFPrbezE3HDZzsMOr6'
   'port': 8080
   'server': '137.184.174.93'
   'type': 'ss'
   'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇨🇦 CA Montreal 188ms #93'
-  'password': 'zDNVedRFPQexG9v'
-  'port': 445
-  'server': '51.222.141.125'
+- 'cipher': 'rc4-md5'
+  'name': '🇨🇦 CA Toronto 62ms #07'
+  'password': '14fFPrbezE3HDZzsMOr6'
+  'port': 8080
+  'server': '138.197.141.58'
   'type': 'ss'
   'udp': true
-- 'client-fingerprint': 'chrome'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇨🇦 CA Toronto 231ms #135'
-  'network': 'raw'
-  'port': 443
-  'reality-opts':
-    'public-key': 'uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk'
-    'short-id': 'f98843107912e782'
-  'server': '209.200.246.148'
-  'servername': 'www.cloudflare.com'
-  'tls': true
-  'type': 'vless'
+- 'name': '🇨🇦 CA Montreal 92ms #44'
+  'password': 'ZdckBHkteo9SFxcbcz7dVPw1'
+  'port': 34433
+  'server': 'sync.lvregina.top'
+  'skip-cert-verify': true
+  'sni': 'sync.lvregina.top'
+  'tls': false
+  'type': 'hysteria2'
+- 'type': 'vmess'
+  'name': '🇨🇦 CA Toronto 112ms #68'
+  'server': '178.93.212.231'
+  'port': 11371
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
   'udp': true
-  'uuid': 'ca52e2b6-fb9f-4dac-b6dc-49da9923f251'
+  'tls': true
+  'servername': 'xmfhlpy.com'
+  'sni': 'xmfhlpy.com'
+  'skip-cert-verify': false
 - 'cipher': 'aes-256-gcm'
-  'name': '🇨🇦 CA Beauharnois 291ms #176'
-  'password': 'cdBIDV42DCwnfIN'
-  'port': 8118
-  'server': '51.79.85.185'
+  'name': '🇨🇦 CA Montreal 232ms #135'
+  'password': 'kDWvXYZoTBcGkC4'
+  'port': 8882
+  'server': '51.222.136.236'
   'type': 'ss'
   'udp': true
 'proxy-groups':
@@ -73,23 +63,21 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇨🇦 CA Montreal 139ms #63'
-  - '🇨🇦 CA Montreal 144ms #68'
-  - '🇨🇦 CA Montreal 151ms #76'
-  - '🇨🇦 CA Toronto 163ms #85'
-  - '🇨🇦 CA Montreal 188ms #93'
-  - '🇨🇦 CA Toronto 231ms #135'
-  - '🇨🇦 CA Beauharnois 291ms #176'
+  - '🇨🇦 CA Montreal 45ms #02'
+  - '🇨🇦 CA Toronto 54ms #04'
+  - '🇨🇦 CA Toronto 62ms #07'
+  - '🇨🇦 CA Montreal 92ms #44'
+  - '🇨🇦 CA Toronto 112ms #68'
+  - '🇨🇦 CA Montreal 232ms #135'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇨🇦 CA Montreal 139ms #63'
-  - '🇨🇦 CA Montreal 144ms #68'
-  - '🇨🇦 CA Montreal 151ms #76'
-  - '🇨🇦 CA Toronto 163ms #85'
-  - '🇨🇦 CA Montreal 188ms #93'
-  - '🇨🇦 CA Toronto 231ms #135'
-  - '🇨🇦 CA Beauharnois 291ms #176'
+  - '🇨🇦 CA Montreal 45ms #02'
+  - '🇨🇦 CA Toronto 54ms #04'
+  - '🇨🇦 CA Toronto 62ms #07'
+  - '🇨🇦 CA Montreal 92ms #44'
+  - '🇨🇦 CA Toronto 112ms #68'
+  - '🇨🇦 CA Montreal 232ms #135'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -98,13 +86,12 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇨🇦 CA Montreal 139ms #63'
-  - '🇨🇦 CA Montreal 144ms #68'
-  - '🇨🇦 CA Montreal 151ms #76'
-  - '🇨🇦 CA Toronto 163ms #85'
-  - '🇨🇦 CA Montreal 188ms #93'
-  - '🇨🇦 CA Toronto 231ms #135'
-  - '🇨🇦 CA Beauharnois 291ms #176'
+  - '🇨🇦 CA Montreal 45ms #02'
+  - '🇨🇦 CA Toronto 54ms #04'
+  - '🇨🇦 CA Toronto 62ms #07'
+  - '🇨🇦 CA Montreal 92ms #44'
+  - '🇨🇦 CA Toronto 112ms #68'
+  - '🇨🇦 CA Montreal 232ms #135'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -114,23 +101,21 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇨🇦 CA Montreal 139ms #63'
-  - '🇨🇦 CA Montreal 144ms #68'
-  - '🇨🇦 CA Montreal 151ms #76'
-  - '🇨🇦 CA Toronto 163ms #85'
-  - '🇨🇦 CA Montreal 188ms #93'
-  - '🇨🇦 CA Toronto 231ms #135'
-  - '🇨🇦 CA Beauharnois 291ms #176'
+  - '🇨🇦 CA Montreal 45ms #02'
+  - '🇨🇦 CA Toronto 54ms #04'
+  - '🇨🇦 CA Toronto 62ms #07'
+  - '🇨🇦 CA Montreal 92ms #44'
+  - '🇨🇦 CA Toronto 112ms #68'
+  - '🇨🇦 CA Montreal 232ms #135'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇨🇦 CA Montreal 139ms #63'
-  - '🇨🇦 CA Montreal 144ms #68'
-  - '🇨🇦 CA Montreal 151ms #76'
-  - '🇨🇦 CA Toronto 163ms #85'
-  - '🇨🇦 CA Montreal 188ms #93'
-  - '🇨🇦 CA Toronto 231ms #135'
-  - '🇨🇦 CA Beauharnois 291ms #176'
+  - '🇨🇦 CA Montreal 45ms #02'
+  - '🇨🇦 CA Toronto 54ms #04'
+  - '🇨🇦 CA Toronto 62ms #07'
+  - '🇨🇦 CA Montreal 92ms #44'
+  - '🇨🇦 CA Toronto 112ms #68'
+  - '🇨🇦 CA Montreal 232ms #135'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':

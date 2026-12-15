@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇪🇸 · 2 节点 · 2026-12-14 07:31
+# 按国家拆分 · 🇪🇸 · 7 节点 · 2026-12-15 06:17
 
 'port': 7890
 'socks-port': 7891
@@ -7,15 +7,51 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
+- 'name': '🇪🇸 ES Madrid 204ms #113'
+  'cipher': 'aes-256-cfb'
+  'password': 'a3GFYt36Sm82Vys9'
+  'port': 9000
+  'server': '5.188.181.201'
+  'sub_tag': 'B006-260618'
+  'type': 'ss'
+  'udp': true
 - 'cipher': 'aes-256-cfb'
-  'name': '🇪🇸 ES Madrid 346ms #260'
+  'name': '🇪🇸 ES Madrid 212ms #117'
+  'password': 'JdmRK9gMEqFgs8nP'
+  'port': 9003
+  'server': '5.188.181.201'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-cfb'
+  'name': '🇪🇸 ES Madrid 232ms #133'
+  'password': 'TN2YqghxeFDKZfLU'
+  'port': 9037
+  'server': '5.188.181.201'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-cfb'
+  'name': '🇪🇸 ES Madrid 234ms #136'
+  'password': 'M3t2ZEQcMGRWBjRa'
+  'port': 9011
+  'server': '5.188.181.201'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-cfb'
+  'name': '🇪🇸 ES Madrid 251ms #188'
   'password': 'p9z5BVADH2YFs3MN'
   'port': 9040
   'server': '5.188.181.201'
   'type': 'ss'
   'udp': true
+- 'cipher': 'aes-256-cfb'
+  'name': '🇪🇸 ES Madrid 259ms #206'
+  'password': 'KnJGad3FqTvjqbaX'
+  'port': 9014
+  'server': '5.188.181.201'
+  'type': 'ss'
+  'udp': true
 - 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🇪🇸 ES Barcelona 357ms #279'
+  'name': '🇪🇸 ES Barcelona 296ms #274'
   'password': 'qItG8SueYQcP'
   'port': 443
   'server': '108.181.121.170'
@@ -28,13 +64,23 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇪🇸 ES Madrid 346ms #260'
-  - '🇪🇸 ES Barcelona 357ms #279'
+  - '🇪🇸 ES Madrid 204ms #113'
+  - '🇪🇸 ES Madrid 212ms #117'
+  - '🇪🇸 ES Madrid 232ms #133'
+  - '🇪🇸 ES Madrid 234ms #136'
+  - '🇪🇸 ES Madrid 251ms #188'
+  - '🇪🇸 ES Madrid 259ms #206'
+  - '🇪🇸 ES Barcelona 296ms #274'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇪🇸 ES Madrid 346ms #260'
-  - '🇪🇸 ES Barcelona 357ms #279'
+  - '🇪🇸 ES Madrid 204ms #113'
+  - '🇪🇸 ES Madrid 212ms #117'
+  - '🇪🇸 ES Madrid 232ms #133'
+  - '🇪🇸 ES Madrid 234ms #136'
+  - '🇪🇸 ES Madrid 251ms #188'
+  - '🇪🇸 ES Madrid 259ms #206'
+  - '🇪🇸 ES Barcelona 296ms #274'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -43,8 +89,13 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇪🇸 ES Madrid 346ms #260'
-  - '🇪🇸 ES Barcelona 357ms #279'
+  - '🇪🇸 ES Madrid 204ms #113'
+  - '🇪🇸 ES Madrid 212ms #117'
+  - '🇪🇸 ES Madrid 232ms #133'
+  - '🇪🇸 ES Madrid 234ms #136'
+  - '🇪🇸 ES Madrid 251ms #188'
+  - '🇪🇸 ES Madrid 259ms #206'
+  - '🇪🇸 ES Barcelona 296ms #274'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -54,13 +105,23 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇪🇸 ES Madrid 346ms #260'
-  - '🇪🇸 ES Barcelona 357ms #279'
+  - '🇪🇸 ES Madrid 204ms #113'
+  - '🇪🇸 ES Madrid 212ms #117'
+  - '🇪🇸 ES Madrid 232ms #133'
+  - '🇪🇸 ES Madrid 234ms #136'
+  - '🇪🇸 ES Madrid 251ms #188'
+  - '🇪🇸 ES Madrid 259ms #206'
+  - '🇪🇸 ES Barcelona 296ms #274'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇪🇸 ES Madrid 346ms #260'
-  - '🇪🇸 ES Barcelona 357ms #279'
+  - '🇪🇸 ES Madrid 204ms #113'
+  - '🇪🇸 ES Madrid 212ms #117'
+  - '🇪🇸 ES Madrid 232ms #133'
+  - '🇪🇸 ES Madrid 234ms #136'
+  - '🇪🇸 ES Madrid 251ms #188'
+  - '🇪🇸 ES Madrid 259ms #206'
+  - '🇪🇸 ES Barcelona 296ms #274'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':

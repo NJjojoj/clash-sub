@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇵🇱 · 2 节点 · 2026-12-14 07:31
+# 按国家拆分 · 🇵🇱 · 6 节点 · 2026-12-15 06:17
 
 'port': 7890
 'socks-port': 7891
@@ -7,23 +7,32 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'type': 'vless'
-  'name': '🇵🇱 PL Warsaw 510ms #355'
-  'server': '109.66.98.204'
-  'port': 443
-  'uuid': '66a442a6-7ad5-4152-a946-310728902292'
+- 'name': '🇵🇱 PL Warsaw 262ms #209'
+  'cipher': 'aes-256-cfb'
+  'password': 'aQqJbtwFGcCCaeL3'
+  'port': 9063
+  'server': '217.30.10.44'
+  'sub_tag': 'M003-260806'
+  'type': 'ss'
   'udp': true
-  'tls': true
-  'servername': 'e82d71t.pl10.hopnode.icu'
-  'sni': 'e82d71t.pl10.hopnode.icu'
-  'skip-cert-verify': false
-  'client-fingerprint': 'firefox'
-  'reality-opts':
-    'public-key': 'cc2DBdRHmoQWaND5HxZrvHIys81R2T3Jc_jJ6FIJBzA'
-    'short-id': '9c698194d4fe48f4'
-- 'client-fingerprint': 'chrome'
+- 'cipher': 'aes-256-cfb'
+  'name': '🇵🇱 PL Warsaw 267ms #216'
+  'password': 'mENfxTFQpRKKh4As'
+  'port': 9071
+  'server': '217.30.10.44'
+  'type': 'ss'
+  'udp': true
+- 'name': '🇵🇱 PL Warsaw 274ms #226'
+  'cipher': 'aes-256-cfb'
+  'password': 'S2zDyyPcmZN2h8EC'
+  'port': 9076
+  'server': '217.30.10.44'
+  'sub_tag': 'M003-260806'
+  'type': 'ss'
+  'udp': true
+- 'client-fingerprint': 'randomized'
   'flow': 'xtls-rprx-vision'
-  'name': '🇵🇱 PL Warsaw 516ms #359'
+  'name': '🇵🇱 PL Warsaw 392ms #315'
   'network': 'tcp'
   'port': 2224
   'reality-opts':
@@ -35,6 +44,32 @@
   'type': 'vless'
   'udp': true
   'uuid': 'a6730fb5-a88f-4e9d-992d-e11d19c370d9'
+- 'client-fingerprint': 'firefox'
+  'name': '🇵🇱 PL Warsaw 397ms #320'
+  'network': 'xhttp'
+  'port': 443
+  'server': '185.138.90.76'
+  'servername': 'pl1.efv.me'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '2a30e0a3-ec32-4524-b928-5a0d44da3b1e'
+  'xhttp-opts':
+    'mode': 'stream-one'
+    'path': '/api/v2/upload/498aee2dc35eba90cf437ae8'
+- 'client-fingerprint': 'random'
+  'name': '🇵🇱 PL Wroclaw 401ms #324'
+  'network': 'tcp'
+  'port': 2053
+  'reality-opts':
+    'public-key': 'pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8'
+    'short-id': 'c11f8da39d01266b'
+  'server': '54.37.136.194'
+  'servername': 'www.apple.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '9958519e-fd0b-4e73-8169-68d807f35c69'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -43,13 +78,21 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇵🇱 PL Warsaw 510ms #355'
-  - '🇵🇱 PL Warsaw 516ms #359'
+  - '🇵🇱 PL Warsaw 262ms #209'
+  - '🇵🇱 PL Warsaw 267ms #216'
+  - '🇵🇱 PL Warsaw 274ms #226'
+  - '🇵🇱 PL Warsaw 392ms #315'
+  - '🇵🇱 PL Warsaw 397ms #320'
+  - '🇵🇱 PL Wroclaw 401ms #324'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇵🇱 PL Warsaw 510ms #355'
-  - '🇵🇱 PL Warsaw 516ms #359'
+  - '🇵🇱 PL Warsaw 262ms #209'
+  - '🇵🇱 PL Warsaw 267ms #216'
+  - '🇵🇱 PL Warsaw 274ms #226'
+  - '🇵🇱 PL Warsaw 392ms #315'
+  - '🇵🇱 PL Warsaw 397ms #320'
+  - '🇵🇱 PL Wroclaw 401ms #324'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -58,8 +101,12 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇵🇱 PL Warsaw 510ms #355'
-  - '🇵🇱 PL Warsaw 516ms #359'
+  - '🇵🇱 PL Warsaw 262ms #209'
+  - '🇵🇱 PL Warsaw 267ms #216'
+  - '🇵🇱 PL Warsaw 274ms #226'
+  - '🇵🇱 PL Warsaw 392ms #315'
+  - '🇵🇱 PL Warsaw 397ms #320'
+  - '🇵🇱 PL Wroclaw 401ms #324'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -69,13 +116,21 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇵🇱 PL Warsaw 510ms #355'
-  - '🇵🇱 PL Warsaw 516ms #359'
+  - '🇵🇱 PL Warsaw 262ms #209'
+  - '🇵🇱 PL Warsaw 267ms #216'
+  - '🇵🇱 PL Warsaw 274ms #226'
+  - '🇵🇱 PL Warsaw 392ms #315'
+  - '🇵🇱 PL Warsaw 397ms #320'
+  - '🇵🇱 PL Wroclaw 401ms #324'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇵🇱 PL Warsaw 510ms #355'
-  - '🇵🇱 PL Warsaw 516ms #359'
+  - '🇵🇱 PL Warsaw 262ms #209'
+  - '🇵🇱 PL Warsaw 267ms #216'
+  - '🇵🇱 PL Warsaw 274ms #226'
+  - '🇵🇱 PL Warsaw 392ms #315'
+  - '🇵🇱 PL Warsaw 397ms #320'
+  - '🇵🇱 PL Wroclaw 401ms #324'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
