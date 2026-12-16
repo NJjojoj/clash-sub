@@ -1,4 +1,4 @@
-# 按国家拆分 · LV · 2 节点 · 2026-12-15 06:17
+# 按国家拆分 · LV · 5 节点 · 2026-12-16 04:13
 
 'port': 7890
 'socks-port': 7891
@@ -7,7 +7,41 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🏴 LV Riga 365ms #305'
+- 'alterId': 0
+  'cipher': 'auto'
+  'name': '🏴 LV Riga 279ms #288'
+  'port': 11371
+  'server': '87.82.206.15'
+  'servername': 'xmfhlpy.com'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'vmess'
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+- 'client-fingerprint': 'random'
+  'flow': 'xtls-rprx-vision'
+  'name': '🏴 LV Riga 282ms #294'
+  'network': 'tcp'
+  'port': 52014
+  'reality-opts':
+    'public-key': 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
+    'short-id': 'd4b7e8c1a9f2b3e5'
+  'server': '87.82.206.16'
+  'servername': 'cloudflare.com'
+  'tls': true
+  'type': 'vless'
+  'udp': true
+  'uuid': '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
+- 'alterId': 0
+  'cipher': 'auto'
+  'name': '🏴 LV Riga 286ms #305'
+  'port': 1270
+  'server': '87.82.206.17'
+  'servername': 'xmfhlpy.com'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'vmess'
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+- 'name': '🏴 LV Riga 311ms #326'
   'cipher': 'aes-256-cfb'
   'password': 'Yg4MbdXFQ9HFFVY6'
   'port': 9034
@@ -15,12 +49,11 @@
   'sub_tag': 'M003-260806'
   'type': 'ss'
   'udp': true
-- 'name': '🏴 LV Riga 389ms #313'
-  'cipher': 'aes-256-cfb'
-  'password': 'kSPmvwdFzGMMW5pY'
-  'port': 9007
+- 'cipher': 'aes-256-cfb'
+  'name': '🏴 LV Riga 322ms #355'
+  'password': 'rpgbNnU9rDDU4aWZ'
+  'port': 9094
   'server': '185.135.86.175'
-  'sub_tag': 'M003-260806'
   'type': 'ss'
   'udp': true
 'proxy-groups':
@@ -31,13 +64,19 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🏴 LV Riga 365ms #305'
-  - '🏴 LV Riga 389ms #313'
+  - '🏴 LV Riga 279ms #288'
+  - '🏴 LV Riga 282ms #294'
+  - '🏴 LV Riga 286ms #305'
+  - '🏴 LV Riga 311ms #326'
+  - '🏴 LV Riga 322ms #355'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🏴 LV Riga 365ms #305'
-  - '🏴 LV Riga 389ms #313'
+  - '🏴 LV Riga 279ms #288'
+  - '🏴 LV Riga 282ms #294'
+  - '🏴 LV Riga 286ms #305'
+  - '🏴 LV Riga 311ms #326'
+  - '🏴 LV Riga 322ms #355'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -46,8 +85,11 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🏴 LV Riga 365ms #305'
-  - '🏴 LV Riga 389ms #313'
+  - '🏴 LV Riga 279ms #288'
+  - '🏴 LV Riga 282ms #294'
+  - '🏴 LV Riga 286ms #305'
+  - '🏴 LV Riga 311ms #326'
+  - '🏴 LV Riga 322ms #355'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -57,13 +99,19 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🏴 LV Riga 365ms #305'
-  - '🏴 LV Riga 389ms #313'
+  - '🏴 LV Riga 279ms #288'
+  - '🏴 LV Riga 282ms #294'
+  - '🏴 LV Riga 286ms #305'
+  - '🏴 LV Riga 311ms #326'
+  - '🏴 LV Riga 322ms #355'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🏴 LV Riga 365ms #305'
-  - '🏴 LV Riga 389ms #313'
+  - '🏴 LV Riga 279ms #288'
+  - '🏴 LV Riga 282ms #294'
+  - '🏴 LV Riga 286ms #305'
+  - '🏴 LV Riga 311ms #326'
+  - '🏴 LV Riga 322ms #355'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':

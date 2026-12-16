@@ -1,4 +1,4 @@
-# 按国家拆分 · LT · 2 节点 · 2026-12-15 06:17
+# 按国家拆分 · LT · 3 节点 · 2026-12-16 04:13
 
 'port': 7890
 'socks-port': 7891
@@ -7,16 +7,22 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🏴 LT Vilnius 327ms #283'
-  'cipher': 'aes-256-cfb'
-  'password': 'b8KkNDjEd5QqFyRm'
-  'port': 9002
-  'server': '195.238.126.20'
-  'sub_tag': 'B004-260618'
+- 'cipher': 'aes-256-cfb'
+  'name': '🏴 LT Vilnius 270ms #273'
+  'password': 'qYEN5HX4JKeVCdEC'
+  'port': 9039
+  'server': '195.238.126.84'
   'type': 'ss'
   'udp': true
 - 'cipher': 'aes-256-cfb'
-  'name': '🏴 LT Vilnius 335ms #285'
+  'name': '🏴 LT Vilnius 277ms #283'
+  'password': '37Z4TFCYhfxcpc9Q'
+  'port': 9086
+  'server': '195.238.126.20'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'aes-256-cfb'
+  'name': '🏴 LT Vilnius 281ms #293'
   'password': 'mwgRg9hRq3b4Qnwb'
   'port': 9068
   'server': '195.238.126.20'
@@ -30,13 +36,15 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🏴 LT Vilnius 327ms #283'
-  - '🏴 LT Vilnius 335ms #285'
+  - '🏴 LT Vilnius 270ms #273'
+  - '🏴 LT Vilnius 277ms #283'
+  - '🏴 LT Vilnius 281ms #293'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🏴 LT Vilnius 327ms #283'
-  - '🏴 LT Vilnius 335ms #285'
+  - '🏴 LT Vilnius 270ms #273'
+  - '🏴 LT Vilnius 277ms #283'
+  - '🏴 LT Vilnius 281ms #293'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -45,8 +53,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🏴 LT Vilnius 327ms #283'
-  - '🏴 LT Vilnius 335ms #285'
+  - '🏴 LT Vilnius 270ms #273'
+  - '🏴 LT Vilnius 277ms #283'
+  - '🏴 LT Vilnius 281ms #293'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -56,13 +65,15 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🏴 LT Vilnius 327ms #283'
-  - '🏴 LT Vilnius 335ms #285'
+  - '🏴 LT Vilnius 270ms #273'
+  - '🏴 LT Vilnius 277ms #283'
+  - '🏴 LT Vilnius 281ms #293'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🏴 LT Vilnius 327ms #283'
-  - '🏴 LT Vilnius 335ms #285'
+  - '🏴 LT Vilnius 270ms #273'
+  - '🏴 LT Vilnius 277ms #283'
+  - '🏴 LT Vilnius 281ms #293'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
