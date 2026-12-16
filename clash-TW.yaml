@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇨🇳台 · 3 节点 · 2026-12-14 07:31
+# 按国家拆分 · 🇨🇳台 · 3 节点 · 2026-12-16 23:53
 
 'port': 7890
 'socks-port': 7891
@@ -7,27 +7,36 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇨🇳台 TW Taipei 427ms #311'
-  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-  'port': 443
-  'server': '160.187.100.109'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇨🇳台 TW Taipei 217ms #174'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '136.176.200.9'
+  'type': 'ss'
+- 'name': '🇨🇳台 TW Taipei 328ms #337'
+  'server': '136.176.200.6'
+  'port': 11371
+  'type': 'vmess'
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'alterId': 0
+  'cipher': 'auto'
+  'tls': true
   'skip-cert-verify': true
-  'sni': 'vpn-tw-002.fastervpn.world'
-  'type': 'hysteria2'
-- 'name': '🇨🇳台 TW Taipei 439ms #317'
-  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-  'port': 443
-  'server': '103.115.109.49'
-  'skip-cert-verify': true
-  'sni': 't.me'
-  'type': 'hysteria2'
-- 'name': '🇨🇳台 TW Taipei 490ms #347'
-  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-  'port': 443
-  'server': 'vpn-tw-002.fastervpn.world'
-  'skip-cert-verify': true
-  'sni': 'whatsapp.com'
-  'type': 'hysteria2'
+  'servername': 'xmfhlpy.com'
+  'client-fingerprint': 'chrome'
+  'udp': true
+- 'alterId': 0
+  'cipher': 'auto'
+  'name': '🇨🇳台 TW Taipei 343ms #347'
+  'network': 'tcp'
+  'port': 11371
+  'server': '136.176.200.15'
+  'servername': 'xmfhlpy.com'
+  'skip-cert-verify': false
+  'tls': true
+  'type': 'vmess'
+  'udp': true
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -37,15 +46,15 @@
   - '🔒 加密节点'
   - '🇨🇳 台湾池'
   - 'DIRECT'
-  - '🇨🇳台 TW Taipei 427ms #311'
-  - '🇨🇳台 TW Taipei 439ms #317'
-  - '🇨🇳台 TW Taipei 490ms #347'
+  - '🇨🇳台 TW Taipei 217ms #174'
+  - '🇨🇳台 TW Taipei 328ms #337'
+  - '🇨🇳台 TW Taipei 343ms #347'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW Taipei 427ms #311'
-  - '🇨🇳台 TW Taipei 439ms #317'
-  - '🇨🇳台 TW Taipei 490ms #347'
+  - '🇨🇳台 TW Taipei 217ms #174'
+  - '🇨🇳台 TW Taipei 328ms #337'
+  - '🇨🇳台 TW Taipei 343ms #347'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -54,9 +63,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW Taipei 427ms #311'
-  - '🇨🇳台 TW Taipei 439ms #317'
-  - '🇨🇳台 TW Taipei 490ms #347'
+  - '🇨🇳台 TW Taipei 217ms #174'
+  - '🇨🇳台 TW Taipei 328ms #337'
+  - '🇨🇳台 TW Taipei 343ms #347'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -65,9 +74,9 @@
 - 'name': '🇨🇳 台湾池'
   'type': 'url-test'
   'proxies':
-  - '🇨🇳台 TW Taipei 427ms #311'
-  - '🇨🇳台 TW Taipei 439ms #317'
-  - '🇨🇳台 TW Taipei 490ms #347'
+  - '🇨🇳台 TW Taipei 217ms #174'
+  - '🇨🇳台 TW Taipei 328ms #337'
+  - '🇨🇳台 TW Taipei 343ms #347'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -77,15 +86,15 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇨🇳台 TW Taipei 427ms #311'
-  - '🇨🇳台 TW Taipei 439ms #317'
-  - '🇨🇳台 TW Taipei 490ms #347'
+  - '🇨🇳台 TW Taipei 217ms #174'
+  - '🇨🇳台 TW Taipei 328ms #337'
+  - '🇨🇳台 TW Taipei 343ms #347'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇨🇳台 TW Taipei 427ms #311'
-  - '🇨🇳台 TW Taipei 439ms #317'
-  - '🇨🇳台 TW Taipei 490ms #347'
+  - '🇨🇳台 TW Taipei 217ms #174'
+  - '🇨🇳台 TW Taipei 328ms #337'
+  - '🇨🇳台 TW Taipei 343ms #347'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':

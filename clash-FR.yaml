@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇫🇷 · 12 节点 · 2026-12-16 16:49
+# 按国家拆分 · 🇫🇷 · 8 节点 · 2026-12-16 23:53
 
 'port': 7890
 'socks-port': 7891
@@ -8,98 +8,55 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 204ms #186'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '167.17.64.175'
-  'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 206ms #199'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '38.109.228.110'
-  'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 210ms #209'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '172.99.189.142'
-  'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 217ms #233'
+  'name': '🇫🇷 FR Paris 286ms #245'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '167.17.64.22'
   'type': 'ss'
 - 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 224ms #246'
+  'name': '🇫🇷 FR Paris 293ms #271'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '23.162.152.22'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇫🇷 FR Paris 293ms #272'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '172.99.189.142'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇫🇷 FR Paris 293ms #273'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '167.17.64.175'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇫🇷 FR Paris 296ms #290'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '167.17.64.27'
   'type': 'ss'
-- 'name': '🇫🇷 FR Gravelines 283ms #281'
-  'server': '91.134.35.106'
-  'port': 1270
-  'type': 'vmess'
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'alterId': 0
-  'cipher': 'auto'
-  'tls': true
+- 'cipher': 'aes-256-gcm'
+  'name': '🇫🇷 FR Paris 302ms #305'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '38.109.228.110'
+  'type': 'ss'
+- 'name': '🇫🇷 FR Paris 387ms #373'
+  'password': 'dongtaiwang.com'
+  'port': 22000
+  'server': '62.210.124.146'
   'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇫🇷 FR Wattrelos 285ms #287'
-  'server': '91.134.54.237'
-  'port': 1270
-  'type': 'vmess'
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'alterId': 0
-  'cipher': 'auto'
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'alterId': 0
-  'cipher': 'auto'
-  'name': '🇫🇷 FR Gravelines 295ms #301'
-  'network': 'raw'
-  'port': 1270
-  'server': '91.134.35.72'
-  'servername': 'xmfhlpy.com'
-  'skip-cert-verify': false
-  'tls': true
-  'type': 'vmess'
-  'udp': true
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-- 'name': '🇫🇷 FR Paris 304ms #313'
-  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-  'port': 443
-  'server': '13.36.234.11'
-  'skip-cert-verify': true
-  'sni': 'vpn-fr-001.fastervpn.world'
+  'sni': 'www.microsoft.com'
   'type': 'hysteria2'
-- 'name': '🇫🇷 FR Gravelines 315ms #341'
-  'server': '91.134.35.39'
-  'port': 11371
-  'type': 'vmess'
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'alterId': 0
-  'cipher': 'auto'
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇫🇷 FR Paris 321ms #343'
+- 'name': '🇫🇷 FR Paris 398ms #376'
   'password': 'github.com/Alvin9999-newpac/fanqiang'
   'port': 43115
   'server': '62.210.147.2'
   'skip-cert-verify': true
   'sni': 'www.microsoft.com'
   'type': 'hysteria2'
-- 'name': '🇫🇷 FR Gravelines 374ms #375'
-  'port': 6103
-  'server': '87.98.174.157'
-  'skip-cert-verify': true
-  'tls': true
-  'type': 'http'
-  'udp': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -107,33 +64,26 @@
   - '♻️ 自动选择'
   - '⚡ 低延迟'
   - '🔒 加密节点'
-  - '⚠️ 明文代理'
   - 'DIRECT'
-  - '🇫🇷 FR Paris 204ms #186'
-  - '🇫🇷 FR Paris 206ms #199'
-  - '🇫🇷 FR Paris 210ms #209'
-  - '🇫🇷 FR Paris 217ms #233'
-  - '🇫🇷 FR Paris 224ms #246'
-  - '🇫🇷 FR Gravelines 283ms #281'
-  - '🇫🇷 FR Wattrelos 285ms #287'
-  - '🇫🇷 FR Gravelines 295ms #301'
-  - '🇫🇷 FR Paris 304ms #313'
-  - '🇫🇷 FR Gravelines 315ms #341'
-  - '🇫🇷 FR Paris 321ms #343'
+  - '🇫🇷 FR Paris 286ms #245'
+  - '🇫🇷 FR Paris 293ms #271'
+  - '🇫🇷 FR Paris 293ms #272'
+  - '🇫🇷 FR Paris 293ms #273'
+  - '🇫🇷 FR Paris 296ms #290'
+  - '🇫🇷 FR Paris 302ms #305'
+  - '🇫🇷 FR Paris 387ms #373'
+  - '🇫🇷 FR Paris 398ms #376'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇫🇷 FR Paris 204ms #186'
-  - '🇫🇷 FR Paris 206ms #199'
-  - '🇫🇷 FR Paris 210ms #209'
-  - '🇫🇷 FR Paris 217ms #233'
-  - '🇫🇷 FR Paris 224ms #246'
-  - '🇫🇷 FR Gravelines 283ms #281'
-  - '🇫🇷 FR Wattrelos 285ms #287'
-  - '🇫🇷 FR Gravelines 295ms #301'
-  - '🇫🇷 FR Paris 304ms #313'
-  - '🇫🇷 FR Gravelines 315ms #341'
-  - '🇫🇷 FR Paris 321ms #343'
+  - '🇫🇷 FR Paris 286ms #245'
+  - '🇫🇷 FR Paris 293ms #271'
+  - '🇫🇷 FR Paris 293ms #272'
+  - '🇫🇷 FR Paris 293ms #273'
+  - '🇫🇷 FR Paris 296ms #290'
+  - '🇫🇷 FR Paris 302ms #305'
+  - '🇫🇷 FR Paris 387ms #373'
+  - '🇫🇷 FR Paris 398ms #376'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -142,17 +92,14 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇫🇷 FR Paris 204ms #186'
-  - '🇫🇷 FR Paris 206ms #199'
-  - '🇫🇷 FR Paris 210ms #209'
-  - '🇫🇷 FR Paris 217ms #233'
-  - '🇫🇷 FR Paris 224ms #246'
-  - '🇫🇷 FR Gravelines 283ms #281'
-  - '🇫🇷 FR Wattrelos 285ms #287'
-  - '🇫🇷 FR Gravelines 295ms #301'
-  - '🇫🇷 FR Paris 304ms #313'
-  - '🇫🇷 FR Gravelines 315ms #341'
-  - '🇫🇷 FR Paris 321ms #343'
+  - '🇫🇷 FR Paris 286ms #245'
+  - '🇫🇷 FR Paris 293ms #271'
+  - '🇫🇷 FR Paris 293ms #272'
+  - '🇫🇷 FR Paris 293ms #273'
+  - '🇫🇷 FR Paris 296ms #290'
+  - '🇫🇷 FR Paris 302ms #305'
+  - '🇫🇷 FR Paris 387ms #373'
+  - '🇫🇷 FR Paris 398ms #376'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -162,36 +109,25 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇫🇷 FR Paris 204ms #186'
-  - '🇫🇷 FR Paris 206ms #199'
-  - '🇫🇷 FR Paris 210ms #209'
-  - '🇫🇷 FR Paris 217ms #233'
-  - '🇫🇷 FR Paris 224ms #246'
-  - '🇫🇷 FR Gravelines 283ms #281'
-  - '🇫🇷 FR Wattrelos 285ms #287'
-  - '🇫🇷 FR Gravelines 295ms #301'
-  - '🇫🇷 FR Paris 304ms #313'
-  - '🇫🇷 FR Gravelines 315ms #341'
-  - '🇫🇷 FR Paris 321ms #343'
-- 'name': '⚠️ 明文代理'
-  'type': 'select'
-  'proxies':
-  - 'DIRECT'
-  - '🇫🇷 FR Gravelines 374ms #375'
+  - '🇫🇷 FR Paris 286ms #245'
+  - '🇫🇷 FR Paris 293ms #271'
+  - '🇫🇷 FR Paris 293ms #272'
+  - '🇫🇷 FR Paris 293ms #273'
+  - '🇫🇷 FR Paris 296ms #290'
+  - '🇫🇷 FR Paris 302ms #305'
+  - '🇫🇷 FR Paris 387ms #373'
+  - '🇫🇷 FR Paris 398ms #376'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇫🇷 FR Paris 204ms #186'
-  - '🇫🇷 FR Paris 206ms #199'
-  - '🇫🇷 FR Paris 210ms #209'
-  - '🇫🇷 FR Paris 217ms #233'
-  - '🇫🇷 FR Paris 224ms #246'
-  - '🇫🇷 FR Gravelines 283ms #281'
-  - '🇫🇷 FR Wattrelos 285ms #287'
-  - '🇫🇷 FR Gravelines 295ms #301'
-  - '🇫🇷 FR Paris 304ms #313'
-  - '🇫🇷 FR Gravelines 315ms #341'
-  - '🇫🇷 FR Paris 321ms #343'
+  - '🇫🇷 FR Paris 286ms #245'
+  - '🇫🇷 FR Paris 293ms #271'
+  - '🇫🇷 FR Paris 293ms #272'
+  - '🇫🇷 FR Paris 293ms #273'
+  - '🇫🇷 FR Paris 296ms #290'
+  - '🇫🇷 FR Paris 302ms #305'
+  - '🇫🇷 FR Paris 387ms #373'
+  - '🇫🇷 FR Paris 398ms #376'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':

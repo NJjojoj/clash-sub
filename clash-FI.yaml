@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇫🇮 · 2 节点 · 2026-12-16 16:49
+# 按国家拆分 · 🇫🇮 · 2 节点 · 2026-12-16 23:53
 
 'port': 7890
 'socks-port': 7891
@@ -7,27 +7,19 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇫🇮 FI Helsinki 245ms #259'
+- 'name': '🇫🇮 FI Helsinki 338ms #342'
   'network': 'tcp'
   'port': 8585
   'server': '65.109.182.74'
   'type': 'vless'
   'udp': true
   'uuid': 'c57dfe75-f85d-45db-a59a-56ec1563ea84'
-- 'client-fingerprint': 'random'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇫🇮 FI Helsinki 353ms #366'
-  'network': 'tcp'
-  'port': 52014
-  'reality-opts':
-    'public-key': 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
-    'short-id': 'd4b7e8c1a9f2b3e5'
-  'server': '107.149.35.16'
-  'servername': 'cloudflare.com'
-  'tls': true
-  'type': 'vless'
-  'udp': true
-  'uuid': '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇫🇮 FI Helsinki 344ms #349'
+  'password': 'DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY='
+  'port': 40647
+  'server': '213.176.92.148'
+  'type': 'ss'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -36,13 +28,13 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇫🇮 FI Helsinki 245ms #259'
-  - '🇫🇮 FI Helsinki 353ms #366'
+  - '🇫🇮 FI Helsinki 338ms #342'
+  - '🇫🇮 FI Helsinki 344ms #349'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇫🇮 FI Helsinki 245ms #259'
-  - '🇫🇮 FI Helsinki 353ms #366'
+  - '🇫🇮 FI Helsinki 338ms #342'
+  - '🇫🇮 FI Helsinki 344ms #349'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -51,8 +43,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇫🇮 FI Helsinki 245ms #259'
-  - '🇫🇮 FI Helsinki 353ms #366'
+  - '🇫🇮 FI Helsinki 338ms #342'
+  - '🇫🇮 FI Helsinki 344ms #349'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -62,13 +54,13 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇫🇮 FI Helsinki 245ms #259'
-  - '🇫🇮 FI Helsinki 353ms #366'
+  - '🇫🇮 FI Helsinki 338ms #342'
+  - '🇫🇮 FI Helsinki 344ms #349'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇫🇮 FI Helsinki 245ms #259'
-  - '🇫🇮 FI Helsinki 353ms #366'
+  - '🇫🇮 FI Helsinki 338ms #342'
+  - '🇫🇮 FI Helsinki 344ms #349'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':

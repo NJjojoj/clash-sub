@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇰🇷 · 2 节点 · 2026-12-15 06:17
+# 按国家拆分 · 🇰🇷 · 2 节点 · 2026-12-16 23:53
 
 'port': 7890
 'socks-port': 7891
@@ -8,21 +8,19 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-cfb'
-  'name': '🇰🇷 KR Incheon 404ms #328'
+  'name': '🇰🇷 KR Incheon 316ms #330'
   'password': 'amazonskr05'
   'port': 443
-  'server': '3.38.108.70'
+  'server': '52.78.232.143'
   'type': 'ss'
   'udp': true
-- 'alterId': 0
-  'cipher': 'auto'
-  'name': '🇰🇷 KR Chuncheon 409ms #333'
-  'network': 'tcp'
-  'port': 8888
-  'server': '146.56.112.110'
-  'type': 'vmess'
+- 'cipher': 'aes-256-cfb'
+  'name': '🇰🇷 KR Incheon 343ms #348'
+  'password': 'amazonskr05'
+  'port': 443
+  'server': '43.203.214.65'
+  'type': 'ss'
   'udp': true
-  'uuid': 'e7c302f3-90d6-42dd-9d7d-94a3683a3707'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -31,13 +29,13 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇰🇷 KR Incheon 404ms #328'
-  - '🇰🇷 KR Chuncheon 409ms #333'
+  - '🇰🇷 KR Incheon 316ms #330'
+  - '🇰🇷 KR Incheon 343ms #348'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇰🇷 KR Incheon 404ms #328'
-  - '🇰🇷 KR Chuncheon 409ms #333'
+  - '🇰🇷 KR Incheon 316ms #330'
+  - '🇰🇷 KR Incheon 343ms #348'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -46,8 +44,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇰🇷 KR Incheon 404ms #328'
-  - '🇰🇷 KR Chuncheon 409ms #333'
+  - '🇰🇷 KR Incheon 316ms #330'
+  - '🇰🇷 KR Incheon 343ms #348'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -57,13 +55,13 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇰🇷 KR Incheon 404ms #328'
-  - '🇰🇷 KR Chuncheon 409ms #333'
+  - '🇰🇷 KR Incheon 316ms #330'
+  - '🇰🇷 KR Incheon 343ms #348'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇰🇷 KR Incheon 404ms #328'
-  - '🇰🇷 KR Chuncheon 409ms #333'
+  - '🇰🇷 KR Incheon 316ms #330'
+  - '🇰🇷 KR Incheon 343ms #348'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':

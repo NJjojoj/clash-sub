@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇸🇪 · 5 节点 · 2026-12-16 16:49
+# 按国家拆分 · 🇸🇪 · 2 节点 · 2026-12-16 23:53
 
 'port': 7890
 'socks-port': 7891
@@ -7,54 +7,18 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇸🇪 SE Stockholm 243ms #257'
-  'type': 'ss'
-  'server': '45.159.13.9'
-  'port': 19999
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'udp': true
 - 'cipher': 'aes-256-gcm'
-  'name': '🇸🇪 SE Stockholm 247ms #261'
+  'name': '🇸🇪 SE Stockholm 307ms #317'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '45.159.13.9'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇸🇪 SE Stockholm 324ms #334'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '138.199.55.243'
   'type': 'ss'
-- 'name': '🇸🇪 SE Stockholm 353ms #367'
-  'type': 'vmess'
-  'server': '151.247.88.8'
-  'port': 1270
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'client-fingerprint': 'firefox'
-  'grpc-opts':
-    'grpc-service-name': '138-124-86-230-sslip-io'
-  'name': '🇸🇪 SE Stockholm 363ms #369'
-  'network': 'grpc'
-  'port': 48115
-  'server': '138.124.86.230'
-  'servername': '138-124-86-230.sslip.io'
-  'tls': true
-  'type': 'vless'
-  'uuid': 'b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b'
-- 'name': '🇸🇪 SE Stockholm 364ms #371'
-  'type': 'vless'
-  'server': '109.66.98.59'
-  'port': 443
-  'uuid': '6f5d3854-6509-4f10-8518-5df553058f2c'
-  'flow': 'xtls-rprx-vision'
-  'udp': true
-  'tls': true
-  'client-fingerprint': 'firefox'
-  'servername': 'e9cc2et.se-p1.hopnode.icu'
-  'reality-opts':
-    'public-key': 'I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc'
-    'short-id': '174f04d72624a174'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -63,19 +27,13 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇸🇪 SE Stockholm 243ms #257'
-  - '🇸🇪 SE Stockholm 247ms #261'
-  - '🇸🇪 SE Stockholm 353ms #367'
-  - '🇸🇪 SE Stockholm 363ms #369'
-  - '🇸🇪 SE Stockholm 364ms #371'
+  - '🇸🇪 SE Stockholm 307ms #317'
+  - '🇸🇪 SE Stockholm 324ms #334'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇸🇪 SE Stockholm 243ms #257'
-  - '🇸🇪 SE Stockholm 247ms #261'
-  - '🇸🇪 SE Stockholm 353ms #367'
-  - '🇸🇪 SE Stockholm 363ms #369'
-  - '🇸🇪 SE Stockholm 364ms #371'
+  - '🇸🇪 SE Stockholm 307ms #317'
+  - '🇸🇪 SE Stockholm 324ms #334'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -84,11 +42,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇸🇪 SE Stockholm 243ms #257'
-  - '🇸🇪 SE Stockholm 247ms #261'
-  - '🇸🇪 SE Stockholm 353ms #367'
-  - '🇸🇪 SE Stockholm 363ms #369'
-  - '🇸🇪 SE Stockholm 364ms #371'
+  - '🇸🇪 SE Stockholm 307ms #317'
+  - '🇸🇪 SE Stockholm 324ms #334'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -98,19 +53,13 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇸🇪 SE Stockholm 243ms #257'
-  - '🇸🇪 SE Stockholm 247ms #261'
-  - '🇸🇪 SE Stockholm 353ms #367'
-  - '🇸🇪 SE Stockholm 363ms #369'
-  - '🇸🇪 SE Stockholm 364ms #371'
+  - '🇸🇪 SE Stockholm 307ms #317'
+  - '🇸🇪 SE Stockholm 324ms #334'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇸🇪 SE Stockholm 243ms #257'
-  - '🇸🇪 SE Stockholm 247ms #261'
-  - '🇸🇪 SE Stockholm 353ms #367'
-  - '🇸🇪 SE Stockholm 363ms #369'
-  - '🇸🇪 SE Stockholm 364ms #371'
+  - '🇸🇪 SE Stockholm 307ms #317'
+  - '🇸🇪 SE Stockholm 324ms #334'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
