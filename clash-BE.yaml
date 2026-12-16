@@ -1,4 +1,4 @@
-# 按国家拆分 · BE · 2 节点 · 2026-12-16 04:13
+# 按国家拆分 · BE · 6 节点 · 2026-12-16 16:49
 
 'port': 7890
 'socks-port': 7891
@@ -7,28 +7,78 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'alterId': 0
-  'cipher': 'auto'
-  'name': '🏴 BE Brussels 295ms #314'
-  'network': 'tcp'
+- 'type': 'vmess'
+  'name': '🏴 BE Brussels 271ms #271'
+  'server': '82.152.192.233'
   'port': 1270
-  'server': '82.152.192.110'
-  'servername': 'xmfhlpy.com'
-  'skip-cert-verify': false
-  'tls': true
-  'type': 'vmess'
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
   'udp': true
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-- 'alterId': 0
-  'cipher': 'auto'
-  'name': '🏴 BE Brussels 298ms #315'
-  'port': 1270
-  'server': '195.86.42.144'
-  'servername': 'xmfhlpy.com'
-  'skip-cert-verify': true
   'tls': true
-  'type': 'vmess'
+  'servername': 'xmfhlpy.com'
+  'sni': 'xmfhlpy.com'
+  'skip-cert-verify': false
+- 'type': 'vmess'
+  'name': '🏴 BE Brussels 283ms #279'
+  'server': '82.152.192.110'
+  'port': 1270
   'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'servername': 'xmfhlpy.com'
+  'sni': 'xmfhlpy.com'
+  'skip-cert-verify': false
+- 'type': 'vmess'
+  'name': '🏴 BE Brussels 283ms #280'
+  'server': '82.152.192.161'
+  'port': 1270
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'servername': 'xmfhlpy.com'
+  'sni': 'xmfhlpy.com'
+  'skip-cert-verify': false
+- 'type': 'vmess'
+  'name': '🏴 BE Brussels 289ms #291'
+  'server': '188.191.111.8'
+  'port': 1270
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'servername': 'xmfhlpy.com'
+  'sni': 'xmfhlpy.com'
+  'skip-cert-verify': false
+- 'type': 'vmess'
+  'name': '🏴 BE Brussels 297ms #306'
+  'server': '82.152.192.38'
+  'port': 1270
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'servername': 'xmfhlpy.com'
+  'sni': 'xmfhlpy.com'
+  'skip-cert-verify': false
+- 'type': 'vmess'
+  'name': '🏴 BE Brussels 310ms #320'
+  'server': '82.152.192.64'
+  'port': 11371
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'servername': 'xmfhlpy.com'
+  'sni': 'xmfhlpy.com'
+  'skip-cert-verify': false
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -37,13 +87,21 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🏴 BE Brussels 295ms #314'
-  - '🏴 BE Brussels 298ms #315'
+  - '🏴 BE Brussels 271ms #271'
+  - '🏴 BE Brussels 283ms #279'
+  - '🏴 BE Brussels 283ms #280'
+  - '🏴 BE Brussels 289ms #291'
+  - '🏴 BE Brussels 297ms #306'
+  - '🏴 BE Brussels 310ms #320'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🏴 BE Brussels 295ms #314'
-  - '🏴 BE Brussels 298ms #315'
+  - '🏴 BE Brussels 271ms #271'
+  - '🏴 BE Brussels 283ms #279'
+  - '🏴 BE Brussels 283ms #280'
+  - '🏴 BE Brussels 289ms #291'
+  - '🏴 BE Brussels 297ms #306'
+  - '🏴 BE Brussels 310ms #320'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -52,8 +110,12 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🏴 BE Brussels 295ms #314'
-  - '🏴 BE Brussels 298ms #315'
+  - '🏴 BE Brussels 271ms #271'
+  - '🏴 BE Brussels 283ms #279'
+  - '🏴 BE Brussels 283ms #280'
+  - '🏴 BE Brussels 289ms #291'
+  - '🏴 BE Brussels 297ms #306'
+  - '🏴 BE Brussels 310ms #320'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -63,13 +125,21 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🏴 BE Brussels 295ms #314'
-  - '🏴 BE Brussels 298ms #315'
+  - '🏴 BE Brussels 271ms #271'
+  - '🏴 BE Brussels 283ms #279'
+  - '🏴 BE Brussels 283ms #280'
+  - '🏴 BE Brussels 289ms #291'
+  - '🏴 BE Brussels 297ms #306'
+  - '🏴 BE Brussels 310ms #320'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🏴 BE Brussels 295ms #314'
-  - '🏴 BE Brussels 298ms #315'
+  - '🏴 BE Brussels 271ms #271'
+  - '🏴 BE Brussels 283ms #279'
+  - '🏴 BE Brussels 283ms #280'
+  - '🏴 BE Brussels 289ms #291'
+  - '🏴 BE Brussels 297ms #306'
+  - '🏴 BE Brussels 310ms #320'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':

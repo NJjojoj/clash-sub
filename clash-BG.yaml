@@ -1,4 +1,4 @@
-# 按国家拆分 · BG · 2 节点 · 2026-12-13 17:12
+# 按国家拆分 · BG · 2 节点 · 2026-12-16 16:49
 
 'port': 7890
 'socks-port': 7891
@@ -8,26 +8,23 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-cfb'
-  'name': '🏴 BG Sofia 236ms #175'
+  'name': '🏴 BG Sofia 297ms #304'
   'password': '4R3hUfZ2FHhDmNcP'
   'port': 9061
   'server': '213.183.63.60'
   'type': 'ss'
   'udp': true
-- 'client-fingerprint': 'chrome'
-  'flow': 'xtls-rprx-vision'
-  'name': '🏴 BG Sofia 411ms #294'
-  'network': 'tcp'
-  'port': 443
-  'reality-opts':
-    'public-key': 'rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo'
-    'short-id': '77bb0d07bddbc832'
-  'server': '195.123.226.21'
-  'servername': 'gateway.icloud.com'
-  'tls': true
-  'type': 'vless'
+- 'name': '🏴 BG Sofia 356ms #368'
+  'type': 'vmess'
+  'server': '82.22.99.6'
+  'port': 11371
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
   'udp': true
-  'uuid': '6589c320-db68-43cd-a273-b46299bab355'
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -36,13 +33,13 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🏴 BG Sofia 236ms #175'
-  - '🏴 BG Sofia 411ms #294'
+  - '🏴 BG Sofia 297ms #304'
+  - '🏴 BG Sofia 356ms #368'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🏴 BG Sofia 236ms #175'
-  - '🏴 BG Sofia 411ms #294'
+  - '🏴 BG Sofia 297ms #304'
+  - '🏴 BG Sofia 356ms #368'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -51,8 +48,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🏴 BG Sofia 236ms #175'
-  - '🏴 BG Sofia 411ms #294'
+  - '🏴 BG Sofia 297ms #304'
+  - '🏴 BG Sofia 356ms #368'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -62,19 +59,13 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🏴 BG Sofia 236ms #175'
-  - '🏴 BG Sofia 411ms #294'
+  - '🏴 BG Sofia 297ms #304'
+  - '🏴 BG Sofia 356ms #368'
 - 'name': '🤖 AI 服务'
-  'type': 'url-test'
+  'type': 'select'
   'proxies':
-  - '🏴 BG Sofia 236ms #175'
-  - '🏴 BG Sofia 411ms #294'
-  'url': 'https://www.openai.com/cdn-cgi/trace'
-  'expected-status': '200'
-  'interval': 180
-  'tolerance': 50
-  'lazy': false
-  'max-failed-times': 3
+  - '🏴 BG Sofia 297ms #304'
+  - '🏴 BG Sofia 356ms #368'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
@@ -109,14 +100,16 @@
 - 'DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,aiplatform.googleapis.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,cursor.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,x.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,devin.com,🤖 AI 服务'
-- 'DOMAIN-SUFFIX,github.com,🐙 GitHub'
-- 'DOMAIN-SUFFIX,github.dev,🐙 GitHub'
-- 'DOMAIN-SUFFIX,githubassets.com,🐙 GitHub'
+- 'GEOIP,LAN,DIRECT,no-resolve'
+- 'GEOSITE,cn,DIRECT'
+- 'GEOIP,CN,DIRECT'
+- 'DOMAIN-SUFFIX,steamchina.cn,DIRECT'
 - 'DOMAIN-SUFFIX,ghproxy.com,DIRECT'
 - 'DOMAIN-SUFFIX,gh-proxy.com,DIRECT'
 - 'DOMAIN-SUFFIX,ghproxy.net,DIRECT'
@@ -143,15 +136,18 @@
 - 'DOMAIN-SUFFIX,reddit.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,twitch.tv,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,gitlab.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,github.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,gist.github.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,github.io,🐙 GitHub'
-- 'DOMAIN-SUFFIX,githubusercontent.com,🐙 GitHub'
+- 'DOMAIN-SUFFIX,github.dev,🐙 GitHub'
+- 'DOMAIN-SUFFIX,githubassets.com,🐙 GitHub'
 - 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
 - 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
-- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,DIRECT'
+- 'DOMAIN-SUFFIX,nodejs.org,DIRECT'
+- 'DOMAIN-SUFFIX,pypi.org,DIRECT'
 - 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
 - 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
@@ -160,10 +156,11 @@
 - 'DOMAIN-SUFFIX,spotify.com,🌍 国外媒体'
 - 'DOMAIN-SUFFIX,steampowered.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择'
-- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamusercontent.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
-- 'GEOSITE,cn,DIRECT'
-- 'GEOIP,LAN,DIRECT,no-resolve'
-- 'GEOIP,CN,DIRECT'
-- 'MATCH,🐟 漏网之鱼'
+- 'GEOSITE,geolocation-!cn,🚀 节点选择'
+- 'MATCH,DIRECT'

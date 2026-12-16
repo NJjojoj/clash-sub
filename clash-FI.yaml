@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇫🇮 · 2 节点 · 2026-12-14 01:41
+# 按国家拆分 · 🇫🇮 · 2 节点 · 2026-12-16 16:49
 
 'port': 7890
 'socks-port': 7891
@@ -7,23 +7,27 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'cipher': 'aes-256-gcm'
-  'name': '🇫🇮 FI Helsinki 341ms #340'
-  'password': 'DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY='
-  'port': 40647
-  'server': '213.176.92.148'
-  'type': 'ss'
-- 'client-fingerprint': 'qq'
-  'grpc-opts':
-    'grpc-service-name': 'lqf494l6wg00q71y'
-  'name': '🇫🇮 FI Helsinki 442ms #370'
-  'network': 'grpc'
-  'port': 443
-  'server': '187.55.160.179'
-  'servername': 'alder-fen.cdn.cachefleet.com'
+- 'name': '🇫🇮 FI Helsinki 245ms #259'
+  'network': 'tcp'
+  'port': 8585
+  'server': '65.109.182.74'
+  'type': 'vless'
+  'udp': true
+  'uuid': 'c57dfe75-f85d-45db-a59a-56ec1563ea84'
+- 'client-fingerprint': 'random'
+  'flow': 'xtls-rprx-vision'
+  'name': '🇫🇮 FI Helsinki 353ms #366'
+  'network': 'tcp'
+  'port': 52014
+  'reality-opts':
+    'public-key': 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
+    'short-id': 'd4b7e8c1a9f2b3e5'
+  'server': '107.149.35.16'
+  'servername': 'cloudflare.com'
   'tls': true
   'type': 'vless'
-  'uuid': '7335723e-8a3e-450e-a192-8c6164c10b97'
+  'udp': true
+  'uuid': '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -32,13 +36,13 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇫🇮 FI Helsinki 341ms #340'
-  - '🇫🇮 FI Helsinki 442ms #370'
+  - '🇫🇮 FI Helsinki 245ms #259'
+  - '🇫🇮 FI Helsinki 353ms #366'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇫🇮 FI Helsinki 341ms #340'
-  - '🇫🇮 FI Helsinki 442ms #370'
+  - '🇫🇮 FI Helsinki 245ms #259'
+  - '🇫🇮 FI Helsinki 353ms #366'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -47,8 +51,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇫🇮 FI Helsinki 341ms #340'
-  - '🇫🇮 FI Helsinki 442ms #370'
+  - '🇫🇮 FI Helsinki 245ms #259'
+  - '🇫🇮 FI Helsinki 353ms #366'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -58,13 +62,13 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇫🇮 FI Helsinki 341ms #340'
-  - '🇫🇮 FI Helsinki 442ms #370'
+  - '🇫🇮 FI Helsinki 245ms #259'
+  - '🇫🇮 FI Helsinki 353ms #366'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇫🇮 FI Helsinki 341ms #340'
-  - '🇫🇮 FI Helsinki 442ms #370'
+  - '🇫🇮 FI Helsinki 245ms #259'
+  - '🇫🇮 FI Helsinki 353ms #366'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
@@ -144,9 +148,9 @@
 - 'DOMAIN-SUFFIX,docker.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,docker.io,🚀 节点选择'
 - 'DOMAIN-SUFFIX,ghcr.io,🚀 节点选择'
-- 'DOMAIN-SUFFIX,registry.npmjs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,nodejs.org,🚀 节点选择'
-- 'DOMAIN-SUFFIX,pypi.org,🚀 节点选择'
+- 'DOMAIN-SUFFIX,registry.npmjs.org,DIRECT'
+- 'DOMAIN-SUFFIX,nodejs.org,DIRECT'
+- 'DOMAIN-SUFFIX,pypi.org,DIRECT'
 - 'DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,huggingface.co,🚀 节点选择'
 - 'DOMAIN-SUFFIX,hf.co,🚀 节点选择'
@@ -158,7 +162,7 @@
 - 'DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamusercontent.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择'
-- 'DOMAIN-SUFFIX,google.com,🚀 节点选择'
+- 'DOMAIN-SUFFIX,google.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,gstatic.com,🚀 节点选择'
 - 'DOMAIN-SUFFIX,googleapis.com,🚀 节点选择'
 - 'GEOSITE,geolocation-!cn,🚀 节点选择'

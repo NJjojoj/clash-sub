@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇦🇹 · 5 节点 · 2026-12-16 04:13
+# 按国家拆分 · 🇦🇹 · 2 节点 · 2026-12-16 16:49
 
 'port': 7890
 'socks-port': 7891
@@ -7,55 +7,19 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
+- 'cipher': 'chacha20-ietf-poly1305'
+  'name': '🇦🇹 AT Vienna 229ms #250'
+  'password': 'AdawffFMHymlasRb0VOP3HFf7sTG5sJx'
+  'port': 8388
+  'server': '152.53.1.57'
+  'type': 'ss'
 - 'cipher': 'aes-256-gcm'
-  'name': '🇦🇹 AT Vienna 216ms #245'
+  'name': '🇦🇹 AT Vienna 243ms #256'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '82.110.60.9'
   'type': 'ss'
   'udp': true
-- 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🇦🇹 AT Vienna 220ms #247'
-  'password': 'AdawffFMHymlasRb0VOP3HFf7sTG5sJx'
-  'port': 8388
-  'server': '152.53.1.57'
-  'type': 'ss'
-- 'alterId': 0
-  'cipher': 'auto'
-  'name': '🇦🇹 AT Vienna 326ms #358'
-  'network': 'tcp'
-  'port': 1270
-  'server': '95.177.87.46'
-  'servername': 'xmfhlpy.com'
-  'skip-cert-verify': false
-  'tls': true
-  'type': 'vmess'
-  'udp': true
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-- 'alterId': 0
-  'cipher': 'auto'
-  'name': '🇦🇹 AT Vienna 326ms #359'
-  'network': 'tcp'
-  'port': 11371
-  'server': '95.177.87.46'
-  'servername': 'xmfhlpy.com'
-  'skip-cert-verify': false
-  'tls': true
-  'type': 'vmess'
-  'udp': true
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-- 'alterId': 0
-  'cipher': 'auto'
-  'name': '🇦🇹 AT Vienna 329ms #361'
-  'network': 'tcp'
-  'port': 11371
-  'server': '95.177.87.56'
-  'servername': 'xmfhlpy.com'
-  'skip-cert-verify': false
-  'tls': true
-  'type': 'vmess'
-  'udp': true
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -64,19 +28,13 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇦🇹 AT Vienna 216ms #245'
-  - '🇦🇹 AT Vienna 220ms #247'
-  - '🇦🇹 AT Vienna 326ms #358'
-  - '🇦🇹 AT Vienna 326ms #359'
-  - '🇦🇹 AT Vienna 329ms #361'
+  - '🇦🇹 AT Vienna 229ms #250'
+  - '🇦🇹 AT Vienna 243ms #256'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇦🇹 AT Vienna 216ms #245'
-  - '🇦🇹 AT Vienna 220ms #247'
-  - '🇦🇹 AT Vienna 326ms #358'
-  - '🇦🇹 AT Vienna 326ms #359'
-  - '🇦🇹 AT Vienna 329ms #361'
+  - '🇦🇹 AT Vienna 229ms #250'
+  - '🇦🇹 AT Vienna 243ms #256'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -85,11 +43,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇦🇹 AT Vienna 216ms #245'
-  - '🇦🇹 AT Vienna 220ms #247'
-  - '🇦🇹 AT Vienna 326ms #358'
-  - '🇦🇹 AT Vienna 326ms #359'
-  - '🇦🇹 AT Vienna 329ms #361'
+  - '🇦🇹 AT Vienna 229ms #250'
+  - '🇦🇹 AT Vienna 243ms #256'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -99,19 +54,13 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇦🇹 AT Vienna 216ms #245'
-  - '🇦🇹 AT Vienna 220ms #247'
-  - '🇦🇹 AT Vienna 326ms #358'
-  - '🇦🇹 AT Vienna 326ms #359'
-  - '🇦🇹 AT Vienna 329ms #361'
+  - '🇦🇹 AT Vienna 229ms #250'
+  - '🇦🇹 AT Vienna 243ms #256'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇦🇹 AT Vienna 216ms #245'
-  - '🇦🇹 AT Vienna 220ms #247'
-  - '🇦🇹 AT Vienna 326ms #358'
-  - '🇦🇹 AT Vienna 326ms #359'
-  - '🇦🇹 AT Vienna 329ms #361'
+  - '🇦🇹 AT Vienna 229ms #250'
+  - '🇦🇹 AT Vienna 243ms #256'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':

@@ -1,4 +1,4 @@
-# 按国家拆分 · TJ · 2 节点 · 2026-12-16 04:13
+# 按国家拆分 · TJ · 3 节点 · 2026-12-16 16:49
 
 'port': 7890
 'socks-port': 7891
@@ -7,9 +7,19 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
+- 'alterId': 0
+  'cipher': 'auto'
+  'name': '🏴 TJ Norak 283ms #278'
+  'port': 11371
+  'server': '186.241.190.6'
+  'servername': 'xmfhlpy.com'
+  'skip-cert-verify': true
+  'tls': true
+  'type': 'vmess'
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
 - 'client-fingerprint': 'random'
   'flow': 'xtls-rprx-vision'
-  'name': '🏴 TJ Norak 272ms #274'
+  'name': '🏴 TJ Norak 292ms #295'
   'network': 'tcp'
   'port': 52014
   'reality-opts':
@@ -21,7 +31,7 @@
   'type': 'vless'
   'udp': true
   'uuid': '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
-- 'name': '🏴 TJ Norak 280ms #292'
+- 'name': '🏴 TJ Norak 298ms #309'
   'type': 'vmess'
   'server': '186.241.190.8'
   'port': 1270
@@ -40,13 +50,15 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🏴 TJ Norak 272ms #274'
-  - '🏴 TJ Norak 280ms #292'
+  - '🏴 TJ Norak 283ms #278'
+  - '🏴 TJ Norak 292ms #295'
+  - '🏴 TJ Norak 298ms #309'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🏴 TJ Norak 272ms #274'
-  - '🏴 TJ Norak 280ms #292'
+  - '🏴 TJ Norak 283ms #278'
+  - '🏴 TJ Norak 292ms #295'
+  - '🏴 TJ Norak 298ms #309'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -55,8 +67,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🏴 TJ Norak 272ms #274'
-  - '🏴 TJ Norak 280ms #292'
+  - '🏴 TJ Norak 283ms #278'
+  - '🏴 TJ Norak 292ms #295'
+  - '🏴 TJ Norak 298ms #309'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -66,13 +79,15 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🏴 TJ Norak 272ms #274'
-  - '🏴 TJ Norak 280ms #292'
+  - '🏴 TJ Norak 283ms #278'
+  - '🏴 TJ Norak 292ms #295'
+  - '🏴 TJ Norak 298ms #309'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🏴 TJ Norak 272ms #274'
-  - '🏴 TJ Norak 280ms #292'
+  - '🏴 TJ Norak 283ms #278'
+  - '🏴 TJ Norak 292ms #295'
+  - '🏴 TJ Norak 298ms #309'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
