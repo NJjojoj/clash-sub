@@ -396,6 +396,10 @@ def build_rules():
         "DOMAIN-SUFFIX,devin.ai,🤖 AI 服务", "DOMAIN-SUFFIX,devin.com,🤖 AI 服务",
         # ---- Meta Muse 个人智能体（muse.ai；同名国内特赞 MuseAI：museailab.com / museai.cc / musedam.cc 为国内服务，直连不走代理） ----
         "DOMAIN-SUFFIX,muse.ai,🤖 AI 服务",
+        # Meta 认证 / 图谱域（auth.meta.com、meta.graph.meta.com）
+        "DOMAIN-SUFFIX,meta.com,🤖 AI 服务",
+        # Muse VM 长连接网关（hatch.metaaivm.com，WebSocket）
+        "DOMAIN-SUFFIX,metaaivm.com,🤖 AI 服务",
         # 2) 国内全部直连（AI 域名已置顶，不会被这里误伤）
         "GEOIP,LAN,DIRECT,no-resolve", "GEOSITE,cn,DIRECT", "GEOIP,CN,DIRECT",
         # 国内大模型平台显式直连（.com 易被 GEOSITE,cn 漏掉，钉 DIRECT 防误走代理；海外国际版不在此列）
