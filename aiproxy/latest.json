@@ -1,9 +1,9 @@
 {
-  "version": "1.1.3",
-  "asset": "aiproxy-1.1.3-win-x64.zip",
-  "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/aiproxy/aiproxy-1.1.3-win-x64.zip",
-  "sha256": "cc8646c540af3fe851f6ad9141e7f6f0791a81f123f3409d1bc13b331a895674",
-  "size": 148235,
-  "time": "2026-12-17 11:33:03",
-  "notes": "双组分流（AI 组 / 外网组）、内置外网域名表、规则开关、程序自更新、窗口尺寸可调"
+  "version": "1.1.4",
+  "asset": "aiproxy-1.1.4-win-x64.zip",
+  "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/aiproxy/aiproxy-1.1.4-win-x64.zip",
+  "sha256": "bee6c567850ef47261ea27d3a9ec71cb3c6410957e253d25476a68c017dd9e9c",
+  "size": 148549,
+  "time": "2026-12-17 16:52:42",
+  "notes": "双组分流（AI 组 / 外网组）、内置外网域名表、规则开关、程序自更新、窗口尺寸可调；系统代理排除列表补国内模型平台直连，订阅源对齐仓库单一全量订阅"
 }
