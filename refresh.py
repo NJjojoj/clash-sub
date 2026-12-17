@@ -250,6 +250,11 @@ def clean(p):
         p["port"] = int(p["port"])
     except Exception:
         return None
+    # 布尔字段规范化：部分源把 true/false 写成字符串，mihomo 按 bool 解析会 fatal
+    for bk in ("tls", "udp", "xudp", "udp-relay", "skip-cert-verify", "allowInsecure", "remote-resolve"):
+        if bk in p and p[bk] is not None:
+            v = p[bk]
+            p[bk] = v if isinstance(v, bool) else str(v).strip().lower() in ("true", "1", "yes", "on")
     if p.get("type") == "vless" and not p.get("flow"):
         p.pop("flow", None)
     return p
@@ -509,6 +514,7 @@ def main():
         raws = dict(ex.map(grab, SOURCES.items()))
     # 每个源封顶，防止 rad_all 一家 8000+ 拖垮测试（按源优先级排序）
     CAP = 1500
+    by_src = {}
     for k, u in SOURCES.items():
         raw = raws.get(k)
         if not raw:
@@ -516,6 +522,7 @@ def main():
         ps = parse_proxies(raw)
         cap = QUOTA.get(k, DEFAULT_QUOTA)
         kept = 0
+        bucket = []
         for p in ps[:1500]:  # 候选上限；实际入池受 QUOTA 约束
             p = clean(p)
             if not p:
@@ -525,16 +532,28 @@ def main():
                 continue
             seen.add(key)
             p["name"] = f"{k}-{kept:04d}"
-            allp.append(p); kept += 1
+            bucket.append(p); kept += 1
             if kept >= cap:
                 break
+        by_src[k] = bucket
         stat[k] = kept
         print(f"  ✅ {k:<12} {len(raw)/1024:>7.0f}KB  去重保留 {kept}{'（配额截断）' if kept >= cap else ''}")
-    # 探测池封顶 1400（原 1000）：新增 tssfly / autoproxy 后有效配额总和超过 1000，
-    # 不抬额的话新源会被直接截断，等于白加。24 并发测 1400 个约多花 1.5 分钟，45 分钟上限够用。
-    if len(allp) > 1400:
-        print(f"  ⚠️ 入池 {len(allp)}，探测池封顶 1400（丢弃尾部低质源）")
-        allp = allp[:1400]
+    # 探测池封顶 1400：按源轮询交错取样，避免头部低质大源一次性占满候选、尾部高质源
+    # （tssfly/autoproxy/subspeed）被直接截断测不到；24 并发测 1400 个约多花 1.5 分钟。
+    POOL = 1400
+    allp = []
+    buckets = [b for b in by_src.values() if b]
+    idx = 0
+    while len(allp) < POOL and any(idx < len(b) for b in buckets):
+        for b in buckets:
+            if idx < len(b):
+                allp.append(b[idx])
+                if len(allp) >= POOL:
+                    break
+        idx += 1
+    total_cand = sum(len(b) for b in buckets)
+    if total_cand > POOL:
+        print(f"  ⚠️ 候选 {total_cand}，探测池封顶 {POOL}（轮询取样）")
 
     print(f"[2/5] 启动内核测试 {len(allp)} 个节点")
     # 清端口：上一次运行的临时内核若没退干净，新内核绑不上 9094/7894，API 探测会拿到 502
@@ -633,6 +652,8 @@ def main():
                 j = json.loads(op.open("http://ip-api.com/json?fields=status,countryCode,city", timeout=8).read().decode())
                 if j.get("status") != "success":
                     continue
+                if j.get("countryCode") == "CN":
+                    continue  # 国内出口节点（绕路/失效）不进代理池
                 if op.open(TEST_URL, timeout=6).status not in (200, 204):
                     continue
                 verified.append({"name": n, "ms": ms, "cc": j.get("countryCode", "XX"), "city": j.get("city", "")})

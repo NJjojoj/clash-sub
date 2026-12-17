@@ -14,3 +14,6 @@ verify-out.txt
 verify-err.txt
 v2-out.txt
 v2-err.txt
+
+# 本机刷新运行日志
+_work_refresh*.log
