@@ -405,6 +405,10 @@ def build_rules():
         "DOMAIN-SUFFIX,meta.com,🤖 AI 服务",
         # Muse VM 长连接网关（hatch.metaaivm.com，WebSocket）
         "DOMAIN-SUFFIX,metaaivm.com,🤖 AI 服务",
+        # Simular / box：云端 AI 电脑（box.simular.ai、mcp.box、box-api、relay、api、platform）
+        "DOMAIN-SUFFIX,simular.ai,🤖 AI 服务",
+        # Sai API（Simular 计算机智能体 API 门户，sai.work）
+        "DOMAIN-SUFFIX,sai.work,🤖 AI 服务",
         # 2) 国内全部直连（AI 域名已置顶，不会被这里误伤）
         "GEOIP,LAN,DIRECT,no-resolve", "GEOSITE,cn,DIRECT", "GEOIP,CN,DIRECT",
         # 国内大模型平台显式直连（.com 易被 GEOSITE,cn 漏掉，钉 DIRECT 防误走代理；海外国际版不在此列）

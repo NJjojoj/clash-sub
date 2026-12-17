@@ -4902,6 +4902,8 @@
 - 'DOMAIN-SUFFIX,muse.ai,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,meta.com,🤖 AI 服务'
 - 'DOMAIN-SUFFIX,metaaivm.com,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,simular.ai,🤖 AI 服务'
+- 'DOMAIN-SUFFIX,sai.work,🤖 AI 服务'
 - 'GEOIP,LAN,DIRECT,no-resolve'
 - 'GEOSITE,cn,DIRECT'
 - 'GEOIP,CN,DIRECT'
