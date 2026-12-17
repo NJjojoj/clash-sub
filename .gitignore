@@ -17,17 +17,3 @@ v2-err.txt
 
 # 本机刷新运行日志
 _work_refresh*.log
-
-# aiproxy 源码树内的运行时 / 敏感 / 本机产物（不入库）
-aiproxy/src/run/
-aiproxy/src/logs/
-aiproxy/src/runtime/
-aiproxy/src/dist/
-aiproxy/src/config.json
-aiproxy/src/state.json
-aiproxy/src/*.lnk
-aiproxy/src/_relaunch_console.vbs
-aiproxy/src/报告/
-aiproxy/src/docs/
-aiproxy/src/交付说明.md
-aiproxy/src/*.bak-*
