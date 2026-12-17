@@ -2,8 +2,8 @@
   "version": "1.1.2",
   "asset": "aiproxy-1.1.2-win-x64.zip",
   "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/aiproxy/aiproxy-1.1.2-win-x64.zip",
-  "sha256": "3f73750f0a0e1ba283fdd661e2371431b38ca25bd9d9380055b76c957cd561e6",
-  "size": 145212,
-  "time": "2026-12-17 07:48:41",
+  "sha256": "67530d68a7b56cf72ad88d814bcddd2ecfec081941dfa0549159b5b4fce5d3d4",
+  "size": 145659,
+  "time": "2026-12-17 08:01:43",
   "notes": "双组分流（AI 组 / 外网组）、内置外网域名表、规则开关、程序自更新、窗口尺寸可调"
 }
