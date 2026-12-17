@@ -39,7 +39,7 @@ Clash Verge → 订阅 → 粘贴 → 启用即可。AI 服务（ChatGPT / Claud
 
 ## 当前状态（2026-12-17）
 
-- 单一订阅 `clash-verified.yaml`：全量复验通过 384 节点（加密 381 / 明文 3），香港节点保留在节点池与香港池。
+- 单一订阅 `clash-verified.yaml`：全量复验通过 163 节点（加密 146 / 明文 17），香港节点保留在节点池与香港池。
 - 规则：AI/模型 API 置顶走代理；国内大模型平台（DeepSeek/Kimi/智谱/MiniMax/阶跃/百川/讯飞/豆包/火山/通义等）显式 DIRECT 直连；GitHub 镜像域名直连；GEOSITE,cn + GEOIP,CN 兜底国内直连。
 - 产物合并：不再生成 `clash-full.yaml` 与 `clash-<国家码>.yaml` 拆分文件，CI 只提交 `clash-verified.yaml` + `manifest.json`。
 - 本机另有优化 pipeline（`D:\AI\scripts\clash_pipeline.py`）与 15 天定时优化任务。
