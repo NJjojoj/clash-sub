@@ -344,17 +344,59 @@ def build_rules():
     """
     return [
         # 1) AI/模型 API：置顶走代理，国内直连打不开
+        # ---- OpenAI ----
         "DOMAIN-SUFFIX,openai.com,🤖 AI 服务", "DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务",
         "DOMAIN-SUFFIX,api.openai.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,oaistatic.com,🤖 AI 服务", "DOMAIN-SUFFIX,oaiusercontent.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,sora.com,🤖 AI 服务",
+        # ---- Anthropic ----
         "DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务", "DOMAIN-SUFFIX,claude.ai,🤖 AI 服务",
-        "DOMAIN-SUFFIX,claude.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,claude.com,🤖 AI 服务", "DOMAIN-SUFFIX,clau.de,🤖 AI 服务",
+        "DOMAIN-SUFFIX,claudeusercontent.com,🤖 AI 服务",
+        # ---- Google / Gemini 全家桶 ----
         "DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务",
         "DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务",
         "DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务",
         "DOMAIN-SUFFIX,aiplatform.googleapis.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,generativeai.google,🤖 AI 服务",
+        "DOMAIN-SUFFIX,ai.google.dev,🤖 AI 服务",
+        "DOMAIN-SUFFIX,makersuite.google.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,bard.google.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,alkalimakersuite-pa.googleapis.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,geller-pa.googleapis.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,geminiweb-pa.clients.google.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,notebooklm.google,🤖 AI 服务",
+        "DOMAIN-SUFFIX,notebooklm-pa.googleapis.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,deepmind.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,deepmind.google,🤖 AI 服务",
+        "DOMAIN-SUFFIX,google.ai,🤖 AI 服务",
+        "DOMAIN-SUFFIX,apis.google.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,accounts.google.com,🤖 AI 服务",
+        # ---- xAI ----
+        "DOMAIN-SUFFIX,x.ai,🤖 AI 服务", "DOMAIN-SUFFIX,grok.com,🤖 AI 服务",
+        # ---- Perplexity / Mistral ----
+        "DOMAIN-SUFFIX,perplexity.ai,🤖 AI 服务", "DOMAIN-SUFFIX,pplx.ai,🤖 AI 服务",
+        "DOMAIN-SUFFIX,mistral.ai,🤖 AI 服务", "DOMAIN-SUFFIX,lechat.io,🤖 AI 服务",
+        # ---- Meta（Meta AI / Llama / Model API） ----
+        "DOMAIN-SUFFIX,meta.ai,🤖 AI 服务", "DOMAIN-SUFFIX,llama.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,metaaiusercontent.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,api.meta.ai,🤖 AI 服务", "DOMAIN-SUFFIX,dev.meta.ai,🤖 AI 服务",
+        # ---- Groq / OpenRouter / Together / Replicate / Fireworks / DeepInfra ----
+        "DOMAIN-SUFFIX,groq.com,🤖 AI 服务", "DOMAIN-SUFFIX,api.groq.com,🤖 AI 服务",
+        "DOMAIN-SUFFIX,openrouter.ai,🤖 AI 服务",
+        "DOMAIN-SUFFIX,together.ai,🤖 AI 服务", "DOMAIN-SUFFIX,together.xyz,🤖 AI 服务",
+        "DOMAIN-SUFFIX,replicate.com,🤖 AI 服务", "DOMAIN-SUFFIX,replicate.delivery,🤖 AI 服务",
+        "DOMAIN-SUFFIX,fireworks.ai,🤖 AI 服务", "DOMAIN-SUFFIX,deepinfra.com,🤖 AI 服务",
+        # ---- 其它模型平台 / 编程工具 ----
         "DOMAIN-SUFFIX,openai.azure.com,🤖 AI 服务",
-        "DOMAIN-SUFFIX,cursor.com,🤖 AI 服务", "DOMAIN-SUFFIX,x.ai,🤖 AI 服务",
+        "DOMAIN-SUFFIX,cursor.com,🤖 AI 服务", "DOMAIN-SUFFIX,cursor.sh,🤖 AI 服务",
+        "DOMAIN-SUFFIX,api2.cursor.sh,🤖 AI 服务",
         "DOMAIN-SUFFIX,devin.ai,🤖 AI 服务", "DOMAIN-SUFFIX,devin.com,🤖 AI 服务",
+        # ---- Meta Muse 个人智能体（muse.ai；同名国内特赞 MuseAI：museailab.com / museai.cc / musedam.cc 为国内服务，直连不走代理） ----
+        "DOMAIN-SUFFIX,muse.ai,🤖 AI 服务",
         # 2) 国内全部直连（AI 域名已置顶，不会被这里误伤）
         "GEOIP,LAN,DIRECT,no-resolve", "GEOSITE,cn,DIRECT", "GEOIP,CN,DIRECT",
         "DOMAIN-SUFFIX,steamchina.cn,DIRECT",  # 蒸汽平台（完美世界国内运营）属国内服务，直连
