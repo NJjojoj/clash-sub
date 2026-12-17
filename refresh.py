@@ -408,6 +408,9 @@ def build_rules():
         "DOMAIN-SUFFIX,volces.com,DIRECT", "DOMAIN-SUFFIX,doubao.com,DIRECT",
         "DOMAIN-SUFFIX,dashscope.aliyuncs.com,DIRECT", "DOMAIN-SUFFIX,tongyi.aliyun.com,DIRECT",
         "DOMAIN-SUFFIX,steamchina.cn,DIRECT",  # 蒸汽平台（完美世界国内运营）属国内服务，直连
+        # 特赞 MuseAI（国内阿里云，配套后端 musetransfer/muselink/tezign）：直连不走代理，避免海外代理出口被风控
+        "DOMAIN-SUFFIX,museailab.com,DIRECT", "DOMAIN-SUFFIX,museai.cc,DIRECT", "DOMAIN-SUFFIX,musedam.cc,DIRECT",
+        "DOMAIN-SUFFIX,musetransfer.com,DIRECT", "DOMAIN-SUFFIX,muselink.cc,DIRECT", "DOMAIN-SUFFIX,tezign.com,DIRECT",
         # 3) GitHub 国内镜像/加速域名直连：软件内置镜像落代理会绕远变慢，失效域名留着无害
         "DOMAIN-SUFFIX,ghproxy.com,DIRECT", "DOMAIN-SUFFIX,gh-proxy.com,DIRECT",
         "DOMAIN-SUFFIX,ghproxy.net,DIRECT", "DOMAIN-SUFFIX,ghproxy.link,DIRECT",
