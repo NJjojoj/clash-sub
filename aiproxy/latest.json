@@ -1,9 +1,9 @@
 {
-  "version": "1.1.4",
-  "asset": "aiproxy-1.1.4-win-x64.zip",
-  "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/aiproxy/aiproxy-1.1.4-win-x64.zip",
-  "sha256": "bee6c567850ef47261ea27d3a9ec71cb3c6410957e253d25476a68c017dd9e9c",
-  "size": 148549,
-  "time": "2026-12-17 16:52:42",
-  "notes": "双组分流（AI 组 / 外网组）、内置外网域名表、规则开关、程序自更新、窗口尺寸可调；系统代理排除列表补国内模型平台直连，订阅源对齐仓库单一全量订阅"
+  "version": "1.1.5",
+  "asset": "aiproxy-1.1.5-win-x64.zip",
+  "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/aiproxy/aiproxy-1.1.5-win-x64.zip",
+  "sha256": "e1acf2dc1e8c2be55b5cbc10427865c70f9702b1861a7760846f0d07493b88c7",
+  "size": 148873,
+  "time": "2026-12-17 19:41:53",
+  "notes": "双组分流（AI 组 / 外网组）、内置外网域名表、规则开关、程序自更新、窗口尺寸可调；系统代理排除列表补国内模型平台直连，订阅源对齐仓库单一全量订阅；修 Claude Cloudflare 403 挑战被误判为节点不可用、误杀其余 AI 可用节点"
 }
