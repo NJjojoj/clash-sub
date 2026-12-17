@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇨🇭 · 8 节点 · 2026-12-16 23:53
+# 按国家拆分 · 🇨🇭 · 4 节点 · 2026-12-17 04:48
 
 'port': 7890
 'socks-port': 7891
@@ -7,53 +7,29 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'name': '🇨🇭 CH Zurich 293ms #274'
-  'server': '82.153.233.45'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-- 'name': '🇨🇭 CH Zurich 295ms #281'
-  'server': '23.166.88.63'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
 - 'cipher': 'aes-256-gcm'
-  'name': '🇨🇭 CH Zurich 296ms #289'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '23.166.88.127'
-  'type': 'ss'
-- 'name': '🇨🇭 CH Zurich 296ms #291'
-  'server': '23.166.88.147'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-- 'cipher': 'aes-256-gcm'
-  'name': '🇨🇭 CH Zurich 302ms #304'
+  'name': '🇨🇭 CH Zurich 316ms #347'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '79.127.184.104'
   'type': 'ss'
-- 'name': '🇨🇭 CH Zurich 302ms #306'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇨🇭 CH Zurich 319ms #356'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '23.166.88.147'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇨🇭 CH Zurich 323ms #374'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
+  'server': '23.166.88.127'
+  'type': 'ss'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇨🇭 CH Zurich 323ms #375'
+  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+  'port': 19999
   'server': '23.166.88.65'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-- 'cipher': 'aes-256-gcm'
-  'name': '🇨🇭 CH Zurich 304ms #311'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '79.127.184.75'
-  'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇨🇭 CH Zurich 306ms #315'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '178.94.213.9'
   'type': 'ss'
 'proxy-groups':
 - 'name': '🚀 节点选择'
@@ -63,25 +39,17 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇨🇭 CH Zurich 293ms #274'
-  - '🇨🇭 CH Zurich 295ms #281'
-  - '🇨🇭 CH Zurich 296ms #289'
-  - '🇨🇭 CH Zurich 296ms #291'
-  - '🇨🇭 CH Zurich 302ms #304'
-  - '🇨🇭 CH Zurich 302ms #306'
-  - '🇨🇭 CH Zurich 304ms #311'
-  - '🇨🇭 CH Zurich 306ms #315'
+  - '🇨🇭 CH Zurich 316ms #347'
+  - '🇨🇭 CH Zurich 319ms #356'
+  - '🇨🇭 CH Zurich 323ms #374'
+  - '🇨🇭 CH Zurich 323ms #375'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇨🇭 CH Zurich 293ms #274'
-  - '🇨🇭 CH Zurich 295ms #281'
-  - '🇨🇭 CH Zurich 296ms #289'
-  - '🇨🇭 CH Zurich 296ms #291'
-  - '🇨🇭 CH Zurich 302ms #304'
-  - '🇨🇭 CH Zurich 302ms #306'
-  - '🇨🇭 CH Zurich 304ms #311'
-  - '🇨🇭 CH Zurich 306ms #315'
+  - '🇨🇭 CH Zurich 316ms #347'
+  - '🇨🇭 CH Zurich 319ms #356'
+  - '🇨🇭 CH Zurich 323ms #374'
+  - '🇨🇭 CH Zurich 323ms #375'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -90,14 +58,10 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇨🇭 CH Zurich 293ms #274'
-  - '🇨🇭 CH Zurich 295ms #281'
-  - '🇨🇭 CH Zurich 296ms #289'
-  - '🇨🇭 CH Zurich 296ms #291'
-  - '🇨🇭 CH Zurich 302ms #304'
-  - '🇨🇭 CH Zurich 302ms #306'
-  - '🇨🇭 CH Zurich 304ms #311'
-  - '🇨🇭 CH Zurich 306ms #315'
+  - '🇨🇭 CH Zurich 316ms #347'
+  - '🇨🇭 CH Zurich 319ms #356'
+  - '🇨🇭 CH Zurich 323ms #374'
+  - '🇨🇭 CH Zurich 323ms #375'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -107,25 +71,17 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇨🇭 CH Zurich 293ms #274'
-  - '🇨🇭 CH Zurich 295ms #281'
-  - '🇨🇭 CH Zurich 296ms #289'
-  - '🇨🇭 CH Zurich 296ms #291'
-  - '🇨🇭 CH Zurich 302ms #304'
-  - '🇨🇭 CH Zurich 302ms #306'
-  - '🇨🇭 CH Zurich 304ms #311'
-  - '🇨🇭 CH Zurich 306ms #315'
+  - '🇨🇭 CH Zurich 316ms #347'
+  - '🇨🇭 CH Zurich 319ms #356'
+  - '🇨🇭 CH Zurich 323ms #374'
+  - '🇨🇭 CH Zurich 323ms #375'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇨🇭 CH Zurich 293ms #274'
-  - '🇨🇭 CH Zurich 295ms #281'
-  - '🇨🇭 CH Zurich 296ms #289'
-  - '🇨🇭 CH Zurich 296ms #291'
-  - '🇨🇭 CH Zurich 302ms #304'
-  - '🇨🇭 CH Zurich 302ms #306'
-  - '🇨🇭 CH Zurich 304ms #311'
-  - '🇨🇭 CH Zurich 306ms #315'
+  - '🇨🇭 CH Zurich 316ms #347'
+  - '🇨🇭 CH Zurich 319ms #356'
+  - '🇨🇭 CH Zurich 323ms #374'
+  - '🇨🇭 CH Zurich 323ms #375'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':

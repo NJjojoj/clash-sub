@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇸🇬 · 13 节点 · 2026-12-16 23:53
+# 按国家拆分 · 🇸🇬 · 2 节点 · 2026-12-17 04:48
 
 'port': 7890
 'socks-port': 7891
@@ -8,95 +8,18 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'rc4-md5'
-  'name': '🇸🇬 SG Singapore 353ms #354'
-  'password': '14fFPrbezE3HDZzsMOr6'
-  'port': 8080
-  'server': '128.1.186.132'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇸🇬 SG Singapore 355ms #355'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '149.88.106.73'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'rc4-md5'
-  'name': '🇸🇬 SG Singapore 355ms #356'
-  'password': '14fFPrbezE3HDZzsMOr6'
-  'port': 8080
-  'server': '68.183.235.240'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'rc4-md5'
-  'name': '🇸🇬 SG Singapore 355ms #357'
+  'name': '🇸🇬 SG Singapore 324ms #378'
   'password': '14fFPrbezE3HDZzsMOr6'
   'port': 8080
   'server': '68.183.227.4'
   'type': 'ss'
   'udp': true
 - 'cipher': 'aes-256-gcm'
-  'name': '🇸🇬 SG Singapore 356ms #358'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '149.88.107.74'
-  'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇸🇬 SG Singapore 356ms #359'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '149.88.107.47'
-  'type': 'ss'
-- 'cipher': 'rc4-md5'
-  'name': '🇸🇬 SG Singapore 357ms #361'
-  'password': '14fFPrbezE3HDZzsMOr6'
-  'port': 8080
-  'server': '68.183.227.236'
-  'type': 'ss'
-  'udp': true
-- 'name': '🇸🇬 SG Singapore 358ms #363'
-  'type': 'ss'
-  'server': '43.160.157.206'
-  'port': 18888
-  'cipher': 'chacha20-ietf-poly1305'
-  'password': '4b6bc6ca5a8dc860'
-  'udp': true
-- 'cipher': 'rc4-md5'
-  'name': '🇸🇬 SG Singapore 362ms #364'
-  'password': '14fFPrbezE3HDZzsMOr6'
-  'port': 8080
-  'server': '128.1.186.73'
-  'type': 'ss'
-  'udp': true
-- 'cipher': 'aes-256-gcm'
-  'name': '🇸🇬 SG Singapore 364ms #365'
+  'name': '🇸🇬 SG Singapore 324ms #380'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '149.88.106.74'
   'type': 'ss'
-- 'name': '🇸🇬 SG Singapore 364ms #366'
-  'type': 'ss'
-  'server': '43.160.158.197'
-  'port': 18888
-  'cipher': 'chacha20-ietf-poly1305'
-  'password': '4b6bc6ca5a8dc860'
-  'udp': true
-- 'alterId': 0
-  'cipher': 'auto'
-  'name': '🇸🇬 SG Singapore 381ms #369'
-  'network': 'raw'
-  'port': 46236
-  'server': '158.178.239.36'
-  'type': 'vmess'
-  'udp': true
-  'uuid': '056cbc6a-8a51-4d1d-b825-555f4a269f64'
-- 'cipher': '2022-blake3-aes-256-gcm'
-  'name': '🇸🇬 SG Singapore 387ms #372'
-  'password': 'sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA='
-  'port': 14384
-  'server': '129.150.59.74'
-  'type': 'ss'
-  'udp': true
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -106,35 +29,13 @@
   - '🔒 加密节点'
   - '🇸🇬 新加坡池'
   - 'DIRECT'
-  - '🇸🇬 SG Singapore 353ms #354'
-  - '🇸🇬 SG Singapore 355ms #355'
-  - '🇸🇬 SG Singapore 355ms #356'
-  - '🇸🇬 SG Singapore 355ms #357'
-  - '🇸🇬 SG Singapore 356ms #358'
-  - '🇸🇬 SG Singapore 356ms #359'
-  - '🇸🇬 SG Singapore 357ms #361'
-  - '🇸🇬 SG Singapore 358ms #363'
-  - '🇸🇬 SG Singapore 362ms #364'
-  - '🇸🇬 SG Singapore 364ms #365'
-  - '🇸🇬 SG Singapore 364ms #366'
-  - '🇸🇬 SG Singapore 381ms #369'
-  - '🇸🇬 SG Singapore 387ms #372'
+  - '🇸🇬 SG Singapore 324ms #378'
+  - '🇸🇬 SG Singapore 324ms #380'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇸🇬 SG Singapore 353ms #354'
-  - '🇸🇬 SG Singapore 355ms #355'
-  - '🇸🇬 SG Singapore 355ms #356'
-  - '🇸🇬 SG Singapore 355ms #357'
-  - '🇸🇬 SG Singapore 356ms #358'
-  - '🇸🇬 SG Singapore 356ms #359'
-  - '🇸🇬 SG Singapore 357ms #361'
-  - '🇸🇬 SG Singapore 358ms #363'
-  - '🇸🇬 SG Singapore 362ms #364'
-  - '🇸🇬 SG Singapore 364ms #365'
-  - '🇸🇬 SG Singapore 364ms #366'
-  - '🇸🇬 SG Singapore 381ms #369'
-  - '🇸🇬 SG Singapore 387ms #372'
+  - '🇸🇬 SG Singapore 324ms #378'
+  - '🇸🇬 SG Singapore 324ms #380'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -143,18 +44,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇸🇬 SG Singapore 353ms #354'
-  - '🇸🇬 SG Singapore 355ms #355'
-  - '🇸🇬 SG Singapore 355ms #356'
-  - '🇸🇬 SG Singapore 355ms #357'
-  - '🇸🇬 SG Singapore 356ms #358'
-  - '🇸🇬 SG Singapore 356ms #359'
-  - '🇸🇬 SG Singapore 357ms #361'
-  - '🇸🇬 SG Singapore 358ms #363'
-  - '🇸🇬 SG Singapore 362ms #364'
-  - '🇸🇬 SG Singapore 364ms #365'
-  - '🇸🇬 SG Singapore 364ms #366'
-  - '🇸🇬 SG Singapore 381ms #369'
+  - '🇸🇬 SG Singapore 324ms #378'
+  - '🇸🇬 SG Singapore 324ms #380'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -163,19 +54,8 @@
 - 'name': '🇸🇬 新加坡池'
   'type': 'url-test'
   'proxies':
-  - '🇸🇬 SG Singapore 353ms #354'
-  - '🇸🇬 SG Singapore 355ms #355'
-  - '🇸🇬 SG Singapore 355ms #356'
-  - '🇸🇬 SG Singapore 355ms #357'
-  - '🇸🇬 SG Singapore 356ms #358'
-  - '🇸🇬 SG Singapore 356ms #359'
-  - '🇸🇬 SG Singapore 357ms #361'
-  - '🇸🇬 SG Singapore 358ms #363'
-  - '🇸🇬 SG Singapore 362ms #364'
-  - '🇸🇬 SG Singapore 364ms #365'
-  - '🇸🇬 SG Singapore 364ms #366'
-  - '🇸🇬 SG Singapore 381ms #369'
-  - '🇸🇬 SG Singapore 387ms #372'
+  - '🇸🇬 SG Singapore 324ms #378'
+  - '🇸🇬 SG Singapore 324ms #380'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 120
   'tolerance': 50
@@ -185,35 +65,13 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇸🇬 SG Singapore 353ms #354'
-  - '🇸🇬 SG Singapore 355ms #355'
-  - '🇸🇬 SG Singapore 355ms #356'
-  - '🇸🇬 SG Singapore 355ms #357'
-  - '🇸🇬 SG Singapore 356ms #358'
-  - '🇸🇬 SG Singapore 356ms #359'
-  - '🇸🇬 SG Singapore 357ms #361'
-  - '🇸🇬 SG Singapore 358ms #363'
-  - '🇸🇬 SG Singapore 362ms #364'
-  - '🇸🇬 SG Singapore 364ms #365'
-  - '🇸🇬 SG Singapore 364ms #366'
-  - '🇸🇬 SG Singapore 381ms #369'
-  - '🇸🇬 SG Singapore 387ms #372'
+  - '🇸🇬 SG Singapore 324ms #378'
+  - '🇸🇬 SG Singapore 324ms #380'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇸🇬 SG Singapore 353ms #354'
-  - '🇸🇬 SG Singapore 355ms #355'
-  - '🇸🇬 SG Singapore 355ms #356'
-  - '🇸🇬 SG Singapore 355ms #357'
-  - '🇸🇬 SG Singapore 356ms #358'
-  - '🇸🇬 SG Singapore 356ms #359'
-  - '🇸🇬 SG Singapore 357ms #361'
-  - '🇸🇬 SG Singapore 358ms #363'
-  - '🇸🇬 SG Singapore 362ms #364'
-  - '🇸🇬 SG Singapore 364ms #365'
-  - '🇸🇬 SG Singapore 364ms #366'
-  - '🇸🇬 SG Singapore 381ms #369'
-  - '🇸🇬 SG Singapore 387ms #372'
+  - '🇸🇬 SG Singapore 324ms #378'
+  - '🇸🇬 SG Singapore 324ms #380'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':

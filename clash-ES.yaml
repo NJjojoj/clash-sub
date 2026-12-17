@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇪🇸 · 4 节点 · 2026-12-16 23:53
+# 按国家拆分 · 🇪🇸 · 2 节点 · 2026-12-17 04:48
 
 'port': 7890
 'socks-port': 7891
@@ -8,31 +8,19 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-cfb'
-  'name': '🇪🇸 ES Madrid 246ms #208'
+  'name': '🇪🇸 ES Madrid 292ms #280'
   'password': 'JdmRK9gMEqFgs8nP'
   'port': 9003
   'server': '5.188.181.201'
   'type': 'ss'
   'udp': true
 - 'cipher': 'aes-256-cfb'
-  'name': '🇪🇸 ES Madrid 251ms #209'
-  'password': 'p9z5BVADH2YFs3MN'
-  'port': 9040
+  'name': '🇪🇸 ES Madrid 292ms #281'
+  'password': 'S7KwUu7yBy58S3Ga'
+  'port': 9042
   'server': '5.188.181.201'
   'type': 'ss'
   'udp': true
-- 'cipher': 'chacha20-ietf-poly1305'
-  'name': '🇪🇸 ES Barcelona 323ms #333'
-  'password': 'qItG8SueYQcP'
-  'port': 443
-  'server': '108.181.121.170'
-  'type': 'ss'
-- 'name': '🇪🇸 ES Valencia 327ms #335'
-  'server': '93.177.115.9'
-  'port': 19999
-  'type': 'ss'
-  'cipher': 'aes-256-gcm'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -41,17 +29,13 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇪🇸 ES Madrid 246ms #208'
-  - '🇪🇸 ES Madrid 251ms #209'
-  - '🇪🇸 ES Barcelona 323ms #333'
-  - '🇪🇸 ES Valencia 327ms #335'
+  - '🇪🇸 ES Madrid 292ms #280'
+  - '🇪🇸 ES Madrid 292ms #281'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇪🇸 ES Madrid 246ms #208'
-  - '🇪🇸 ES Madrid 251ms #209'
-  - '🇪🇸 ES Barcelona 323ms #333'
-  - '🇪🇸 ES Valencia 327ms #335'
+  - '🇪🇸 ES Madrid 292ms #280'
+  - '🇪🇸 ES Madrid 292ms #281'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -60,10 +44,8 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇪🇸 ES Madrid 246ms #208'
-  - '🇪🇸 ES Madrid 251ms #209'
-  - '🇪🇸 ES Barcelona 323ms #333'
-  - '🇪🇸 ES Valencia 327ms #335'
+  - '🇪🇸 ES Madrid 292ms #280'
+  - '🇪🇸 ES Madrid 292ms #281'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -73,17 +55,13 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇪🇸 ES Madrid 246ms #208'
-  - '🇪🇸 ES Madrid 251ms #209'
-  - '🇪🇸 ES Barcelona 323ms #333'
-  - '🇪🇸 ES Valencia 327ms #335'
+  - '🇪🇸 ES Madrid 292ms #280'
+  - '🇪🇸 ES Madrid 292ms #281'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇪🇸 ES Madrid 246ms #208'
-  - '🇪🇸 ES Madrid 251ms #209'
-  - '🇪🇸 ES Barcelona 323ms #333'
-  - '🇪🇸 ES Valencia 327ms #335'
+  - '🇪🇸 ES Madrid 292ms #280'
+  - '🇪🇸 ES Madrid 292ms #281'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':

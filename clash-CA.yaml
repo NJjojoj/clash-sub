@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇨🇦 · 31 节点 · 2026-12-16 23:53
+# 按国家拆分 · 🇨🇦 · 31 节点 · 2026-12-17 04:48
 
 'port': 7890
 'socks-port': 7891
@@ -7,23 +7,30 @@
 'log-level': 'info'
 'ipv6': false
 'proxies':
-- 'cipher': 'rc4-md5'
-  'name': '🇨🇦 CA Toronto 152ms #101'
-  'password': '14fFPrbezE3HDZzsMOr6'
-  'port': 8080
-  'server': '137.184.174.93'
-  'type': 'ss'
-  'udp': true
 - 'cipher': 'aes-256-gcm'
-  'name': '🇨🇦 CA Montreal 155ms #108'
+  'name': '🇨🇦 CA Montreal 133ms #83'
   'password': 'cdBIDV42DCwnfIN'
   'port': 8119
   'server': '51.79.64.198'
   'type': 'ss'
   'udp': true
-- 'name': '🇨🇦 CA Toronto 183ms #135'
+- 'cipher': 'aes-256-gcm'
+  'name': '🇨🇦 CA Montreal 134ms #86'
+  'password': 'zDNVedRFPQexG9v'
+  'port': 445
+  'server': '51.222.141.125'
+  'type': 'ss'
+  'udp': true
+- 'cipher': 'rc4-md5'
+  'name': '🇨🇦 CA Toronto 167ms #133'
+  'password': '14fFPrbezE3HDZzsMOr6'
+  'port': 8080
+  'server': '137.184.174.93'
+  'type': 'ss'
+  'udp': true
+- 'name': '🇨🇦 CA Toronto 175ms #143'
   'type': 'vmess'
-  'server': '178.93.212.116'
+  'server': '178.93.212.170'
   'port': 1270
   'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
   'cipher': 'auto'
@@ -32,7 +39,7 @@
   'tls': true
   'skip-cert-verify': true
   'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 185ms #137'
+- 'name': '🇨🇦 CA Toronto 177ms #145'
   'type': 'vmess'
   'server': '178.93.212.150'
   'port': 11371
@@ -43,237 +50,7 @@
   'tls': true
   'skip-cert-verify': true
   'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 186ms #138'
-  'type': 'vmess'
-  'server': '178.93.212.231'
-  'port': 11371
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 187ms #139'
-  'type': 'vmess'
-  'server': '178.93.212.78'
-  'port': 11371
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 188ms #142'
-  'type': 'vmess'
-  'server': '178.93.212.98'
-  'port': 1270
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 189ms #143'
-  'type': 'vmess'
-  'server': '178.93.212.105'
-  'port': 11371
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 190ms #145'
-  'type': 'vmess'
-  'server': '178.93.212.107'
-  'port': 1270
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 191ms #146'
-  'type': 'vmess'
-  'server': '178.93.212.125'
-  'port': 1270
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 191ms #147'
-  'type': 'vmess'
-  'server': '178.93.212.123'
-  'port': 11371
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 191ms #148'
-  'type': 'vmess'
-  'server': '178.93.212.224'
-  'port': 1270
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 192ms #149'
-  'type': 'vmess'
-  'server': '178.93.212.159'
-  'port': 11371
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 192ms #150'
-  'type': 'vmess'
-  'server': '178.93.212.233'
-  'port': 1270
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 193ms #151'
-  'server': '178.93.212.170'
-  'port': 1270
-  'type': 'vmess'
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'alterId': 0
-  'cipher': 'auto'
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 193ms #152'
-  'type': 'vmess'
-  'server': '178.93.212.51'
-  'port': 11371
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 193ms #153'
-  'type': 'vmess'
-  'server': '178.93.212.69'
-  'port': 11371
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 193ms #154'
-  'type': 'vmess'
-  'server': '178.93.212.132'
-  'port': 11371
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 193ms #155'
-  'type': 'vmess'
-  'server': '178.93.212.141'
-  'port': 11371
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 194ms #157'
-  'type': 'vmess'
-  'server': '178.93.212.161'
-  'port': 1270
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 195ms #160'
-  'type': 'vmess'
-  'server': '178.93.212.96'
-  'port': 11371
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 196ms #161'
-  'type': 'vmess'
-  'server': '178.93.212.152'
-  'port': 1270
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 197ms #164'
-  'type': 'vmess'
-  'server': '178.93.212.195'
-  'port': 11371
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 197ms #165'
-  'type': 'vmess'
-  'server': '178.93.212.114'
-  'port': 11371
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 198ms #166'
-  'type': 'vmess'
-  'server': '178.93.212.24'
-  'port': 11371
-  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
-  'cipher': 'auto'
-  'alterId': 0
-  'udp': true
-  'tls': true
-  'skip-cert-verify': true
-  'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 199ms #168'
+- 'name': '🇨🇦 CA Toronto 177ms #146'
   'type': 'vmess'
   'server': '178.93.212.71'
   'port': 1270
@@ -284,9 +61,31 @@
   'tls': true
   'skip-cert-verify': true
   'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 199ms #169'
+- 'name': '🇨🇦 CA Toronto 177ms #147'
   'type': 'vmess'
-  'server': '178.93.212.80'
+  'server': '178.93.212.141'
+  'port': 11371
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 178ms #148'
+  'type': 'vmess'
+  'server': '178.93.212.69'
+  'port': 11371
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 178ms #149'
+  'type': 'vmess'
+  'server': '178.93.212.233'
   'port': 1270
   'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
   'cipher': 'auto'
@@ -295,7 +94,40 @@
   'tls': true
   'skip-cert-verify': true
   'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 201ms #170'
+- 'name': '🇨🇦 CA Toronto 178ms #150'
+  'type': 'vmess'
+  'server': '178.93.212.105'
+  'port': 11371
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 179ms #151'
+  'type': 'vmess'
+  'server': '178.93.212.123'
+  'port': 11371
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 179ms #152'
+  'type': 'vmess'
+  'server': '178.93.212.231'
+  'port': 11371
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 179ms #153'
   'type': 'vmess'
   'server': '178.93.212.143'
   'port': 1270
@@ -306,7 +138,51 @@
   'tls': true
   'skip-cert-verify': true
   'servername': 'xmfhlpy.com'
-- 'name': '🇨🇦 CA Toronto 203ms #172'
+- 'name': '🇨🇦 CA Toronto 179ms #154'
+  'type': 'vmess'
+  'server': '178.93.212.224'
+  'port': 1270
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 180ms #156'
+  'server': '178.93.212.195'
+  'port': 11371
+  'type': 'vmess'
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'alterId': 0
+  'cipher': 'auto'
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+  'udp': true
+- 'name': '🇨🇦 CA Toronto 180ms #157'
+  'type': 'vmess'
+  'server': '178.93.212.51'
+  'port': 11371
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 180ms #158'
+  'type': 'vmess'
+  'server': '178.93.212.98'
+  'port': 1270
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 180ms #159'
   'type': 'vmess'
   'server': '178.93.212.222'
   'port': 11371
@@ -317,27 +193,147 @@
   'tls': true
   'skip-cert-verify': true
   'servername': 'xmfhlpy.com'
-- 'client-fingerprint': 'chrome'
-  'flow': 'xtls-rprx-vision'
-  'name': '🇨🇦 CA Toronto 243ms #207'
-  'network': 'raw'
-  'port': 443
-  'reality-opts':
-    'public-key': 'uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk'
-    'short-id': 'f98843107912e782'
-  'server': '209.200.246.148'
-  'servername': 'www.cloudflare.com'
+- 'name': '🇨🇦 CA Toronto 181ms #160'
+  'server': '178.93.212.188'
+  'port': 1270
+  'type': 'vmess'
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'alterId': 0
+  'cipher': 'auto'
   'tls': true
-  'type': 'vless'
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 181ms #161'
+  'type': 'vmess'
+  'server': '178.93.212.80'
+  'port': 1270
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
   'udp': true
-  'uuid': 'ca52e2b6-fb9f-4dac-b6dc-49da9923f251'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇨🇦 CA Montreal 254ms #211'
-  'password': 'zDNVedRFPQexG9v'
-  'port': 445
-  'server': '51.222.141.125'
-  'type': 'ss'
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 181ms #162'
+  'type': 'vmess'
+  'server': '178.93.212.96'
+  'port': 11371
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
   'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 181ms #163'
+  'type': 'vmess'
+  'server': '178.93.212.168'
+  'port': 11371
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 181ms #164'
+  'type': 'vmess'
+  'server': '178.93.212.107'
+  'port': 1270
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 182ms #166'
+  'type': 'vmess'
+  'server': '178.93.212.132'
+  'port': 11371
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 183ms #168'
+  'type': 'vmess'
+  'server': '178.93.212.159'
+  'port': 11371
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 183ms #169'
+  'type': 'vmess'
+  'server': '178.93.212.161'
+  'port': 1270
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 184ms #173'
+  'type': 'vmess'
+  'server': '178.93.212.24'
+  'port': 11371
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 185ms #178'
+  'server': '178.93.212.134'
+  'port': 1270
+  'type': 'vmess'
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'alterId': 0
+  'cipher': 'auto'
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 186ms #187'
+  'type': 'vmess'
+  'server': '178.93.212.152'
+  'port': 1270
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 187ms #195'
+  'type': 'vmess'
+  'server': '178.93.212.125'
+  'port': 1270
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
+- 'name': '🇨🇦 CA Toronto 193ms #209'
+  'type': 'vmess'
+  'server': '178.93.212.78'
+  'port': 11371
+  'uuid': '5c040f1d-45db-43bd-8d46-e4950e433735'
+  'cipher': 'auto'
+  'alterId': 0
+  'udp': true
+  'tls': true
+  'skip-cert-verify': true
+  'servername': 'xmfhlpy.com'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -346,71 +342,71 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇨🇦 CA Toronto 152ms #101'
-  - '🇨🇦 CA Montreal 155ms #108'
-  - '🇨🇦 CA Toronto 183ms #135'
-  - '🇨🇦 CA Toronto 185ms #137'
-  - '🇨🇦 CA Toronto 186ms #138'
-  - '🇨🇦 CA Toronto 187ms #139'
-  - '🇨🇦 CA Toronto 188ms #142'
-  - '🇨🇦 CA Toronto 189ms #143'
-  - '🇨🇦 CA Toronto 190ms #145'
-  - '🇨🇦 CA Toronto 191ms #146'
-  - '🇨🇦 CA Toronto 191ms #147'
-  - '🇨🇦 CA Toronto 191ms #148'
-  - '🇨🇦 CA Toronto 192ms #149'
-  - '🇨🇦 CA Toronto 192ms #150'
-  - '🇨🇦 CA Toronto 193ms #151'
-  - '🇨🇦 CA Toronto 193ms #152'
-  - '🇨🇦 CA Toronto 193ms #153'
-  - '🇨🇦 CA Toronto 193ms #154'
-  - '🇨🇦 CA Toronto 193ms #155'
-  - '🇨🇦 CA Toronto 194ms #157'
-  - '🇨🇦 CA Toronto 195ms #160'
-  - '🇨🇦 CA Toronto 196ms #161'
-  - '🇨🇦 CA Toronto 197ms #164'
-  - '🇨🇦 CA Toronto 197ms #165'
-  - '🇨🇦 CA Toronto 198ms #166'
-  - '🇨🇦 CA Toronto 199ms #168'
-  - '🇨🇦 CA Toronto 199ms #169'
-  - '🇨🇦 CA Toronto 201ms #170'
-  - '🇨🇦 CA Toronto 203ms #172'
-  - '🇨🇦 CA Toronto 243ms #207'
-  - '🇨🇦 CA Montreal 254ms #211'
+  - '🇨🇦 CA Montreal 133ms #83'
+  - '🇨🇦 CA Montreal 134ms #86'
+  - '🇨🇦 CA Toronto 167ms #133'
+  - '🇨🇦 CA Toronto 175ms #143'
+  - '🇨🇦 CA Toronto 177ms #145'
+  - '🇨🇦 CA Toronto 177ms #146'
+  - '🇨🇦 CA Toronto 177ms #147'
+  - '🇨🇦 CA Toronto 178ms #148'
+  - '🇨🇦 CA Toronto 178ms #149'
+  - '🇨🇦 CA Toronto 178ms #150'
+  - '🇨🇦 CA Toronto 179ms #151'
+  - '🇨🇦 CA Toronto 179ms #152'
+  - '🇨🇦 CA Toronto 179ms #153'
+  - '🇨🇦 CA Toronto 179ms #154'
+  - '🇨🇦 CA Toronto 180ms #156'
+  - '🇨🇦 CA Toronto 180ms #157'
+  - '🇨🇦 CA Toronto 180ms #158'
+  - '🇨🇦 CA Toronto 180ms #159'
+  - '🇨🇦 CA Toronto 181ms #160'
+  - '🇨🇦 CA Toronto 181ms #161'
+  - '🇨🇦 CA Toronto 181ms #162'
+  - '🇨🇦 CA Toronto 181ms #163'
+  - '🇨🇦 CA Toronto 181ms #164'
+  - '🇨🇦 CA Toronto 182ms #166'
+  - '🇨🇦 CA Toronto 183ms #168'
+  - '🇨🇦 CA Toronto 183ms #169'
+  - '🇨🇦 CA Toronto 184ms #173'
+  - '🇨🇦 CA Toronto 185ms #178'
+  - '🇨🇦 CA Toronto 186ms #187'
+  - '🇨🇦 CA Toronto 187ms #195'
+  - '🇨🇦 CA Toronto 193ms #209'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇨🇦 CA Toronto 152ms #101'
-  - '🇨🇦 CA Montreal 155ms #108'
-  - '🇨🇦 CA Toronto 183ms #135'
-  - '🇨🇦 CA Toronto 185ms #137'
-  - '🇨🇦 CA Toronto 186ms #138'
-  - '🇨🇦 CA Toronto 187ms #139'
-  - '🇨🇦 CA Toronto 188ms #142'
-  - '🇨🇦 CA Toronto 189ms #143'
-  - '🇨🇦 CA Toronto 190ms #145'
-  - '🇨🇦 CA Toronto 191ms #146'
-  - '🇨🇦 CA Toronto 191ms #147'
-  - '🇨🇦 CA Toronto 191ms #148'
-  - '🇨🇦 CA Toronto 192ms #149'
-  - '🇨🇦 CA Toronto 192ms #150'
-  - '🇨🇦 CA Toronto 193ms #151'
-  - '🇨🇦 CA Toronto 193ms #152'
-  - '🇨🇦 CA Toronto 193ms #153'
-  - '🇨🇦 CA Toronto 193ms #154'
-  - '🇨🇦 CA Toronto 193ms #155'
-  - '🇨🇦 CA Toronto 194ms #157'
-  - '🇨🇦 CA Toronto 195ms #160'
-  - '🇨🇦 CA Toronto 196ms #161'
-  - '🇨🇦 CA Toronto 197ms #164'
-  - '🇨🇦 CA Toronto 197ms #165'
-  - '🇨🇦 CA Toronto 198ms #166'
-  - '🇨🇦 CA Toronto 199ms #168'
-  - '🇨🇦 CA Toronto 199ms #169'
-  - '🇨🇦 CA Toronto 201ms #170'
-  - '🇨🇦 CA Toronto 203ms #172'
-  - '🇨🇦 CA Toronto 243ms #207'
-  - '🇨🇦 CA Montreal 254ms #211'
+  - '🇨🇦 CA Montreal 133ms #83'
+  - '🇨🇦 CA Montreal 134ms #86'
+  - '🇨🇦 CA Toronto 167ms #133'
+  - '🇨🇦 CA Toronto 175ms #143'
+  - '🇨🇦 CA Toronto 177ms #145'
+  - '🇨🇦 CA Toronto 177ms #146'
+  - '🇨🇦 CA Toronto 177ms #147'
+  - '🇨🇦 CA Toronto 178ms #148'
+  - '🇨🇦 CA Toronto 178ms #149'
+  - '🇨🇦 CA Toronto 178ms #150'
+  - '🇨🇦 CA Toronto 179ms #151'
+  - '🇨🇦 CA Toronto 179ms #152'
+  - '🇨🇦 CA Toronto 179ms #153'
+  - '🇨🇦 CA Toronto 179ms #154'
+  - '🇨🇦 CA Toronto 180ms #156'
+  - '🇨🇦 CA Toronto 180ms #157'
+  - '🇨🇦 CA Toronto 180ms #158'
+  - '🇨🇦 CA Toronto 180ms #159'
+  - '🇨🇦 CA Toronto 181ms #160'
+  - '🇨🇦 CA Toronto 181ms #161'
+  - '🇨🇦 CA Toronto 181ms #162'
+  - '🇨🇦 CA Toronto 181ms #163'
+  - '🇨🇦 CA Toronto 181ms #164'
+  - '🇨🇦 CA Toronto 182ms #166'
+  - '🇨🇦 CA Toronto 183ms #168'
+  - '🇨🇦 CA Toronto 183ms #169'
+  - '🇨🇦 CA Toronto 184ms #173'
+  - '🇨🇦 CA Toronto 185ms #178'
+  - '🇨🇦 CA Toronto 186ms #187'
+  - '🇨🇦 CA Toronto 187ms #195'
+  - '🇨🇦 CA Toronto 193ms #209'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -419,18 +415,18 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇨🇦 CA Toronto 152ms #101'
-  - '🇨🇦 CA Montreal 155ms #108'
-  - '🇨🇦 CA Toronto 183ms #135'
-  - '🇨🇦 CA Toronto 185ms #137'
-  - '🇨🇦 CA Toronto 186ms #138'
-  - '🇨🇦 CA Toronto 187ms #139'
-  - '🇨🇦 CA Toronto 188ms #142'
-  - '🇨🇦 CA Toronto 189ms #143'
-  - '🇨🇦 CA Toronto 190ms #145'
-  - '🇨🇦 CA Toronto 191ms #146'
-  - '🇨🇦 CA Toronto 191ms #147'
-  - '🇨🇦 CA Toronto 191ms #148'
+  - '🇨🇦 CA Montreal 133ms #83'
+  - '🇨🇦 CA Montreal 134ms #86'
+  - '🇨🇦 CA Toronto 167ms #133'
+  - '🇨🇦 CA Toronto 175ms #143'
+  - '🇨🇦 CA Toronto 177ms #145'
+  - '🇨🇦 CA Toronto 177ms #146'
+  - '🇨🇦 CA Toronto 177ms #147'
+  - '🇨🇦 CA Toronto 178ms #148'
+  - '🇨🇦 CA Toronto 178ms #149'
+  - '🇨🇦 CA Toronto 178ms #150'
+  - '🇨🇦 CA Toronto 179ms #151'
+  - '🇨🇦 CA Toronto 179ms #152'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -440,71 +436,71 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇨🇦 CA Toronto 152ms #101'
-  - '🇨🇦 CA Montreal 155ms #108'
-  - '🇨🇦 CA Toronto 183ms #135'
-  - '🇨🇦 CA Toronto 185ms #137'
-  - '🇨🇦 CA Toronto 186ms #138'
-  - '🇨🇦 CA Toronto 187ms #139'
-  - '🇨🇦 CA Toronto 188ms #142'
-  - '🇨🇦 CA Toronto 189ms #143'
-  - '🇨🇦 CA Toronto 190ms #145'
-  - '🇨🇦 CA Toronto 191ms #146'
-  - '🇨🇦 CA Toronto 191ms #147'
-  - '🇨🇦 CA Toronto 191ms #148'
-  - '🇨🇦 CA Toronto 192ms #149'
-  - '🇨🇦 CA Toronto 192ms #150'
-  - '🇨🇦 CA Toronto 193ms #151'
-  - '🇨🇦 CA Toronto 193ms #152'
-  - '🇨🇦 CA Toronto 193ms #153'
-  - '🇨🇦 CA Toronto 193ms #154'
-  - '🇨🇦 CA Toronto 193ms #155'
-  - '🇨🇦 CA Toronto 194ms #157'
-  - '🇨🇦 CA Toronto 195ms #160'
-  - '🇨🇦 CA Toronto 196ms #161'
-  - '🇨🇦 CA Toronto 197ms #164'
-  - '🇨🇦 CA Toronto 197ms #165'
-  - '🇨🇦 CA Toronto 198ms #166'
-  - '🇨🇦 CA Toronto 199ms #168'
-  - '🇨🇦 CA Toronto 199ms #169'
-  - '🇨🇦 CA Toronto 201ms #170'
-  - '🇨🇦 CA Toronto 203ms #172'
-  - '🇨🇦 CA Toronto 243ms #207'
-  - '🇨🇦 CA Montreal 254ms #211'
+  - '🇨🇦 CA Montreal 133ms #83'
+  - '🇨🇦 CA Montreal 134ms #86'
+  - '🇨🇦 CA Toronto 167ms #133'
+  - '🇨🇦 CA Toronto 175ms #143'
+  - '🇨🇦 CA Toronto 177ms #145'
+  - '🇨🇦 CA Toronto 177ms #146'
+  - '🇨🇦 CA Toronto 177ms #147'
+  - '🇨🇦 CA Toronto 178ms #148'
+  - '🇨🇦 CA Toronto 178ms #149'
+  - '🇨🇦 CA Toronto 178ms #150'
+  - '🇨🇦 CA Toronto 179ms #151'
+  - '🇨🇦 CA Toronto 179ms #152'
+  - '🇨🇦 CA Toronto 179ms #153'
+  - '🇨🇦 CA Toronto 179ms #154'
+  - '🇨🇦 CA Toronto 180ms #156'
+  - '🇨🇦 CA Toronto 180ms #157'
+  - '🇨🇦 CA Toronto 180ms #158'
+  - '🇨🇦 CA Toronto 180ms #159'
+  - '🇨🇦 CA Toronto 181ms #160'
+  - '🇨🇦 CA Toronto 181ms #161'
+  - '🇨🇦 CA Toronto 181ms #162'
+  - '🇨🇦 CA Toronto 181ms #163'
+  - '🇨🇦 CA Toronto 181ms #164'
+  - '🇨🇦 CA Toronto 182ms #166'
+  - '🇨🇦 CA Toronto 183ms #168'
+  - '🇨🇦 CA Toronto 183ms #169'
+  - '🇨🇦 CA Toronto 184ms #173'
+  - '🇨🇦 CA Toronto 185ms #178'
+  - '🇨🇦 CA Toronto 186ms #187'
+  - '🇨🇦 CA Toronto 187ms #195'
+  - '🇨🇦 CA Toronto 193ms #209'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇨🇦 CA Toronto 152ms #101'
-  - '🇨🇦 CA Montreal 155ms #108'
-  - '🇨🇦 CA Toronto 183ms #135'
-  - '🇨🇦 CA Toronto 185ms #137'
-  - '🇨🇦 CA Toronto 186ms #138'
-  - '🇨🇦 CA Toronto 187ms #139'
-  - '🇨🇦 CA Toronto 188ms #142'
-  - '🇨🇦 CA Toronto 189ms #143'
-  - '🇨🇦 CA Toronto 190ms #145'
-  - '🇨🇦 CA Toronto 191ms #146'
-  - '🇨🇦 CA Toronto 191ms #147'
-  - '🇨🇦 CA Toronto 191ms #148'
-  - '🇨🇦 CA Toronto 192ms #149'
-  - '🇨🇦 CA Toronto 192ms #150'
-  - '🇨🇦 CA Toronto 193ms #151'
-  - '🇨🇦 CA Toronto 193ms #152'
-  - '🇨🇦 CA Toronto 193ms #153'
-  - '🇨🇦 CA Toronto 193ms #154'
-  - '🇨🇦 CA Toronto 193ms #155'
-  - '🇨🇦 CA Toronto 194ms #157'
-  - '🇨🇦 CA Toronto 195ms #160'
-  - '🇨🇦 CA Toronto 196ms #161'
-  - '🇨🇦 CA Toronto 197ms #164'
-  - '🇨🇦 CA Toronto 197ms #165'
-  - '🇨🇦 CA Toronto 198ms #166'
-  - '🇨🇦 CA Toronto 199ms #168'
-  - '🇨🇦 CA Toronto 199ms #169'
-  - '🇨🇦 CA Toronto 201ms #170'
-  - '🇨🇦 CA Toronto 203ms #172'
-  - '🇨🇦 CA Toronto 243ms #207'
-  - '🇨🇦 CA Montreal 254ms #211'
+  - '🇨🇦 CA Montreal 133ms #83'
+  - '🇨🇦 CA Montreal 134ms #86'
+  - '🇨🇦 CA Toronto 167ms #133'
+  - '🇨🇦 CA Toronto 175ms #143'
+  - '🇨🇦 CA Toronto 177ms #145'
+  - '🇨🇦 CA Toronto 177ms #146'
+  - '🇨🇦 CA Toronto 177ms #147'
+  - '🇨🇦 CA Toronto 178ms #148'
+  - '🇨🇦 CA Toronto 178ms #149'
+  - '🇨🇦 CA Toronto 178ms #150'
+  - '🇨🇦 CA Toronto 179ms #151'
+  - '🇨🇦 CA Toronto 179ms #152'
+  - '🇨🇦 CA Toronto 179ms #153'
+  - '🇨🇦 CA Toronto 179ms #154'
+  - '🇨🇦 CA Toronto 180ms #156'
+  - '🇨🇦 CA Toronto 180ms #157'
+  - '🇨🇦 CA Toronto 180ms #158'
+  - '🇨🇦 CA Toronto 180ms #159'
+  - '🇨🇦 CA Toronto 181ms #160'
+  - '🇨🇦 CA Toronto 181ms #161'
+  - '🇨🇦 CA Toronto 181ms #162'
+  - '🇨🇦 CA Toronto 181ms #163'
+  - '🇨🇦 CA Toronto 181ms #164'
+  - '🇨🇦 CA Toronto 182ms #166'
+  - '🇨🇦 CA Toronto 183ms #168'
+  - '🇨🇦 CA Toronto 183ms #169'
+  - '🇨🇦 CA Toronto 184ms #173'
+  - '🇨🇦 CA Toronto 185ms #178'
+  - '🇨🇦 CA Toronto 186ms #187'
+  - '🇨🇦 CA Toronto 187ms #195'
+  - '🇨🇦 CA Toronto 193ms #209'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':

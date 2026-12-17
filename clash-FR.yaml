@@ -1,4 +1,4 @@
-# 按国家拆分 · 🇫🇷 · 8 节点 · 2026-12-16 23:53
+# 按国家拆分 · 🇫🇷 · 3 节点 · 2026-12-17 04:48
 
 'port': 7890
 'socks-port': 7891
@@ -8,55 +8,23 @@
 'ipv6': false
 'proxies':
 - 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 286ms #245'
+  'name': '🇫🇷 FR Paris 312ms #330'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '167.17.64.22'
   'type': 'ss'
 - 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 293ms #271'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '23.162.152.22'
-  'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 293ms #272'
+  'name': '🇫🇷 FR Paris 319ms #354'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '172.99.189.142'
   'type': 'ss'
 - 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 293ms #273'
+  'name': '🇫🇷 FR Paris 319ms #355'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'port': 19999
   'server': '167.17.64.175'
   'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 296ms #290'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '167.17.64.27'
-  'type': 'ss'
-- 'cipher': 'aes-256-gcm'
-  'name': '🇫🇷 FR Paris 302ms #305'
-  'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
-  'port': 19999
-  'server': '38.109.228.110'
-  'type': 'ss'
-- 'name': '🇫🇷 FR Paris 387ms #373'
-  'password': 'dongtaiwang.com'
-  'port': 22000
-  'server': '62.210.124.146'
-  'skip-cert-verify': true
-  'sni': 'www.microsoft.com'
-  'type': 'hysteria2'
-- 'name': '🇫🇷 FR Paris 398ms #376'
-  'password': 'github.com/Alvin9999-newpac/fanqiang'
-  'port': 43115
-  'server': '62.210.147.2'
-  'skip-cert-verify': true
-  'sni': 'www.microsoft.com'
-  'type': 'hysteria2'
 'proxy-groups':
 - 'name': '🚀 节点选择'
   'type': 'select'
@@ -65,25 +33,15 @@
   - '⚡ 低延迟'
   - '🔒 加密节点'
   - 'DIRECT'
-  - '🇫🇷 FR Paris 286ms #245'
-  - '🇫🇷 FR Paris 293ms #271'
-  - '🇫🇷 FR Paris 293ms #272'
-  - '🇫🇷 FR Paris 293ms #273'
-  - '🇫🇷 FR Paris 296ms #290'
-  - '🇫🇷 FR Paris 302ms #305'
-  - '🇫🇷 FR Paris 387ms #373'
-  - '🇫🇷 FR Paris 398ms #376'
+  - '🇫🇷 FR Paris 312ms #330'
+  - '🇫🇷 FR Paris 319ms #354'
+  - '🇫🇷 FR Paris 319ms #355'
 - 'name': '♻️ 自动选择'
   'type': 'url-test'
   'proxies':
-  - '🇫🇷 FR Paris 286ms #245'
-  - '🇫🇷 FR Paris 293ms #271'
-  - '🇫🇷 FR Paris 293ms #272'
-  - '🇫🇷 FR Paris 293ms #273'
-  - '🇫🇷 FR Paris 296ms #290'
-  - '🇫🇷 FR Paris 302ms #305'
-  - '🇫🇷 FR Paris 387ms #373'
-  - '🇫🇷 FR Paris 398ms #376'
+  - '🇫🇷 FR Paris 312ms #330'
+  - '🇫🇷 FR Paris 319ms #354'
+  - '🇫🇷 FR Paris 319ms #355'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 90
   'tolerance': 50
@@ -92,14 +50,9 @@
 - 'name': '⚡ 低延迟'
   'type': 'url-test'
   'proxies':
-  - '🇫🇷 FR Paris 286ms #245'
-  - '🇫🇷 FR Paris 293ms #271'
-  - '🇫🇷 FR Paris 293ms #272'
-  - '🇫🇷 FR Paris 293ms #273'
-  - '🇫🇷 FR Paris 296ms #290'
-  - '🇫🇷 FR Paris 302ms #305'
-  - '🇫🇷 FR Paris 387ms #373'
-  - '🇫🇷 FR Paris 398ms #376'
+  - '🇫🇷 FR Paris 312ms #330'
+  - '🇫🇷 FR Paris 319ms #354'
+  - '🇫🇷 FR Paris 319ms #355'
   'url': 'http://www.gstatic.com/generate_204'
   'interval': 60
   'tolerance': 30
@@ -109,25 +62,15 @@
   'type': 'select'
   'proxies':
   - '♻️ 自动选择'
-  - '🇫🇷 FR Paris 286ms #245'
-  - '🇫🇷 FR Paris 293ms #271'
-  - '🇫🇷 FR Paris 293ms #272'
-  - '🇫🇷 FR Paris 293ms #273'
-  - '🇫🇷 FR Paris 296ms #290'
-  - '🇫🇷 FR Paris 302ms #305'
-  - '🇫🇷 FR Paris 387ms #373'
-  - '🇫🇷 FR Paris 398ms #376'
+  - '🇫🇷 FR Paris 312ms #330'
+  - '🇫🇷 FR Paris 319ms #354'
+  - '🇫🇷 FR Paris 319ms #355'
 - 'name': '🤖 AI 服务'
   'type': 'select'
   'proxies':
-  - '🇫🇷 FR Paris 286ms #245'
-  - '🇫🇷 FR Paris 293ms #271'
-  - '🇫🇷 FR Paris 293ms #272'
-  - '🇫🇷 FR Paris 293ms #273'
-  - '🇫🇷 FR Paris 296ms #290'
-  - '🇫🇷 FR Paris 302ms #305'
-  - '🇫🇷 FR Paris 387ms #373'
-  - '🇫🇷 FR Paris 398ms #376'
+  - '🇫🇷 FR Paris 312ms #330'
+  - '🇫🇷 FR Paris 319ms #354'
+  - '🇫🇷 FR Paris 319ms #355'
 - 'name': '🐙 GitHub'
   'type': 'select'
   'proxies':
