@@ -2,8 +2,8 @@
   "version": "1.1.7",
   "asset": "aiproxy-1.1.7-win-x64.zip",
   "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/aiproxy/aiproxy-1.1.7-win-x64.zip",
-  "sha256": "6c74d1eb3bfd6698627a36abc4db017b53d1ac0a4a901e5357cb48cdfc700942",
-  "size": 150341,
-  "time": "2026-12-17 21:09:48",
+  "sha256": "36ee676bb8b56221f6629289b81302d72c2b3491948ddf256fba73b0956fd760",
+  "size": 150764,
+  "time": "2026-12-17 21:12:02",
   "notes": "双组分流（AI 组 / 外网组）、内置外网域名表、规则开关、程序自更新、窗口尺寸可调；系统代理排除列表补国内模型平台直连；订阅更新直连优先避免 CDN 缓存旧版，默认源按 URL 去重；修 Claude Cloudflare 403 挑战被误判为节点不可用；修命令行优选与 GUI 并存时旧内存状态覆盖磁盘新状态、控制台节点/验证结果显示陈旧；关闭不必要的 geo 库自动更新以消除启动噪音；新增 Simular/box（simular.ai）与 Sai API（sai.work）走 AI 组"
 }
