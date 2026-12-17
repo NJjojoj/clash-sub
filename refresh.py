@@ -1,14 +1,13 @@
 # -*- coding: utf-8 -*-
 """
-免费 Clash 节点一键筛选 v2：抓取多源 → mihomo 实测 → 真实外网复验 → 按国家拆分输出。
+免费 Clash 节点一键筛选 v2：抓取多源 → mihomo 实测 → 真实外网复验 → 合并为单一订阅。
 双模式：
   - 本机（Windows）：用 Clash Verge 内置 mihomo，跑完自动 push GitHub
   - GitHub Actions：自动下载 linux mihomo，由 workflow 负责 commit/push
 用法：python refresh.py            （本机模式）
       python refresh.py --github   （Actions 模式，不 push，由 workflow commit）
 输出：
-  clash-verified.yaml   全量可用订阅（加密+明文）
-  clash-<国家码>.yaml   按国家拆分
+  clash-verified.yaml   全量可用订阅（加密+明文，单一产物）
   manifest.json         元数据（更新时间/统计/各源存留率）
 依赖：pyyaml
 """
@@ -399,6 +398,15 @@ def build_rules():
         "DOMAIN-SUFFIX,muse.ai,🤖 AI 服务",
         # 2) 国内全部直连（AI 域名已置顶，不会被这里误伤）
         "GEOIP,LAN,DIRECT,no-resolve", "GEOSITE,cn,DIRECT", "GEOIP,CN,DIRECT",
+        # 国内大模型平台显式直连（.com 易被 GEOSITE,cn 漏掉，钉 DIRECT 防误走代理；海外国际版不在此列）
+        "DOMAIN-SUFFIX,deepseek.com,DIRECT", "DOMAIN-SUFFIX,deepseek.cn,DIRECT",
+        "DOMAIN-SUFFIX,moonshot.cn,DIRECT",
+        "DOMAIN-SUFFIX,bigmodel.cn,DIRECT", "DOMAIN-SUFFIX,zhipuai.cn,DIRECT", "DOMAIN-SUFFIX,chatglm.cn,DIRECT",
+        "DOMAIN-SUFFIX,minimaxi.com,DIRECT", "DOMAIN-SUFFIX,minimax.chat,DIRECT", "DOMAIN-SUFFIX,minimax.cn,DIRECT",
+        "DOMAIN-SUFFIX,stepfun.com,DIRECT", "DOMAIN-SUFFIX,baichuan-ai.com,DIRECT", "DOMAIN-SUFFIX,01.ai,DIRECT",
+        "DOMAIN-SUFFIX,xfyun.cn,DIRECT", "DOMAIN-SUFFIX,iflytek.com,DIRECT",
+        "DOMAIN-SUFFIX,volces.com,DIRECT", "DOMAIN-SUFFIX,doubao.com,DIRECT",
+        "DOMAIN-SUFFIX,dashscope.aliyuncs.com,DIRECT", "DOMAIN-SUFFIX,tongyi.aliyun.com,DIRECT",
         "DOMAIN-SUFFIX,steamchina.cn,DIRECT",  # 蒸汽平台（完美世界国内运营）属国内服务，直连
         # 3) GitHub 国内镜像/加速域名直连：软件内置镜像落代理会绕远变慢，失效域名留着无害
         "DOMAIN-SUFFIX,ghproxy.com,DIRECT", "DOMAIN-SUFFIX,gh-proxy.com,DIRECT",
@@ -634,7 +642,7 @@ def main():
             proc.kill()
         logf.close()
 
-    print("[5/5] 生成订阅（全量 + 按国家拆分 + manifest）")
+    print("[5/5] 生成订阅（单一全量产物 + manifest）")
     FLAG = {"US": "🇺🇸", "NL": "🇳🇱", "IT": "🇮🇹", "DE": "🇩🇪", "TW": "🇨🇳台", "HK": "🇭🇰", "CA": "🇨🇦",
             "FR": "🇫🇷", "JP": "🇯🇵", "GB": "🇬🇧", "RO": "🇷🇴", "PL": "🇵🇱", "SG": "🇸🇬", "KR": "🇰🇷",
             "RU": "🇷🇺", "TR": "🇹🇷", "VN": "🇻🇳", "IN": "🇮🇳", "AU": "🇦🇺", "BR": "🇧🇷", "SE": "🇸🇪",
@@ -669,64 +677,12 @@ def main():
             f.write(header + "\n\n")
             dump_yaml(doc, f)
 
-    # 全量：加密+明文，存 clash-full.yaml
-    full_fn = os.path.join(REPO, "clash-full.yaml")
-    dump_sub(full_fn, out, enc, plain, cc_names,
-             f"# 免费节点实测全量订阅 · {time.strftime('%Y-%m-%d %H:%M')}\n"
-             f"# 抓取 {len(allp)} 个节点 → 测延迟通过 {len(alive)} → 真实外网复验通过 {len(out)}\n"
-             f"# 加密节点 {len(enc)} 个（推荐）· 明文代理 {len(plain)} 个（勿用于登录/支付）")
-
-    # 精选版：只留加密，按延迟排序 + 单国配额取样，作为 clash-verified.yaml 默认订阅。
-    # 为什么不是纯按延迟取前 N：纯延迟排序会让近处的港/荷/意把名额吃满（实测 60 个里
-    # NL 12 / DE 9 / IT 8 / HK 6），美国只剩 10 个、新加坡 1 个，AI 组排掉香港后就没有
-    # 可用的美/新节点。加单国上限后每个国家都有代表，AI 组才挑得出货。
-    # 2026-12-14 扩池：全量实测 359 个节点，原精选只留 80 个，大量已验证节点被浪费。
-    # 上限提到 160、单国 24；AI 组仍是 select 静态排序（台→日→新→美），不因扩池改变出口。
-    CURATED_N = 160
-    PER_CC_MAX = 24
-    name2cc = {n: cc for cc, ns in cc_names.items() for n in ns}
-    # AI 保底名额：Gemini 只有台/日/新出口稳定 200，美国出口一律 400「地区不支持」。
-    # Actions 从美国探测时亚洲节点延迟 320ms+，纯按延迟排序会被欧美节点（9-289ms）全部挤出
-    # 精选前 80，AI 组就没有可用出口 —— 这是远端订阅「点更新后 Gemini 又 400」的根因。
-    # 故先给这四个地区各留保底名额（按延迟升序取），再让其余节点按延迟 + 单国上限填满。
-    AI_FLOOR = {"TW": 3, "JP": 15, "SG": 9, "US": 8}
-    enc_sorted = sorted([p for p in out if p["type"] in ENC], key=lambda p: _ms(p["name"]))
-    cur, cc_cnt, chosen = [], {}, set()
-    for cc, floor in AI_FLOOR.items():
-        for p in [x for x in enc_sorted if name2cc.get(x["name"]) == cc][:floor]:
-            if p["name"] in chosen:
-                continue
-            cur.append(p); chosen.add(p["name"])
-            cc_cnt[cc] = cc_cnt.get(cc, 0) + 1
-    for p in enc_sorted:
-        if len(cur) >= CURATED_N:
-            break
-        if p["name"] in chosen:
-            continue
-        cc = name2cc.get(p["name"], "XX")
-        if cc_cnt.get(cc, 0) >= PER_CC_MAX:
-            continue
-        cur.append(p); chosen.add(p["name"])
-        cc_cnt[cc] = cc_cnt.get(cc, 0) + 1
-    cur_names = {p["name"] for p in cur}
-    cur_cc = {cc: [n for n in ns if n in cur_names] for cc, ns in cc_names.items()}
-    cur_cc = {cc: ns for cc, ns in cur_cc.items() if ns}
+    # 单一订阅：全量复验通过节点写入 clash-verified.yaml（不做精选取样，保留平时在用节点；
+    # 香港节点保留在节点池与香港池，不在生成阶段剔除）。
     main_fn = os.path.join(REPO, "clash-verified.yaml")
-    dump_sub(main_fn, cur, [p["name"] for p in cur], [], cur_cc,
-             f"# 免费节点精选订阅 · AI 服务按地区优选（台→日→新→美）\n"
-             f"# 加密节点 {len(cur)} 个 · AI 出口固定 select（可手动切换）· GitHub 走 🐙 GitHub · 全量见 clash-full.yaml")
-
-    # 按国家拆分
-    cc_files = {}
-    for cc, ns in cc_names.items():
-        if len(ns) < 2:
-            continue
-        ps = [p for p in out if p["name"] in ns]
-        dump_sub(os.path.join(REPO, f"clash-{cc}.yaml"), ps,
-                 [p["name"] for p in ps if p["type"] in ENC],
-                 [p["name"] for p in ps if p["type"] not in ENC], {cc: ns},
-                 f"# 按国家拆分 · {FLAG.get(cc, cc)} · {len(ps)} 节点 · {time.strftime('%Y-%m-%d %H:%M')}")
-        cc_files[cc] = f"clash-{cc}.yaml"
+    dump_sub(main_fn, out, enc, plain, cc_names,
+             f"# 单一订阅（全量可用节点）· AI 服务按地区优选 · GitHub 走 🐙 GitHub\n"
+             f"# 加密节点 {len(enc)} · 明文代理 {len(plain)}")
 
     # manifest 元数据
     manifest = {
@@ -734,25 +690,18 @@ def main():
         "total": len(out), "encrypted": len(enc), "plaintext": len(plain),
         "sources": stat,
         "by_country": {k: len(v) for k, v in sorted(cc_names.items(), key=lambda x: -len(x[1]))},
-        "files": {"main": "clash-verified.yaml", "by_country": {k: os.path.basename(v) for k, v in cc_files.items()}},
+        "files": {"main": "clash-verified.yaml"},
         "address": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-verified.yaml",
     }
     with open(os.path.join(REPO, "manifest.json"), "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
 
     ok, err = validate(main_fn)
-    ok2, err2 = validate(full_fn)
     if not ok:
-        print(f"❌ 精选版自校验失败：{err}")
+        print(f"❌ 订阅自校验失败：{err}")
         return
-    if not ok2:
-        print(f"❌ 全量版自校验失败：{err2}")
-        return
-    print(f"✅ 自校验通过（精选 + 全量）")
-    print(f"   精选 {len(cur)} 加密节点 → {main_fn}（默认订阅）")
-    print(f"   全量 {len(out)} 节点（加密 {len(enc)} / 明文 {len(plain)}）→ {full_fn}")
-    for cc, fn in cc_files.items():
-        print(f"   {FLAG.get(cc, cc)} {cc}: {os.path.basename(fn)}")
+    print(f"✅ 自校验通过（唯一订阅 clash-verified.yaml）")
+    print(f"   全量 {len(out)} 节点（加密 {len(enc)} / 明文 {len(plain)}）→ {main_fn}（默认订阅）")
 
     if not GITHUB_MODE:
         push_to_github(main_fn)
@@ -761,9 +710,13 @@ def main():
 def push_to_github(fn):
     """本机模式：推送 clash-sub 仓库（Verge 远程订阅自动更新）。"""
     import subprocess
+    # 代理端口：优先用已有 http_proxy，缺省走本机 mihomo 混合端口 7898
+    proxy = os.environ.get("http_proxy") or os.environ.get("https_proxy") or "http://127.0.0.1:7898"
     try:
-        env = dict(os.environ, https_proxy="http://127.0.0.1:7897", http_proxy="http://127.0.0.1:7897")
-        subprocess.run(["git", "add", "-A"], cwd=REPO, check=True, env=env, capture_output=True, timeout=60)
+        env = dict(os.environ, https_proxy=proxy, http_proxy=proxy)
+        # 只提交订阅产物与元数据，避免把 geo 空壳库 / 临时内核目录带进仓库
+        subprocess.run(["git", "add", "clash-verified.yaml", "manifest.json"],
+                       cwd=REPO, check=True, env=env, capture_output=True, timeout=60)
         subprocess.run(["git", "-c", "user.name=NJjojoj", "-c",
                         "user.email=njjojoj@users.noreply.github.com", "commit", "-m",
                         f"auto refresh {time.strftime('%Y-%m-%d %H:%M')}"],

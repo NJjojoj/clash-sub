@@ -1,0 +1,16 @@
+# 临时内核/测试目录（refresh.py 运行时生成）
+_work/
+bin/
+__pycache__/
+*.pyc
+
+# Geo 空壳库（运行时由客户端/内核自动下载，不入库）
+GeoSite.dat
+geoip.dat
+Country.mmdb
+
+# 临时校验产物
+verify-out.txt
+verify-err.txt
+v2-out.txt
+v2-err.txt

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 04:48:14",
+  "updated_at": "2026-12-17 16:30:00",
   "total": 384,
   "encrypted": 381,
   "plaintext": 3,
@@ -44,21 +44,7 @@
     "AU": 1
   },
   "files": {
-    "main": "clash-verified.yaml",
-    "by_country": {
-      "US": "clash-US.yaml",
-      "GB": "clash-GB.yaml",
-      "CA": "clash-CA.yaml",
-      "TW": "clash-TW.yaml",
-      "JP": "clash-JP.yaml",
-      "NL": "clash-NL.yaml",
-      "DE": "clash-DE.yaml",
-      "ES": "clash-ES.yaml",
-      "FR": "clash-FR.yaml",
-      "CH": "clash-CH.yaml",
-      "IT": "clash-IT.yaml",
-      "SG": "clash-SG.yaml"
-    }
+    "main": "clash-verified.yaml"
   },
   "address": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-verified.yaml"
 }
