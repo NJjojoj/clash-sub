@@ -650,22 +650,31 @@ def main():
         # 排不进前 400 就永远进不了 ip-api 复验，产物里一条 SG 都没有（实测 lemonnova 有
         # 5 条真出口 SG，21:48 手工验证可通，22:02 的 CI 产物却是 0 条）。改为按名字里的
         # 地区标记先保送 90 个，再用最快的补齐，总数上限 520。
-        BASE_N, REGION_N, TOTAL_N = 400, 90, 520
-        REGION_HINT = ("🇸🇬", "🇯🇵", "🇭🇰", "🇹🇼", "台", "🇰🇷", "🇮🇳", "🇦🇺", "🇬🇧", "🇩🇪")
-        head, picked, seen = alive[:BASE_N], [], set()
-        for ms, n in alive:
-            if sum(1 for x in picked if any(h in x[1] for h in REGION_HINT)) >= REGION_N:
-                break
-            if n in seen:
-                continue
-            if any(h in n for h in REGION_HINT):
-                picked.append((ms, n)); seen.add(n)
-        for ms, n in alive:
-            if len(picked) + len(head) >= TOTAL_N:
-                break
-            if n not in seen:
-                picked.append((ms, n)); seen.add(n)
-        alive = sorted(picked + [x for x in head if x[1] not in seen])
+        # 按地区配额保送：名字里的地区标记两种写法都要认 —— 中文名（lemonnova 等国产源写
+        # 「新加坡 1-3MB/s a11797」，没有旗帜 emoji）和旗帜 emoji。顺序即优先级，新加坡排第一：
+        # 22:16 的 CI 实测只认 emoji 时 400 个复验名额里一条 SG 都没有（SG 延迟 1-5s 永远垫底）。
+        BASE_N, PER_REGION, TOTAL_N = 400, 24, 560
+        REGION_HINT = (("🇸🇬", "新加坡", "singapore"), ("🇯🇵", "日本", "japan"), ("🇭🇰", "香港", "hong kong"),
+                       ("🇹🇼", "台湾", "台灣", "taiwan"), ("🇰🇷", "韩国", "韓國", "korea"),
+                       ("🇬🇧", "英国", "英國", "united kingdom"), ("🇩🇪", "德国", "德國", "germany"),
+                       ("🇫🇷", "法国", "法國", "france"), ("🇳🇱", "荷兰", "荷蘭", "netherlands"),
+                       ("🇨🇦", "加拿大", "canada"), ("🇦🇺", "澳大利亚", "澳洲", "australia"),
+                       ("🇮🇳", "印度", "india"))
+        picked, seen = [], set()
+        for hints in REGION_HINT:
+            got = 0
+            for ms, n in alive:
+                if got >= PER_REGION:
+                    break
+                if n in seen:
+                    continue
+                low = n.lower()
+                if any(h in low for h in hints):
+                    picked.append((ms, n)); seen.add(n); got += 1
+        head = [x for x in alive[:BASE_N] if x[1] not in seen]
+        room = max(0, TOTAL_N - len(picked))
+        # 保送节点必须在截断前并入，否则慢的 SG 又会被延迟排序切掉
+        alive = sorted(picked + head[:room])
 
         print(f"[4/5] 外网复验（前 {len(alive)} 个，取国家码+连通性）")
         def set_sel(name):
