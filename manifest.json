@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 13:13:58",
+  "updated_at": "2026-12-20 14:01:49",
   "total": 396,
-  "encrypted": 388,
-  "plaintext": 8,
+  "encrypted": 370,
+  "plaintext": 26,
   "sources": {
     "snakem982": 62,
     "ripaojiedian": 19,
@@ -18,26 +18,27 @@
     "anaer": 300,
     "rad_all": 300,
     "myfree": 85,
-    "subspeed": 71,
+    "subspeed": 67,
     "tssfly": 198,
     "autoproxy": 250,
     "peasoft": 0,
-    "eternity": 11
+    "eternity": 11,
+    "lemonnova": 85
   },
   "by_country": {
-    "US": 253,
-    "CA": 43,
-    "JP": 26,
-    "DE": 25,
-    "GB": 19,
-    "NL": 13,
-    "MX": 6,
-    "TW": 5,
+    "US": 245,
+    "CA": 48,
+    "DE": 34,
+    "GB": 25,
+    "NL": 22,
+    "JP": 8,
+    "MX": 5,
+    "FR": 2,
     "MD": 2,
-    "HK": 1,
-    "AT": 1,
+    "BE": 2,
     "IS": 1,
-    "ES": 1
+    "IE": 1,
+    "CH": 1
   },
   "files": {
     "main": "clash-verified.yaml"
