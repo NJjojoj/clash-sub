@@ -645,8 +645,27 @@ def main():
         print(f"    可连通 {len(alive)}/{len(names)}")
         if not alive:
             print("❌ 一个可用节点都没有，稍后重试"); return
-        # 只复验延迟最低的前 400 个（外网逐个串行往返是最大瓶颈）；多留冗余，节点寿命短
-        alive = alive[:400]
+        # 复验名单：最快的 400 个 + 地区保送（外网逐个串行往返是最慢的一步，所以设总上限）。
+        # 2026-12-20 修：原来直接 alive[:400]，远端节点（新加坡/日本）延迟天然高于美西，
+        # 排不进前 400 就永远进不了 ip-api 复验，产物里一条 SG 都没有（实测 lemonnova 有
+        # 5 条真出口 SG，21:48 手工验证可通，22:02 的 CI 产物却是 0 条）。改为按名字里的
+        # 地区标记先保送 90 个，再用最快的补齐，总数上限 520。
+        BASE_N, REGION_N, TOTAL_N = 400, 90, 520
+        REGION_HINT = ("🇸🇬", "🇯🇵", "🇭🇰", "🇹🇼", "台", "🇰🇷", "🇮🇳", "🇦🇺", "🇬🇧", "🇩🇪")
+        head, picked, seen = alive[:BASE_N], [], set()
+        for ms, n in alive:
+            if sum(1 for x in picked if any(h in x[1] for h in REGION_HINT)) >= REGION_N:
+                break
+            if n in seen:
+                continue
+            if any(h in n for h in REGION_HINT):
+                picked.append((ms, n)); seen.add(n)
+        for ms, n in alive:
+            if len(picked) + len(head) >= TOTAL_N:
+                break
+            if n not in seen:
+                picked.append((ms, n)); seen.add(n)
+        alive = sorted(picked + [x for x in head if x[1] not in seen])
 
         print(f"[4/5] 外网复验（前 {len(alive)} 个，取国家码+连通性）")
         def set_sel(name):
