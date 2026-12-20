@@ -85,11 +85,15 @@ SOURCES = {
     #   tssfly=ts-sf/fly 243KB/约 210 节点；autoproxy=Auto_proxy 长期订阅 167KB/base64 约 560 节点
     "tssfly":      "https://raw.githubusercontent.com/ts-sf/fly/main/clash",
     "autoproxy":   "https://raw.githubusercontent.com/w1770946466/Auto_proxy/main/Long_term_subscription_num",
+    # 2026-12-20 21:05 新增（本机抽样实测：peasoft 350 节点/存活 18-30%/纯新增 85%，eternity 201 节点/存活 37%/纯新增 64%）
+    "peasoft":     "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
+    "eternity":    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.yml",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
     "barabama": 300, "anaer": 300, "rad_all": 300, "au1rxx": 250, "ermaozi": 250,
     "free18": 150, "myfree": 200, "subspeed": 150, "tssfly": 200, "autoproxy": 250,
+    "peasoft": 320, "eternity": 200,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
@@ -542,9 +546,9 @@ def main():
         by_src[k] = bucket
         stat[k] = kept
         print(f"  ✅ {k:<12} {len(raw)/1024:>7.0f}KB  去重保留 {kept}{'（配额截断）' if kept >= cap else ''}")
-    # 探测池封顶 1400：按源轮询交错取样，避免头部低质大源一次性占满候选、尾部高质源
-    # （tssfly/autoproxy/subspeed）被直接截断测不到；24 并发测 1400 个约多花 1.5 分钟。
-    POOL = 1400
+    # 探测池封顶 1800：按源轮询交错取样，避免头部低质大源一次性占满候选、尾部高质源
+    # （tssfly/autoproxy/subspeed）被直接截断测不到；24 并发测 1800 个约多花 2 分钟。
+    POOL = 1800
     allp = []
     buckets = [b for b in by_src.values() if b]
     idx = 0
