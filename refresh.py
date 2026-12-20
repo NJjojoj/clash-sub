@@ -516,6 +516,9 @@ def validate(fn):
 def main():
     print("[1/5] 抓取订阅源（并发）")
     allp, seen, stat = [], set(), {}
+    # 改名后原始节点名（带地区标记）就丢了：入池前记一份，复验名单按地区保送时要用。
+    # 2026-12-20 22:24 的 CI 实测：只按改名后的 lemonnova-0003 匹配，一条地区标记都认不出。
+    orig_names = {}
 
     def grab(item):
         k, u = item
@@ -542,6 +545,7 @@ def main():
             if key in seen:
                 continue
             seen.add(key)
+            orig_names[f"{k}-{kept:04d}"] = str(p.get("name", ""))
             p["name"] = f"{k}-{kept:04d}"
             bucket.append(p); kept += 1
             if kept >= cap:
@@ -668,7 +672,7 @@ def main():
                     break
                 if n in seen:
                     continue
-                low = n.lower()
+                low = orig_names.get(n, n).lower()
                 if any(h in low for h in hints):
                     picked.append((ms, n)); seen.add(n); got += 1
         head = [x for x in alive[:BASE_N] if x[1] not in seen]
