@@ -88,12 +88,15 @@ SOURCES = {
     # 2026-12-20 21:05 新增（本机抽样实测：peasoft 350 节点/存活 18-30%/纯新增 85%，eternity 201 节点/存活 37%/纯新增 64%）
     "peasoft":     "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
     "eternity":    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.yml",
+    # 2026-12-20 21:48 新增（本机实测：219 节点/11 条标新加坡，起临时 mihomo 逐条 ip-api 复验，5 条真出口 SG；
+    #   现有 19 源里 119 条新加坡候选只有 4 条活/3.4%，新加坡池长期 0 —— 这个源是目前唯一稳定出 SG 的）
+    "lemonnova":   "https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
     "barabama": 300, "anaer": 300, "rad_all": 300, "au1rxx": 250, "ermaozi": 250,
     "free18": 150, "myfree": 200, "subspeed": 150, "tssfly": 200, "autoproxy": 250,
-    "peasoft": 320, "eternity": 200,
+    "peasoft": 320, "eternity": 200, "lemonnova": 240,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
