@@ -62,3 +62,8 @@ https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-verified.yaml
 ## 免责声明
 
 本仓库仅供个人学习、研究与自用。免费节点与订阅来源公开，可用性、稳定性与合规性由对应上游提供方负责；使用者应自行遵守所在地区法律法规及相关服务条款。仓库内不包含任何付费节点凭证、账号或密钥。
+
+## 导入前提醒
+
+- 订阅文件为 `clash-verified.yaml`，导入后先在客户端里做一次延迟测速再选节点。
+- `manifest.json` 记录本次刷新信息；节点失效属正常现象，等下一次自动刷新或手动触发 Actions 刷新即可。
