@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25 10:59:07",
-  "total": 454,
-  "encrypted": 436,
-  "plaintext": 18,
+  "updated_at": "2026-12-25 11:13:12",
+  "total": 446,
+  "encrypted": 426,
+  "plaintext": 20,
   "sources": {
     "snakem982": 64,
     "ripaojiedian": 22,
@@ -17,13 +17,13 @@
     "barabama": 300,
     "anaer": 300,
     "rad_all": 300,
-    "myfree": 70,
+    "myfree": 69,
     "subspeed": 101,
     "tssfly": 195,
     "autoproxy": 250,
     "peasoft": 227,
     "eternity": 66,
-    "lemonnova": 26,
+    "lemonnova": 25,
     "pawdroid": 0,
     "freefq": 3,
     "ermaozi01": 13,
@@ -34,22 +34,22 @@
   "source_health": {
     "snakem982": {
       "kept": 64,
-      "verified": 23,
-      "rate": 35.9,
+      "verified": 26,
+      "rate": 40.6,
       "zero_streak": 0,
       "demoted": false
     },
     "ripaojiedian": {
       "kept": 22,
-      "verified": 6,
-      "rate": 27.3,
+      "verified": 8,
+      "rate": 36.4,
       "zero_streak": 0,
       "demoted": false
     },
     "au1rxx_all": {
       "kept": 400,
-      "verified": 75,
-      "rate": 18.8,
+      "verified": 58,
+      "rate": 14.5,
       "zero_streak": 0,
       "demoted": false
     },
@@ -78,13 +78,13 @@
       "kept": 28,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 2,
-      "demoted": false
+      "zero_streak": 3,
+      "demoted": true
     },
     "ermaozi": {
       "kept": 250,
-      "verified": 65,
-      "rate": 26.0,
+      "verified": 61,
+      "rate": 24.4,
       "zero_streak": 0,
       "demoted": false
     },
@@ -92,13 +92,13 @@
       "kept": 4,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 2,
-      "demoted": false
+      "zero_streak": 3,
+      "demoted": true
     },
     "au1rxx": {
       "kept": 250,
-      "verified": 51,
-      "rate": 20.4,
+      "verified": 53,
+      "rate": 21.2,
       "zero_streak": 0,
       "demoted": false
     },
@@ -118,15 +118,15 @@
     },
     "rad_all": {
       "kept": 300,
-      "verified": 19,
-      "rate": 6.3,
+      "verified": 21,
+      "rate": 7.0,
       "zero_streak": 0,
       "demoted": false
     },
     "myfree": {
-      "kept": 70,
-      "verified": 17,
-      "rate": 24.3,
+      "kept": 69,
+      "verified": 18,
+      "rate": 26.1,
       "zero_streak": 0,
       "demoted": false
     },
@@ -141,20 +141,20 @@
       "kept": 195,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 2,
-      "demoted": false
+      "zero_streak": 3,
+      "demoted": true
     },
     "autoproxy": {
       "kept": 250,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 1,
+      "zero_streak": 2,
       "demoted": false
     },
     "peasoft": {
       "kept": 227,
-      "verified": 14,
-      "rate": 6.2,
+      "verified": 16,
+      "rate": 7.0,
       "zero_streak": 0,
       "demoted": false
     },
@@ -166,9 +166,9 @@
       "demoted": false
     },
     "lemonnova": {
-      "kept": 26,
-      "verified": 7,
-      "rate": 26.9,
+      "kept": 25,
+      "verified": 9,
+      "rate": 36.0,
       "zero_streak": 0,
       "demoted": false
     },
@@ -176,15 +176,15 @@
       "kept": 0,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 2,
-      "demoted": false
+      "zero_streak": 3,
+      "demoted": true
     },
     "freefq": {
       "kept": 3,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 2,
-      "demoted": false
+      "zero_streak": 3,
+      "demoted": true
     },
     "ermaozi01": {
       "kept": 13,
@@ -202,8 +202,8 @@
     },
     "komeiji6": {
       "kept": 14,
-      "verified": 2,
-      "rate": 14.3,
+      "verified": 1,
+      "rate": 7.1,
       "zero_streak": 0,
       "demoted": false
     },
@@ -216,33 +216,32 @@
     }
   },
   "by_country": {
-    "US": 156,
-    "NL": 68,
-    "DE": 53,
+    "US": 161,
+    "DE": 59,
+    "NL": 51,
     "CA": 28,
-    "GB": 26,
+    "GB": 24,
     "IT": 17,
     "FR": 16,
-    "ES": 14,
-    "SG": 14,
     "CH": 13,
+    "SG": 13,
+    "ES": 11,
     "MX": 8,
     "BE": 7,
     "HK": 7,
-    "TW": 4,
-    "KR": 4,
+    "TW": 5,
+    "BR": 5,
+    "KR": 5,
     "LT": 3,
     "AU": 3,
-    "JP": 3,
-    "BR": 2,
-    "EE": 1,
+    "JP": 2,
+    "ID": 2,
     "IE": 1,
-    "AT": 1,
+    "EE": 1,
     "FI": 1,
-    "CZ": 1,
+    "AT": 1,
     "HR": 1,
-    "BG": 1,
-    "ID": 1
+    "CZ": 1
   },
   "files": {
     "main": "clash-verified.yaml"
