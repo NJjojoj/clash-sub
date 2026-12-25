@@ -91,12 +91,20 @@ SOURCES = {
     # 2026-12-20 21:48 新增（本机实测：219 节点/11 条标新加坡，起临时 mihomo 逐条 ip-api 复验，5 条真出口 SG；
     #   现有 19 源里 119 条新加坡候选只有 4 条活/3.4%，新加坡池长期 0 —— 这个源是目前唯一稳定出 SG 的）
     "lemonnova":   "https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml",
+    # 2026-12-25 新增（本机经 7898 实测 200 且非空）：
+    #   pawdroid=Pawdroid/Free-servers base64 订阅；freefq=freefq/free base64 v2；
+    #   ermaozi01=ermaozi01/free_clash_vpn clash yaml；passcro=zhangkaiitugithub/passcro speednodes
+    "pawdroid":    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
+    "freefq":      "https://raw.githubusercontent.com/freefq/free/master/v2",
+    "ermaozi01":   "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml",
+    "passcro":     "https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
     "barabama": 300, "anaer": 300, "rad_all": 300, "au1rxx": 250, "ermaozi": 250,
     "free18": 150, "myfree": 200, "subspeed": 150, "tssfly": 200, "autoproxy": 250,
     "peasoft": 320, "eternity": 200, "lemonnova": 240,
+    "pawdroid": 100, "freefq": 100, "ermaozi01": 200, "passcro": 200,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
