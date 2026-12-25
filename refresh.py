@@ -98,6 +98,12 @@ SOURCES = {
     "freefq":      "https://raw.githubusercontent.com/freefq/free/master/v2",
     "ermaozi01":   "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml",
     "passcro":     "https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml",
+    # 2026-12-25 新增（aiproxy A2 扩源收编：aiproxy 侧这两个单源与聚合重合率一直很低，
+    # 收进聚合池统一测活后，aiproxy 1.1.14 可只留 GitHub精选 单源）：
+    #   komeiji6=Komeiji6/Clash-config nodes 分支 proxies.yaml（实测约 61 节点）；
+    #   oversizexl=oversizexl/FreeSubsCheck mihomo.yaml（实测约 76 节点）
+    "komeiji6":    "https://raw.githubusercontent.com/Komeiji6/Clash-config/nodes/proxies.yaml",
+    "oversizexl":  "https://raw.githubusercontent.com/oversizexl/FreeSubsCheck/main/mihomo.yaml",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
@@ -105,9 +111,19 @@ QUOTA = {
     "free18": 150, "myfree": 200, "subspeed": 150, "tssfly": 200, "autoproxy": 250,
     "peasoft": 320, "eternity": 200, "lemonnova": 240,
     "pawdroid": 100, "freefq": 100, "ermaozi01": 200, "passcro": 200,
+    "komeiji6": 100, "oversizexl": 150,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
+
+# ---------- 单源健康度（A2）：每源存活率历史 + 连续 0 存活自动降权 ----------
+# 每轮刷新把「每源 去重保留/复验存活/存活率」追加进 source-history.json（随仓库提交，
+# 跨轮累计）；连续 ZERO_DEMOTE 轮复验存活为 0 的源自动降权：配额压到 DEMOTE_QUOTA、
+# 排到去重与轮询取样的最末位。任一轮重新测出存活节点即复位。
+HEALTH_FILE = "source-history.json"
+ZERO_DEMOTE = 3
+DEMOTE_QUOTA = 50
+HISTORY_KEEP = 12
 
 ctx = ssl.create_default_context(); ctx.check_hostname = False; ctx.verify_mode = ssl.CERT_NONE
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) clash-verge/2.0"
@@ -130,6 +146,59 @@ QuotedDumper.add_representer(
 
 def dump_yaml(obj, stream):
     yaml.dump(obj, stream, Dumper=QuotedDumper, allow_unicode=True, sort_keys=False)
+
+
+def load_health():
+    """读取每源健康度历史（文件缺失/损坏按空历史起算，不影响本轮刷新）。"""
+    try:
+        with open(os.path.join(REPO, HEALTH_FILE), encoding="utf-8") as f:
+            d = json.load(f)
+        return d.get("sources", {}) if isinstance(d, dict) else {}
+    except Exception:
+        return {}
+
+
+def save_health(health):
+    with open(os.path.join(REPO, HEALTH_FILE), "w", encoding="utf-8") as f:
+        json.dump({"updated_at": time.strftime("%Y-%m-%d %H:%M:%S"), "sources": health},
+                  f, ensure_ascii=False, indent=2)
+
+
+def effective_quota(k, demoted):
+    return DEMOTE_QUOTA if k in demoted else QUOTA.get(k, DEFAULT_QUOTA)
+
+
+def ordered_sources(demoted):
+    """去重与轮询取样的源顺序：健康源按原优先级在前，降权源排最末（先占坑让位）。"""
+    ks = list(SOURCES)
+    return [k for k in ks if k not in demoted] + [k for k in ks if k in demoted]
+
+
+def update_health(health, kept, verified_by_src):
+    """每轮结束更新每源健康度，返回本轮新降权的源名单。
+
+    判据是「复验存活数」而不是抓取数：抓得到但全军覆没、或整轮抓取失败，
+    都计一轮 0 存活；连续 ZERO_DEMOTE 轮 0 存活标记降权，测出存活即复位。
+    """
+    demoted_now = []
+    for k in SOURCES:
+        h = health.setdefault(k, {"recent": [], "zero_streak": 0, "demoted": False})
+        kp, v = kept.get(k, 0), verified_by_src.get(k, 0)
+        h["recent"].append({"date": time.strftime("%Y-%m-%d %H:%M"),
+                            "kept": kp, "verified": v,
+                            "rate": round(v / kp * 100, 1) if kp else 0.0})
+        del h["recent"][:-HISTORY_KEEP]
+        if v > 0:
+            if h.get("demoted"):
+                h["demoted"] = False
+                print(f"  ♻️ {k} 重新测出 {v} 个复验存活节点，解除降权")
+            h["zero_streak"] = 0
+        else:
+            h["zero_streak"] = h.get("zero_streak", 0) + 1
+            if h["zero_streak"] >= ZERO_DEMOTE and not h.get("demoted"):
+                h["demoted"] = True
+                demoted_now.append(k)
+    return demoted_now
 
 
 def fetch(url, tries=3):
@@ -527,6 +596,13 @@ def main():
     # 改名后原始节点名（带地区标记）就丢了：入池前记一份，复验名单按地区保送时要用。
     # 2026-12-20 22:24 的 CI 实测：只按改名后的 lemonnova-0003 匹配，一条地区标记都认不出。
     orig_names = {}
+    src_of = {}
+    # A2 健康度：连续 0 存活轮数达标的源降权（配额压缩 + 去重/取样排最后）
+    health = load_health()
+    demoted = {k for k, h in health.items() if h.get("demoted")}
+    demoted &= set(SOURCES)
+    if demoted:
+        print(f"  ⚠️ 降权源（配额压到 {DEMOTE_QUOTA}，排最末）：{', '.join(sorted(demoted))}")
 
     def grab(item):
         k, u = item
@@ -534,15 +610,16 @@ def main():
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
         raws = dict(ex.map(grab, SOURCES.items()))
-    # 每个源封顶，防止 rad_all 一家 8000+ 拖垮测试（按源优先级排序）
+    # 每个源封顶，防止 rad_all 一家 8000+ 拖垮测试（按源优先级排序，降权源排最末）
     CAP = 1500
     by_src = {}
-    for k, u in SOURCES.items():
+    for k in ordered_sources(demoted):
+        u = SOURCES[k]
         raw = raws.get(k)
         if not raw:
             print(f"  ❌ {k} 取不到"); stat[k] = 0; continue
         ps = parse_proxies(raw)
-        cap = QUOTA.get(k, DEFAULT_QUOTA)
+        cap = effective_quota(k, demoted)
         kept = 0
         bucket = []
         for p in ps[:1500]:  # 候选上限；实际入池受 QUOTA 约束
@@ -554,6 +631,7 @@ def main():
                 continue
             seen.add(key)
             orig_names[f"{k}-{kept:04d}"] = str(p.get("name", ""))
+            src_of[f"{k}-{kept:04d}"] = k
             p["name"] = f"{k}-{kept:04d}"
             bucket.append(p); kept += 1
             if kept >= cap:
@@ -722,6 +800,16 @@ def main():
         logf.close()
 
     print("[5/5] 生成订阅（单一全量产物 + manifest）")
+    # A2 健康度：按源统计本轮复验存活数，更新历史并落盘 source-history.json
+    verified_by_src = {}
+    for v in verified:
+        k = src_of.get(v["name"])
+        if k:
+            verified_by_src[k] = verified_by_src.get(k, 0) + 1
+    demoted_now = update_health(health, stat, verified_by_src)
+    save_health(health)
+    if demoted_now:
+        print(f"  ⚠️ 新降权源（连续 {ZERO_DEMOTE} 轮 0 存活）：{', '.join(sorted(demoted_now))}")
     FLAG = {"US": "🇺🇸", "NL": "🇳🇱", "IT": "🇮🇹", "DE": "🇩🇪", "TW": "🇨🇳台", "HK": "🇭🇰", "CA": "🇨🇦",
             "FR": "🇫🇷", "JP": "🇯🇵", "GB": "🇬🇧", "RO": "🇷🇴", "PL": "🇵🇱", "SG": "🇸🇬", "KR": "🇰🇷",
             "RU": "🇷🇺", "TR": "🇹🇷", "VN": "🇻🇳", "IN": "🇮🇳", "AU": "🇦🇺", "BR": "🇧🇷", "SE": "🇸🇪",
@@ -768,6 +856,13 @@ def main():
         "updated_at": time.strftime("%Y-%m-%d %H:%M:%S"),
         "total": len(out), "encrypted": len(enc), "plaintext": len(plain),
         "sources": stat,
+        "source_health": {
+            k: {"kept": stat.get(k, 0), "verified": verified_by_src.get(k, 0),
+                "rate": (round(verified_by_src.get(k, 0) / stat[k] * 100, 1)
+                         if stat.get(k) else 0.0),
+                "zero_streak": health.get(k, {}).get("zero_streak", 0),
+                "demoted": bool(health.get(k, {}).get("demoted"))}
+            for k in SOURCES},
         "by_country": {k: len(v) for k, v in sorted(cc_names.items(), key=lambda x: -len(x[1]))},
         "files": {"main": "clash-verified.yaml"},
         "address": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-verified.yaml",
@@ -794,7 +889,7 @@ def push_to_github(fn):
     try:
         env = dict(os.environ, https_proxy=proxy, http_proxy=proxy)
         # 只提交订阅产物与元数据，避免把 geo 空壳库 / 临时内核目录带进仓库
-        subprocess.run(["git", "add", "clash-verified.yaml", "manifest.json"],
+        subprocess.run(["git", "add", "clash-verified.yaml", "manifest.json", HEALTH_FILE],
                        cwd=REPO, check=True, env=env, capture_output=True, timeout=60)
         subprocess.run(["git", "-c", "user.name=NJjojoj", "-c",
                         "user.email=njjojoj@users.noreply.github.com", "commit", "-m",
