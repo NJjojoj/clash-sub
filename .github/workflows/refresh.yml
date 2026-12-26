@@ -74,5 +74,7 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "auto refresh $(date -u '+%Y-%m-%d %H:%M UTC')"
-            git push
+            # 并发跑的两轮会撞车（后提交的 push 被 reject）：先 rebase 到远端最新再推，仍失败重试一次
+            git pull --rebase -q origin main || true
+            git push || (sleep 15 && git pull --rebase -q origin main && git push)
           fi
