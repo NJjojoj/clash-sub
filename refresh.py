@@ -110,6 +110,14 @@ SOURCES = {
     "jostar":      "https://raw.githubusercontent.com/jostar1101/free-clash-sub/main/clash-merged-clean.yaml",
     "ches2010":    "https://raw.githubusercontent.com/ches2010/free-sub/main/clash.yaml",
     "kooker":      "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/mihomo.yaml",
+    # 2026-12-26 新增（Muse 扩源实测拉取：与现有430去重净增 looomix+149/rekt0ro+95/
+    # sunmiao+77/shaoyouvip+61/awesome-vpn+39/dongchengjie+1603；节点存活由本脚本测活过滤）：
+    "looomix":     "https://raw.githubusercontent.com/looomix/Node-Configs/refs/heads/main/configs/clash/fast.yaml",
+    "rekt0ro":     "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/light-clash.yaml",
+    "sunmiao4458": "https://sunmiao4458.github.io/free-proxy-airport/clash.yaml",
+    "shaoyouvip":  "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/all.yaml",
+    "awesomevpn":  "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml",
+    "dongchengjie":"https://raw.githubusercontent.com/dongchengjie/airport/refs/heads/main/subs/merged/tested_within.yaml",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
@@ -119,6 +127,8 @@ QUOTA = {
     "pawdroid": 100, "freefq": 100, "ermaozi01": 200, "passcro": 200,
     "komeiji6": 100, "oversizexl": 150,
     "jostar": 400, "ches2010": 300, "kooker": 150,
+    "looomix": 200, "rekt0ro": 120, "sunmiao4458": 120, "shaoyouvip": 100,
+    "awesomevpn": 80, "dongchengjie": 300,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
