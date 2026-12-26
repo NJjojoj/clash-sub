@@ -348,6 +348,13 @@ def clean(p):
             p[bk] = v if isinstance(v, bool) else str(v).strip().lower() in ("true", "1", "yes", "on")
     if p.get("type") == "vless" and not p.get("flow"):
         p.pop("flow", None)
+    # 空字符串的 down/up 会让 mihomo 启动 fatal（proxy N: '' has unset fields: down, up）
+    for ik in ("down", "up"):
+        if ik in p:
+            try:
+                p[ik] = int(p[ik])
+            except Exception:
+                p.pop(ik, None)
     return p
 
 
