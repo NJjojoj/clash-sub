@@ -104,6 +104,12 @@ SOURCES = {
     #   oversizexl=oversizexl/FreeSubsCheck mihomo.yaml（实测约 76 节点）
     "komeiji6":    "https://raw.githubusercontent.com/Komeiji6/Clash-config/nodes/proxies.yaml",
     "oversizexl":  "https://raw.githubusercontent.com/oversizexl/FreeSubsCheck/main/mihomo.yaml",
+    # 2026-12-26 新增（US 池补源：实例 US 存活长期贴告警线，聚合里 US 占比高的源不够。
+    # 本机经 7898 实测 200：jostar 877 节点/US 名 315（每天自动聚合）；ches2010 602 节点/US 名 60
+    # （每日更新）；kooker 54 节点（2026-12-12 抽样实测存活率 95%，量小质高））：
+    "jostar":      "https://raw.githubusercontent.com/jostar1101/free-clash-sub/main/clash-merged-clean.yaml",
+    "ches2010":    "https://raw.githubusercontent.com/ches2010/free-sub/main/clash.yaml",
+    "kooker":      "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/mihomo.yaml",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
@@ -112,6 +118,7 @@ QUOTA = {
     "peasoft": 320, "eternity": 200, "lemonnova": 240,
     "pawdroid": 100, "freefq": 100, "ermaozi01": 200, "passcro": 200,
     "komeiji6": 100, "oversizexl": 150,
+    "jostar": 400, "ches2010": 300, "kooker": 150,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
