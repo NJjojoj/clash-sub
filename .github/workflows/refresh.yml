@@ -2,8 +2,8 @@ name: Refresh Clash Subscription
 
 on:
   schedule:
-    # 每 3 小时刷新一次（与 cron 一致；免费额度内）
-    - cron: "0 */3 * * *"
+    # 每 1 小时刷新一次（免费节点死得快，US 池要高频换血；Actions 免费额度够）
+    - cron: "0 * * * *"
   workflow_dispatch:  # 支持手动触发
 
 permissions:
