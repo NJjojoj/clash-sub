@@ -142,6 +142,9 @@ QUOTA = {
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
+# clean() 的类型白名单：mihomo 支持但字段复杂的生僻协议不收，防止单颗畸形节点测死全池
+SAFE_TYPES = {"ss", "ssr", "vmess", "vless", "trojan", "hysteria", "hysteria2",
+              "tuic", "snell", "anytls", "http", "socks5"}
 
 # ---------- 单源健康度（A2）：每源存活率历史 + 连续 0 存活自动降权 ----------
 # 每轮刷新把「每源 去重保留/复验存活/存活率」追加进 source-history.json（随仓库提交，
@@ -366,18 +369,63 @@ def clean(p):
         if bk in p and p[bk] is not None:
             v = p[bk]
             p[bk] = v if isinstance(v, bool) else str(v).strip().lower() in ("true", "1", "yes", "on")
+    t = str(p.get("type", "") or "").lower()
+    # 类型白名单：wireguard/mieru/ssh 这类复杂协议字段五花八门，一颗畸形节点会把整个
+    # 内核测试拖死（2026-12-26 连续两轮 fatal：unset fields down/up、illegal base64），
+    # 生僻类型直接不收；主流协议做必填字段检查，缺关键凭据的节点必死不占测试名额。
+    if t not in SAFE_TYPES:
+        return None
+    def _need(key):
+        return bool(str(p.get(key, "") or "").strip())
+    if t in ("vmess", "vless", "tuic") and not _need("uuid"):
+        return None
+    if t in ("trojan", "anytls") and not _need("password"):
+        return None
+    if t == "ss" and not (_need("cipher") and _need("password")):
+        return None
+    if t == "ssr" and not all(_need(k) for k in ("cipher", "password", "protocol", "obfs")):
+        return None
+    if t == "snell" and not _need("psk"):
+        return None
+    if t == "hysteria2" and not _need("password"):
+        return None
     if p.get("type") == "vless" and not p.get("flow"):
         p.pop("flow", None)
-    # 空字符串的 down/up 会让 mihomo 启动 fatal（proxy N: '' has unset fields: down, up）
-    for ik in ("down", "up"):
-        if ik in p:
+    # hysteria(v1) 的 up/down 是必填整数带宽：缺/空/非数字都会让内核起不来；
+    # auth 字段 mihomo 按 base64 解码，明文口令必须挪到 auth-str（实测 ches2010 源
+    # 「dongtaiwang.com」明文放 auth → illegal base64 fatal）
+    if t == "hysteria":
+        for src, dst in (("up-mbps", "up"), ("down-mbps", "down")):
+            if src in p and dst not in p:
+                try:
+                    p[dst] = int(p.pop(src))
+                except Exception:
+                    p.pop(src, None)
+        if "auth" in p:
+            a = str(p.get("auth", "") or "").strip()
             try:
-                p[ik] = int(p[ik])
+                base64.b64decode(a, validate=True)
             except Exception:
-                p.pop(ik, None)
+                p["auth-str"] = a
+            p.pop("auth", None)
+        try:
+            if int(p.get("up", 0)) <= 0 or int(p.get("down", 0)) <= 0:
+                return None
+        except Exception:
+            return None
+        if not _need("auth-str"):
+            return None
+    else:
+        # 空字符串的 down/up 会让 mihomo 启动 fatal（proxy N: '' has unset fields: down, up）
+        for ik in ("down", "up"):
+            if ik in p:
+                try:
+                    p[ik] = int(p[ik])
+                except Exception:
+                    p.pop(ik, None)
     # hysteria/hysteria2 缺 up/down 同样 fatal（2026-12-26 新源触发，内核没起来整轮白跑）：
     # 给默认带宽保住节点；空名字补名，避免 '' 节点
-    if str(p.get("type", "")).lower() in ("hysteria", "hysteria2"):
+    if t in ("hysteria", "hysteria2"):
         p.setdefault("up", 50)
         p.setdefault("down", 100)
     if not str(p.get("name", "") or "").strip():
@@ -716,6 +764,36 @@ def main():
     cfg_path = os.path.join(work, "config.yaml")
     with open(cfg_path, "w", encoding="utf-8") as f:
         dump_yaml(test_cfg, f)
+
+    # 语法预检（2026-12-26 起两轮因单颗畸形节点 fatal，整轮白跑线上停更）：
+    # 一颗坏节点就能让内核起不来。先 mihomo -t 全量预检，失败就二分定位坏节点并剔除
+    # （对任何未知畸形字段都兜得住），逐轮复检直到能起；仍起不来才放弃本轮。
+    def syntax_ok(proxies):
+        fp = os.path.join(work, "syntax.yaml")
+        with open(fp, "w", encoding="utf-8") as f:
+            dump_yaml({"mixed-port": MIXED_PORT, "allow-lan": False, "mode": "global",
+                       "log-level": "warning", "proxies": proxies}, f)
+        r = subprocess.run([MIHOMO, "-t", "-d", work, "-f", fp],
+                           capture_output=True, text=True, encoding="utf-8",
+                           errors="replace", timeout=300)
+        return r.returncode == 0 and "test is successful" in (r.stdout or "")
+
+    def bisect_bad(proxies):
+        if syntax_ok(proxies):
+            return []
+        if len(proxies) == 1:
+            return list(proxies)
+        mid = len(proxies) // 2
+        return bisect_bad(proxies[:mid]) + bisect_bad(proxies[mid:])
+
+    if not syntax_ok(allp):
+        bad = bisect_bad(allp)
+        bad_names = {p["name"] for p in bad}
+        show = ", ".join(f"{p['name']}({p.get('type')})" for p in bad[:10])
+        print(f"  ⚠️ 剔除 {len(bad)} 颗内核起不来的畸形节点：{show}{'…' if len(bad) > 10 else ''}")
+        allp = [p for p in allp if p["name"] not in bad_names]
+        if not allp or not syntax_ok(allp):
+            print("❌ 剔除后仍过不了语法预检，本轮放弃"); return
 
     log_path = os.path.join(work, "kernel.log")
     logf = open(log_path, "wb")
