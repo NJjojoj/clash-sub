@@ -375,6 +375,13 @@ def clean(p):
                 p[ik] = int(p[ik])
             except Exception:
                 p.pop(ik, None)
+    # hysteria/hysteria2 缺 up/down 同样 fatal（2026-12-26 新源触发，内核没起来整轮白跑）：
+    # 给默认带宽保住节点；空名字补名，避免 '' 节点
+    if str(p.get("type", "")).lower() in ("hysteria", "hysteria2"):
+        p.setdefault("up", 50)
+        p.setdefault("down", 100)
+    if not str(p.get("name", "") or "").strip():
+        p["name"] = f"{p.get('type','proxy')}-{p.get('server','')}"[:40]
     return p
 
 
