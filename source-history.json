@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 07:55:37",
+  "updated_at": "2026-12-26 08:46:15",
   "sources": {
     "snakem982": {
       "recent": [
@@ -50,6 +50,12 @@
           "kept": 64,
           "verified": 11,
           "rate": 17.2
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 64,
+          "verified": 10,
+          "rate": 15.6
         }
       ],
       "zero_streak": 0,
@@ -101,6 +107,12 @@
         },
         {
           "date": "2026-12-26 07:55",
+          "kept": 26,
+          "verified": 4,
+          "rate": 15.4
+        },
+        {
+          "date": "2026-12-26 08:46",
           "kept": 26,
           "verified": 4,
           "rate": 15.4
@@ -158,9 +170,15 @@
           "kept": 400,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 400,
+          "verified": 9,
+          "rate": 2.2
         }
       ],
-      "zero_streak": 1,
+      "zero_streak": 0,
       "demoted": false
     },
     "zhuhaiuk": {
@@ -212,6 +230,12 @@
           "kept": 32,
           "verified": 3,
           "rate": 9.4
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 32,
+          "verified": 4,
+          "rate": 12.5
         }
       ],
       "zero_streak": 0,
@@ -263,6 +287,12 @@
         },
         {
           "date": "2026-12-26 07:55",
+          "kept": 8,
+          "verified": 1,
+          "rate": 12.5
+        },
+        {
+          "date": "2026-12-26 08:46",
           "kept": 8,
           "verified": 1,
           "rate": 12.5
@@ -320,6 +350,12 @@
           "kept": 14,
           "verified": 1,
           "rate": 7.1
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 14,
+          "verified": 1,
+          "rate": 7.1
         }
       ],
       "zero_streak": 0,
@@ -374,9 +410,15 @@
           "kept": 28,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 28,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 1,
+      "zero_streak": 2,
       "demoted": false
     },
     "ermaozi": {
@@ -425,6 +467,12 @@
         },
         {
           "date": "2026-12-26 07:55",
+          "kept": 250,
+          "verified": 7,
+          "rate": 2.8
+        },
+        {
+          "date": "2026-12-26 08:46",
           "kept": 250,
           "verified": 7,
           "rate": 2.8
@@ -482,9 +530,15 @@
           "kept": 2,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 2,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 8,
+      "zero_streak": 9,
       "demoted": true
     },
     "au1rxx": {
@@ -536,6 +590,12 @@
           "kept": 250,
           "verified": 45,
           "rate": 18.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 250,
+          "verified": 39,
+          "rate": 15.6
         }
       ],
       "zero_streak": 0,
@@ -590,9 +650,15 @@
           "kept": 300,
           "verified": 1,
           "rate": 0.3
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 300,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 0,
+      "zero_streak": 1,
       "demoted": false
     },
     "anaer": {
@@ -644,9 +710,15 @@
           "kept": 50,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 50,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 5,
+      "zero_streak": 6,
       "demoted": true
     },
     "rad_all": {
@@ -698,6 +770,12 @@
           "kept": 300,
           "verified": 9,
           "rate": 3.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 300,
+          "verified": 11,
+          "rate": 3.7
         }
       ],
       "zero_streak": 0,
@@ -752,6 +830,12 @@
           "kept": 85,
           "verified": 20,
           "rate": 23.5
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 84,
+          "verified": 19,
+          "rate": 22.6
         }
       ],
       "zero_streak": 0,
@@ -806,6 +890,12 @@
           "kept": 108,
           "verified": 52,
           "rate": 48.1
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 105,
+          "verified": 55,
+          "rate": 52.4
         }
       ],
       "zero_streak": 0,
@@ -860,9 +950,15 @@
           "kept": 50,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 50,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 8,
+      "zero_streak": 9,
       "demoted": true
     },
     "autoproxy": {
@@ -914,9 +1010,15 @@
           "kept": 250,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 250,
+          "verified": 1,
+          "rate": 0.4
         }
       ],
-      "zero_streak": 2,
+      "zero_streak": 0,
       "demoted": false
     },
     "peasoft": {
@@ -968,6 +1070,12 @@
           "kept": 212,
           "verified": 22,
           "rate": 10.4
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 213,
+          "verified": 6,
+          "rate": 2.8
         }
       ],
       "zero_streak": 0,
@@ -1019,6 +1127,12 @@
         },
         {
           "date": "2026-12-26 07:55",
+          "kept": 57,
+          "verified": 45,
+          "rate": 78.9
+        },
+        {
+          "date": "2026-12-26 08:46",
           "kept": 57,
           "verified": 45,
           "rate": 78.9
@@ -1076,6 +1190,12 @@
           "kept": 26,
           "verified": 9,
           "rate": 34.6
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 23,
+          "verified": 5,
+          "rate": 21.7
         }
       ],
       "zero_streak": 0,
@@ -1130,10 +1250,16 @@
           "kept": 0,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 1,
+          "verified": 1,
+          "rate": 100.0
         }
       ],
-      "zero_streak": 8,
-      "demoted": true
+      "zero_streak": 0,
+      "demoted": false
     },
     "freefq": {
       "recent": [
@@ -1184,9 +1310,15 @@
           "kept": 0,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 0,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 8,
+      "zero_streak": 9,
       "demoted": true
     },
     "ermaozi01": {
@@ -1235,6 +1367,12 @@
         },
         {
           "date": "2026-12-26 07:55",
+          "kept": 13,
+          "verified": 1,
+          "rate": 7.7
+        },
+        {
+          "date": "2026-12-26 08:46",
           "kept": 13,
           "verified": 1,
           "rate": 7.7
@@ -1292,6 +1430,12 @@
           "kept": 28,
           "verified": 5,
           "rate": 17.9
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 28,
+          "verified": 13,
+          "rate": 46.4
         }
       ],
       "zero_streak": 0,
@@ -1346,6 +1490,12 @@
           "kept": 10,
           "verified": 1,
           "rate": 10.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 14,
+          "verified": 3,
+          "rate": 21.4
         }
       ],
       "zero_streak": 0,
@@ -1400,6 +1550,12 @@
           "kept": 73,
           "verified": 1,
           "rate": 1.4
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 73,
+          "verified": 1,
+          "rate": 1.4
         }
       ],
       "zero_streak": 0,
@@ -1412,9 +1568,15 @@
           "kept": 385,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 400,
+          "verified": 1,
+          "rate": 0.2
         }
       ],
-      "zero_streak": 1,
+      "zero_streak": 0,
       "demoted": false
     },
     "ches2010": {
@@ -1424,9 +1586,15 @@
           "kept": 20,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 20,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 1,
+      "zero_streak": 2,
       "demoted": false
     },
     "kooker": {
@@ -1436,9 +1604,15 @@
           "kept": 2,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 0,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 1,
+      "zero_streak": 2,
       "demoted": false
     },
     "looomix": {
@@ -1448,6 +1622,12 @@
           "kept": 137,
           "verified": 77,
           "rate": 56.2
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 139,
+          "verified": 77,
+          "rate": 55.4
         }
       ],
       "zero_streak": 0,
@@ -1460,6 +1640,12 @@
           "kept": 69,
           "verified": 18,
           "rate": 26.1
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 110,
+          "verified": 16,
+          "rate": 14.5
         }
       ],
       "zero_streak": 0,
@@ -1469,6 +1655,12 @@
       "recent": [
         {
           "date": "2026-12-26 07:55",
+          "kept": 4,
+          "verified": 3,
+          "rate": 75.0
+        },
+        {
+          "date": "2026-12-26 08:46",
           "kept": 4,
           "verified": 3,
           "rate": 75.0
@@ -1484,9 +1676,15 @@
           "kept": 2,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 3,
+          "verified": 1,
+          "rate": 33.3
         }
       ],
-      "zero_streak": 1,
+      "zero_streak": 0,
       "demoted": false
     },
     "awesomevpn": {
@@ -1496,6 +1694,12 @@
           "kept": 18,
           "verified": 9,
           "rate": 50.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 15,
+          "verified": 10,
+          "rate": 66.7
         }
       ],
       "zero_streak": 0,
@@ -1508,9 +1712,15 @@
           "kept": 300,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 300,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 1,
+      "zero_streak": 2,
       "demoted": false
     },
     "au1rxx_us": {
@@ -1520,6 +1730,12 @@
           "kept": 300,
           "verified": 74,
           "rate": 24.7
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 300,
+          "verified": 45,
+          "rate": 15.0
         }
       ],
       "zero_streak": 0,
@@ -1532,9 +1748,15 @@
           "kept": 250,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 250,
+          "verified": 18,
+          "rate": 7.2
         }
       ],
-      "zero_streak": 1,
+      "zero_streak": 0,
       "demoted": false
     },
     "au1rxx_ca": {
@@ -1544,6 +1766,12 @@
           "kept": 97,
           "verified": 65,
           "rate": 67.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 95,
+          "verified": 67,
+          "rate": 70.5
         }
       ],
       "zero_streak": 0,
@@ -1556,15 +1784,27 @@
           "kept": 10,
           "verified": 1,
           "rate": 10.0
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 9,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 0,
+      "zero_streak": 1,
       "demoted": false
     },
     "dabao": {
       "recent": [
         {
           "date": "2026-12-26 07:55",
+          "kept": 11,
+          "verified": 1,
+          "rate": 9.1
+        },
+        {
+          "date": "2026-12-26 08:46",
           "kept": 11,
           "verified": 1,
           "rate": 9.1
@@ -1580,6 +1820,12 @@
           "kept": 7,
           "verified": 6,
           "rate": 85.7
+        },
+        {
+          "date": "2026-12-26 08:46",
+          "kept": 7,
+          "verified": 4,
+          "rate": 57.1
         }
       ],
       "zero_streak": 0,
