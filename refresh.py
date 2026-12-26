@@ -118,6 +118,14 @@ SOURCES = {
     "shaoyouvip":  "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/all.yaml",
     "awesomevpn":  "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml",
     "dongchengjie":"https://raw.githubusercontent.com/dongchengjie/airport/refs/heads/main/subs/merged/tested_within.yaml",
+    # 2026-12-26 四国扩源（US/CA/UK/AU 实拉：au1rxx 分国 US净增587/GB+300/CA+118/AU+16，
+    # dabao 四国净增64，haiwanai 四国38；存活由本脚本测活过滤）：
+    "au1rxx_us":   "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-US.yaml",
+    "au1rxx_gb":   "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/GB/clash-0001.yaml",
+    "au1rxx_ca":   "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/CA/clash-0001.yaml",
+    "au1rxx_au":   "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/AU/clash-0001.yaml",
+    "dabao":       "https://raw.githubusercontent.com/DaBao-Lee/V2RayN-NodeShare/main/base64",
+    "haiwanai":    "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
@@ -129,6 +137,8 @@ QUOTA = {
     "jostar": 400, "ches2010": 300, "kooker": 150,
     "looomix": 200, "rekt0ro": 120, "sunmiao4458": 120, "shaoyouvip": 100,
     "awesomevpn": 80, "dongchengjie": 300,
+    "au1rxx_us": 300, "au1rxx_gb": 250, "au1rxx_ca": 150, "au1rxx_au": 60,
+    "dabao": 150, "haiwanai": 100,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
