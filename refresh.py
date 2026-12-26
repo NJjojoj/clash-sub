@@ -126,6 +126,16 @@ SOURCES = {
     "au1rxx_au":   "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/AU/clash-0001.yaml",
     "dabao":       "https://raw.githubusercontent.com/DaBao-Lee/V2RayN-NodeShare/main/base64",
     "haiwanai":    "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml",
+    # 2026-12-26 加急扩源（本机经 7898 实测 200 + 与 clash-verified.yaml 按名去重净增）：
+    #   zixf=chenzhihan1751-cyber/node-sub-zixf base64：1460 节点 / US 名 84 / 净增 1046（US 净增 84）；
+    #   elvisl8=elvisl8/sub-collector merged-clash.yaml：200 节点 / US 名 43 / 净增 200（US 净增 43）；
+    #   v2raydog=v2raydog-node/free-nodes clash.yaml：11 节点 / US 2 / 净增 11；
+    #   xyfqzy=xyfqzy/free-nodes base64：12 节点 / 净增 6（US 0）；
+    #   zixf 量大 US 占比一般，配额压到 300；elvisl8 200 全收；小源各给 50。
+    "zixf":        "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/base64.txt",
+    "elvisl8":     "https://raw.githubusercontent.com/elvisl8/sub-collector/main/out/merged-clash.yaml",
+    "v2raydog":    "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/clash.yaml",
+    "xyfqzy":      "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/docs/subscriptions/base64.txt",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
@@ -139,6 +149,7 @@ QUOTA = {
     "awesomevpn": 80, "dongchengjie": 300,
     "au1rxx_us": 300, "au1rxx_gb": 250, "au1rxx_ca": 150, "au1rxx_au": 60,
     "dabao": 150, "haiwanai": 100,
+    "zixf": 300, "elvisl8": 200, "v2raydog": 50, "xyfqzy": 50,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
