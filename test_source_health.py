@@ -102,6 +102,12 @@ for _k, _q in (("ruk1ng", 400), ("barabama_cfmem", 100), ("ssrsub", 300),
                ("sakha_clash", 600), ("chengaopan_us", 150)):
     check(f"{_k} 已入源表（配额 {_q}）", _k in refresh.SOURCES and q[_k] == _q)
 
+# 10) 2026-12-28 全池补源（HK/TW 优先 + JP/SG/DE/GB/CA/NL/FR/KR/AU）
+for _k, _q in (("au_hk_c", 200), ("au_tw_c", 100), ("vpntop", 300), ("metafetch", 300),
+               ("sharedaily", 300), ("freeharbor", 100), ("nilvox", 400), ("freehub", 250),
+               ("crawler", 300), ("zhiweide", 300), ("awwy1222", 71)):
+    check(f"{_k} 已入源表（配额 {_q}）", _k in refresh.SOURCES and q[_k] == _q)
+
 n_bad = sum(1 for _, ok in PASS if not ok)
 print(f"\n{len(PASS) - n_bad}/{len(PASS)} OK")
 sys.exit(1 if n_bad else 0)
