@@ -141,6 +141,19 @@ SOURCES = {
     #   与现有聚合去重净增 2637（US 净增 1837）；本机测活 44 个真 US 出口存活（Los Angeles/San Jose），
     #   是这轮候选里唯一有本地 US 存活的源（其余 US 源本机测活 0 存活，未收）。
     "cbusifabcap_meta": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/sub/ClashMeta.yml",
+    # 2026-12-27 第三轮补 US 源（本机 mihomo 测活，重点找含本地存活 US hysteria 的源）：
+    #   ruk1ng=Ruk1ng001/freeSub clash.yaml：276 净增 / US 名 93 / US hysteria 33；本机 17 个 US 存活（8 个新端点）
+    #   barabama_cfmem=Barabama/FreeNodes nodes/cfmem.yaml：30 净增 / US 名 22 / US hysteria 18；本机 17 个 US 存活（5 个新端点）
+    #   ssrsub=ssrsub/ssr clash.yaml：236 净增 / US 名 63 / US hysteria 15；本机 3 个 US 存活（2 个新端点）
+    #   sakha_clash=sakha1370/OpenRay output/converted/all_valid_proxies_clash_config.yaml：
+    #     4818 净增 / US 名 1069 / US hysteria 24；本机 8 个 US 存活（6 个新端点）
+    #   chengaopan_us=chengaopan/AutoMergePublicNodes snippets/nodes_US.meta.yml：
+    #     101 净增 / US 名 24 / US hysteria 12；本机 11 个 US 存活（当前与已有源重合，留作轮换）
+    "ruk1ng":      "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml",
+    "barabama_cfmem": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.yaml",
+    "ssrsub":      "https://raw.githubusercontent.com/ssrsub/ssr/master/clash.yaml",
+    "sakha_clash": "https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/converted/all_valid_proxies_clash_config.yaml",
+    "chengaopan_us": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_US.meta.yml",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
@@ -156,6 +169,7 @@ QUOTA = {
     "dabao": 150, "haiwanai": 100,
     "zixf": 300, "elvisl8": 200, "v2raydog": 50, "xyfqzy": 50,
     "cbusifabcap_meta": 1000,
+    "ruk1ng": 400, "barabama_cfmem": 100, "ssrsub": 300, "sakha_clash": 600, "chengaopan_us": 150,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
