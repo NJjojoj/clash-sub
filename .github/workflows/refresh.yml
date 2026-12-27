@@ -74,7 +74,10 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "auto refresh $(date -u '+%Y-%m-%d %H:%M UTC')"
-            # 并发跑的两轮会撞车（后提交的 push 被 reject）：先 rebase 到远端最新再推，仍失败重试一次
-            git pull --rebase -q origin main || true
-            git push || (sleep 15 && git pull --rebase -q origin main && git push)
+            # 并发跑的两轮会撞车（后提交的 push 被 reject）：先合并远端最新再推，仍失败重试一次。
+            # 1) mihomo -t 校验会在仓库目录改动 geoip.metadb 等文件，合并前先清掉未暂存改动；
+            # 2) sg-tcp-check 也会改 clash-verified.yaml，用 -X ours 让本轮新生成的订阅优先。
+            git checkout -- . 2>/dev/null || true
+            git pull --no-rebase -X ours -q origin main || true
+            git push || (sleep 15 && git checkout -- . 2>/dev/null || true; git pull --no-rebase -X ours -q origin main && git push)
           fi

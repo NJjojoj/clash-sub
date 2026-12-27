@@ -199,6 +199,25 @@ SOURCES = {
     "crawler":     "https://raw.githubusercontent.com/Berlinye555/vpn-node-crawler/main/output/clash.yaml",
     "zhiweide":    "https://raw.githubusercontent.com/zhiweide/clash-nodes/main/clash.yaml",
     "awwy1222":    "https://raw.githubusercontent.com/awwy1222/node-checker-sub/main/sub.yaml",
+    # 2026-12-28 二轮补源（HK/TW 优先 + 全池；本机经 7898 实测拉取 + mihomo 逐条测活）：
+    #   clashnodefree=clashnodefree.com/sub/clash.yml：4222 节点 / US 1362 GB 214 DE 210 SG 188 NL 131 JP 118 HK 117 TW 50
+    #   leidahub=leidahub.top/clash.yaml：500 节点 / US 348 JP 52 SG 51 HK 25
+    #   sun9426=sun9426.github.io subscribe/Clash.yaml：449 节点 / US 362 HK 34 JP 26
+    #   psu_hk=passionsu-su/free-nodes region/clash/hk.yaml：5 节点 / 本地 HK 存活 1（867ms）
+    #   au_hk_byc=Au1rxx output/by-country/clash-HK.yaml：64 节点（源标签 HK）
+    #   au_tw_byc=Au1rxx output/by-country/clash-TW.yaml：8 节点（源标签 TW）
+    #   clashfree=clashfree.cc/sub/clash.yaml：60 节点 / SG 25 DE 22 HK 4 JP 4
+    #   kris_hk=krisxu23 output/by-country/clash-HK.yaml：2 节点
+    #   kris_tw_byc=krisxu23 output/by-country/clash-TW.yaml：1 节点
+    "clashnodefree": "https://clashnodefree.com/sub/clash.yml",
+    "leidahub":    "https://leidahub.top/clash.yaml",
+    "sun9426":     "https://raw.githubusercontent.com/sun9426/sun9426.github.io/main/subscribe/Clash.yaml",
+    "psu_hk":      "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/hk.yaml",
+    "au_hk_byc":   "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-HK.yaml",
+    "au_tw_byc":   "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-TW.yaml",
+    "clashfree":   "https://clashfree.cc/sub/clash.yaml",
+    "kris_hk":     "https://raw.githubusercontent.com/krisxu23/FreeProxy-sub/main/output/by-country/clash-HK.yaml",
+    "kris_tw_byc": "https://raw.githubusercontent.com/krisxu23/FreeProxy-sub/main/output/by-country/clash-TW.yaml",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
@@ -221,6 +240,8 @@ QUOTA = {
     "au_hk_c": 200, "au_tw_c": 100, "vpntop": 300, "metafetch": 300,
     "sharedaily": 300, "freeharbor": 100, "nilvox": 400, "freehub": 250,
     "crawler": 300, "zhiweide": 300, "awwy1222": 71,
+    "clashnodefree": 500, "leidahub": 300, "sun9426": 300, "psu_hk": 50,
+    "au_hk_byc": 100, "au_tw_byc": 50, "clashfree": 100, "kris_hk": 50, "kris_tw_byc": 50,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
@@ -237,6 +258,22 @@ US_NAME_RE = re.compile(
 
 def is_us_name(name):
     return bool(US_NAME_RE.search(str(name or "")))
+
+# HK/TW 节点名识别：地区预留、配额豁免与保送共用
+HKTW_NAME_RE = re.compile(r"🇭🇰|香港|Hong\s*Kong|\bHK\b|🇹🇼|台湾|台灣|Taiwan|Taipei|\bTW\b", re.I)
+# 地区专用源标签（au_hk_c / au_tw_c / kris_hk / psu_hk ...）的节点名常常不带地区标记
+# （vless-1943482601 之类），按源标签补地区，否则这些源整源都进不了地区预留与保送。
+SRC_REGION_TOKENS = {"hk": "HK", "tw": "TW", "jp": "JP", "sg": "SG", "kr": "KR",
+                     "de": "DE", "fr": "FR", "gb": "GB", "ca": "CA", "nl": "NL",
+                     "au": "AU", "in": "IN"}
+# 每个源最多额外保留的 HK/TW 节点数（不受 QUOTA 截断，2026-12-28 加）
+HK_TW_CAP = 200
+
+
+def src_region(src):
+    hits = [SRC_REGION_TOKENS[t] for t in re.split(r"[_-]", str(src or "").lower())
+            if t in SRC_REGION_TOKENS]
+    return hits[-1] if hits else None
 
 # ---------- 单源健康度（A2）：每源存活率历史 + 连续 0 存活自动降权 ----------
 # 每轮刷新把「每源 去重保留/复验存活/存活率」追加进 source-history.json（随仓库提交，
@@ -814,20 +851,31 @@ def main():
         ps = parse_proxies(raw)
         cap = effective_quota(k, demoted)
         kept = 0
+        hktw_kept = 0
         bucket = []
-        for p in ps[:4000]:  # 候选上限；实际入池受 QUOTA 约束
+        src_reg = src_region(k)
+        for idx, p in enumerate(ps):
+            # 候选上限 4000；但 HK/TW 节点不受上限与配额截断（大源里排在后面的地区节点
+            # 会被 ps[:4000] 和 QUOTA 切掉：nilvox 的 TW 存活节点在 6767 位，2026-12-28 加）
+            is_hktw = src_reg in ("HK", "TW") or bool(HKTW_NAME_RE.search(str(p.get("name", ""))))
+            if idx >= 4000 and not is_hktw:
+                continue
             p = clean(p)
             if not p:
                 continue
             key = (str(p.get("type")), str(p.get("server")), str(p.get("port")), str(p.get("uuid", "") or p.get("password", "")))
             if key in seen:
                 continue
+            if kept >= cap and (not is_hktw or hktw_kept >= HK_TW_CAP):
+                continue
             seen.add(key)
             orig_names[f"{k}-{kept:04d}"] = str(p.get("name", ""))
             src_of[f"{k}-{kept:04d}"] = k
             p["name"] = f"{k}-{kept:04d}"
             bucket.append(p); kept += 1
-            if kept >= cap:
+            if is_hktw:
+                hktw_kept += 1
+            if kept >= cap + HK_TW_CAP:
                 break
         by_src[k] = bucket
         stat[k] = kept
@@ -867,13 +915,14 @@ def main():
     # 几乎全死、只有 US 活着，补源后地区节点仍被截在取样之外）。这里按地区各预留 REGION_POOL
     # 个名额，跨源等距抽样，保证地区节点能进测活；剩余名额再走原来的按源轮询。
     REGION_POOL = 60
-    REGION_PATS = (("🇸🇬", "新加坡", "singapore"), ("🇯🇵", "日本", "japan"), ("🇭🇰", "香港", "hong kong"),
-                   ("🇹🇼", "台湾", "台灣", "taiwan"), ("🇰🇷", "韩国", "韓國", "korea"),
-                   ("🇬🇧", "英国", "英國", "united kingdom"), ("🇩🇪", "德国", "德國", "germany"),
-                   ("🇫🇷", "法国", "法國", "france"), ("🇳🇱", "荷兰", "荷蘭", "netherlands"),
-                   ("🇨🇦", "加拿大", "canada"), ("🇦🇺", "澳大利亚", "澳洲", "australia"),
-                   ("🇮🇳", "印度", "india"))
-    for hints in REGION_PATS:
+    REGION_POOL_HKTW = 150
+    REGION_PATS = (("SG", ("🇸🇬", "新加坡", "singapore")), ("JP", ("🇯🇵", "日本", "japan")),
+                   ("HK", ("🇭🇰", "香港", "hong kong")), ("TW", ("🇹🇼", "台湾", "台灣", "taiwan")),
+                   ("KR", ("🇰🇷", "韩国", "韓國", "korea")), ("GB", ("🇬🇧", "英国", "英國", "united kingdom")),
+                   ("DE", ("🇩🇪", "德国", "德國", "germany")), ("FR", ("🇫🇷", "法国", "法國", "france")),
+                   ("NL", ("🇳🇱", "荷兰", "荷蘭", "netherlands")), ("CA", ("🇨🇦", "加拿大", "canada")),
+                   ("AU", ("🇦🇺", "澳大利亚", "澳洲", "australia")), ("IN", ("🇮🇳", "印度", "india")))
+    for code, hints in REGION_PATS:
         if len(allp) >= POOL:
             break
         cand = []
@@ -882,11 +931,11 @@ def main():
                 if p["name"] in picked:
                     continue
                 low = orig_names.get(p["name"], p["name"]).lower()
-                if any(h in low for h in hints):
+                if any(h in low for h in hints) or src_region(src_of.get(p["name"], "")) == code:
                     cand.append(p)
         if not cand:
             continue
-        k = min(len(cand), REGION_POOL)
+        k = min(len(cand), REGION_POOL_HKTW if code in ("HK", "TW") else REGION_POOL)
         step = len(cand) / k
         sel = [cand[int(i * step)] for i in range(k)]
         for p in sel:
@@ -1098,14 +1147,19 @@ def main():
                                ("TW", r"🇹🇼|台湾|台灣|Taiwan|Taipei|\bTW\b", 200)):
             rx = re.compile(pat, re.I)
             got_n = 0
-            for p in allp:
-                if p["name"] in verified_names:
-                    continue
-                if rx.search(orig_names.get(p["name"], p["name"])):
-                    region_extra.append((code, p["name"]))
-                    got_n += 1
-                    if got_n >= cap:
-                        break
+            # 2026-12-28：保送范围从探测池 allp 扩到全部源桶（按源优先级顺序），
+            # 否则被 REGION_POOL 等距抽样漏掉的存活节点（如 nilvox 的 tw4.mtf.llc）进不了产物。
+            for b in by_src.values():
+                for p in b:
+                    if p["name"] in verified_names:
+                        continue
+                    if rx.search(orig_names.get(p["name"], p["name"])) or src_region(src_of.get(p["name"], "")) == code:
+                        region_extra.append((code, p["name"]))
+                        got_n += 1
+                        if got_n >= cap:
+                            break
+                if got_n >= cap:
+                    break
         print(f"    HK/TW 保送 {len(region_extra)} 个（Actions 复验不到，由本机测活）")
         if not verified:
             print("❌ 复验全挂，稍后重试"); return
@@ -1132,7 +1186,7 @@ def main():
             "FR": "🇫🇷", "JP": "🇯🇵", "GB": "🇬🇧", "RO": "🇷🇴", "PL": "🇵🇱", "SG": "🇸🇬", "KR": "🇰🇷",
             "RU": "🇷🇺", "TR": "🇹🇷", "VN": "🇻🇳", "IN": "🇮🇳", "AU": "🇦🇺", "BR": "🇧🇷", "SE": "🇸🇪",
             "FI": "🇫🇮", "CH": "🇨🇭", "AT": "🇦🇹", "ES": "🇪🇸", "NO": "🇳🇴", "DK": "🇩🇰", "IE": "🇮🇪"}
-    by_name = {p["name"]: p for p in allp}
+    by_name = {p["name"]: p for b in by_src.values() for p in b}
     out = []
     cc_names = {}
     for i, v in enumerate(verified, 1):
