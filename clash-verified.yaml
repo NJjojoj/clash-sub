@@ -1145,15 +1145,6 @@
   'skip-cert-verify': false
   'network': 'tcp'
   'udp': true
-- 'name': '🇺🇸 US Manassas 19ms #121'
-  'password': 'b652305a-0c63-4527-8cb3-0ea582076124'
-  'port': 2443
-  'server': '209.50.228.248'
-  'skip-cert-verify': true
-  'sni': 'ma2.freeguard.org'
-  'type': 'hysteria2'
-  'up': 50
-  'down': 100
 - 'cipher': 'aes-256-gcm'
   'name': '🇺🇸 US NewYork 19ms #122'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
@@ -1991,14 +1982,6 @@
   'cipher': 'aes-256-gcm'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
   'udp': true
-- 'name': '🇺🇸 US Reston 22ms #207'
-  'server': '51.81.87.73'
-  'port': 2443
-  'type': 'hysteria2'
-  'password': 'b652305a-0c63-4527-8cb3-0ea582076124'
-  'sni': 'rs6.freeguard.org'
-  'up': 50
-  'down': 100
 - 'name': '🇺🇸 US Ashburn 22ms #208'
   'type': 'vmess'
   'server': '67.220.95.130'
@@ -6985,25 +6968,6 @@
   'tls': true
   'servername': 'xmfhlpy.com'
   'skip-cert-verify': false
-- 'name': '🇳🇱 NL Amsterdam 254ms #738'
-  'server': '50.7.38.243'
-  'port': 443
-  'type': 'hysteria2'
-  'password': 'd4ca9415f0eac7897472e1e5b86d2e96'
-  'sni': 'promo.betust.net'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇳🇱 NL Amsterdam 258ms #739'
-  'server': '147.45.149.88'
-  'port': 8443
-  'type': 'hysteria2'
-  'password': 'NL2026hy'
-  'sni': 'nl.nobelchat.ru'
-  'obfs': 'salamander'
-  'obfs-password': 'SalamanderNL2026'
-  'up': 50
-  'down': 100
 - 'cipher': 'aes-256-gcm'
   'name': '🇳🇱 NL Amsterdam 260ms #740'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
@@ -7669,29 +7633,6 @@
   'reality-opts':
     'public-key': 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
     'short-id': 'd4b7e8c1a9f2b3e5'
-- 'name': '🇭🇰 HK HongKong 617ms #809'
-  'type': 'hysteria2'
-  'server': '152.32.254.68'
-  'port': 5010
-  'password': 'eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ'
-  'tls': true
-  'servername': '152.32.254.68'
-  'sni': '152.32.254.68'
-  'skip-cert-verify': true
-  'obfs': 'salamander'
-  'obfs-password': '7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9'
-  'up': 50
-  'down': 100
-- 'name': '🇦🇺 AU Sydney 622ms #810'
-  'server': '159.13.55.48'
-  'port': 20000
-  'type': 'hysteria2'
-  'password': 'b42d90fa667942aebc734d60'
-  'sni': 'hy2-au2.whuiy.xyz'
-  'obfs': 'salamander'
-  'obfs-password': 'b42d90fa667942aebc734d60'
-  'up': 50
-  'down': 100
 - 'client-fingerprint': 'random'
   'flow': 'xtls-rprx-vision'
   'name': '🇭🇰 HK HongKong 653ms #811'
@@ -7706,15 +7647,6 @@
   'type': 'vless'
   'udp': true
   'uuid': 'b0f584cf-d5a1-41db-92a5-aa5b22b24bed'
-- 'name': '🇭🇰 HK FoTan 653ms #812'
-  'server': '202.146.222.54'
-  'port': 443
-  'type': 'hysteria2'
-  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-  'sni': 'maps.google.com'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
 - 'name': '🇸🇬 SG Singapore 659ms #813'
   'server': '91.124.168.6'
   'port': 11371
@@ -7954,15 +7886,6 @@
     'public-key': 'LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE'
     'short-id': 'f0b83ca39040cf62'
   'flow': 'xtls-rprx-vision'
-- 'name': '🇭🇰 HK FoTan 746ms #832'
-  'server': 'vpn-hk-004.fastervpn.world'
-  'port': 443
-  'type': 'hysteria2'
-  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-  'sni': 'vpn-hk-004.fastervpn.world'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
 - 'name': '🇭🇰 HK HongKong 747ms #833'
   'network': 'tcp'
   'port': 443
@@ -8079,146 +8002,6 @@
   'sni': ''
   'type': 'trojan'
   'udp': true
-- 'name': '🇺🇸 US UDP 01'
-  'server': '137.175.82.43'
-  'port': 25672
-  'type': 'hysteria'
-  'auth_str': 'dongtaiwang.com'
-  'auth-str': 'dongtaiwang.com'
-  'up': 11
-  'down': 55
-  'protocol': 'udp'
-  'skip-cert-verify': true
-  'alpn':
-  - 'h3'
-  'udp': true
-- 'name': '🇺🇸 US UDP 02'
-  'server': '38.174.184.195'
-  'port': 25674
-  'type': 'hysteria'
-  'auth_str': 'dongtaiwang.com'
-  'auth-str': 'dongtaiwang.com'
-  'up': 20
-  'down': 20
-  'protocol': 'udp'
-  'skip-cert-verify': true
-  'alpn':
-  - 'h3'
-  'udp': true
-- 'name': '🇺🇸 US UDP 03'
-  'server': '137.175.82.41'
-  'port': 25674
-  'type': 'hysteria'
-  'auth_str': 'dongtaiwang.com'
-  'auth-str': 'dongtaiwang.com'
-  'up': 20
-  'down': 20
-  'protocol': 'udp'
-  'skip-cert-verify': true
-  'alpn':
-  - 'h3'
-  'udp': true
-- 'name': '🇺🇸 US UDP 04'
-  'server': '137.175.82.41'
-  'port': 45678
-  'type': 'hysteria'
-  'auth_str': 'dongtaiwang.com'
-  'auth-str': 'dongtaiwang.com'
-  'up': 11
-  'down': 55
-  'protocol': 'udp'
-  'skip-cert-verify': true
-  'alpn':
-  - 'h3'
-  'udp': true
-- 'name': '🇺🇸 US UDP 05'
-  'server': '38.174.184.194'
-  'port': 20022
-  'type': 'hysteria'
-  'auth_str': 'dongtaiwang.com'
-  'auth-str': 'dongtaiwang.com'
-  'up': 20
-  'down': 20
-  'protocol': 'udp'
-  'skip-cert-verify': true
-  'alpn':
-  - 'h3'
-  'udp': true
-- 'name': '🇺🇸 US UDP 06'
-  'server': '137.175.82.44'
-  'port': 25673
-  'type': 'hysteria'
-  'auth_str': 'dongtaiwang.com'
-  'auth-str': 'dongtaiwang.com'
-  'up': 11
-  'down': 55
-  'protocol': 'udp'
-  'skip-cert-verify': true
-  'alpn':
-  - 'h3'
-  'udp': true
-- 'name': '🇺🇸 US UDP 07'
-  'server': '137.175.82.41'
-  'port': 25673
-  'type': 'hysteria'
-  'auth_str': 'dongtaiwang.com'
-  'auth-str': 'dongtaiwang.com'
-  'up': 10
-  'down': 50
-  'protocol': 'udp'
-  'skip-cert-verify': true
-  'alpn':
-  - 'h3'
-  'udp': true
-- 'name': '🇺🇸 US UDP 08'
-  'server': '38.6.222.131'
-  'port': 11008
-  'type': 'hysteria'
-  'auth_str': 'dongtaiwang.com'
-  'auth-str': 'dongtaiwang.com'
-  'up': 11
-  'down': 55
-  'protocol': 'udp'
-  'skip-cert-verify': true
-  'alpn':
-  - 'h3'
-  'udp': true
-- 'name': '🇺🇸 US UDP 09'
-  'server': '137.175.82.41'
-  'port': 25671
-  'type': 'hysteria'
-  'auth_str': 'dongtaiwang.com'
-  'auth-str': 'dongtaiwang.com'
-  'up': 11
-  'down': 55
-  'protocol': 'udp'
-  'skip-cert-verify': true
-  'alpn':
-  - 'h3'
-  'udp': true
-- 'name': '🇺🇸 US UDP 10'
-  'server': '137.175.82.43'
-  'port': 20022
-  'type': 'hysteria'
-  'auth_str': 'dongtaiwang.com'
-  'auth-str': 'dongtaiwang.com'
-  'up': 20
-  'down': 20
-  'protocol': 'udp'
-  'skip-cert-verify': true
-  'alpn':
-  - 'h3'
-  'udp': true
-- 'name': '🇺🇸 US UDP 11'
-  'password': 'qQe1z5kU8kN6SlKnDt9Ru3Qp'
-  'port': 443
-  'server': '54.213.89.22'
-  'skip-cert-verify': true
-  'sni': 'vk.com'
-  'tls': false
-  'type': 'hysteria2'
-  'up': 50
-  'down': 100
 - 'alpn':
   - 'h3'
   'auth-str': 'dongtaiwang.com'
@@ -8271,73 +8054,6 @@
   'type': 'hysteria2'
   'password': 'a1af96a453698e684a4837a5112cb1b2'
   'sni': 'www.bing.com'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 17'
-  'server': '23.82.99.162'
-  'port': 2443
-  'type': 'hysteria2'
-  'password': 'b652305a-0c63-4527-8cb3-0ea582076124'
-  'sni': 'dal3.freeguard.org'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 18'
-  'server': '155.248.209.237'
-  'port': 33333
-  'type': 'hysteria2'
-  'password': 'bce6c821-200d-421f-bf3d-7159e5246ea0'
-  'sni': '155.248.209.237'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 19'
-  'server': 'hy2.123266.xyz'
-  'port': 33333
-  'type': 'hysteria2'
-  'password': 'bce6c821-200d-421f-bf3d-7159e5246ea0'
-  'sni': 'hy2.123266.xyz'
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 20'
-  'server': '142.249.37.90'
-  'port': 44356
-  'type': 'hysteria2'
-  'password': 'dongtaiwang.com'
-  'sni': 'hy2.561891.xyz'
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 21'
-  'server': '198.247.124.187'
-  'port': 23456
-  'type': 'hysteria2'
-  'password': 'dongtaiwang.com'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 22'
-  'server': 'hy2.561891.xyz'
-  'port': 44356
-  'type': 'hysteria2'
-  'password': 'dongtaiwang.com'
-  'sni': 'hy2.561891.xyz'
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 23'
-  'server': '3.16.50.88'
-  'port': 443
-  'type': 'hysteria2'
-  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-  'sni': 'vpn-us-004.fastervpn.world'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 24'
-  'server': '159.223.157.129'
-  'port': 8443
-  'type': 'hysteria2'
-  'password': 'suAmQS9LlInNq4Wumh-FUF4GGlpgmG_g'
   'skip-cert-verify': true
   'up': 50
   'down': 100
@@ -8700,83 +8416,6 @@
   'up': '11'
   'x-toolall-mihomo': true
   'udp': true
-- 'name': '🇺🇸 US UDP 52'
-  'type': 'hysteria2'
-  'server': '128.254.186.38'
-  'port': 13337
-  'password': '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-  'tls': true
-  'servername': '128.254.186.38'
-  'sni': '128.254.186.38'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 53'
-  'type': 'hysteria2'
-  'server': '128.254.186.213'
-  'port': 13337
-  'password': '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-  'tls': true
-  'servername': 'off'
-  'sni': 'off'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 54'
-  'type': 'hysteria2'
-  'server': '128.254.186.163'
-  'port': 13337
-  'password': '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-  'tls': true
-  'servername': 'off'
-  'sni': 'off'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 55'
-  'type': 'hysteria'
-  'server': '137.175.82.44'
-  'port': 20022
-  'auth-str': 'dongtaiwang.com'
-  'up': '11'
-  'down': '55'
-  'tls': true
-  'servername': 'bing.com'
-  'sni': 'bing.com'
-  'skip-cert-verify': true
-  'alpn':
-  - 'h3'
-- 'name': '🇺🇸 US UDP 56'
-  'type': 'hysteria2'
-  'server': '47.89.232.46'
-  'port': 8443
-  'password': '4afd4e1b1b0edd429b10d800a1cf64a7'
-  'tls': true
-  'servername': '47.89.232.46,us'
-  'sni': '47.89.232.46,us'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 57'
-  'type': 'hysteria2'
-  'server': '108.181.9.242'
-  'port': 51768
-  'password': '2c366360-0333-4738-9423-6d5b378e3594'
-  'skip-cert-verify': true
-  'udp': true
-  'sni': 'iosapps.itunes.apple.com'
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 58'
-  'type': 'hysteria2'
-  'server': '108.181.17.92'
-  'port': 51993
-  'password': '2c366360-0333-4738-9423-6d5b378e3594'
-  'skip-cert-verify': true
-  'udp': true
-  'sni': 'api.push.apple.com'
-  'up': 50
-  'down': 100
 - 'name': '🇺🇸 US UDP 59'
   'type': 'hysteria2'
   'server': '66.94.121.46'
@@ -8823,15 +8462,6 @@
   'client-fingerprint': 'chrome'
   'network': 'tcp'
   'udp': true
-- 'name': '🇭🇰 HK 保送 03'
-  'server': 'ibsdsf.df6h451rh.xin'
-  'port': 443
-  'type': 'anytls'
-  'password': '2902c46c8493'
-  'client-fingerprint': 'chrome'
-  'udp': true
-  'sni': 'docs.microsoft.com'
-  'skip-cert-verify': true
 - 'name': '🇭🇰 HK 保送 04'
   'server': '191.223.39.79'
   'port': 443
@@ -8848,15 +8478,6 @@
   'client-fingerprint': 'chrome'
   'network': 'tcp'
   'udp': true
-- 'name': '🇭🇰 HK 保送 05'
-  'server': '5641sdds.df6h451rh.xin'
-  'port': 443
-  'type': 'anytls'
-  'password': '0324fbc29561'
-  'client-fingerprint': 'chrome'
-  'udp': true
-  'sni': 'images.ctfassets.net'
-  'skip-cert-verify': true
 - 'name': '🇭🇰 HK 保送 06'
   'server': 'hk01.nube.mirrorspeed.com'
   'port': 443
@@ -8985,20 +8606,6 @@
   'servername': 'hk.catxstar.com'
   'sni': 'hk.catxstar.com'
   'skip-cert-verify': false
-- 'name': '🇭🇰 HK 保送 16'
-  'server': 'wz8j2304e.szf-797q4z0thq1j-node.552213.xyz'
-  'port': 34105
-  'type': 'vless'
-  'uuid': 'a7c5d30b-ce9b-4e34-b5cb-66f8308790ef'
-  'tls': true
-  'flow': 'xtls-rprx-vision'
-  'reality-opts':
-    'public-key': 'o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg'
-    'short-id': 'c6c33208'
-  'servername': 'makona.is'
-  'client-fingerprint': 'chrome'
-  'network': 'tcp'
-  'udp': true
 - 'name': '🇭🇰 HK 保送 17'
   'type': 'vless'
   'server': '47.242.116.137'
@@ -9041,20 +8648,6 @@
   'reality-opts':
     'public-key': '7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw'
     'short-id': '0b33dbeefa773325'
-- 'name': '🇭🇰 HK 保送 20'
-  'type': 'vless'
-  'server': '155.212.185.162'
-  'port': 19452
-  'uuid': 'c7e6ab00-89dd-48b5-acf0-759eb3ade519'
-  'flow': 'xtls-rprx-vision'
-  'tls': true
-  'servername': '155.212.185.162'
-  'sni': '155.212.185.162'
-  'skip-cert-verify': false
-  'client-fingerprint': 'firefox'
-  'reality-opts':
-    'public-key': 'PrSnUOm8z4-atpONH3s55K4dXfwCIIeQWfnXBYmcPgw'
-    'short-id': '01aab7b64049fae9'
 - 'name': '🇭🇰 HK 保送 21'
   'type': 'vmess'
   'server': 'dog-hk.kunlun01dns.com'
@@ -9090,13 +8683,6 @@
     'path': '/tyxyws'
     'headers':
       'Host': 'jp3.yohototo.top'
-- 'name': '🇭🇰 HK 保送 24'
-  'server': 'hk02.subsieve.top'
-  'port': 16890
-  'type': 'ss'
-  'cipher': 'aes-128-gcm'
-  'password': '24adb71f-6a70-4636-b2b8-69319921d6eb'
-  'udp': true
 - 'name': '🇭🇰 HK 保送 25'
   'type': 'vless'
   'server': '103.143.81.178'
@@ -9132,17 +8718,6 @@
   'alterId': 0
   'cipher': 'auto'
   'udp': true
-- 'name': '🇭🇰 HK 保送 28'
-  'type': 'vmess'
-  'server': '47.76.35.246'
-  'port': 24101
-  'uuid': '2fbf5c4d-4748-4064-d02e-af9e5c6be060'
-  'alterId': 0
-  'cipher': 'auto'
-  'network': 'ws'
-  'tls': false
-  'ws-opts':
-    'path': '/'
 - 'alterId': 0
   'cipher': 'auto'
   'name': '🇭🇰 HK 保送 29'
@@ -9229,159 +8804,6 @@
   'udp': true
   'uuid': 'fff26993-98ad-4e0c-bcbb-9d1051fb093a'
   'servername': 'www.apple.com'
-- 'name': '🇭🇰 HK 保送 35'
-  'type': 'vmess'
-  'server': 'u2frxj0g13vdi0wo.v.3dns.vip'
-  'port': 443
-  'uuid': 'f23bb427c1f94373876c2f43e9f790f3'
-  'alterId': 0
-  'cipher': 'auto'
-  'tls': true
-  'skip-cert-verify': true
-  'network': 'ws'
-  'ws-opts':
-    'path': '/ws-vmess'
-    'headers':
-      'Host': 'U2FRxj0G13vDI0Wo.v.3dns.vip'
-  'udp': true
-- 'name': '🇭🇰 HK 保送 36'
-  'type': 'hysteria2'
-  'server': '202.146.222.174'
-  'port': 443
-  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-  'skip-cert-verify': true
-  'sni': 'https://t.me/WangCai2🇨🇳'
-  'tfo': false
-  'up': 50
-  'down': 100
-- 'name': '🇭🇰 HK 保送 37'
-  'type': 'trojan'
-  'server': '54.46.109.132'
-  'port': 20744
-  'network': 'tcp'
-  'password': 'BxceQaOe'
-  'skip-cert-verify': true
-  'sni': 't.me/ripaojiedian'
-- 'name': '🇭🇰 HK 保送 38'
-  'type': 'http'
-  'server': '47.238.199.39'
-  'port': 36735
-  'password': 'VCYBW8pH4z'
-  'tls': false
-  'username': '2XPTvGKBjj'
-- 'name': '🇭🇰 HK 保送 39'
-  'type': 'vless'
-  'server': '64.49.45.57'
-  'port': 15540
-  'client-fingerprint': 'firefox'
-  'encryption': 'none'
-  'flow': 'xtls-rprx-vision'
-  'network': 'tcp'
-  'packet-encoding': 'xudp'
-  'reality-opts':
-    '_spider-x': '/'
-    'public-key': 'Yg0SBHkbrgAxsRKnsNXn4SStVURNYMiPor2oMSRTblA'
-    'short-id': '3a81ee2c998d0e'
-  'servername': 'www.intel.com'
-  'skip-cert-verify': false
-  'tls': true
-  'udp': true
-  'uuid': 'f8e32ccb-7e0b-4966-837a-2a9503bc3d82'
-- 'name': '🇭🇰 HK 保送 40'
-  'type': 'vless'
-  'server': 'vip.bcjdvip.com'
-  'port': 14008
-  'client-fingerprint': 'firefox'
-  'flow': 'xtls-rprx-vision'
-  'network': 'tcp'
-  'packet-encoding': 'xudp'
-  'reality-opts':
-    'public-key': 'WQP0QFc9RlOg7TDAI2i_VNQEtFwB_5kE5AKykeIipm0'
-    'short-id': '8e5d94464f'
-  'servername': 'apple.com'
-  'skip-cert-verify': false
-  'tls': true
-  'udp': true
-  'uuid': '3e06720a-86f0-49b9-8f00-062681e3b385'
-- 'name': '🇭🇰 HK 保送 41'
-  'type': 'vless'
-  'server': 'vip.bcjdvip.com'
-  'port': 14007
-  'client-fingerprint': 'safari'
-  'flow': 'xtls-rprx-vision'
-  'network': 'tcp'
-  'packet-encoding': 'xudp'
-  'reality-opts':
-    'public-key': 'wybFjQzLnkKIaaTEhwp_N9UXU8miqds9U__P971YHlU'
-    'short-id': '1d89ebb78c'
-  'servername': 'apple.com'
-  'skip-cert-verify': false
-  'tls': true
-  'udp': true
-  'uuid': '3e06720a-86f0-49b9-8f00-062681e3b385'
-- 'name': '🇭🇰 HK 保送 42'
-  'type': 'vless'
-  'server': 'vip.bcjdvip.com'
-  'port': 14006
-  'client-fingerprint': 'chrome'
-  'flow': 'xtls-rprx-vision'
-  'network': 'tcp'
-  'packet-encoding': 'xudp'
-  'reality-opts':
-    'public-key': 'XPLe-686APp5RHaiFHZDTJsf1kMo-aMZuKjKeHmdyEM'
-    'short-id': 'ff5ebee2264c'
-  'servername': 'apple.com'
-  'skip-cert-verify': false
-  'tls': true
-  'udp': true
-  'uuid': '3e06720a-86f0-49b9-8f00-062681e3b385'
-- 'name': '🇭🇰 HK 保送 43'
-  'type': 'vless'
-  'server': 'vip.bcjdvip.com'
-  'port': 14010
-  'client-fingerprint': 'edge'
-  'flow': 'xtls-rprx-vision'
-  'network': 'tcp'
-  'packet-encoding': 'xudp'
-  'reality-opts':
-    'public-key': 'PT1gw9B5majPBH2_qST-vymli9f6RlTmvGS2gPtdhF8'
-    'short-id': '1ebaa8ea57a71ffc'
-  'servername': 'apple.com'
-  'skip-cert-verify': false
-  'tls': true
-  'udp': true
-  'uuid': '3e06720a-86f0-49b9-8f00-062681e3b385'
-- 'name': '🇭🇰 HK 保送 44'
-  'type': 'vless'
-  'server': 'vip.bcjdvip.com'
-  'port': 14003
-  'client-fingerprint': 'firefox'
-  'flow': 'xtls-rprx-vision'
-  'network': 'tcp'
-  'reality-opts':
-    'public-key': 'bHHdXJs2NGgY4tDUBwmoLBaKM7y_5sd49geQcdbihz0'
-    'short-id': '80963776'
-  'servername': 'apple.com'
-  'skip-cert-verify': true
-  'tfo': false
-  'tls': true
-  'uuid': '3e06720a-86f0-49b9-8f00-062681e3b385'
-- 'name': '🇭🇰 HK 保送 45'
-  'type': 'vless'
-  'server': 'vip.bcjdvip.com'
-  'port': 14002
-  'client-fingerprint': 'safari'
-  'flow': 'xtls-rprx-vision'
-  'network': 'tcp'
-  'packet-encoding': 'xudp'
-  'reality-opts':
-    'public-key': 'D4eZTpgaPV_2YQa7cbiDMGnZs6NBEU2JkfUroHpvoWs'
-    'short-id': '7cabb05b68f63b'
-  'servername': 'apple.com'
-  'skip-cert-verify': false
-  'tls': true
-  'udp': true
-  'uuid': '3e06720a-86f0-49b9-8f00-062681e3b385'
 - 'name': '🇭🇰 HK 保送 46'
   'type': 'vless'
   'server': '31.77.146.252'
@@ -9399,45 +8821,12 @@
   'tls': true
   'udp': true
   'uuid': '52590634-cfce-4db7-abcc-d075175a3088'
-- 'name': '🇭🇰 HK 保送 47'
-  'server': '191.223.39.194'
-  'port': 443
-  'type': 'vless'
-  'uuid': '9b8257a5-78d3-47af-9aeb-e7c187fead82'
-  'tls': true
-  'tfo': false
-  'flow': 'xtls-rprx-vision'
-  'skip-cert-verify': true
-  'reality-opts':
-    'public-key': 'pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM'
-    'short-id': 'c6b71ca78e0b8edf'
-  'servername': 'www.17173.com'
-  'client-fingerprint': 'chrome'
-  'network': 'tcp'
-  'udp': true
-- 'name': '🇭🇰 HK 保送 48'
-  'type': 'trojan'
-  'server': '54.46.30.217'
-  'port': 53012
-  'network': 'tcp'
-  'password': '230012981ba34c12fec11deca0379005'
-  'skip-cert-verify': true
-  'sni': 'www.nintendogames.net'
 - 'name': '🇭🇰 HK 保送 49'
   'type': 'socks5'
   'server': '47.243.225.10'
   'port': 8888
   'username': '123'
   'password': '123'
-- 'name': '🇭🇰 HK 保送 50'
-  'type': 'vless'
-  'server': '207.174.133.172'
-  'port': 10000
-  'encryption': 'none'
-  'headerType': 'none'
-  'network': 'tcp'
-  'security': 'none'
-  'uuid': 'd26598cf-2cdf-4219-80d0-94646dff160d'
 - 'alterId': '0'
   'cipher': 'auto'
   'name': '🇭🇰 HK 保送 51'
@@ -9454,44 +8843,12 @@
       'Host': '686a7558df571afb1408b0e77ae4f687.mobgslb.tbcache.com'
     'path': '/'
   'xudp': true
-- 'name': '🇭🇰 HK 保送 52'
-  'server': '9rc8oqkne.szf-797q4z0thq1j-node.552213.xyz'
-  'port': 13105
-  'type': 'vless'
-  'uuid': 'a7c5d30b-ce9b-4e34-b5cb-66f8308790ef'
-  'tls': true
-  'flow': 'xtls-rprx-vision'
-  'reality-opts':
-    'public-key': 'o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg'
-    'short-id': 'c6c33208'
-  'servername': 'makona.is'
-  'client-fingerprint': 'chrome'
-  'network': 'tcp'
-  'udp': true
 - 'password': '123'
   'port': 3060
   'server': '8.217.208.190'
   'type': 'socks5'
   'username': '123'
   'name': '🇭🇰 HK 保送 53'
-- 'name': '🇭🇰 HK 保送 54'
-  'type': 'vless'
-  'server': '64.49.46.222'
-  'port': 51008
-  'client-fingerprint': 'firefox'
-  'encryption': 'none'
-  'flow': 'xtls-rprx-vision'
-  'network': 'tcp'
-  'packet-encoding': 'xudp'
-  'reality-opts':
-    '_spider-x': '/'
-    'public-key': 'Uky5TgbjFFB6vRNwV2h0MtFnXAeNuF2PnnjNwm0V3mc'
-    'short-id': '01e2f1822d288f0a'
-  'servername': 'www.amd.com'
-  'skip-cert-verify': false
-  'tls': true
-  'udp': true
-  'uuid': 'a7e9b227-57bb-44b3-ac47-58367a40adf8'
 - 'client-fingerprint': 'chrome'
   'grpc-opts':
     'grpc-mode': 'gun'
@@ -9508,22 +8865,6 @@
   'udp': true
   'uuid': 'F2987FBA-B653-444D-8057-6B6474E448C6'
   'servername': 's0.awsstatic.com'
-- 'name': '🇭🇰 HK 保送 56'
-  'type': 'vless'
-  'server': 'vip.bcjdvip.com'
-  'port': 14001
-  'client-fingerprint': 'safari'
-  'flow': 'xtls-rprx-vision'
-  'network': 'tcp'
-  'packet-encoding': 'xudp'
-  'reality-opts':
-    'public-key': 'Iy9qptuQLY7JphySdvf09hOBj6Ym76Sxj1rIwS4Qmnk'
-    'short-id': '16'
-  'servername': 'apple.com'
-  'skip-cert-verify': false
-  'tls': true
-  'udp': true
-  'uuid': '3e06720a-86f0-49b9-8f00-062681e3b385'
 - 'name': '🇭🇰 HK 保送 57'
   'type': 'http'
   'server': '146.70.9.242'
@@ -9531,22 +8872,6 @@
   'udp': true
   'tls': true
   'skip-cert-verify': true
-- 'name': '🇭🇰 HK 保送 58'
-  'type': 'vless'
-  'server': 'vip.bcjdvip.com'
-  'port': 14009
-  'client-fingerprint': 'safari'
-  'flow': 'xtls-rprx-vision'
-  'network': 'tcp'
-  'packet-encoding': 'xudp'
-  'reality-opts':
-    'public-key': 'CAFHM6x5kO2ofkpEDelcOJlZ4i6Kw4ZlDNIfdV6ptUw'
-    'short-id': '6a1a47'
-  'servername': 'apple.com'
-  'skip-cert-verify': false
-  'tls': true
-  'udp': true
-  'uuid': '3e06720a-86f0-49b9-8f00-062681e3b385'
 - 'client-fingerprint': 'chrome'
   'encryption': 'none'
   'grpc-opts':
@@ -9565,107 +8890,6 @@
   'type': 'vless'
   'uuid': 'C1CE3941-AC6F-4E98-9791-3B33ABBAF64F'
   'servername': 's0.awsstatic.com'
-- 'name': '🇭🇰 HK 保送 60'
-  'type': 'vless'
-  'server': '64.49.46.182'
-  'port': 31435
-  'client-fingerprint': 'firefox'
-  'encryption': 'none'
-  'flow': 'xtls-rprx-vision'
-  'network': 'tcp'
-  'packet-encoding': 'xudp'
-  'reality-opts':
-    '_spider-x': '/'
-    'public-key': 'a6ngMY9lSih2eDM81a6I0wXWxXYJly_gxQ1hpFhZOT8'
-    'short-id': '001dc5d28eae7554'
-  'servername': 'www.apple.com'
-  'skip-cert-verify': false
-  'tls': true
-  'udp': true
-  'uuid': 'b66d5953-8fed-4374-bf27-26dc07382b08'
-- 'name': '🇭🇰 HK 保送 61'
-  'type': 'hysteria2'
-  'server': '45.196.221.231'
-  'port': 52891
-  'password': '2c366360-0333-4738-9423-6d5b378e3594'
-  'skip-cert-verify': true
-  'udp': true
-  'sni': 'iosapps.itunes.apple.com'
-  'up': 50
-  'down': 100
-- 'name': '🇭🇰 HK 保送 62'
-  'type': 'vless'
-  'server': 'vip.bcjdvip.com'
-  'port': 14005
-  'client-fingerprint': 'safari'
-  'flow': 'xtls-rprx-vision'
-  'network': 'tcp'
-  'packet-encoding': 'xudp'
-  'reality-opts':
-    'public-key': 'sKWozGVep6wrIm63253QviGBtMLVrGB_W1JJHLEHi0s'
-    'short-id': '97a01dfaef'
-  'servername': 'apple.com'
-  'skip-cert-verify': false
-  'tls': true
-  'udp': true
-  'uuid': '3e06720a-86f0-49b9-8f00-062681e3b385'
-- 'name': '🇭🇰 HK 保送 63'
-  'type': 'vless'
-  'server': '82.24.145.146'
-  'port': 25346
-  'uuid': 'eb49d7c0-b97f-470a-86eb-323587467980'
-  'flow': 'xtls-rprx-vision'
-  'tls': true
-  'servername': 'cdn-fi.floweb.club'
-  'sni': 'cdn-fi.floweb.club'
-  'skip-cert-verify': false
-  'client-fingerprint': 'chrome'
-  'reality-opts':
-    'public-key': '9QqUN8qVyrxdgyhtMiD_-H9NO7iTTMi9y7mG1OmNv1w'
-    'short-id': 'f4b172a5760c2a5a'
-- 'name': '🇭🇰 HK 保送 64'
-  'type': 'hysteria2'
-  'server': '45.196.221.231'
-  'port': 51463
-  'password': '2c366360-0333-4738-9423-6d5b378e3594'
-  'skip-cert-verify': true
-  'udp': true
-  'sni': 'iosapps.itunes.apple.com'
-  'up': 50
-  'down': 100
-- 'name': '🇭🇰 HK 保送 65'
-  'type': 'vless'
-  'server': '43.132.231.159'
-  'port': 443
-  'network': 'ws'
-  'servername': 'c.eoa.ccwu.cc'
-  'skip-cert-verify': true
-  'tfo': false
-  'tls': true
-  'uuid': '03d73bc8-01a9-46a7-90b9-3d27065ed328'
-  'ws-opts':
-    'headers':
-      'Host': 'c.eoa.ccwu.cc'
-    'path': '/'
-- 'name': '🇭🇰 HK 保送 66'
-  'server': '177.2.20.245'
-  'port': 35754
-  'type': 'anytls'
-  'password': 'f3153267-c42e-44fc-ae94-b625701af006'
-  'client-fingerprint': 'chrome'
-  'udp': true
-  'sni': 'www.lamer.com'
-  'skip-cert-verify': true
-- 'name': '🇭🇰 HK 保送 67'
-  'type': 'hysteria2'
-  'server': '45.196.221.231'
-  'port': 50568
-  'password': '2c366360-0333-4738-9423-6d5b378e3594'
-  'skip-cert-verify': true
-  'udp': true
-  'sni': 'iosapps.itunes.apple.com'
-  'up': 50
-  'down': 100
 - 'client-fingerprint': 'chrome'
   'name': '🇭🇰 HK 保送 68'
   'network': 'tcp'
@@ -9679,16 +8903,6 @@
   'udp': true
   'uuid': '5f28b4e5-3174-4823-99f7-e59bdc49bb68'
   'servername': 'www.apple.com'
-- 'name': '🇭🇰 HK 保送 69'
-  'type': 'vmess'
-  'server': '89.223.95.77'
-  'port': 22324
-  'cipher': 'auto'
-  'uuid': '04621bae-ab36-11ec-b909-0242ac120002'
-  'alterId': 0
-  'tls': true
-  'skip-cert-verify': true
-  'network': 'tcp'
 - 'name': '🇭🇰 HK 保送 70'
   'type': 'http'
   'server': '146.70.9.226'
@@ -9696,62 +8910,12 @@
   'udp': true
   'tls': true
   'skip-cert-verify': true
-- 'name': '🇭🇰 HK 保送 71'
-  'server': '2kw6uan7e.szf-797q4z0thq1j-node.552213.xyz'
-  'port': 1105
-  'type': 'vless'
-  'uuid': 'a7c5d30b-ce9b-4e34-b5cb-66f8308790ef'
-  'tls': true
-  'flow': 'xtls-rprx-vision'
-  'reality-opts':
-    'public-key': 'o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg'
-    'short-id': 'c6c33208'
-  'servername': 'makona.is'
-  'client-fingerprint': 'chrome'
-  'network': 'tcp'
-  'udp': true
 - 'name': '🇭🇰 HK 保送 72'
   'type': 'http'
   'server': '84.17.57.113'
   'port': 443
   'udp': true
   'tls': true
-  'skip-cert-verify': true
-- 'name': '🇭🇰 HK 保送 73'
-  'type': 'vless'
-  'server': '152.175.6.229'
-  'port': 31884
-  'uuid': 'e9a8144e-5237-488a-afb1-9ca3d8d54c80'
-  'udp': true
-  'tls': true
-  'servername': 'hk010.zestapp778.com'
-  'skip-cert-verify': true
-  'client-fingerprint': 'chrome'
-- 'name': '🇨🇳台 TW 保送 01'
-  'server': 'a54ge.df6h451rh.xin'
-  'port': 443
-  'type': 'anytls'
-  'password': '0324fbc29561'
-  'client-fingerprint': 'chrome'
-  'udp': true
-  'sni': 'docs.microsoft.com'
-  'skip-cert-verify': true
-- 'name': '🇨🇳台 TW 保送 02'
-  'server': 'er8u54dh.df6h451rh.xin'
-  'port': 443
-  'type': 'anytls'
-  'password': '2902c46c8493'
-  'udp': true
-  'sni': 'px.ads.linkedin.com'
-  'skip-cert-verify': true
-- 'name': '🇨🇳台 TW 保送 03'
-  'server': 'mfjh645drfj1dr6j5.df6h451rh.xin'
-  'port': 443
-  'type': 'anytls'
-  'password': '0324fbc29561'
-  'client-fingerprint': 'chrome'
-  'udp': true
-  'sni': 'px.ads.linkedin.com'
   'skip-cert-verify': true
 - 'name': '🇨🇳台 TW 保送 04'
   'server': 'zhilegelian444.bpca2026.top'
@@ -9760,22 +8924,6 @@
   'password': '918cca0d-641f-4160-b3d2-1e48c15d1dd0'
   'sni': 'zhilegelian444.bpca2026.top'
   'skip-cert-verify': true
-  'udp': true
-- 'name': '🇨🇳台 TW 保送 05'
-  'server': '104.192.82.19'
-  'port': 443
-  'type': 'vless'
-  'uuid': 'c3c288a1-ab2f-4dd5-bd62-a94b21280752'
-  'tls': true
-  'tfo': false
-  'flow': 'xtls-rprx-vision'
-  'skip-cert-verify': true
-  'reality-opts':
-    'public-key': 'k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M'
-    'short-id': '664f6c2dcbea3b3d'
-  'servername': 'www.17173.com'
-  'client-fingerprint': 'chrome'
-  'network': 'tcp'
   'udp': true
 - 'name': '🇨🇳台 TW 保送 06'
   'password': 'exaxgqkKkd0TAMrCxeonWg=='
@@ -9820,42 +8968,6 @@
   'servername': 'images.ctfassets.net'
   'sni': 'images.ctfassets.net'
   'skip-cert-verify': false
-- 'name': '🇨🇳台 TW 保送 10'
-  'type': 'vless'
-  'server': '104.192.82.94'
-  'port': 443
-  'uuid': '8313ab67-115b-4256-8fd4-211af22466e0'
-  'udp': true
-  'flow': 'xtls-rprx-vision'
-  'tls': true
-  'servername': 'www.17173.com'
-  'skip-cert-verify': true
-  'client-fingerprint': 'chrome'
-- 'name': '🇨🇳台 TW 保送 11'
-  'type': 'ss'
-  'server': '185.189.160.105'
-  'port': 41632
-  'cipher': 'aes-256-cfb'
-  'password': 'qwerREWQ@@'
-  'skip-cert-verify': false
-  'udp': false
-- 'name': '🇨🇳台 TW 保送 12'
-  'type': 'vless'
-  'server': '45.206.0.68'
-  'port': 8443
-  'client-fingerprint': 'firefox'
-  'encryption': 'none'
-  'flow': 'xtls-rprx-vision'
-  'network': 'tcp'
-  'packet-encoding': 'xudp'
-  'reality-opts':
-    'public-key': 'dY9SNEllJMW63xo-JdXufhmjAxB_4uFw_QMjgufjiD8'
-    'short-id': 'ea10cd5686751ec5'
-  'servername': 'storage.yandex.net'
-  'skip-cert-verify': false
-  'tls': true
-  'udp': true
-  'uuid': '52faee73-e0fe-4661-992d-67259257170f'
 - 'name': '🇨🇳台 TW 保送 13'
   'type': 'trojan'
   'server': 'zephyr-tw2.bpca2026.top'
