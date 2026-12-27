@@ -1087,6 +1087,24 @@ def main():
                      and p.get("type") in ("hysteria", "hysteria2")
                      and is_us_name(orig_names.get(p["name"], p["name"]))]
         print(f"    US UDP 保送 {len(udp_extra)} 个（Actions 禁 UDP，未复验，由本机测活）")
+        # HK/TW 保送（2026-12-28 加）：Actions runner 在海外，很多 HK/TW 节点只对大陆网络开放
+        # （实测本机存活 13 个 HK / 4 个 TW，Actions 复验只留下 12 个 HK / 3 个 TW 且本机全死）。
+        # 与 US UDP 保送同理：探测池里名字带 HK/TW 标记、Actions 没复验过的节点直接保送进产物，
+        # 由 aiproxy 本机测活筛选（AI-HK / AI-TW 组 url-test 自动选最快存活节点）。
+        region_extra = []
+        for code, pat, cap in (("HK", r"🇭🇰|香港|Hong\s*Kong|\bHK\b", 60),
+                               ("TW", r"🇹🇼|台湾|台灣|Taiwan|Taipei|\bTW\b", 60)):
+            rx = re.compile(pat, re.I)
+            got_n = 0
+            for p in allp:
+                if p["name"] in verified_names:
+                    continue
+                if rx.search(orig_names.get(p["name"], p["name"])):
+                    region_extra.append((code, p["name"]))
+                    got_n += 1
+                    if got_n >= cap:
+                        break
+        print(f"    HK/TW 保送 {len(region_extra)} 个（Actions 复验不到，由本机测活）")
         if not verified:
             print("❌ 复验全挂，稍后重试"); return
     finally:
@@ -1126,6 +1144,13 @@ def main():
         p["name"] = f"🇺🇸 US UDP {j:02d}"
         out.append(p)
         cc_names.setdefault("US", []).append(p["name"])
+    reg_cnt = {}
+    for code, n in region_extra:
+        p = dict(by_name[n])
+        reg_cnt[code] = reg_cnt.get(code, 0) + 1
+        p["name"] = f"{FLAG.get(code, '🏴')} {code} 保送 {reg_cnt[code]:02d}"
+        out.append(p)
+        cc_names.setdefault(code, []).append(p["name"])
 
     ENC = {"ss", "vless", "vmess", "trojan", "anytls", "hysteria", "hysteria2", "tuic", "wireguard", "snell"}
     enc = [p["name"] for p in out if p["type"] in ENC]
@@ -1159,6 +1184,7 @@ def main():
         "updated_at": time.strftime("%Y-%m-%d %H:%M:%S"),
         "total": len(out), "encrypted": len(enc), "plaintext": len(plain),
         "udp_unverified": len(udp_extra),
+        "region_unverified": len(region_extra),
         "sources": stat,
         "source_health": {
             k: {"kept": stat.get(k, 0), "verified": verified_by_src.get(k, 0),
