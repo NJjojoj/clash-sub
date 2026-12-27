@@ -113,6 +113,21 @@ _p = refresh.clean({"name": "x", "type": "vmess", "server": "1.2.3.4", "port": 4
                     "ws-opts": {"path": "/ws", "headers": {"Host": "", "X-Test": "ok"}}})
 check("ws-opts.headers 空值被剔除", bool(_p) and _p["ws-opts"]["headers"] == {"X-Test": "ok"})
 
+# 12) 2026-12-28 二轮补源 + HK/TW 管线修复
+for _k, _q in (("clashnodefree", 500), ("leidahub", 300), ("sun9426", 300), ("psu_hk", 50),
+               ("au_hk_byc", 100), ("au_tw_byc", 50), ("clashfree", 100),
+               ("kris_hk", 50), ("kris_tw_byc", 50)):
+    check(f"{_k} 已入源表（配额 {_q}）", _k in refresh.SOURCES and q[_k] == _q)
+check("源标签地区识别：au_hk_c→HK、au_tw_c→TW、kris_tw_res→TW、psu_hk→HK",
+      refresh.src_region("au_hk_c") == "HK" and refresh.src_region("au_tw_c") == "TW"
+      and refresh.src_region("kris_tw_res") == "TW" and refresh.src_region("psu_hk") == "HK")
+check("源标签地区识别：au1rxx_all / clashnodefree 不误判",
+      refresh.src_region("au1rxx_all") is None and refresh.src_region("clashnodefree") is None)
+check("HK/TW 名识别：HK 保送 / TW 保送 / 香港 / 台湾",
+      refresh.HKTW_NAME_RE.search("🇭🇰 HK 保送 01") and refresh.HKTW_NAME_RE.search("🇨🇳台 TW 保送 01")
+      and refresh.HKTW_NAME_RE.search("香港19") and refresh.HKTW_NAME_RE.search("台湾1")
+      and not refresh.HKTW_NAME_RE.search("🇺🇸 US Washington 7ms #01"))
+
 n_bad = sum(1 for _, ok in PASS if not ok)
 print(f"\n{len(PASS) - n_bad}/{len(PASS)} OK")
 sys.exit(1 if n_bad else 0)
