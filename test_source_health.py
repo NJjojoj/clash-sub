@@ -87,6 +87,16 @@ refresh.REPO = _TMP
 check("komeiji6 已入源表（配额 100）", "komeiji6" in refresh.SOURCES and q["komeiji6"] == 100)
 check("oversizexl 已入源表（配额 150）", "oversizexl" in refresh.SOURCES and q["oversizexl"] == 150)
 
+# 8) US 源与 US 名识别（2026-12-27 第二轮补 US 源）
+check("cbusifabcap_meta 已入源表（配额 1000）",
+      "cbusifabcap_meta" in refresh.SOURCES and q["cbusifabcap_meta"] == 1000)
+check("US 名识别：旗帜/中文/编号/USA 都认",
+      refresh.is_us_name("🇺🇸US_118|5.9MB/s") and refresh.is_us_name("美国 洛杉矶 01")
+      and refresh.is_us_name("US-01") and refresh.is_us_name("USA Node"))
+check("US 名识别：不误伤 Russia/Belarus/AUS",
+      not refresh.is_us_name("Russia 01") and not refresh.is_us_name("Belarus")
+      and not refresh.is_us_name("AUS Sydney 01"))
+
 n_bad = sum(1 for _, ok in PASS if not ok)
 print(f"\n{len(PASS) - n_bad}/{len(PASS)} OK")
 sys.exit(1 if n_bad else 0)
