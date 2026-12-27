@@ -483,6 +483,18 @@ def clean(p):
         return None
     if p.get("type") == "vless" and not p.get("flow"):
         p.pop("flow", None)
+    # ws-opts.headers 里空值/非字符串会让内核启动 fatal（filed ws-opts.headers[Host] invalid，
+    # 2026-12-28 metafetch/nilvox 源触发，mihomo -t 预检拦不住）；空值直接删掉该 header
+    wo = p.get("ws-opts")
+    if isinstance(wo, dict):
+        h = wo.get("headers")
+        if isinstance(h, dict):
+            for hk in list(h):
+                hv = h[hk]
+                if not isinstance(hv, str) or not hv.strip():
+                    h.pop(hk, None)
+            if not h:
+                wo.pop("headers", None)
     # hysteria(v1) 的 up/down 是必填整数带宽：缺/空/非数字都会让内核起不来；
     # auth 字段 mihomo 按 base64 解码，明文口令必须挪到 auth-str（实测 ches2010 源
     # 「dongtaiwang.com」明文放 auth → illegal base64 fatal）

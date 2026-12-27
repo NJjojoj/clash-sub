@@ -108,6 +108,11 @@ for _k, _q in (("au_hk_c", 200), ("au_tw_c", 100), ("vpntop", 300), ("metafetch"
                ("crawler", 300), ("zhiweide", 300), ("awwy1222", 71)):
     check(f"{_k} 已入源表（配额 {_q}）", _k in refresh.SOURCES and q[_k] == _q)
 
+# 11) ws-opts.headers 空值清洗（2026-12-28 metafetch/nilvox 触发内核 fatal：filed ws-opts.headers[Host] invalid）
+_p = refresh.clean({"name": "x", "type": "vmess", "server": "1.2.3.4", "port": 443, "uuid": "u",
+                    "ws-opts": {"path": "/ws", "headers": {"Host": "", "X-Test": "ok"}}})
+check("ws-opts.headers 空值被剔除", bool(_p) and _p["ws-opts"]["headers"] == {"X-Test": "ok"})
+
 n_bad = sum(1 for _, ok in PASS if not ok)
 print(f"\n{len(PASS) - n_bad}/{len(PASS)} OK")
 sys.exit(1 if n_bad else 0)
