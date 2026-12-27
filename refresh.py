@@ -175,6 +175,30 @@ SOURCES = {
     "bors6656":    "https://raw.githubusercontent.com/Bors6656/free-vpn-sub/master/dist/clash.yaml",
     "kzeng":       "https://raw.githubusercontent.com/kzeng/free-proxy-airport/main/docs/clash.yaml",
     "jessie_pool": "https://raw.githubusercontent.com/Jessie-guan/node-pool/main/dist/clash.yaml",
+    # 2026-12-28 全池补源（HK/TW 优先，再 JP/SG/DE/GB/CA/NL/FR/KR/AU；本机经 7898 实测拉取 +
+    # 本机 mihomo 逐条测活，括号内为本地存活数）：
+    #   au_hk_c=Au1rxx output/country/HK/clash-0001.yaml：405 节点 / 净增 14 / 本地 HK 存活 4（95~1980ms）
+    #   au_tw_c=Au1rxx output/country/TW/clash-0001.yaml：70 节点 / 净增 9 / 本地 TW 存活 1（122ms）
+    #   vpntop=ClashX-V2Ray-TopFreeProxy combine/clash.config.yaml：3018 节点 / 净增 2882 / 本地 HK 存活 2
+    #   metafetch=lanzm/MetaFetch list.meta.yml：2296 节点 / 净增 1560 / 本地 HK 存活 1
+    #   sharedaily=share-daily/node clash.yaml：892 节点 / 净增 365 / 本地 HK 存活 1
+    #   freeharbor=Leechuihui/FreeHarbor clients/clash.yaml：1284 节点 / 净增 1197 / 本地 HK 存活 1
+    #   nilvox=nilvox/node-subscription dist/all.yaml：11399 节点 / 净增 9204 / 本地 HK 1、TW 1
+    #   freehub=liuweicool77-maker/free-node-hub dist/free-proxies.yaml：400 节点 / 净增 287 / HK 7 TW 5 JP 21 SG 58 KR 14 AU 285
+    #   crawler=Berlinye555/vpn-node-crawler output/clash.yaml：600 节点 / 净增 513 / DE 78 GB 61 CA 38 NL 60 FR 61
+    #   zhiweide=zhiweide/clash-nodes clash.yaml：5346 节点 / 净增 1828 / TW 55 JP 248 SG 392
+    #   awwy1222=awwy1222/node-checker-sub sub.yaml：71 节点 / 净增 53 / DE 13 NL 4 FR 7 JP 3
+    "au_hk_c":     "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/HK/clash-0001.yaml",
+    "au_tw_c":     "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/TW/clash-0001.yaml",
+    "vpntop":      "https://raw.githubusercontent.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy/main/combine/clash.config.yaml",
+    "metafetch":   "https://raw.githubusercontent.com/lanzm/MetaFetch/master/list.meta.yml",
+    "sharedaily":  "https://raw.githubusercontent.com/share-daily/node/main/clash.yaml",
+    "freeharbor":  "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/clients/clash.yaml",
+    "nilvox":      "https://raw.githubusercontent.com/nilvox/node-subscription/main/dist/all.yaml",
+    "freehub":     "https://raw.githubusercontent.com/liuweicool77-maker/free-node-hub/main/dist/free-proxies.yaml",
+    "crawler":     "https://raw.githubusercontent.com/Berlinye555/vpn-node-crawler/main/output/clash.yaml",
+    "zhiweide":    "https://raw.githubusercontent.com/zhiweide/clash-nodes/main/clash.yaml",
+    "awwy1222":    "https://raw.githubusercontent.com/awwy1222/node-checker-sub/main/sub.yaml",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
@@ -194,6 +218,9 @@ QUOTA = {
     "krisxu23": 300, "guhaoxin": 300, "mingzzzz": 250, "farshid78": 300,
     "hulibuld": 200, "wangzihao_eu": 80, "kaneki": 80, "bors6656": 100,
     "kzeng": 60, "jessie_pool": 31,
+    "au_hk_c": 200, "au_tw_c": 100, "vpntop": 300, "metafetch": 300,
+    "sharedaily": 300, "freeharbor": 100, "nilvox": 400, "freehub": 250,
+    "crawler": 300, "zhiweide": 300, "awwy1222": 71,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
@@ -823,6 +850,38 @@ def main():
                 if p["name"] not in picked:
                     picked.add(p["name"]); allp.append(p)
     buckets = [b for b in by_src.values() if b]
+    # 地区保送进探测池（2026-12-28 加）：非 US 轮询取样只取每个源前 ~19 个节点，大源里排在
+    # 后面的 HK/TW/JP/SG/DE 等地区节点永远进不了探测池（本机实测全池 937 节点里 HK/TW/JP/SG/DE
+    # 几乎全死、只有 US 活着，补源后地区节点仍被截在取样之外）。这里按地区各预留 REGION_POOL
+    # 个名额，跨源等距抽样，保证地区节点能进测活；剩余名额再走原来的按源轮询。
+    REGION_POOL = 60
+    REGION_PATS = (("🇸🇬", "新加坡", "singapore"), ("🇯🇵", "日本", "japan"), ("🇭🇰", "香港", "hong kong"),
+                   ("🇹🇼", "台湾", "台灣", "taiwan"), ("🇰🇷", "韩国", "韓國", "korea"),
+                   ("🇬🇧", "英国", "英國", "united kingdom"), ("🇩🇪", "德国", "德國", "germany"),
+                   ("🇫🇷", "法国", "法國", "france"), ("🇳🇱", "荷兰", "荷蘭", "netherlands"),
+                   ("🇨🇦", "加拿大", "canada"), ("🇦🇺", "澳大利亚", "澳洲", "australia"),
+                   ("🇮🇳", "印度", "india"))
+    for hints in REGION_PATS:
+        if len(allp) >= POOL:
+            break
+        cand = []
+        for b in buckets:
+            for p in b:
+                if p["name"] in picked:
+                    continue
+                low = orig_names.get(p["name"], p["name"]).lower()
+                if any(h in low for h in hints):
+                    cand.append(p)
+        if not cand:
+            continue
+        k = min(len(cand), REGION_POOL)
+        step = len(cand) / k
+        sel = [cand[int(i * step)] for i in range(k)]
+        for p in sel:
+            if len(allp) >= POOL:
+                break
+            if p["name"] not in picked:
+                picked.add(p["name"]); allp.append(p)
     idx = 0
     while len(allp) < POOL and any(idx < len(b) for b in buckets):
         for b in buckets:
