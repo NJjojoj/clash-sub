@@ -97,6 +97,11 @@ check("US 名识别：不误伤 Russia/Belarus/AUS",
       not refresh.is_us_name("Russia 01") and not refresh.is_us_name("Belarus")
       and not refresh.is_us_name("AUS Sydney 01"))
 
+# 9) 第三轮补 US 源（含本地存活 US hysteria 的源）
+for _k, _q in (("ruk1ng", 400), ("barabama_cfmem", 100), ("ssrsub", 300),
+               ("sakha_clash", 600), ("chengaopan_us", 150)):
+    check(f"{_k} 已入源表（配额 {_q}）", _k in refresh.SOURCES and q[_k] == _q)
+
 n_bad = sum(1 for _, ok in PASS if not ok)
 print(f"\n{len(PASS) - n_bad}/{len(PASS)} OK")
 sys.exit(1 if n_bad else 0)
