@@ -185,15 +185,6 @@
   'server': '167.88.61.163'
   'type': 'ss'
   'udp': true
-- 'name': '🇺🇸 US SanJose 12ms #25'
-  'server': '23.82.99.162'
-  'port': 2443
-  'type': 'hysteria2'
-  'password': 'b652305a-0c63-4527-8cb3-0ea582076124'
-  'sni': 'dal3.freeguard.org'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
 - 'cipher': 'aes-256-gcm'
   'name': '🇺🇸 US SantaClara 13ms #26'
   'password': 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
@@ -1087,16 +1078,6 @@
   'tls': true
   'type': 'http'
   'udp': true
-- 'name': '🇺🇸 US LosAngeles 37ms #119'
-  'type': 'vmess'
-  'server': '38.244.32.211'
-  'port': 57447
-  'udp': true
-  'uuid': 'fbb697c2-6466-4b1d-bb7b-a4a77315ed13'
-  'alterId': 0
-  'cipher': 'auto'
-  'network': 'ws'
-  'ws-opts': null
 - 'name': '🇺🇸 US LosAngeles 38ms #120'
   'password': 'null'
   'port': 9002
@@ -1716,15 +1697,6 @@
   'cipher': 'auto'
   'tls': true
   'servername': 'xmfhlpy.com'
-- 'name': '🇺🇸 US LosAngeles 75ms #181'
-  'server': '179.254.94.184'
-  'port': 8443
-  'type': 'hysteria2'
-  'password': '0b396097d052915ef304b40d2bda6a2d'
-  'sni': '179.254.94.184'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
 - 'name': '🇺🇸 US Boston 76ms #182'
   'type': 'vmess'
   'server': '45.86.50.8'
@@ -5574,16 +5546,6 @@
   'server': '167.88.63.29'
   'type': 'ss'
   'udp': true
-- 'name': '🇺🇸 US SanJose 137ms #651'
-  'type': 'tuic'
-  'congestion-controller': 'cubic'
-  'password': 'alvin9999.com'
-  'port': 33556
-  'server': 'quick2.634570.xyz'
-  'sni': 'quick2.634570.xyz'
-  'udp': true
-  'udp-relay-mode': 'native'
-  'uuid': '4aa8b639-21ab-45df-acf3-1b9f9a605e35'
 - 'type': 'vmess'
   'name': '🇺🇸 US Dallas 138ms #652'
   'server': '173.232.182.17'
@@ -7367,16 +7329,6 @@
   'tls': true
   'servername': 'xmfhlpy.com'
   'network': 'tcp'
-- 'name': '🇦🇺 AU Sydney 439ms #835'
-  'server': '159.13.55.48'
-  'port': 20000
-  'type': 'hysteria2'
-  'password': 'b42d90fa667942aebc734d60'
-  'sni': 'hy2-au2.whuiy.xyz'
-  'obfs': 'salamander'
-  'obfs-password': 'b42d90fa667942aebc734d60'
-  'up': 50
-  'down': 100
 - 'name': '🇩🇪 DE FrankfurtamMain 439ms #836'
   'server': '64.204.147.89'
   'port': 1270
@@ -7470,24 +7422,6 @@
   'skip-cert-verify': true
   'sni': 'api.push.apple.com'
   'type': 'hysteria2'
-  'up': 50
-  'down': 100
-- 'name': '🇳🇱 NL Amsterdam 444ms #844'
-  'server': '171.22.183.158'
-  'port': 42848
-  'type': 'hysteria2'
-  'password': '04920673-035c-410d-94e4-5b1469d3fb6f'
-  'sni': '171.22.183.158'
-  'up': 50
-  'down': 100
-- 'name': '🇳🇱 NL Amsterdam 446ms #845'
-  'server': '147.45.149.88'
-  'port': 8443
-  'type': 'hysteria2'
-  'password': 'NL2026hy'
-  'sni': 'nl.nobelchat.ru'
-  'obfs': 'salamander'
-  'obfs-password': 'SalamanderNL2026'
   'up': 50
   'down': 100
 - 'name': '🏴 EE Tallinn 446ms #846'
@@ -7669,14 +7603,6 @@
     'short-id': 'd4b7e8c1a9f2b3e5'
   'client-fingerprint': 'random'
   'network': 'tcp'
-- 'name': '🇳🇱 NL Amsterdam 458ms #860'
-  'server': '130.78.30.86'
-  'port': 8445
-  'type': 'hysteria2'
-  'password': 'fuONZkOyTqFgecj0pfrlpP12'
-  'sni': 'app.cdninkerov.ru'
-  'up': 50
-  'down': 100
 - 'name': '🇳🇱 NL Amsterdam 459ms #861'
   'type': 'vless'
   'server': '164.37.224.51'
@@ -7815,15 +7741,6 @@
   'type': 'vless'
   'udp': true
   'uuid': '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
-- 'name': '🇭🇰 HK HongKong 481ms #871'
-  'server': 'vpn-hk-004.fastervpn.world'
-  'port': 443
-  'type': 'hysteria2'
-  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-  'sni': 'vpn-hk-004.fastervpn.world'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
 - 'name': '🇰🇷 KR Chuncheon 486ms #872'
   'network': 'ws'
   'port': 25555
@@ -7984,30 +7901,12 @@
   'tls': true
   'type': 'http'
   'udp': true
-- 'name': '🇨🇳台 TW Changhua 598ms #887'
-  'password': 'exaxgqkKkd0TAMrCxeonWg=='
-  'port': 1443
-  'server': 'twmoon1-cdn-route.couldflare-cdn.com'
-  'skip-cert-verify': false
-  'sni': 'twmoon1-cdn-route.couldflare-cdn.com'
-  'tls': true
-  'type': 'http'
-  'username': 'mrwdfNTD8M79LCukCieldrqZWqs='
 - 'name': '🇭🇰 HK TsingYi 616ms #888'
   'type': 'http'
   'port': 443
   'server': 'fan.240104.xyz'
   'skip-cert-verify': false
   'tls': true
-- 'name': '🇭🇰 HK HongKong 622ms #889'
-  'server': '31.57.248.176'
-  'port': 50160
-  'type': 'hysteria2'
-  'password': 'b0917015b656b3dd2286b5633af0c5c1'
-  'sni': 'www.bing.com'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
 - 'name': '🇫🇷 FR Paris 633ms #890'
   'server': '62.210.70.194'
   'port': 37783
@@ -8095,14 +7994,6 @@
   'reality-opts':
     'public-key': 'bYWQEASj7rrUvsNWYzY_J50yc1RaafLYKKHHK8rhJy4'
     'short-id': '11b0a75d9423e3c6'
-- 'name': '🇯🇵 JP Osaka 794ms #897'
-  'server': 'bgp3.abyssvpn.com'
-  'port': 31158
-  'type': 'hysteria2'
-  'password': '0768f4c8-8aaa-4f69-aff7-dcc462b93320'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
 - 'name': '🇭🇰 HK HongKong 800ms #898'
   'password': 'pLBgZ2mOWDopvTI6CUWu5ZkI'
   'port': 31003
@@ -8190,22 +8081,6 @@
   'client-fingerprint': 'random'
   'network': 'tcp'
   'udp': true
-- 'name': '🇨🇦 CA Montreal 1236ms #906'
-  'server': 'bgp3.abyssvpn.com'
-  'port': 31161
-  'type': 'hysteria2'
-  'password': '0768f4c8-8aaa-4f69-aff7-dcc462b93320'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US Phoenix 1262ms #907'
-  'server': 'bgp3.abyssvpn.com'
-  'port': 31151
-  'type': 'hysteria2'
-  'password': '0768f4c8-8aaa-4f69-aff7-dcc462b93320'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
 - 'name': '🇯🇵 JP Tokyo 1662ms #908'
   'server': '8.216.8.135'
   'port': 5555
@@ -8249,100 +8124,6 @@
   'uuid': '081dbf5a-d8b6-40c8-96f8-3c4ca9f50442'
   'alterId': 0
   'cipher': 'auto'
-- 'name': '🇺🇸 US UDP 01'
-  'server': '137.175.82.44'
-  'port': 25673
-  'type': 'hysteria'
-  'auth_str': 'dongtaiwang.com'
-  'auth-str': 'dongtaiwang.com'
-  'up': 11
-  'down': 55
-  'protocol': 'udp'
-  'skip-cert-verify': true
-  'alpn':
-  - 'h3'
-  'udp': true
-- 'name': '🇺🇸 US UDP 02'
-  'server': '38.174.184.194'
-  'port': 20022
-  'type': 'hysteria'
-  'auth_str': 'dongtaiwang.com'
-  'auth-str': 'dongtaiwang.com'
-  'up': 20
-  'down': 20
-  'protocol': 'udp'
-  'skip-cert-verify': true
-  'alpn':
-  - 'h3'
-  'udp': true
-- 'name': '🇺🇸 US UDP 03'
-  'password': 'qQe1z5kU8kN6SlKnDt9Ru3Qp'
-  'port': 443
-  'server': '54.213.89.22'
-  'skip-cert-verify': true
-  'sni': 'vk.com'
-  'tls': false
-  'type': 'hysteria2'
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 04'
-  'server': '155.248.209.237'
-  'port': 33333
-  'type': 'hysteria2'
-  'password': 'bce6c821-200d-421f-bf3d-7159e5246ea0'
-  'sni': '155.248.209.237'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 05'
-  'server': 'hy2.123266.xyz'
-  'port': 33333
-  'type': 'hysteria2'
-  'password': 'bce6c821-200d-421f-bf3d-7159e5246ea0'
-  'sni': 'hy2.123266.xyz'
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 06'
-  'server': '142.249.37.90'
-  'port': 44356
-  'type': 'hysteria2'
-  'password': 'dongtaiwang.com'
-  'sni': 'hy2.561891.xyz'
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 07'
-  'server': '198.247.124.187'
-  'port': 23456
-  'type': 'hysteria2'
-  'password': 'dongtaiwang.com'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 08'
-  'server': 'hy2.561891.xyz'
-  'port': 44356
-  'type': 'hysteria2'
-  'password': 'dongtaiwang.com'
-  'sni': 'hy2.561891.xyz'
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 09'
-  'server': '3.16.50.88'
-  'port': 443
-  'type': 'hysteria2'
-  'password': 'H7mP2xY9kJ4nQ8wR5tF6vB3z'
-  'sni': 'vpn-us-004.fastervpn.world'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 10'
-  'server': '159.223.157.129'
-  'port': 8443
-  'type': 'hysteria2'
-  'password': 'suAmQS9LlInNq4Wumh-FUF4GGlpgmG_g'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
 - 'name': '🇺🇸 US UDP 11'
   'server': 'de.1.22.washing.help'
   'port': 443
@@ -8359,16 +8140,6 @@
   'password': 'VB92_Ka9qwef143K_L23K1hz3_bF_Hz62uT_Bn1_sC'
   'sni': 'hopp-us.yyuyy.com'
   'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 13'
-  'type': 'hysteria2'
-  'password': '2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6'
-  'port': 8443
-  'server': '16.216.65.131'
-  'skip-cert-verify': true
-  'sni': '16.216.65.131'
-  'udp': true
   'up': 50
   'down': 100
 - 'alpn':
@@ -8506,17 +8277,6 @@
   'up': '11'
   'down': '55'
   'auth-str': 'dongtaiwang.com'
-- 'name': '🇺🇸 US UDP 24'
-  'server': '137.175.82.44'
-  'port': 20022
-  'type': 'hysteria'
-  'auth-str': 'dongtaiwang.com'
-  'up': 11
-  'down': 55
-  'sni': 'bing.com'
-  'skip-cert-verify': true
-  'alpn':
-  - 'h3'
 - 'type': 'hysteria'
   'name': '🇺🇸 US UDP 25'
   'server': '137.175.82.41'
@@ -8684,15 +8444,6 @@
   'up': 20
   'down': 20
   'auth-str': 'dongtaiwang.com'
-- 'name': '🇺🇸 US UDP 39'
-  'type': 'hysteria2'
-  'server': '209.50.228.248'
-  'port': 2443
-  'password': 'b652305a-0c63-4527-8cb3-0ea582076124'
-  'udp': true
-  'sni': 'ma2.freeguard.org'
-  'up': 50
-  'down': 100
 - 'alpn':
   - 'h3'
   'auth-str': 'dongtaiwang.com'
@@ -8850,50 +8601,6 @@
   'up': '11'
   'x-toolall-mihomo': true
   'udp': true
-- 'name': '🇺🇸 US UDP 52'
-  'type': 'hysteria2'
-  'server': '128.254.186.38'
-  'port': 13337
-  'password': '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-  'tls': true
-  'servername': '128.254.186.38'
-  'sni': '128.254.186.38'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 53'
-  'type': 'hysteria2'
-  'server': '128.254.186.213'
-  'port': 13337
-  'password': '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-  'tls': true
-  'servername': 'off'
-  'sni': 'off'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 54'
-  'type': 'hysteria2'
-  'server': '128.254.186.163'
-  'port': 13337
-  'password': '900c8c92-1979-4c7c-8f2f-63e87d53d8fe'
-  'tls': true
-  'servername': 'off'
-  'sni': 'off'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 55'
-  'type': 'hysteria2'
-  'server': '47.89.232.46'
-  'port': 8443
-  'password': '4afd4e1b1b0edd429b10d800a1cf64a7'
-  'tls': true
-  'servername': '47.89.232.46,us'
-  'sni': '47.89.232.46,us'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
 - 'name': '🇺🇸 US UDP 56'
   'password': 'SPlFI+LNK5Mc5/uuxM7qsg=='
   'port': 443
@@ -8901,26 +8608,6 @@
   'skip-cert-verify': true
   'sni': 'www.bing.com'
   'type': 'hysteria2'
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 57'
-  'type': 'hysteria2'
-  'server': '108.181.9.242'
-  'port': 51768
-  'password': '2c366360-0333-4738-9423-6d5b378e3594'
-  'udp': true
-  'sni': 'iosapps.itunes.apple.com'
-  'skip-cert-verify': true
-  'up': 50
-  'down': 100
-- 'name': '🇺🇸 US UDP 58'
-  'type': 'hysteria2'
-  'server': '108.181.17.92'
-  'port': 51993
-  'password': '2c366360-0333-4738-9423-6d5b378e3594'
-  'udp': true
-  'sni': 'api.push.apple.com'
-  'skip-cert-verify': true
   'up': 50
   'down': 100
 'proxy-groups':
