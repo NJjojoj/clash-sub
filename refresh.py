@@ -136,6 +136,11 @@ SOURCES = {
     "elvisl8":     "https://raw.githubusercontent.com/elvisl8/sub-collector/main/out/merged-clash.yaml",
     "v2raydog":    "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/clash.yaml",
     "xyfqzy":      "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/docs/subscriptions/base64.txt",
+    # 2026-12-27 第二轮补 US 源（本机经 7898 实测拉取 + 本机 mihomo 测活）：
+    #   cbusifabcap_meta=cbusifabcap/daily_free_vpn sub/ClashMeta.yml：3836 节点 / US 名 2638 /
+    #   与现有聚合去重净增 2637（US 净增 1837）；本机测活 44 个真 US 出口存活（Los Angeles/San Jose），
+    #   是这轮候选里唯一有本地 US 存活的源（其余 US 源本机测活 0 存活，未收）。
+    "cbusifabcap_meta": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/sub/ClashMeta.yml",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
@@ -150,12 +155,23 @@ QUOTA = {
     "au1rxx_us": 300, "au1rxx_gb": 250, "au1rxx_ca": 150, "au1rxx_au": 60,
     "dabao": 150, "haiwanai": 100,
     "zixf": 300, "elvisl8": 200, "v2raydog": 50, "xyfqzy": 50,
+    "cbusifabcap_meta": 1000,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
 # clean() 的类型白名单：mihomo 支持但字段复杂的生僻协议不收，防止单颗畸形节点测死全池
 SAFE_TYPES = {"ss", "ssr", "vmess", "vless", "trojan", "hysteria", "hysteria2",
               "tuic", "snell", "anytls", "http", "socks5"}
+# US 节点名识别：US 优先取样与复验保送共用（只认地区标记，不认裸 "us" 子串，避免误伤 Russia 等）
+US_NAME_RE = re.compile(
+    r"🇺🇸|美国|美國|united states|\bUSA?\b|(?<![A-Za-z])US[-_ ]?\d|"
+    r"洛杉矶|圣何塞|纽约|西雅图|达拉斯|芝加哥|迈阿密|硅谷|凤凰城|亚特兰大|波特兰|拉斯维加斯|华盛顿|休斯顿|丹佛|波士顿|弗吉尼亚|俄亥俄|俄勒冈|加州|得州|德州|"
+    r"los angeles|san jose|new york|seattle|dallas|chicago|miami|silicon valley|phoenix|atlanta|portland|las vegas|washington|houston|denver|boston|virginia|ohio|oregon|california|texas",
+    re.I)
+
+
+def is_us_name(name):
+    return bool(US_NAME_RE.search(str(name or "")))
 
 # ---------- 单源健康度（A2）：每源存活率历史 + 连续 0 存活自动降权 ----------
 # 每轮刷新把「每源 去重保留/复验存活/存活率」追加进 source-history.json（随仓库提交，
@@ -722,7 +738,7 @@ def main():
         cap = effective_quota(k, demoted)
         kept = 0
         bucket = []
-        for p in ps[:1500]:  # 候选上限；实际入池受 QUOTA 约束
+        for p in ps[:4000]:  # 候选上限；实际入池受 QUOTA 约束
             p = clean(p)
             if not p:
                 continue
@@ -739,22 +755,49 @@ def main():
         by_src[k] = bucket
         stat[k] = kept
         print(f"  ✅ {k:<12} {len(raw)/1024:>7.0f}KB  去重保留 {kept}{'（配额截断）' if kept >= cap else ''}")
-    # 探测池封顶 1800：按源轮询交错取样，避免头部低质大源一次性占满候选、尾部高质源
-    # （tssfly/autoproxy/subspeed）被直接截断测不到；24 并发测 1800 个约多花 2 分钟。
-    POOL = 1800
-    allp = []
+    # 探测池封顶 3600：US 优先（AI 组硬锁美国、US 存活是告警指标；US 节点延迟高，
+    # 不优先取样就永远轮不到测），其余名额按源轮询交错取样，保留其他地区多样性。
+    POOL, US_POOL = 3600, 2400
+    allp, picked = [], set()
+    us_buckets = {k: [p for p in b if is_us_name(orig_names.get(p["name"], p["name"]))]
+                  for k, b in by_src.items() if b}
+    total_us = sum(len(v) for v in us_buckets.values())
+    if total_us:
+        # 按各源 US 候选数比例分配 US 名额（最大余数法），源内等距抽样覆盖全量
+        raw_alloc = {k: US_POOL * len(v) / total_us for k, v in us_buckets.items() if v}
+        alloc = {k: min(len(us_buckets[k]), int(v)) for k, v in raw_alloc.items()}
+        rem = US_POOL - sum(alloc.values())
+        if rem > 0:
+            frac = sorted(((raw_alloc[k] - int(raw_alloc[k]), k) for k in raw_alloc
+                           if alloc[k] < len(us_buckets[k])), reverse=True)
+            for _, k in frac[:rem]:
+                alloc[k] += 1
+        for k, v in us_buckets.items():
+            q = alloc.get(k, 0)
+            if q <= 0:
+                continue
+            if q >= len(v):
+                sel = v
+            else:
+                step = len(v) / q
+                sel = [v[int(i * step)] for i in range(q)]
+            for p in sel:
+                if p["name"] not in picked:
+                    picked.add(p["name"]); allp.append(p)
     buckets = [b for b in by_src.values() if b]
     idx = 0
     while len(allp) < POOL and any(idx < len(b) for b in buckets):
         for b in buckets:
             if idx < len(b):
-                allp.append(b[idx])
-                if len(allp) >= POOL:
-                    break
+                p = b[idx]
+                if p["name"] not in picked:
+                    picked.add(p["name"]); allp.append(p)
+                    if len(allp) >= POOL:
+                        break
         idx += 1
     total_cand = sum(len(b) for b in buckets)
-    if total_cand > POOL:
-        print(f"  ⚠️ 候选 {total_cand}，探测池封顶 {POOL}（轮询取样）")
+    us_in_pool = sum(1 for p in allp if is_us_name(orig_names.get(p["name"], p["name"])))
+    print(f"  🎯 探测池 {len(allp)}（US {us_in_pool} / 总候选 {total_cand}）")
 
     print(f"[2/5] 启动内核测试 {len(allp)} 个节点")
     # 清端口：上一次运行的临时内核若没退干净，新内核绑不上 9094/7894，API 探测会拿到 502
@@ -873,7 +916,9 @@ def main():
         # 按地区配额保送：名字里的地区标记两种写法都要认 —— 中文名（lemonnova 等国产源写
         # 「新加坡 1-3MB/s a11797」，没有旗帜 emoji）和旗帜 emoji。顺序即优先级，新加坡排第一：
         # 22:16 的 CI 实测只认 emoji 时 400 个复验名额里一条 SG 都没有（SG 延迟 1-5s 永远垫底）。
-        BASE_N, PER_REGION, TOTAL_N = 400, 24, 560
+        # 2026-12-27：US 单独保送 600 个（AI 组硬锁美国，US 节点延迟高、不保送就进不了复验；
+        # 本机实测 US 存活率低，复验名额要给足）；总上限提到 1300，给 US 保送留出名额。
+        BASE_N, PER_REGION, US_PER_REGION, TOTAL_N = 400, 24, 600, 1300
         REGION_HINT = (("🇸🇬", "新加坡", "singapore"), ("🇯🇵", "日本", "japan"), ("🇭🇰", "香港", "hong kong"),
                        ("🇹🇼", "台湾", "台灣", "taiwan"), ("🇰🇷", "韩国", "韓國", "korea"),
                        ("🇬🇧", "英国", "英國", "united kingdom"), ("🇩🇪", "德国", "德國", "germany"),
@@ -881,6 +926,12 @@ def main():
                        ("🇨🇦", "加拿大", "canada"), ("🇦🇺", "澳大利亚", "澳洲", "australia"),
                        ("🇮🇳", "印度", "india"))
         picked, seen = [], set()
+        got = 0
+        for ms, n in alive:
+            if got >= US_PER_REGION:
+                break
+            if is_us_name(orig_names.get(n, n)):
+                picked.append((ms, n)); seen.add(n); got += 1
         for hints in REGION_HINT:
             got = 0
             for ms, n in alive:
