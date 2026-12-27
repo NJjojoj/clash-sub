@@ -1091,9 +1091,11 @@ def main():
         # （实测本机存活 13 个 HK / 4 个 TW，Actions 复验只留下 12 个 HK / 3 个 TW 且本机全死）。
         # 与 US UDP 保送同理：探测池里名字带 HK/TW 标记、Actions 没复验过的节点直接保送进产物，
         # 由 aiproxy 本机测活筛选（AI-HK / AI-TW 组 url-test 自动选最快存活节点）。
+        # 2026-12-28 01:50 修：原来只保送 allp 里前 60 个 HK/TW（= 地区保送那 60 个），
+        # 轮询取样进来的 HK/TW 节点（本机实测存活的那批）没被保送；改为保送探测池里全部 HK/TW。
         region_extra = []
-        for code, pat, cap in (("HK", r"🇭🇰|香港|Hong\s*Kong|\bHK\b", 60),
-                               ("TW", r"🇹🇼|台湾|台灣|Taiwan|Taipei|\bTW\b", 60)):
+        for code, pat, cap in (("HK", r"🇭🇰|香港|Hong\s*Kong|\bHK\b", 200),
+                               ("TW", r"🇹🇼|台湾|台灣|Taiwan|Taipei|\bTW\b", 200)):
             rx = re.compile(pat, re.I)
             got_n = 0
             for p in allp:
