@@ -970,6 +970,14 @@ def main():
             except Exception:
                 pass
         print(f"    真实可用 {len(verified)}/{len(alive)}")
+        # UDP 节点（hysteria/hysteria2）在 GitHub Actions 上测不了（runner 禁 UDP），
+        # 但本机（Duan）可用；US 名的 UDP 节点直接保送进产物，由 aiproxy 本地测活筛选。
+        verified_names = {v["name"] for v in verified}
+        udp_extra = [p["name"] for p in allp
+                     if p["name"] not in verified_names
+                     and p.get("type") in ("hysteria", "hysteria2")
+                     and is_us_name(orig_names.get(p["name"], p["name"]))]
+        print(f"    US UDP 保送 {len(udp_extra)} 个（Actions 禁 UDP，未复验，由本机测活）")
         if not verified:
             print("❌ 复验全挂，稍后重试"); return
     finally:
@@ -1004,6 +1012,11 @@ def main():
         p["name"] = f"{FLAG.get(cc, '🏴')} {cc} {(v['city'] or '').replace(' ', '')} {v['ms']}ms #{i:02d}"
         out.append(p)
         cc_names.setdefault(cc, []).append(p["name"])
+    for j, n in enumerate(udp_extra, 1):
+        p = dict(by_name[n])
+        p["name"] = f"🇺🇸 US UDP {j:02d}"
+        out.append(p)
+        cc_names.setdefault("US", []).append(p["name"])
 
     ENC = {"ss", "vless", "vmess", "trojan", "anytls", "hysteria", "hysteria2", "tuic", "wireguard", "snell"}
     enc = [p["name"] for p in out if p["type"] in ENC]
@@ -1036,6 +1049,7 @@ def main():
     manifest = {
         "updated_at": time.strftime("%Y-%m-%d %H:%M:%S"),
         "total": len(out), "encrypted": len(enc), "plaintext": len(plain),
+        "udp_unverified": len(udp_extra),
         "sources": stat,
         "source_health": {
             k: {"kept": stat.get(k, 0), "verified": verified_by_src.get(k, 0),
