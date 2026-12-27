@@ -154,6 +154,27 @@ SOURCES = {
     "ssrsub":      "https://raw.githubusercontent.com/ssrsub/ssr/master/clash.yaml",
     "sakha_clash": "https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/converted/all_valid_proxies_clash_config.yaml",
     "chengaopan_us": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_US.meta.yml",
+    # 2026-12-27 全池补源（不只 US：本机经 7898 实测拉取 + 与当前 935 节点按 type/server/port/凭证去重净增）：
+    #   krisxu23=FreeProxy-sub output/clash.yaml：1172 节点 / 净增 990 / US 名 618（净增 457）
+    #   guhaoxin=dsh-vpn clash.yaml：2492 节点 / 净增 2108 / US 名 1183（净增 891）
+    #   mingzzzz=clash-subscriptions clash-mi-all.yaml：962 节点 / 净增 798 / US 名 684（净增 520）
+    #   farshid78=Free-v2ray-Configs verified/clash.yaml：2296 节点 / 净增 1758 / US 名 1121（净增 882）
+    #   hulibuld=free-nodes-daily output/full_clash.yaml：300 节点 / 净增 118 / US 名 205（净增 81）
+    #   wangzihao_eu=free-europe-nodes clash.yaml：80 节点 / 去重 40 / 净增 31（欧洲源，补欧区多样性）
+    #   kaneki=free-nodes-sub sub.yaml：87 节点 / 净增 84 / US 名 13
+    #   bors6656=free-vpn-sub dist/clash.yaml：150 节点 / 净增 77 / US 名 64（净增 27）
+    #   kzeng=free-proxy-airport docs/clash.yaml：63 节点 / 净增 62 / US 名 3
+    #   jessie_pool=node-pool dist/clash.yaml：31 节点 / 净增 19 / US 名 24（净增 13）
+    "krisxu23":    "https://raw.githubusercontent.com/krisxu23/FreeProxy-sub/main/output/clash.yaml",
+    "guhaoxin":    "https://raw.githubusercontent.com/guhaoxin123/dsh-vpn/main/clash.yaml",
+    "mingzzzz":    "https://raw.githubusercontent.com/mingzzzz-qq/clash-subscriptions/main/clash-mi-all.yaml",
+    "farshid78":   "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/verified/clash.yaml",
+    "hulibuld":    "https://raw.githubusercontent.com/hulibuld/free-nodes-daily/main/output/full_clash.yaml",
+    "wangzihao_eu": "https://raw.githubusercontent.com/wangzihaonick/free-europe-nodes/main/clash.yaml",
+    "kaneki":      "https://raw.githubusercontent.com/kaneki649717/free-nodes-sub/main/sub.yaml",
+    "bors6656":    "https://raw.githubusercontent.com/Bors6656/free-vpn-sub/master/dist/clash.yaml",
+    "kzeng":       "https://raw.githubusercontent.com/kzeng/free-proxy-airport/main/docs/clash.yaml",
+    "jessie_pool": "https://raw.githubusercontent.com/Jessie-guan/node-pool/main/dist/clash.yaml",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
@@ -170,6 +191,9 @@ QUOTA = {
     "zixf": 300, "elvisl8": 200, "v2raydog": 50, "xyfqzy": 50,
     "cbusifabcap_meta": 1000,
     "ruk1ng": 400, "barabama_cfmem": 100, "ssrsub": 300, "sakha_clash": 600, "chengaopan_us": 150,
+    "krisxu23": 300, "guhaoxin": 300, "mingzzzz": 250, "farshid78": 300,
+    "hulibuld": 200, "wangzihao_eu": 80, "kaneki": 80, "bors6656": 100,
+    "kzeng": 60, "jessie_pool": 31,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
