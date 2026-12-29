@@ -843,6 +843,23 @@ def build_rules():
         "DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择",
         "DOMAIN-SUFFIX,google.com,🤖 AI 服务", "DOMAIN-SUFFIX,gstatic.com,🚀 节点选择",
         "DOMAIN-SUFFIX,googleapis.com,🚀 节点选择",
+        # 4.5) Telegram 裸 IP（手机/桌面端直连的是 149.154.x.x 等 IP，域名规则和 geosite 都匹配不到）：
+        #      2026-12-29 实测手机 Telegram 走规则模式连不上——裸 IP 落到最后 MATCH,DIRECT 被直连。
+        #      按官方 https://core.telegram.org/resources/cidr.txt 加 IP 段走代理（no-resolve）。
+        "IP-CIDR,91.108.56.0/22,🚀 节点选择,no-resolve",
+        "IP-CIDR,91.108.4.0/22,🚀 节点选择,no-resolve",
+        "IP-CIDR,91.108.8.0/22,🚀 节点选择,no-resolve",
+        "IP-CIDR,91.108.16.0/22,🚀 节点选择,no-resolve",
+        "IP-CIDR,91.108.12.0/22,🚀 节点选择,no-resolve",
+        "IP-CIDR,149.154.160.0/20,🚀 节点选择,no-resolve",
+        "IP-CIDR,91.105.192.0/23,🚀 节点选择,no-resolve",
+        "IP-CIDR,91.108.20.0/22,🚀 节点选择,no-resolve",
+        "IP-CIDR,185.76.151.0/24,🚀 节点选择,no-resolve",
+        "IP-CIDR6,2001:b28:f23d::/48,🚀 节点选择,no-resolve",
+        "IP-CIDR6,2001:b28:f23f::/48,🚀 节点选择,no-resolve",
+        "IP-CIDR6,2001:67c:4e8::/48,🚀 节点选择,no-resolve",
+        "IP-CIDR6,2001:b28:f23c::/48,🚀 节点选择,no-resolve",
+        "IP-CIDR6,2a0a:f280::/32,🚀 节点选择,no-resolve",
         # 5) 兜底：订阅只管「外网 + 模型」，其余（国内软件/IP/内网）一律直连
         # geolocation-!cn 覆盖非中国大陆域名，放到 MATCH 之前让长尾外网也走代理，
         # 不依赖 DNS 解析结果（域名匹配，不受污染影响）；MATCH 改 DIRECT 后，
