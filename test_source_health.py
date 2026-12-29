@@ -7,6 +7,7 @@
 import io
 import json
 import os
+import re
 import sys
 import tempfile
 import contextlib
@@ -127,6 +128,30 @@ check("HK/TW 名识别：HK 保送 / TW 保送 / 香港 / 台湾",
       refresh.HKTW_NAME_RE.search("🇭🇰 HK 保送 01") and refresh.HKTW_NAME_RE.search("🇨🇳台 TW 保送 01")
       and refresh.HKTW_NAME_RE.search("香港19") and refresh.HKTW_NAME_RE.search("台湾1")
       and not refresh.HKTW_NAME_RE.search("🇺🇸 US Washington 7ms #01"))
+
+# 13) 2026-12-29 全地区补源（HK 优先 + 按国家分文件 + 通用大源）+ 地区保送扩到全部地区
+for _k, _q in (("kris_res_hk", 50), ("redeyehare_hk", 100), ("such757_hk", 50),
+               ("hezhanlei_hk", 50), ("mqgg_hk", 50), ("chenze_hk", 50), ("sumber_hk", 20),
+               ("such757_tw", 50), ("such757_jp", 120), ("such757_sg", 200),
+               ("such757_de", 150), ("such757_gb", 100), ("such757_kr", 50),
+               ("such757_fr", 100), ("such757_nl", 150), ("such757_ca", 100),
+               ("such757_au", 30), ("such757_in", 30),
+               ("snapdragon_extra", 800), ("wzm_freesub", 550), ("wzm_yoyapai", 400),
+               ("wzm_nodetoolbox", 80), ("mfuu_sub", 200), ("latifangren_all", 600)):
+    check(f"{_k} 已入源表（配额 {_q}）", _k in refresh.SOURCES and q[_k] == _q)
+check("HK 专用源排在源表最前（保送优先占坑）",
+      list(refresh.SOURCES)[:7] == ["kris_res_hk", "redeyehare_hk", "such757_hk",
+                                    "hezhanlei_hk", "mqgg_hk", "chenze_hk", "sumber_hk"])
+_extra = {c: cap for c, _pat, cap in refresh.REGION_EXTRA_PATS}
+check("地区保送覆盖全部地区且 HK 上限提到 500",
+      _extra.get("HK") == 500 and _extra.get("TW") == 200
+      and all(_extra.get(c) == 60 for c in ("JP", "SG", "KR", "DE", "GB", "NL", "FR", "CA", "AU", "IN")))
+_pat = {c: p for c, p, _cap in refresh.REGION_EXTRA_PATS}
+check("地区保送正则：JP/SG/DE/GB/IN 识别且不误伤 US",
+      all(re.search(_pat[c], name, re.I) for c, name in (
+          ("JP", "🇯🇵 JP Tokyo 01"), ("SG", "🇸🇬 SG 新加坡 01"), ("DE", "🇩🇪 DE 德国 01"),
+          ("GB", "🇬🇧 GB London 01"), ("IN", "🇮🇳 IN Mumbai 01")))
+      and not any(re.search(_pat[c], "🇺🇸 US Washington 7ms #01", re.I) for c in _pat))
 
 n_bad = sum(1 for _, ok in PASS if not ok)
 print(f"\n{len(PASS) - n_bad}/{len(PASS)} OK")

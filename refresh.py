@@ -65,6 +65,21 @@ REPO = os.environ.get("CLASH_SUB_REPO", r"D:\临时中间文件\clash-sub-repo")
 #   kooker 95.0% / snakem982 60.7% / ripaojiedian 27.8% / barabama 17.1%
 #   nomorewalls 5.7% / mahdibland 2.9%  → 后两个与 rad_all/anaer 同属低质大源，配额压到 200
 SOURCES = {
+    # 2026-12-29 全地区补源（HK 优先，放最前保证 HK 保送优先占坑；本机 mihomo 逐条测活）：
+    #   kris_res_hk=krisxu23 residential-by-country HK：10 节点 / 净增 8 / 本地 HK 存活 1
+    #   redeyehare_hk=redeyehare output/by-country HK：68 节点 / 净增 14 / 51 hysteria2
+    #   such757_hk=such757/freeip by-country HK：28 节点 / 净增 8
+    #   hezhanlei_hk=hezhanleiok/freesub by-country HK：10 节点 / 净增 7
+    #   mqgg_hk=mqgg5630-cyber/freesub by-country HK：39 节点 / 净增 3
+    #   chenze_hk=chenzezho/freeISP-sub by-country HK：21 节点 / 净增 1
+    #   sumber_hk=adiorany3/SumberYAML OpenClash HK：2 节点 / 净增 1
+    "kris_res_hk": "https://raw.githubusercontent.com/krisxu23/FreeProxy-sub/main/output/residential-by-country/clash-HK.yaml",
+    "redeyehare_hk": "https://raw.githubusercontent.com/redeyehare/free-vpn-subscriptions/main/output/by-country/clash-HK.yaml",
+    "such757_hk":  "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/clash-HK.yaml",
+    "hezhanlei_hk": "https://raw.githubusercontent.com/hezhanleiok/freesub/main/output/by-country/clash-HK.yaml",
+    "mqgg_hk":     "https://raw.githubusercontent.com/mqgg5630-cyber/freesub/main/output/by-country/clash-HK.yaml",
+    "chenze_hk":   "https://raw.githubusercontent.com/chenzezho/freeISP-sub/main/output/by-country/clash-HK.yaml",
+    "sumber_hk":   "https://raw.githubusercontent.com/adiorany3/SumberYAML/main/output/Country/OpenClash/HK.yaml",
     "snakem982":   "https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml",
     "ripaojiedian":"https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash",
     "au1rxx_all":  "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0001.yaml",
@@ -218,6 +233,37 @@ SOURCES = {
     "clashfree":   "https://clashfree.cc/sub/clash.yaml",
     "kris_hk":     "https://raw.githubusercontent.com/krisxu23/FreeProxy-sub/main/output/by-country/clash-HK.yaml",
     "kris_tw_byc": "https://raw.githubusercontent.com/krisxu23/FreeProxy-sub/main/output/by-country/clash-TW.yaml",
+    # 2026-12-29 全地区补源（按国家分文件 + 通用大源；本机 mihomo 逐条测活）：
+    #   such757_*=such757/freeip output/by-country：TW 12 / JP 84 / SG 169 / DE 109 / GB 67 /
+    #     KR 29 / FR 63 / NL 110 / CA 72 / AU 10 / IN 8 节点；本地存活 SG/DE/GB/FR 各 1
+    #   snapdragon_extra=SnapdragonLee/SystemProxy dist/clash_config_extra.yaml：724 节点 /
+    #     净增 633 / GB 118 CA 45 SG 39 DE 34 JP 14 NL 13 HK 5 AU 3 IN 1 US 221；本地存活 14
+    #   wzm_freesub=wzmwayne/proxy-node output/freesub/clash.yaml：506 节点 / 净增 467 /
+    #     US 199 DE 49 NL 26 SG 25 JP 15 FR 9 GB 7；本地存活 175（其中加密 8）
+    #   wzm_yoyapai=wzmwayne/proxy-node output/yoyapai/clash.yaml：370 节点 / 净增 346 /
+    #     US 39 DE 26 CA 26 HK 18 FR 14 JP 9 NL 8 GB 6 KR 4 SG 4；本地存活 2
+    #   wzm_nodetoolbox=wzmwayne/proxy-node output/nodetoolbox/clash.yaml：63 节点 / 净增 35 /
+    #     US 33 DE 7 NL 3 GB 2；本地存活 5
+    #   mfuu_sub=mfuu/FreeProxies sub.yaml：166 节点 / 净增 158 / DE 10 GB 4 KR 2 SG 2；本地存活 1
+    #   latifangren_all=latifangren/mihomo-pools providers/ALL.yaml：587 节点 / 净增 572 /
+    #     vless 544 trojan 43；本地存活 7
+    "such757_tw":  "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/clash-TW.yaml",
+    "such757_jp":  "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/clash-JP.yaml",
+    "such757_sg":  "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/clash-SG.yaml",
+    "such757_de":  "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/clash-DE.yaml",
+    "such757_gb":  "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/clash-GB.yaml",
+    "such757_kr":  "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/clash-KR.yaml",
+    "such757_fr":  "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/clash-FR.yaml",
+    "such757_nl":  "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/clash-NL.yaml",
+    "such757_ca":  "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/clash-CA.yaml",
+    "such757_au":  "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/clash-AU.yaml",
+    "such757_in":  "https://raw.githubusercontent.com/such757/freeip/main/output/by-country/clash-IN.yaml",
+    "snapdragon_extra": "https://raw.githubusercontent.com/SnapdragonLee/SystemProxy/master/dist/clash_config_extra.yaml",
+    "wzm_freesub": "https://raw.githubusercontent.com/wzmwayne/proxy-node/main/output/freesub/clash.yaml",
+    "wzm_yoyapai": "https://raw.githubusercontent.com/wzmwayne/proxy-node/main/output/yoyapai/clash.yaml",
+    "wzm_nodetoolbox": "https://raw.githubusercontent.com/wzmwayne/proxy-node/main/output/nodetoolbox/clash.yaml",
+    "mfuu_sub":    "https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub.yaml",
+    "latifangren_all": "https://raw.githubusercontent.com/latifangren/mihomo-pools/gh-pages/providers/ALL.yaml",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
@@ -242,6 +288,13 @@ QUOTA = {
     "crawler": 300, "zhiweide": 300, "awwy1222": 71,
     "clashnodefree": 500, "leidahub": 300, "sun9426": 300, "psu_hk": 50,
     "au_hk_byc": 100, "au_tw_byc": 50, "clashfree": 100, "kris_hk": 50, "kris_tw_byc": 50,
+    "kris_res_hk": 50, "redeyehare_hk": 100, "such757_hk": 50, "hezhanlei_hk": 50,
+    "mqgg_hk": 50, "chenze_hk": 50, "sumber_hk": 20,
+    "such757_tw": 50, "such757_jp": 120, "such757_sg": 200, "such757_de": 150,
+    "such757_gb": 100, "such757_kr": 50, "such757_fr": 100, "such757_nl": 150,
+    "such757_ca": 100, "such757_au": 30, "such757_in": 30,
+    "snapdragon_extra": 800, "wzm_freesub": 550, "wzm_yoyapai": 400,
+    "wzm_nodetoolbox": 80, "mfuu_sub": 200, "latifangren_all": 600,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
@@ -268,6 +321,23 @@ SRC_REGION_TOKENS = {"hk": "HK", "tw": "TW", "jp": "JP", "sg": "SG", "kr": "KR",
                      "au": "AU", "in": "IN"}
 # 每个源最多额外保留的 HK/TW 节点数（不受 QUOTA 截断，2026-12-28 加）
 HK_TW_CAP = 200
+# 地区保送进产物的地区/正则/上限（2026-12-29 从 HK/TW 扩到全部地区）：
+# Actions runner 在海外，很多节点只对大陆网络开放；保送节点由 aiproxy 本机测活筛选。
+# HK 提到 500（原 200 会截掉 sakha_clash 之后源里的 HK 节点，实测被截的 188 个里 9 个本机存活）。
+REGION_EXTRA_PATS = (
+    ("HK", r"🇭🇰|香港|Hong\s*Kong|\bHK\b", 500),
+    ("TW", r"🇹🇼|台湾|台灣|Taiwan|Taipei|\bTW\b", 200),
+    ("JP", r"🇯🇵|日本|Japan|\bJP\b", 60),
+    ("SG", r"🇸🇬|新加坡|Singapore|\bSG\b", 60),
+    ("KR", r"🇰🇷|韩国|韓國|Korea|\bKR\b", 60),
+    ("DE", r"🇩🇪|德国|德國|Germany|\bDE\b", 60),
+    ("GB", r"🇬🇧|英国|英國|United Kingdom|\bGB\b|\bUK\b", 60),
+    ("NL", r"🇳🇱|荷兰|荷蘭|Netherlands|\bNL\b", 60),
+    ("FR", r"🇫🇷|法国|法國|France|\bFR\b", 60),
+    ("CA", r"🇨🇦|加拿大|Canada|\bCA\b", 60),
+    ("AU", r"🇦🇺|澳大利亚|澳洲|Australia|\bAU\b", 60),
+    ("IN", r"🇮🇳|印度|India|\bIN\b", 60),
+)
 
 
 def src_region(src):
@@ -1143,24 +1213,25 @@ def main():
         # 2026-12-28 01:50 修：原来只保送 allp 里前 60 个 HK/TW（= 地区保送那 60 个），
         # 轮询取样进来的 HK/TW 节点（本机实测存活的那批）没被保送；改为保送探测池里全部 HK/TW。
         region_extra = []
-        for code, pat, cap in (("HK", r"🇭🇰|香港|Hong\s*Kong|\bHK\b", 200),
-                               ("TW", r"🇹🇼|台湾|台灣|Taiwan|Taipei|\bTW\b", 200)):
+        extra_seen = set()
+        for code, pat, cap in REGION_EXTRA_PATS:
             rx = re.compile(pat, re.I)
             got_n = 0
             # 2026-12-28：保送范围从探测池 allp 扩到全部源桶（按源优先级顺序），
             # 否则被 REGION_POOL 等距抽样漏掉的存活节点（如 nilvox 的 tw4.mtf.llc）进不了产物。
             for b in by_src.values():
                 for p in b:
-                    if p["name"] in verified_names:
+                    if p["name"] in verified_names or p["name"] in extra_seen:
                         continue
                     if rx.search(orig_names.get(p["name"], p["name"])) or src_region(src_of.get(p["name"], "")) == code:
                         region_extra.append((code, p["name"]))
+                        extra_seen.add(p["name"])
                         got_n += 1
                         if got_n >= cap:
                             break
                 if got_n >= cap:
                     break
-        print(f"    HK/TW 保送 {len(region_extra)} 个（Actions 复验不到，由本机测活）")
+        print(f"    地区保送 {len(region_extra)} 个（Actions 复验不到，由本机测活）")
         if not verified:
             print("❌ 复验全挂，稍后重试"); return
     finally:
