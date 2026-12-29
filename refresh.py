@@ -841,6 +841,18 @@ def build_rules():
         "DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择",
         "DOMAIN-SUFFIX,steamusercontent.com,🚀 节点选择",
         "DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,🚀 节点选择",
+        # Google Play 商店（2026-12-29 主人要求加进订阅，手机装 App 用）：必须排在下面的
+        # google.com→🤖 AI 服务 之前，否则 play.google.com 会被 AI 组（固定 select 节点）吃掉。
+        # 走 🚀 节点选择（默认 ♻️ 自动选择，节点死了会自动换）。
+        "DOMAIN-SUFFIX,play.google.com,🚀 节点选择",
+        "DOMAIN-SUFFIX,play.googleapis.com,🚀 节点选择",
+        "DOMAIN-SUFFIX,googleplay.com,🚀 节点选择",
+        "DOMAIN-SUFFIX,gvt1.com,🚀 节点选择", "DOMAIN-SUFFIX,gvt2.com,🚀 节点选择",
+        "DOMAIN-SUFFIX,gvt3.com,🚀 节点选择",
+        "DOMAIN-SUFFIX,ggpht.com,🚀 节点选择",
+        "DOMAIN-SUFFIX,googleusercontent.com,🚀 节点选择",
+        "DOMAIN-SUFFIX,android.com,🚀 节点选择",
+        "DOMAIN-SUFFIX,dl.google.com,🚀 节点选择",
         "DOMAIN-SUFFIX,google.com,🤖 AI 服务", "DOMAIN-SUFFIX,gstatic.com,🚀 节点选择",
         "DOMAIN-SUFFIX,googleapis.com,🚀 节点选择",
         # 4.5) Telegram 裸 IP（手机/桌面端直连的是 149.154.x.x 等 IP，域名规则和 geosite 都匹配不到）：
