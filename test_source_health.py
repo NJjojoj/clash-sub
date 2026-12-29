@@ -163,6 +163,14 @@ check("2026-12-29 再扩源后源表 112 个且 HK 专用源仍排最前",
       and list(refresh.SOURCES)[:7] == ["kris_res_hk", "redeyehare_hk", "such757_hk",
                                         "hezhanlei_hk", "mqgg_hk", "chenze_hk", "sumber_hk"])
 
+# 15) vmess 空 cipher 归一化为 auto（2026-12-29 itxve_merge/nilvox 空 cipher 触发内核 fatal）
+_v = refresh.clean({"name": "v", "type": "vmess", "server": "1.2.3.4", "port": 443,
+                    "uuid": "u", "cipher": ""})
+check("vmess 空 cipher 补 auto", bool(_v) and _v.get("cipher") == "auto")
+_v2 = refresh.clean({"name": "v", "type": "vmess", "server": "1.2.3.4", "port": 443,
+                     "uuid": "u", "cipher": "aes-128-gcm"})
+check("vmess 已有 cipher 保持不变", bool(_v2) and _v2.get("cipher") == "aes-128-gcm")
+
 n_bad = sum(1 for _, ok in PASS if not ok)
 print(f"\n{len(PASS) - n_bad}/{len(PASS)} OK")
 sys.exit(1 if n_bad else 0)

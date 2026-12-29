@@ -618,6 +618,10 @@ def clean(p):
         return None
     if p.get("type") == "vless" and not p.get("flow"):
         p.pop("flow", None)
+    # vmess 空 cipher 会让内核启动 fatal（Parse config error: vmess: unsupported security type: ，
+    # 2026-12-29 itxve_merge / nilvox 源触发）；缺省按客户端惯例补 auto
+    if t == "vmess" and not _need("cipher"):
+        p["cipher"] = "auto"
     # ws-opts.headers 里空值/非字符串会让内核启动 fatal（filed ws-opts.headers[Host] invalid，
     # 2026-12-28 metafetch/nilvox 源触发，mihomo -t 预检拦不住）；空值直接删掉该 header
     wo = p.get("ws-opts")
@@ -1101,8 +1105,6 @@ def main():
                 "log-level": "warning", "external-controller": f"127.0.0.1:{API_PORT}",
                 "proxies": allp}
     cfg_path = os.path.join(work, "config.yaml")
-    with open(cfg_path, "w", encoding="utf-8") as f:
-        dump_yaml(test_cfg, f)
 
     # 语法预检（2026-12-26 起两轮因单颗畸形节点 fatal，整轮白跑线上停更）：
     # 一颗坏节点就能让内核起不来。先 mihomo -t 全量预检，失败就二分定位坏节点并剔除
@@ -1133,6 +1135,11 @@ def main():
         allp = [p for p in allp if p["name"] not in bad_names]
         if not allp or not syntax_ok(allp):
             print("❌ 剔除后仍过不了语法预检，本轮放弃"); return
+    # 预检剔除坏节点后必须重写内核配置：原来在预检前就落盘，剔除的坏节点仍留在 config.yaml 里，
+    # 内核启动照样 fatal（2026-12-29 itxve_merge 空 cipher vmess 触发，整轮产物无变化）
+    test_cfg["proxies"] = allp
+    with open(cfg_path, "w", encoding="utf-8") as f:
+        dump_yaml(test_cfg, f)
 
     log_path = os.path.join(work, "kernel.log")
     logf = open(log_path, "wb")
