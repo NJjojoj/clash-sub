@@ -1,14 +1,8 @@
 {
-  "updated_at": "2026-12-29 01:06:46",
+  "updated_at": "2026-12-29 05:58:32",
   "sources": {
     "snakem982": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 64,
-          "verified": 10,
-          "rate": 15.6
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 64,
@@ -74,6 +68,12 @@
           "kept": 64,
           "verified": 4,
           "rate": 6.2
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 62,
+          "verified": 4,
+          "rate": 6.5
         }
       ],
       "zero_streak": 0,
@@ -81,12 +81,6 @@
     },
     "ripaojiedian": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 26,
-          "verified": 3,
-          "rate": 11.5
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 26,
@@ -152,6 +146,12 @@
           "kept": 29,
           "verified": 6,
           "rate": 20.7
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 25,
+          "verified": 6,
+          "rate": 24.0
         }
       ],
       "zero_streak": 0,
@@ -159,12 +159,6 @@
     },
     "au1rxx_all": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 400,
-          "verified": 3,
-          "rate": 0.8
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 400,
@@ -230,6 +224,12 @@
           "kept": 50,
           "verified": 1,
           "rate": 2.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 400,
+          "verified": 1,
+          "rate": 0.2
         }
       ],
       "zero_streak": 0,
@@ -237,12 +237,6 @@
     },
     "zhuhaiuk": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 6,
-          "verified": 0,
-          "rate": 0.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 6,
@@ -308,19 +302,19 @@
           "kept": 12,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 6,
+          "verified": 1,
+          "rate": 16.7
         }
       ],
-      "zero_streak": 15,
-      "demoted": true
+      "zero_streak": 0,
+      "demoted": false
     },
     "datiya": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 8,
-          "verified": 0,
-          "rate": 0.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 8,
@@ -386,19 +380,19 @@
           "kept": 18,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 18,
+          "verified": 1,
+          "rate": 5.6
         }
       ],
-      "zero_streak": 1,
+      "zero_streak": 0,
       "demoted": false
     },
     "xrayfree": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 19,
-          "verified": 0,
-          "rate": 0.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 1,
@@ -464,19 +458,19 @@
           "kept": 2,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 0,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 14,
+      "zero_streak": 15,
       "demoted": true
     },
     "vxiaov": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 28,
-          "verified": 1,
-          "rate": 3.6
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 28,
@@ -542,19 +536,19 @@
           "kept": 28,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 28,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 11,
+      "zero_streak": 12,
       "demoted": true
     },
     "ermaozi": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 250,
-          "verified": 27,
-          "rate": 10.8
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 250,
@@ -620,6 +614,12 @@
           "kept": 251,
           "verified": 28,
           "rate": 11.2
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 252,
+          "verified": 26,
+          "rate": 10.3
         }
       ],
       "zero_streak": 0,
@@ -627,12 +627,6 @@
     },
     "free18": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 2,
-          "verified": 0,
-          "rate": 0.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 1,
@@ -698,19 +692,19 @@
           "kept": 2,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 1,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 28,
+      "zero_streak": 29,
       "demoted": true
     },
     "au1rxx": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 250,
-          "verified": 32,
-          "rate": 12.8
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 250,
@@ -776,6 +770,12 @@
           "kept": 250,
           "verified": 6,
           "rate": 2.4
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 250,
+          "verified": 7,
+          "rate": 2.8
         }
       ],
       "zero_streak": 0,
@@ -783,12 +783,6 @@
     },
     "barabama": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 300,
-          "verified": 60,
-          "rate": 20.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 300,
@@ -854,6 +848,12 @@
           "kept": 300,
           "verified": 47,
           "rate": 15.7
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 300,
+          "verified": 37,
+          "rate": 12.3
         }
       ],
       "zero_streak": 0,
@@ -861,12 +861,6 @@
     },
     "anaer": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 50,
-          "verified": 0,
-          "rate": 0.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 50,
@@ -932,19 +926,19 @@
           "kept": 50,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 50,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 25,
+      "zero_streak": 26,
       "demoted": true
     },
     "rad_all": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 300,
-          "verified": 17,
-          "rate": 5.7
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 300,
@@ -1010,6 +1004,12 @@
           "kept": 368,
           "verified": 17,
           "rate": 4.6
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 349,
+          "verified": 11,
+          "rate": 3.2
         }
       ],
       "zero_streak": 0,
@@ -1017,12 +1017,6 @@
     },
     "myfree": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 113,
-          "verified": 24,
-          "rate": 21.2
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 110,
@@ -1088,19 +1082,19 @@
           "kept": 53,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 72,
+          "verified": 2,
+          "rate": 2.8
         }
       ],
-      "zero_streak": 1,
+      "zero_streak": 0,
       "demoted": false
     },
     "subspeed": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 105,
-          "verified": 61,
-          "rate": 58.1
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 109,
@@ -1166,6 +1160,12 @@
           "kept": 55,
           "verified": 11,
           "rate": 20.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 53,
+          "verified": 12,
+          "rate": 22.6
         }
       ],
       "zero_streak": 0,
@@ -1173,12 +1173,6 @@
     },
     "tssfly": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 183,
-          "verified": 1,
-          "rate": 0.5
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 186,
@@ -1244,19 +1238,19 @@
           "kept": 192,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 183,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 1,
+      "zero_streak": 2,
       "demoted": false
     },
     "autoproxy": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 50,
-          "verified": 0,
-          "rate": 0.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 50,
@@ -1322,19 +1316,19 @@
           "kept": 57,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 57,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 19,
+      "zero_streak": 20,
       "demoted": true
     },
     "peasoft": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 213,
-          "verified": 7,
-          "rate": 3.3
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 219,
@@ -1400,6 +1394,12 @@
           "kept": 230,
           "verified": 3,
           "rate": 1.3
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 227,
+          "verified": 8,
+          "rate": 3.5
         }
       ],
       "zero_streak": 0,
@@ -1407,12 +1407,6 @@
     },
     "eternity": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 66,
-          "verified": 46,
-          "rate": 69.7
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 66,
@@ -1478,6 +1472,12 @@
           "kept": 111,
           "verified": 30,
           "rate": 27.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 88,
+          "verified": 26,
+          "rate": 29.5
         }
       ],
       "zero_streak": 0,
@@ -1485,12 +1485,6 @@
     },
     "lemonnova": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 27,
-          "verified": 6,
-          "rate": 22.2
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 27,
@@ -1556,6 +1550,12 @@
           "kept": 25,
           "verified": 1,
           "rate": 4.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 26,
+          "verified": 2,
+          "rate": 7.7
         }
       ],
       "zero_streak": 0,
@@ -1563,12 +1563,6 @@
     },
     "pawdroid": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 0,
-          "verified": 0,
-          "rate": 0.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 0,
@@ -1634,19 +1628,19 @@
           "kept": 0,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 0,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 17,
+      "zero_streak": 18,
       "demoted": true
     },
     "freefq": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 6,
-          "verified": 0,
-          "rate": 0.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 6,
@@ -1712,19 +1706,19 @@
           "kept": 7,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 7,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 28,
+      "zero_streak": 29,
       "demoted": true
     },
     "ermaozi01": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 13,
-          "verified": 1,
-          "rate": 7.7
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 13,
@@ -1790,19 +1784,19 @@
           "kept": 7,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 9,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 10,
+      "zero_streak": 11,
       "demoted": true
     },
     "passcro": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 28,
-          "verified": 2,
-          "rate": 7.1
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 27,
@@ -1868,19 +1862,19 @@
           "kept": 43,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 0,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 3,
+      "zero_streak": 4,
       "demoted": true
     },
     "komeiji6": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 15,
-          "verified": 1,
-          "rate": 6.7
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 17,
@@ -1946,6 +1940,12 @@
           "kept": 20,
           "verified": 3,
           "rate": 15.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 19,
+          "verified": 4,
+          "rate": 21.1
         }
       ],
       "zero_streak": 0,
@@ -1954,12 +1954,6 @@
     "oversizexl": {
       "recent": [
         {
-          "date": "2026-12-27 06:04",
-          "kept": 50,
-          "verified": 0,
-          "rate": 0.0
-        },
-        {
           "date": "2026-12-27 07:09",
           "kept": 50,
           "verified": 0,
@@ -2024,20 +2018,20 @@
           "kept": 50,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 50,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 15,
+      "zero_streak": 16,
       "demoted": true
     },
     "jostar": {
       "recent": [
         {
-          "date": "2026-12-27 06:04",
-          "kept": 400,
-          "verified": 0,
-          "rate": 0.0
-        },
-        {
           "date": "2026-12-27 07:09",
           "kept": 400,
           "verified": 0,
@@ -2102,19 +2096,19 @@
           "kept": 72,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 72,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 13,
+      "zero_streak": 14,
       "demoted": true
     },
     "ches2010": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 53,
-          "verified": 4,
-          "rate": 7.5
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 49,
@@ -2180,19 +2174,19 @@
           "kept": 97,
           "verified": 4,
           "rate": 4.1
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 15,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 0,
+      "zero_streak": 1,
       "demoted": false
     },
     "kooker": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 3,
-          "verified": 1,
-          "rate": 33.3
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 0,
@@ -2258,19 +2252,19 @@
           "kept": 2,
           "verified": 1,
           "rate": 50.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 2,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 0,
+      "zero_streak": 1,
       "demoted": false
     },
     "looomix": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 130,
-          "verified": 48,
-          "rate": 36.9
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 129,
@@ -2336,6 +2330,12 @@
           "kept": 163,
           "verified": 7,
           "rate": 4.3
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 157,
+          "verified": 9,
+          "rate": 5.7
         }
       ],
       "zero_streak": 0,
@@ -2343,12 +2343,6 @@
     },
     "rekt0ro": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 67,
-          "verified": 4,
-          "rate": 6.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 108,
@@ -2414,19 +2408,19 @@
           "kept": 86,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 111,
+          "verified": 3,
+          "rate": 2.7
         }
       ],
-      "zero_streak": 1,
+      "zero_streak": 0,
       "demoted": false
     },
     "sunmiao4458": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 5,
-          "verified": 1,
-          "rate": 20.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 5,
@@ -2492,6 +2486,12 @@
           "kept": 4,
           "verified": 1,
           "rate": 25.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 12,
+          "verified": 2,
+          "rate": 16.7
         }
       ],
       "zero_streak": 0,
@@ -2499,12 +2499,6 @@
     },
     "shaoyouvip": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 9,
-          "verified": 1,
-          "rate": 11.1
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 11,
@@ -2570,6 +2564,12 @@
           "kept": 14,
           "verified": 3,
           "rate": 21.4
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 23,
+          "verified": 3,
+          "rate": 13.0
         }
       ],
       "zero_streak": 0,
@@ -2577,12 +2577,6 @@
     },
     "awesomevpn": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 33,
-          "verified": 9,
-          "rate": 27.3
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 34,
@@ -2648,6 +2642,12 @@
           "kept": 24,
           "verified": 2,
           "rate": 8.3
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 7,
+          "verified": 3,
+          "rate": 42.9
         }
       ],
       "zero_streak": 0,
@@ -2655,12 +2655,6 @@
     },
     "dongchengjie": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 50,
-          "verified": 0,
-          "rate": 0.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 50,
@@ -2726,19 +2720,19 @@
           "kept": 50,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 50,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 21,
+      "zero_streak": 22,
       "demoted": true
     },
     "au1rxx_us": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 300,
-          "verified": 59,
-          "rate": 19.7
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 300,
@@ -2804,6 +2798,12 @@
           "kept": 300,
           "verified": 21,
           "rate": 7.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 300,
+          "verified": 18,
+          "rate": 6.0
         }
       ],
       "zero_streak": 0,
@@ -2811,12 +2811,6 @@
     },
     "au1rxx_gb": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 50,
-          "verified": 0,
-          "rate": 0.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 50,
@@ -2882,19 +2876,19 @@
           "kept": 50,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 50,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 18,
+      "zero_streak": 19,
       "demoted": true
     },
     "au1rxx_ca": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 97,
-          "verified": 1,
-          "rate": 1.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 98,
@@ -2960,19 +2954,19 @@
           "kept": 93,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 84,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 1,
+      "zero_streak": 2,
       "demoted": false
     },
     "au1rxx_au": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 7,
-          "verified": 0,
-          "rate": 0.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 5,
@@ -3038,19 +3032,19 @@
           "kept": 5,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 8,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 20,
+      "zero_streak": 21,
       "demoted": true
     },
     "dabao": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 2,
-          "verified": 0,
-          "rate": 0.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 1,
@@ -3116,19 +3110,19 @@
           "kept": 0,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 0,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 14,
+      "zero_streak": 15,
       "demoted": true
     },
     "haiwanai": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 6,
-          "verified": 2,
-          "rate": 33.3
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 7,
@@ -3194,19 +3188,19 @@
           "kept": 0,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 0,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 10,
+      "zero_streak": 11,
       "demoted": true
     },
     "zixf": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 300,
-          "verified": 15,
-          "rate": 5.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 148,
@@ -3272,6 +3266,12 @@
           "kept": 269,
           "verified": 1,
           "rate": 0.4
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 256,
+          "verified": 1,
+          "rate": 0.4
         }
       ],
       "zero_streak": 0,
@@ -3279,12 +3279,6 @@
     },
     "elvisl8": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 125,
-          "verified": 12,
-          "rate": 9.6
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 130,
@@ -3350,6 +3344,12 @@
           "kept": 93,
           "verified": 2,
           "rate": 2.2
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 114,
+          "verified": 4,
+          "rate": 3.5
         }
       ],
       "zero_streak": 0,
@@ -3358,12 +3358,6 @@
     "v2raydog": {
       "recent": [
         {
-          "date": "2026-12-27 06:04",
-          "kept": 1,
-          "verified": 0,
-          "rate": 0.0
-        },
-        {
           "date": "2026-12-27 07:09",
           "kept": 1,
           "verified": 0,
@@ -3428,20 +3422,20 @@
           "kept": 0,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 1,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 18,
+      "zero_streak": 19,
       "demoted": true
     },
     "xyfqzy": {
       "recent": [
         {
-          "date": "2026-12-27 06:04",
-          "kept": 0,
-          "verified": 0,
-          "rate": 0.0
-        },
-        {
           "date": "2026-12-27 07:09",
           "kept": 0,
           "verified": 0,
@@ -3506,19 +3500,19 @@
           "kept": 0,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 0,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 18,
+      "zero_streak": 19,
       "demoted": true
     },
     "cbusifabcap_meta": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 1000,
-          "verified": 426,
-          "rate": 42.6
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 1000,
@@ -3584,6 +3578,12 @@
           "kept": 1005,
           "verified": 353,
           "rate": 35.1
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 1001,
+          "verified": 382,
+          "rate": 38.2
         }
       ],
       "zero_streak": 0,
@@ -3591,12 +3591,6 @@
     },
     "ruk1ng": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 94,
-          "verified": 12,
-          "rate": 12.8
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 97,
@@ -3662,6 +3656,12 @@
           "kept": 82,
           "verified": 1,
           "rate": 1.2
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 111,
+          "verified": 4,
+          "rate": 3.6
         }
       ],
       "zero_streak": 0,
@@ -3669,12 +3669,6 @@
     },
     "barabama_cfmem": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 5,
-          "verified": 1,
-          "rate": 20.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 5,
@@ -3740,19 +3734,19 @@
           "kept": 3,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 4,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 10,
+      "zero_streak": 11,
       "demoted": true
     },
     "ssrsub": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 67,
-          "verified": 5,
-          "rate": 7.5
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 68,
@@ -3818,6 +3812,12 @@
           "kept": 43,
           "verified": 2,
           "rate": 4.7
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 43,
+          "verified": 3,
+          "rate": 7.0
         }
       ],
       "zero_streak": 0,
@@ -3825,12 +3825,6 @@
     },
     "sakha_clash": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 600,
-          "verified": 20,
-          "rate": 3.3
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 600,
@@ -3896,6 +3890,12 @@
           "kept": 647,
           "verified": 20,
           "rate": 3.1
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 647,
+          "verified": 21,
+          "rate": 3.2
         }
       ],
       "zero_streak": 0,
@@ -3903,12 +3903,6 @@
     },
     "chengaopan_us": {
       "recent": [
-        {
-          "date": "2026-12-27 06:04",
-          "kept": 1,
-          "verified": 0,
-          "rate": 0.0
-        },
         {
           "date": "2026-12-27 07:09",
           "kept": 0,
@@ -3974,9 +3968,15 @@
           "kept": 0,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 0,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 9,
+      "zero_streak": 10,
       "demoted": true
     },
     "krisxu23": {
@@ -4040,6 +4040,12 @@
           "kept": 321,
           "verified": 58,
           "rate": 18.1
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 303,
+          "verified": 45,
+          "rate": 14.9
         }
       ],
       "zero_streak": 0,
@@ -4106,6 +4112,12 @@
           "kept": 300,
           "verified": 41,
           "rate": 13.7
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 300,
+          "verified": 47,
+          "rate": 15.7
         }
       ],
       "zero_streak": 0,
@@ -4172,6 +4184,12 @@
           "kept": 250,
           "verified": 21,
           "rate": 8.4
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 250,
+          "verified": 17,
+          "rate": 6.8
         }
       ],
       "zero_streak": 0,
@@ -4238,6 +4256,12 @@
           "kept": 300,
           "verified": 10,
           "rate": 3.3
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 300,
+          "verified": 18,
+          "rate": 6.0
         }
       ],
       "zero_streak": 0,
@@ -4304,6 +4328,12 @@
           "kept": 63,
           "verified": 37,
           "rate": 58.7
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 70,
+          "verified": 13,
+          "rate": 18.6
         }
       ],
       "zero_streak": 0,
@@ -4370,9 +4400,15 @@
           "kept": 4,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 1,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 10,
+      "zero_streak": 11,
       "demoted": true
     },
     "kaneki": {
@@ -4436,9 +4472,15 @@
           "kept": 7,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 5,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 10,
+      "zero_streak": 11,
       "demoted": true
     },
     "bors6656": {
@@ -4502,9 +4544,15 @@
           "kept": 3,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 3,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 10,
+      "zero_streak": 11,
       "demoted": true
     },
     "kzeng": {
@@ -4568,9 +4616,15 @@
           "kept": 49,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 48,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 10,
+      "zero_streak": 11,
       "demoted": true
     },
     "jessie_pool": {
@@ -4634,9 +4688,15 @@
           "kept": 11,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 11,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 10,
+      "zero_streak": 11,
       "demoted": true
     },
     "au_hk_c": {
@@ -4694,9 +4754,15 @@
           "kept": 13,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 12,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 9,
+      "zero_streak": 10,
       "demoted": true
     },
     "au_tw_c": {
@@ -4754,9 +4820,15 @@
           "kept": 12,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 9,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 9,
+      "zero_streak": 10,
       "demoted": true
     },
     "vpntop": {
@@ -4814,9 +4886,15 @@
           "kept": 51,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 52,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 7,
+      "zero_streak": 8,
       "demoted": true
     },
     "metafetch": {
@@ -4874,9 +4952,15 @@
           "kept": 183,
           "verified": 18,
           "rate": 9.8
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 73,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 0,
+      "zero_streak": 1,
       "demoted": false
     },
     "sharedaily": {
@@ -4934,6 +5018,12 @@
           "kept": 51,
           "verified": 2,
           "rate": 3.9
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 151,
+          "verified": 5,
+          "rate": 3.3
         }
       ],
       "zero_streak": 0,
@@ -4994,9 +5084,15 @@
           "kept": 8,
           "verified": 2,
           "rate": 25.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 13,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 0,
+      "zero_streak": 1,
       "demoted": false
     },
     "nilvox": {
@@ -5054,6 +5150,12 @@
           "kept": 455,
           "verified": 13,
           "rate": 2.9
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 454,
+          "verified": 6,
+          "rate": 1.3
         }
       ],
       "zero_streak": 0,
@@ -5114,9 +5216,15 @@
           "kept": 0,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 0,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 1,
+      "zero_streak": 2,
       "demoted": false
     },
     "crawler": {
@@ -5174,6 +5282,12 @@
           "kept": 101,
           "verified": 32,
           "rate": 31.7
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 56,
+          "verified": 10,
+          "rate": 17.9
         }
       ],
       "zero_streak": 0,
@@ -5234,6 +5348,12 @@
           "kept": 211,
           "verified": 22,
           "rate": 10.4
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 231,
+          "verified": 61,
+          "rate": 26.4
         }
       ],
       "zero_streak": 0,
@@ -5294,9 +5414,15 @@
           "kept": 4,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 4,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 9,
+      "zero_streak": 10,
       "demoted": true
     },
     "clashnodefree": {
@@ -5336,9 +5462,15 @@
           "kept": 171,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 176,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 6,
+      "zero_streak": 7,
       "demoted": true
     },
     "leidahub": {
@@ -5378,6 +5510,12 @@
           "kept": 5,
           "verified": 2,
           "rate": 40.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 2,
+          "verified": 1,
+          "rate": 50.0
         }
       ],
       "zero_streak": 0,
@@ -5420,9 +5558,15 @@
           "kept": 64,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 64,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 6,
+      "zero_streak": 7,
       "demoted": true
     },
     "psu_hk": {
@@ -5462,10 +5606,16 @@
           "kept": 0,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 0,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 2,
-      "demoted": false
+      "zero_streak": 3,
+      "demoted": true
     },
     "au_hk_byc": {
       "recent": [
@@ -5504,9 +5654,15 @@
           "kept": 0,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 0,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 6,
+      "zero_streak": 7,
       "demoted": true
     },
     "au_tw_byc": {
@@ -5546,9 +5702,15 @@
           "kept": 0,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 0,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 6,
+      "zero_streak": 7,
       "demoted": true
     },
     "clashfree": {
@@ -5588,9 +5750,15 @@
           "kept": 35,
           "verified": 24,
           "rate": 68.6
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 33,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 0,
+      "zero_streak": 1,
       "demoted": false
     },
     "kris_hk": {
@@ -5630,9 +5798,15 @@
           "kept": 0,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 0,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 6,
+      "zero_streak": 7,
       "demoted": true
     },
     "kris_tw_byc": {
@@ -5672,10 +5846,304 @@
           "kept": 0,
           "verified": 0,
           "rate": 0.0
+        },
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 0,
+          "verified": 0,
+          "rate": 0.0
         }
       ],
-      "zero_streak": 6,
+      "zero_streak": 7,
       "demoted": true
+    },
+    "kris_res_hk": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 3,
+          "verified": 1,
+          "rate": 33.3
+        }
+      ],
+      "zero_streak": 0,
+      "demoted": false
+    },
+    "redeyehare_hk": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 17,
+          "verified": 0,
+          "rate": 0.0
+        }
+      ],
+      "zero_streak": 1,
+      "demoted": false
+    },
+    "such757_hk": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 15,
+          "verified": 11,
+          "rate": 73.3
+        }
+      ],
+      "zero_streak": 0,
+      "demoted": false
+    },
+    "hezhanlei_hk": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 8,
+          "verified": 0,
+          "rate": 0.0
+        }
+      ],
+      "zero_streak": 1,
+      "demoted": false
+    },
+    "mqgg_hk": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 5,
+          "verified": 4,
+          "rate": 80.0
+        }
+      ],
+      "zero_streak": 0,
+      "demoted": false
+    },
+    "chenze_hk": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 7,
+          "verified": 4,
+          "rate": 57.1
+        }
+      ],
+      "zero_streak": 0,
+      "demoted": false
+    },
+    "sumber_hk": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 1,
+          "verified": 0,
+          "rate": 0.0
+        }
+      ],
+      "zero_streak": 1,
+      "demoted": false
+    },
+    "such757_tw": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 0,
+          "verified": 0,
+          "rate": 0.0
+        }
+      ],
+      "zero_streak": 1,
+      "demoted": false
+    },
+    "such757_jp": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 10,
+          "verified": 0,
+          "rate": 0.0
+        }
+      ],
+      "zero_streak": 1,
+      "demoted": false
+    },
+    "such757_sg": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 5,
+          "verified": 2,
+          "rate": 40.0
+        }
+      ],
+      "zero_streak": 0,
+      "demoted": false
+    },
+    "such757_de": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 16,
+          "verified": 0,
+          "rate": 0.0
+        }
+      ],
+      "zero_streak": 1,
+      "demoted": false
+    },
+    "such757_gb": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 2,
+          "verified": 0,
+          "rate": 0.0
+        }
+      ],
+      "zero_streak": 1,
+      "demoted": false
+    },
+    "such757_kr": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 0,
+          "verified": 0,
+          "rate": 0.0
+        }
+      ],
+      "zero_streak": 1,
+      "demoted": false
+    },
+    "such757_fr": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 5,
+          "verified": 0,
+          "rate": 0.0
+        }
+      ],
+      "zero_streak": 1,
+      "demoted": false
+    },
+    "such757_nl": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 2,
+          "verified": 0,
+          "rate": 0.0
+        }
+      ],
+      "zero_streak": 1,
+      "demoted": false
+    },
+    "such757_ca": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 1,
+          "verified": 0,
+          "rate": 0.0
+        }
+      ],
+      "zero_streak": 1,
+      "demoted": false
+    },
+    "such757_au": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 0,
+          "verified": 0,
+          "rate": 0.0
+        }
+      ],
+      "zero_streak": 1,
+      "demoted": false
+    },
+    "such757_in": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 1,
+          "verified": 0,
+          "rate": 0.0
+        }
+      ],
+      "zero_streak": 1,
+      "demoted": false
+    },
+    "snapdragon_extra": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 135,
+          "verified": 3,
+          "rate": 2.2
+        }
+      ],
+      "zero_streak": 0,
+      "demoted": false
+    },
+    "wzm_freesub": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 1,
+          "verified": 0,
+          "rate": 0.0
+        }
+      ],
+      "zero_streak": 1,
+      "demoted": false
+    },
+    "wzm_yoyapai": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 33,
+          "verified": 0,
+          "rate": 0.0
+        }
+      ],
+      "zero_streak": 1,
+      "demoted": false
+    },
+    "wzm_nodetoolbox": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 1,
+          "verified": 0,
+          "rate": 0.0
+        }
+      ],
+      "zero_streak": 1,
+      "demoted": false
+    },
+    "mfuu_sub": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 5,
+          "verified": 0,
+          "rate": 0.0
+        }
+      ],
+      "zero_streak": 1,
+      "demoted": false
+    },
+    "latifangren_all": {
+      "recent": [
+        {
+          "date": "2026-12-29 05:58",
+          "kept": 426,
+          "verified": 0,
+          "rate": 0.0
+        }
+      ],
+      "zero_streak": 1,
+      "demoted": false
     }
   }
 }
