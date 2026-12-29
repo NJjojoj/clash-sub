@@ -153,6 +153,16 @@ check("地区保送正则：JP/SG/DE/GB/IN 识别且不误伤 US",
           ("GB", "🇬🇧 GB London 01"), ("IN", "🇮🇳 IN Mumbai 01")))
       and not any(re.search(_pat[c], "🇺🇸 US Washington 7ms #01", re.I) for c in _pat))
 
+# 14) 2026-12-29 再扩源（通用高质量源 7 个；by-country 克隆仓与陈旧源已剔除）
+for _k, _q in (("itxve_nodeshare", 300), ("itxve_clashnode", 100), ("itxve_merge", 80),
+               ("zyqqai_subout", 250), ("xifan001", 160), ("shifeiquan", 220),
+               ("nostalume_merged", 200)):
+    check(f"{_k} 已入源表（配额 {_q}）", _k in refresh.SOURCES and q[_k] == _q)
+check("2026-12-29 再扩源后源表 112 个且 HK 专用源仍排最前",
+      len(refresh.SOURCES) == 112
+      and list(refresh.SOURCES)[:7] == ["kris_res_hk", "redeyehare_hk", "such757_hk",
+                                        "hezhanlei_hk", "mqgg_hk", "chenze_hk", "sumber_hk"])
+
 n_bad = sum(1 for _, ok in PASS if not ok)
 print(f"\n{len(PASS) - n_bad}/{len(PASS)} OK")
 sys.exit(1 if n_bad else 0)
