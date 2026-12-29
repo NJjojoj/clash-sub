@@ -264,6 +264,32 @@ SOURCES = {
     "wzm_nodetoolbox": "https://raw.githubusercontent.com/wzmwayne/proxy-node/main/output/nodetoolbox/clash.yaml",
     "mfuu_sub":    "https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub.yaml",
     "latifangren_all": "https://raw.githubusercontent.com/latifangren/mihomo-pools/gh-pages/providers/ALL.yaml",
+    # 2026-12-29 再扩源（本机经 7898 实测 200 + 与现有 105 源按 type/server/port/凭证去重净增；
+    #   括号内为并入本批前序源后的顺序净增；本批 7 源合计顺序净增 567：
+    #   US 254 / HK 29 / TW 4 / JP 10 / SG 11 / KR 17 / DE 34 / GB 21 / NL 15 / FR 14 / CA 9 / IN 8 / AU 2 / 未标 139；
+    #   同批候选里的 by-country 克隆仓（meroseem/butterfiy/laoxinwu 等 13 个）与现有源 100% 重合（13 仓合计仅净增 57），
+    #   SumberYAML 其余国家文件为 2026-06/07 陈旧文件（净增 1~8），zzxlove8/1 净增 2994 但 2853 个是 http/socks5，均未收）：
+    #   itxve_nodeshare=itxve/fetch-clash-node node/NodeShare.yaml：279 节点 / 净增 271 /
+    #     US 193 HK 7 JP 8 DE 8 KR 8 GB 6 NL 6 FR 5 IN 5 SG 3 TW 1 CA 1 AU 1
+    #   itxve_clashnode=itxve/fetch-clash-node node/ClashNode.yaml：89 节点 / 净增 89 /
+    #     未标 31 US 23 DE 16 HK 11 KR 2 NL 2 JP 2 FR 1 SG 1
+    #   itxve_merge=itxve/fetch-clash-node node/merge.yaml：78 节点 / 与现有源去重净增 70 /
+    #     并入前两个 itxve 源后顺序净增 14（KR 6 未标 5 US 1 NL 1 HK 1）
+    #   zyqqai_subout=zyqqai/subs subscribe/output/free-clash.yaml：212 节点 / 净增 63 /
+    #     未标 31 DE 7 SG 6 NL 4 FR 4 US 3 HK 2 GB 2 CA 2 AU 1 TW 1
+    #   xifan001=xifan001-lab/clash-sub clash.yaml：150 节点 / 净增 62 /
+    #     未标 29 US 12 GB 8 IN 3 FR 3 HK 2 DE 2 TW 1 KR 1 NL 1（含 http 80 / socks5 35）
+    #   shifeiquan=shifeiquan520/shifeiquan3 output/clash.yaml：200 节点 / 净增 59 /
+    #     US 22 未标 22 CA 5 GB 4 HK 4 NL 1 FR 1
+    #   nostalume_merged=nostalume/FreeNodes nodes/merged.yaml：352 节点 / 净增 9 /
+    #     HK 2 未标 2 SG 1 TW 1 CA 1 GB 1 DE 1
+    "itxve_nodeshare": "https://raw.githubusercontent.com/itxve/fetch-clash-node/main/node/NodeShare.yaml",
+    "itxve_clashnode": "https://raw.githubusercontent.com/itxve/fetch-clash-node/main/node/ClashNode.yaml",
+    "itxve_merge": "https://raw.githubusercontent.com/itxve/fetch-clash-node/main/node/merge.yaml",
+    "zyqqai_subout": "https://raw.githubusercontent.com/zyqqai/subs/main/subscribe/output/free-clash.yaml",
+    "xifan001":    "https://raw.githubusercontent.com/xifan001-lab/clash-sub/main/clash.yaml",
+    "shifeiquan":  "https://raw.githubusercontent.com/shifeiquan520/shifeiquan3/main/output/clash.yaml",
+    "nostalume_merged": "https://raw.githubusercontent.com/nostalume/FreeNodes/main/nodes/merged.yaml",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
@@ -295,6 +321,8 @@ QUOTA = {
     "such757_ca": 100, "such757_au": 30, "such757_in": 30,
     "snapdragon_extra": 800, "wzm_freesub": 550, "wzm_yoyapai": 400,
     "wzm_nodetoolbox": 80, "mfuu_sub": 200, "latifangren_all": 600,
+    "itxve_nodeshare": 300, "itxve_clashnode": 100, "itxve_merge": 80,
+    "zyqqai_subout": 250, "xifan001": 160, "shifeiquan": 220, "nostalume_merged": 200,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
