@@ -143,9 +143,10 @@ check("HK 专用源排在源表最前（保送优先占坑）",
       list(refresh.SOURCES)[:7] == ["kris_res_hk", "redeyehare_hk", "such757_hk",
                                     "hezhanlei_hk", "mqgg_hk", "chenze_hk", "sumber_hk"])
 _extra = {c: cap for c, _pat, cap in refresh.REGION_EXTRA_PATS}
-check("地区保送覆盖全部地区且 HK 上限提到 500",
-      _extra.get("HK") == 500 and _extra.get("TW") == 200
-      and all(_extra.get(c) == 60 for c in ("JP", "SG", "KR", "DE", "GB", "NL", "FR", "CA", "AU", "IN")))
+check("地区保送覆盖全部地区且 HK 上限提到 650、JP/SG 提到 300",
+      _extra.get("HK") == 650 and _extra.get("TW") == 200
+      and _extra.get("JP") == 300 and _extra.get("SG") == 300
+      and all(_extra.get(c) == 60 for c in ("KR", "DE", "GB", "NL", "FR", "CA", "AU", "IN")))
 _pat = {c: p for c, p, _cap in refresh.REGION_EXTRA_PATS}
 check("地区保送正则：JP/SG/DE/GB/IN 识别且不误伤 US",
       all(re.search(_pat[c], name, re.I) for c, name in (
@@ -167,8 +168,11 @@ check("2026-12-29 再扩源后 HK 专用源仍排最前",
 # 15) 2026-12-30 再扩源（maker1305 净增 567 加密节点）
 for _k, _q in (("maker1305", 600),):
     check(f"{_k} 已入源表（配额 {_q}）", _k in refresh.SOURCES and q[_k] == _q)
-check("2026-12-30 再扩源后源表 113 个且 HK 专用源仍排最前",
-      len(refresh.SOURCES) == 113
+# 15b) 2026-12-30 手机扩源（zzxlove8：HK/TW 净增 118 个、本机存活 4 个）
+for _k, _q in (("zzxlove8", 50),):
+    check(f"{_k} 已入源表（配额 {_q}）", _k in refresh.SOURCES and q[_k] == _q)
+check("2026-12-30 手机扩源后源表 114 个且 HK 专用源仍排最前",
+      len(refresh.SOURCES) == 114
       and list(refresh.SOURCES)[:7] == ["kris_res_hk", "redeyehare_hk", "such757_hk",
                                         "hezhanlei_hk", "mqgg_hk", "chenze_hk", "sumber_hk"])
 
