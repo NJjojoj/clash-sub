@@ -290,6 +290,16 @@ SOURCES = {
     "xifan001":    "https://raw.githubusercontent.com/xifan001-lab/clash-sub/main/clash.yaml",
     "shifeiquan":  "https://raw.githubusercontent.com/shifeiquan520/shifeiquan3/main/output/clash.yaml",
     "nostalume_merged": "https://raw.githubusercontent.com/nostalume/FreeNodes/main/nodes/merged.yaml",
+    # 2026-12-30 再扩源（本机经 7898 实测 200 + 与现有 112 源 25011 个去重键按 type/server/port/凭证去重）：
+    #   maker1305=1305156874-maker/clash-sub clash.yaml：3592 节点 / 净增 567 / 全在文件前 4000 内
+    #     US 48 FR 131 DE 49 NL 30 GB 14 HK 7 SG 5 CA 2 JP 2 KR 2 AU 1 未标 276；
+    #     vless 362 vmess 152 ss 44 trojan 9（无 http/socks5）；本机 mihomo 测活净增 0/567（供轮换候选）。
+    #   同日筛除：zhangph7/clash-sub（12614 节点聚合镜像，前 4000 内净增仅 55，其余净增在 4000 之后，
+    #     且本机存活的 8 个净增节点全是 http 类型被 aiproxy exclude_types 过滤，未收）；
+    #     amirhosseinawaw/zargari-sub（净增 130，本机存活 0/130）；Huibq/TrojanLinks links/temporary
+    #     （净增 137 全 vmess，本机存活 0/137）；yuluo688/clash-hot-countries（净增 24，http/socks5 为主）；
+    #     m1305 以外的 fresh 仓多为已收源镜像或 README 导流站（净增 0~24）。
+    "maker1305":   "https://raw.githubusercontent.com/1305156874-maker/clash-sub/main/clash.yaml",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
@@ -323,6 +333,7 @@ QUOTA = {
     "wzm_nodetoolbox": 80, "mfuu_sub": 200, "latifangren_all": 600,
     "itxve_nodeshare": 300, "itxve_clashnode": 100, "itxve_merge": 80,
     "zyqqai_subout": 250, "xifan001": 160, "shifeiquan": 220, "nostalume_merged": 200,
+    "maker1305": 600,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
