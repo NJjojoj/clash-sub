@@ -158,12 +158,21 @@ for _k, _q in (("itxve_nodeshare", 300), ("itxve_clashnode", 100), ("itxve_merge
                ("zyqqai_subout", 250), ("xifan001", 160), ("shifeiquan", 220),
                ("nostalume_merged", 200)):
     check(f"{_k} 已入源表（配额 {_q}）", _k in refresh.SOURCES and q[_k] == _q)
-check("2026-12-29 再扩源后源表 112 个且 HK 专用源仍排最前",
-      len(refresh.SOURCES) == 112
+check("2026-12-29 再扩源后 HK 专用源仍排最前",
+      all(k in refresh.SOURCES for k in ("itxve_nodeshare", "itxve_clashnode", "itxve_merge",
+                                         "zyqqai_subout", "xifan001", "shifeiquan", "nostalume_merged"))
       and list(refresh.SOURCES)[:7] == ["kris_res_hk", "redeyehare_hk", "such757_hk",
                                         "hezhanlei_hk", "mqgg_hk", "chenze_hk", "sumber_hk"])
 
-# 15) vmess 空 cipher 归一化为 auto（2026-12-29 itxve_merge/nilvox 空 cipher 触发内核 fatal）
+# 15) 2026-12-30 再扩源（maker1305 净增 567 加密节点）
+for _k, _q in (("maker1305", 600),):
+    check(f"{_k} 已入源表（配额 {_q}）", _k in refresh.SOURCES and q[_k] == _q)
+check("2026-12-30 再扩源后源表 113 个且 HK 专用源仍排最前",
+      len(refresh.SOURCES) == 113
+      and list(refresh.SOURCES)[:7] == ["kris_res_hk", "redeyehare_hk", "such757_hk",
+                                        "hezhanlei_hk", "mqgg_hk", "chenze_hk", "sumber_hk"])
+
+# 16) vmess 空 cipher 归一化为 auto（2026-12-29 itxve_merge/nilvox 空 cipher 触发内核 fatal）
 _v = refresh.clean({"name": "v", "type": "vmess", "server": "1.2.3.4", "port": 443,
                     "uuid": "u", "cipher": ""})
 check("vmess 空 cipher 补 auto", bool(_v) and _v.get("cipher") == "auto")
