@@ -1,110 +1,111 @@
 {
-  "updated_at": "2026-12-30 06:07:29",
-  "total": 1977,
-  "encrypted": 1905,
-  "plaintext": 72,
-  "udp_unverified": 61,
-  "region_unverified": 1101,
+  "updated_at": "2026-12-30 10:58:25",
+  "total": 1974,
+  "encrypted": 1900,
+  "plaintext": 74,
+  "udp_unverified": 59,
+  "region_unverified": 1088,
   "sources": {
-    "kris_res_hk": 12,
-    "such757_hk": 14,
-    "mqgg_hk": 4,
+    "kris_res_hk": 4,
+    "such757_hk": 15,
+    "mqgg_hk": 3,
     "chenze_hk": 8,
     "snakem982": 63,
     "ripaojiedian": 17,
     "zhuhaiuk": 28,
-    "vxiaov": 28,
     "ermaozi": 251,
     "barabama": 300,
-    "rad_all": 380,
-    "myfree": 21,
-    "subspeed": 68,
-    "peasoft": 233,
-    "eternity": 117,
-    "lemonnova": 28,
-    "komeiji6": 12,
-    "looomix": 159,
+    "rad_all": 369,
+    "subspeed": 72,
+    "peasoft": 246,
+    "eternity": 128,
+    "lemonnova": 25,
+    "komeiji6": 14,
+    "looomix": 155,
     "rekt0ro": 120,
-    "sunmiao4458": 26,
+    "sunmiao4458": 22,
     "awesomevpn": 2,
     "au1rxx_us": 300,
-    "elvisl8": 153,
+    "elvisl8": 151,
     "cbusifabcap_meta": 1000,
     "ruk1ng": 113,
-    "ssrsub": 42,
-    "sakha_clash": 651,
-    "krisxu23": 303,
+    "ssrsub": 44,
+    "sakha_clash": 650,
+    "krisxu23": 301,
     "guhaoxin": 300,
     "mingzzzz": 250,
     "farshid78": 300,
-    "hulibuld": 109,
-    "metafetch": 119,
-    "freeharbor": 30,
-    "nilvox": 462,
-    "crawler": 89,
+    "hulibuld": 112,
+    "metafetch": 110,
+    "freeharbor": 25,
+    "nilvox": 452,
+    "crawler": 100,
     "zhiweide": 300,
-    "leidahub": 9,
-    "such757_jp": 1,
-    "such757_de": 24,
+    "leidahub": 10,
+    "such757_jp": 12,
+    "such757_de": 47,
     "such757_gb": 7,
-    "such757_fr": 13,
-    "such757_nl": 10,
-    "snapdragon_extra": 211,
-    "nostalume_merged": 27,
+    "such757_kr": 6,
+    "such757_fr": 12,
+    "such757_nl": 12,
+    "such757_ca": 1,
+    "snapdragon_extra": 204,
+    "nostalume_merged": 22,
+    "maker1305": 607,
     "redeyehare_hk": 14,
     "hezhanlei_hk": 7,
     "sumber_hk": 1,
     "au1rxx_all": 50,
     "datiya": 10,
-    "xrayfree": 5,
+    "xrayfree": 7,
+    "vxiaov": 28,
     "free18": 4,
-    "au1rxx": 35,
+    "au1rxx": 29,
     "anaer": 50,
+    "myfree": 30,
     "tssfly": 50,
     "autoproxy": 57,
     "pawdroid": 0,
     "freefq": 11,
-    "ermaozi01": 13,
+    "ermaozi01": 12,
     "passcro": 0,
     "oversizexl": 50,
-    "jostar": 72,
-    "ches2010": 3,
+    "jostar": 74,
+    "ches2010": 12,
     "kooker": 0,
-    "shaoyouvip": 2,
+    "shaoyouvip": 1,
     "dongchengjie": 50,
     "au1rxx_gb": 50,
     "au1rxx_ca": 13,
-    "au1rxx_au": 6,
-    "dabao": 1,
+    "au1rxx_au": 7,
+    "dabao": 0,
     "haiwanai": 0,
-    "zixf": 36,
-    "v2raydog": 0,
+    "zixf": 26,
+    "v2raydog": 1,
     "xyfqzy": 0,
     "barabama_cfmem": 4,
     "chengaopan_us": 1,
     "wangzihao_eu": 0,
-    "kaneki": 6,
+    "kaneki": 9,
     "bors6656": 3,
     "kzeng": 49,
-    "jessie_pool": 11,
+    "jessie_pool": 12,
     "au_hk_c": 15,
     "au_tw_c": 12,
     "vpntop": 50,
     "sharedaily": 51,
     "freehub": 0,
     "awwy1222": 5,
-    "clashnodefree": 202,
+    "clashnodefree": 203,
     "sun9426": 64,
-    "psu_hk": 0,
+    "psu_hk": 1,
     "au_hk_byc": 0,
     "au_tw_byc": 0,
-    "clashfree": 10,
+    "clashfree": 13,
     "kris_hk": 0,
     "kris_tw_byc": 0,
     "such757_tw": 0,
     "such757_sg": 2,
-    "such757_kr": 1,
-    "such757_ca": 1,
     "such757_au": 0,
     "such757_in": 0,
     "wzm_freesub": 1,
@@ -121,9 +122,9 @@
   },
   "source_health": {
     "kris_res_hk": {
-      "kept": 12,
-      "verified": 9,
-      "rate": 75.0,
+      "kept": 4,
+      "verified": 4,
+      "rate": 100.0,
       "zero_streak": 0,
       "demoted": false
     },
@@ -131,13 +132,13 @@
       "kept": 14,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 8,
+      "zero_streak": 9,
       "demoted": true
     },
     "such757_hk": {
-      "kept": 14,
-      "verified": 6,
-      "rate": 42.9,
+      "kept": 15,
+      "verified": 8,
+      "rate": 53.3,
       "zero_streak": 0,
       "demoted": false
     },
@@ -145,20 +146,20 @@
       "kept": 7,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 8,
+      "zero_streak": 9,
       "demoted": true
     },
     "mqgg_hk": {
-      "kept": 4,
+      "kept": 3,
       "verified": 2,
-      "rate": 50.0,
+      "rate": 66.7,
       "zero_streak": 0,
       "demoted": false
     },
     "chenze_hk": {
       "kept": 8,
-      "verified": 2,
-      "rate": 25.0,
+      "verified": 4,
+      "rate": 50.0,
       "zero_streak": 0,
       "demoted": false
     },
@@ -166,13 +167,13 @@
       "kept": 1,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 8,
+      "zero_streak": 9,
       "demoted": true
     },
     "snakem982": {
       "kept": 63,
-      "verified": 5,
-      "rate": 7.9,
+      "verified": 2,
+      "rate": 3.2,
       "zero_streak": 0,
       "demoted": false
     },
@@ -187,41 +188,41 @@
       "kept": 50,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 6,
+      "zero_streak": 7,
       "demoted": true
     },
     "zhuhaiuk": {
       "kept": 28,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 2,
-      "demoted": false
+      "zero_streak": 3,
+      "demoted": true
     },
     "datiya": {
       "kept": 10,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 4,
+      "zero_streak": 5,
       "demoted": true
     },
     "xrayfree": {
-      "kept": 5,
+      "kept": 7,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 22,
+      "zero_streak": 23,
       "demoted": true
     },
     "vxiaov": {
       "kept": 28,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 3,
+      "zero_streak": 4,
       "demoted": true
     },
     "ermaozi": {
       "kept": 251,
-      "verified": 20,
-      "rate": 8.0,
+      "verified": 23,
+      "rate": 9.2,
       "zero_streak": 0,
       "demoted": false
     },
@@ -229,14 +230,14 @@
       "kept": 4,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "demoted": true
     },
     "au1rxx": {
-      "kept": 35,
+      "kept": 29,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 7,
+      "zero_streak": 8,
       "demoted": true
     },
     "barabama": {
@@ -250,27 +251,27 @@
       "kept": 50,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 33,
+      "zero_streak": 34,
       "demoted": true
     },
     "rad_all": {
-      "kept": 380,
-      "verified": 18,
-      "rate": 4.7,
+      "kept": 369,
+      "verified": 14,
+      "rate": 3.8,
       "zero_streak": 0,
       "demoted": false
     },
     "myfree": {
-      "kept": 21,
-      "verified": 0,
-      "rate": 0.0,
-      "zero_streak": 3,
-      "demoted": true
+      "kept": 30,
+      "verified": 1,
+      "rate": 3.3,
+      "zero_streak": 0,
+      "demoted": false
     },
     "subspeed": {
-      "kept": 68,
-      "verified": 6,
-      "rate": 8.8,
+      "kept": 72,
+      "verified": 7,
+      "rate": 9.7,
       "zero_streak": 0,
       "demoted": false
     },
@@ -278,126 +279,126 @@
       "kept": 50,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 4,
+      "zero_streak": 5,
       "demoted": true
     },
     "autoproxy": {
       "kept": 57,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 27,
+      "zero_streak": 28,
       "demoted": true
     },
     "peasoft": {
-      "kept": 233,
-      "verified": 2,
-      "rate": 0.9,
-      "zero_streak": 0,
+      "kept": 246,
+      "verified": 0,
+      "rate": 0.0,
+      "zero_streak": 1,
       "demoted": false
     },
     "eternity": {
-      "kept": 117,
-      "verified": 20,
-      "rate": 17.1,
+      "kept": 128,
+      "verified": 18,
+      "rate": 14.1,
       "zero_streak": 0,
       "demoted": false
     },
     "lemonnova": {
-      "kept": 28,
+      "kept": 25,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 1,
+      "zero_streak": 2,
       "demoted": false
     },
     "pawdroid": {
       "kept": 0,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 25,
+      "zero_streak": 26,
       "demoted": true
     },
     "freefq": {
       "kept": 11,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 36,
+      "zero_streak": 37,
       "demoted": true
     },
     "ermaozi01": {
-      "kept": 13,
+      "kept": 12,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 18,
+      "zero_streak": 19,
       "demoted": true
     },
     "passcro": {
       "kept": 0,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 11,
+      "zero_streak": 12,
       "demoted": true
     },
     "komeiji6": {
-      "kept": 12,
-      "verified": 0,
-      "rate": 0.0,
-      "zero_streak": 1,
+      "kept": 14,
+      "verified": 1,
+      "rate": 7.1,
+      "zero_streak": 0,
       "demoted": false
     },
     "oversizexl": {
       "kept": 50,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 23,
+      "zero_streak": 24,
       "demoted": true
     },
     "jostar": {
-      "kept": 72,
+      "kept": 74,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 21,
+      "zero_streak": 22,
       "demoted": true
     },
     "ches2010": {
-      "kept": 3,
+      "kept": 12,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 4,
+      "zero_streak": 5,
       "demoted": true
     },
     "kooker": {
       "kept": 0,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 8,
+      "zero_streak": 9,
       "demoted": true
     },
     "looomix": {
-      "kept": 159,
-      "verified": 5,
-      "rate": 3.1,
+      "kept": 155,
+      "verified": 7,
+      "rate": 4.5,
       "zero_streak": 0,
       "demoted": false
     },
     "rekt0ro": {
       "kept": 120,
-      "verified": 3,
-      "rate": 2.5,
+      "verified": 1,
+      "rate": 0.8,
       "zero_streak": 0,
       "demoted": false
     },
     "sunmiao4458": {
-      "kept": 26,
-      "verified": 2,
-      "rate": 7.7,
-      "zero_streak": 0,
+      "kept": 22,
+      "verified": 0,
+      "rate": 0.0,
+      "zero_streak": 1,
       "demoted": false
     },
     "shaoyouvip": {
-      "kept": 2,
+      "kept": 1,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 6,
+      "zero_streak": 7,
       "demoted": true
     },
     "awesomevpn": {
@@ -411,83 +412,83 @@
       "kept": 50,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 29,
+      "zero_streak": 30,
       "demoted": true
     },
     "au1rxx_us": {
       "kept": 300,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 1,
+      "zero_streak": 2,
       "demoted": false
     },
     "au1rxx_gb": {
       "kept": 50,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 26,
+      "zero_streak": 27,
       "demoted": true
     },
     "au1rxx_ca": {
       "kept": 13,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 4,
+      "zero_streak": 5,
       "demoted": true
     },
     "au1rxx_au": {
-      "kept": 6,
+      "kept": 7,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 28,
+      "zero_streak": 29,
       "demoted": true
     },
     "dabao": {
-      "kept": 1,
+      "kept": 0,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 22,
+      "zero_streak": 23,
       "demoted": true
     },
     "haiwanai": {
       "kept": 0,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 18,
+      "zero_streak": 19,
       "demoted": true
     },
     "zixf": {
-      "kept": 36,
+      "kept": 26,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 5,
+      "zero_streak": 6,
       "demoted": true
     },
     "elvisl8": {
-      "kept": 153,
-      "verified": 2,
-      "rate": 1.3,
+      "kept": 151,
+      "verified": 3,
+      "rate": 2.0,
       "zero_streak": 0,
       "demoted": false
     },
     "v2raydog": {
-      "kept": 0,
+      "kept": 1,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 26,
+      "zero_streak": 27,
       "demoted": true
     },
     "xyfqzy": {
       "kept": 0,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 26,
+      "zero_streak": 27,
       "demoted": true
     },
     "cbusifabcap_meta": {
       "kept": 1000,
-      "verified": 288,
-      "rate": 28.8,
+      "verified": 272,
+      "rate": 27.2,
       "zero_streak": 0,
       "demoted": false
     },
@@ -502,20 +503,20 @@
       "kept": 4,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 18,
+      "zero_streak": 19,
       "demoted": true
     },
     "ssrsub": {
-      "kept": 42,
+      "kept": 44,
       "verified": 1,
-      "rate": 2.4,
+      "rate": 2.3,
       "zero_streak": 0,
       "demoted": false
     },
     "sakha_clash": {
-      "kept": 651,
-      "verified": 29,
-      "rate": 4.5,
+      "kept": 650,
+      "verified": 31,
+      "rate": 4.8,
       "zero_streak": 0,
       "demoted": false
     },
@@ -523,41 +524,41 @@
       "kept": 1,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 17,
+      "zero_streak": 18,
       "demoted": true
     },
     "krisxu23": {
-      "kept": 303,
-      "verified": 125,
-      "rate": 41.3,
+      "kept": 301,
+      "verified": 143,
+      "rate": 47.5,
       "zero_streak": 0,
       "demoted": false
     },
     "guhaoxin": {
-      "kept": 300,
-      "verified": 66,
-      "rate": 22.0,
-      "zero_streak": 0,
-      "demoted": false
-    },
-    "mingzzzz": {
-      "kept": 250,
-      "verified": 7,
-      "rate": 2.8,
-      "zero_streak": 0,
-      "demoted": false
-    },
-    "farshid78": {
       "kept": 300,
       "verified": 55,
       "rate": 18.3,
       "zero_streak": 0,
       "demoted": false
     },
+    "mingzzzz": {
+      "kept": 250,
+      "verified": 6,
+      "rate": 2.4,
+      "zero_streak": 0,
+      "demoted": false
+    },
+    "farshid78": {
+      "kept": 300,
+      "verified": 51,
+      "rate": 17.0,
+      "zero_streak": 0,
+      "demoted": false
+    },
     "hulibuld": {
-      "kept": 109,
-      "verified": 8,
-      "rate": 7.3,
+      "kept": 112,
+      "verified": 3,
+      "rate": 2.7,
       "zero_streak": 0,
       "demoted": false
     },
@@ -565,62 +566,62 @@
       "kept": 0,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 18,
+      "zero_streak": 19,
       "demoted": true
     },
     "kaneki": {
-      "kept": 6,
+      "kept": 9,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 18,
+      "zero_streak": 19,
       "demoted": true
     },
     "bors6656": {
       "kept": 3,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 18,
+      "zero_streak": 19,
       "demoted": true
     },
     "kzeng": {
       "kept": 49,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 18,
+      "zero_streak": 19,
       "demoted": true
     },
     "jessie_pool": {
-      "kept": 11,
+      "kept": 12,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 18,
+      "zero_streak": 19,
       "demoted": true
     },
     "au_hk_c": {
       "kept": 15,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 17,
+      "zero_streak": 18,
       "demoted": true
     },
     "au_tw_c": {
       "kept": 12,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 17,
+      "zero_streak": 18,
       "demoted": true
     },
     "vpntop": {
       "kept": 50,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 15,
+      "zero_streak": 16,
       "demoted": true
     },
     "metafetch": {
-      "kept": 119,
+      "kept": 110,
       "verified": 1,
-      "rate": 0.8,
+      "rate": 0.9,
       "zero_streak": 0,
       "demoted": false
     },
@@ -628,20 +629,20 @@
       "kept": 51,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 6,
+      "zero_streak": 7,
       "demoted": true
     },
     "freeharbor": {
-      "kept": 30,
+      "kept": 25,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 2,
-      "demoted": false
+      "zero_streak": 3,
+      "demoted": true
     },
     "nilvox": {
-      "kept": 462,
-      "verified": 7,
-      "rate": 1.5,
+      "kept": 452,
+      "verified": 5,
+      "rate": 1.1,
       "zero_streak": 0,
       "demoted": false
     },
@@ -649,20 +650,20 @@
       "kept": 0,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 9,
+      "zero_streak": 10,
       "demoted": true
     },
     "crawler": {
-      "kept": 89,
-      "verified": 5,
-      "rate": 5.6,
+      "kept": 100,
+      "verified": 8,
+      "rate": 8.0,
       "zero_streak": 0,
       "demoted": false
     },
     "zhiweide": {
       "kept": 300,
-      "verified": 90,
-      "rate": 30.0,
+      "verified": 89,
+      "rate": 29.7,
       "zero_streak": 0,
       "demoted": false
     },
@@ -670,20 +671,20 @@
       "kept": 5,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 17,
+      "zero_streak": 18,
       "demoted": true
     },
     "clashnodefree": {
-      "kept": 202,
+      "kept": 203,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 14,
+      "zero_streak": 15,
       "demoted": true
     },
     "leidahub": {
-      "kept": 9,
-      "verified": 5,
-      "rate": 55.6,
+      "kept": 10,
+      "verified": 7,
+      "rate": 70.0,
       "zero_streak": 0,
       "demoted": false
     },
@@ -691,103 +692,103 @@
       "kept": 64,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 14,
+      "zero_streak": 15,
       "demoted": true
     },
     "psu_hk": {
-      "kept": 0,
+      "kept": 1,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 10,
+      "zero_streak": 11,
       "demoted": true
     },
     "au_hk_byc": {
       "kept": 0,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 14,
+      "zero_streak": 15,
       "demoted": true
     },
     "au_tw_byc": {
       "kept": 0,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 14,
+      "zero_streak": 15,
       "demoted": true
     },
     "clashfree": {
-      "kept": 10,
+      "kept": 13,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 8,
+      "zero_streak": 9,
       "demoted": true
     },
     "kris_hk": {
       "kept": 0,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 14,
+      "zero_streak": 15,
       "demoted": true
     },
     "kris_tw_byc": {
       "kept": 0,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 14,
+      "zero_streak": 15,
       "demoted": true
     },
     "such757_tw": {
       "kept": 0,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 8,
+      "zero_streak": 9,
       "demoted": true
     },
     "such757_jp": {
-      "kept": 1,
-      "verified": 0,
-      "rate": 0.0,
-      "zero_streak": 1,
+      "kept": 12,
+      "verified": 2,
+      "rate": 16.7,
+      "zero_streak": 0,
       "demoted": false
     },
     "such757_sg": {
       "kept": 2,
-      "verified": 0,
-      "rate": 0.0,
-      "zero_streak": 7,
-      "demoted": true
+      "verified": 1,
+      "rate": 50.0,
+      "zero_streak": 0,
+      "demoted": false
     },
     "such757_de": {
-      "kept": 24,
-      "verified": 4,
-      "rate": 16.7,
+      "kept": 47,
+      "verified": 6,
+      "rate": 12.8,
       "zero_streak": 0,
       "demoted": false
     },
     "such757_gb": {
       "kept": 7,
-      "verified": 2,
-      "rate": 28.6,
-      "zero_streak": 0,
+      "verified": 0,
+      "rate": 0.0,
+      "zero_streak": 1,
       "demoted": false
     },
     "such757_kr": {
-      "kept": 1,
-      "verified": 1,
+      "kept": 6,
+      "verified": 6,
       "rate": 100.0,
       "zero_streak": 0,
       "demoted": false
     },
     "such757_fr": {
-      "kept": 13,
-      "verified": 2,
-      "rate": 15.4,
+      "kept": 12,
+      "verified": 1,
+      "rate": 8.3,
       "zero_streak": 0,
       "demoted": false
     },
     "such757_nl": {
-      "kept": 10,
-      "verified": 5,
+      "kept": 12,
+      "verified": 6,
       "rate": 50.0,
       "zero_streak": 0,
       "demoted": false
@@ -803,20 +804,20 @@
       "kept": 0,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 8,
+      "zero_streak": 9,
       "demoted": true
     },
     "such757_in": {
       "kept": 0,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 8,
+      "zero_streak": 9,
       "demoted": true
     },
     "snapdragon_extra": {
-      "kept": 211,
-      "verified": 1,
-      "rate": 0.5,
+      "kept": 204,
+      "verified": 3,
+      "rate": 1.5,
       "zero_streak": 0,
       "demoted": false
     },
@@ -824,110 +825,114 @@
       "kept": 1,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 8,
+      "zero_streak": 9,
       "demoted": true
     },
     "wzm_yoyapai": {
       "kept": 33,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 8,
+      "zero_streak": 9,
       "demoted": true
     },
     "wzm_nodetoolbox": {
       "kept": 0,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 8,
+      "zero_streak": 9,
       "demoted": true
     },
     "mfuu_sub": {
       "kept": 5,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 8,
+      "zero_streak": 9,
       "demoted": true
     },
     "latifangren_all": {
       "kept": 50,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 8,
+      "zero_streak": 9,
       "demoted": true
     },
     "itxve_nodeshare": {
       "kept": 53,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 4,
+      "zero_streak": 5,
       "demoted": true
     },
     "itxve_clashnode": {
       "kept": 61,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 4,
+      "zero_streak": 5,
       "demoted": true
     },
     "itxve_merge": {
       "kept": 44,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 4,
+      "zero_streak": 5,
       "demoted": true
     },
     "zyqqai_subout": {
       "kept": 51,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 4,
+      "zero_streak": 5,
       "demoted": true
     },
     "xifan001": {
       "kept": 50,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 4,
+      "zero_streak": 5,
       "demoted": true
     },
     "shifeiquan": {
       "kept": 50,
       "verified": 0,
       "rate": 0.0,
-      "zero_streak": 4,
+      "zero_streak": 5,
       "demoted": true
     },
     "nostalume_merged": {
-      "kept": 27,
-      "verified": 0,
-      "rate": 0.0,
-      "zero_streak": 2,
+      "kept": 22,
+      "verified": 3,
+      "rate": 13.6,
+      "zero_streak": 0,
+      "demoted": false
+    },
+    "maker1305": {
+      "kept": 607,
+      "verified": 21,
+      "rate": 3.5,
+      "zero_streak": 0,
       "demoted": false
     }
   },
   "by_country": {
-    "US": 663,
-    "HK": 515,
-    "TW": 122,
-    "DE": 89,
-    "FR": 85,
-    "CA": 84,
+    "US": 655,
+    "HK": 516,
+    "TW": 113,
+    "DE": 86,
+    "JP": 86,
+    "FR": 84,
     "NL": 84,
-    "JP": 78,
-    "SG": 77,
-    "GB": 76,
-    "KR": 50,
-    "AU": 32,
-    "IN": 10,
-    "CH": 2,
+    "CA": 83,
+    "SG": 81,
+    "GB": 80,
+    "KR": 51,
+    "AU": 33,
+    "IN": 13,
+    "EE": 2,
     "KH": 2,
     "UA": 2,
-    "MX": 1,
-    "AT": 1,
-    "BE": 1,
-    "PH": 1,
-    "ID": 1,
-    "NP": 1
+    "LT": 1,
+    "NP": 1,
+    "LK": 1
   },
   "files": {
     "main": "clash-verified.yaml"
