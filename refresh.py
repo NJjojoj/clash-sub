@@ -300,6 +300,13 @@ SOURCES = {
     #     （净增 137 全 vmess，本机存活 0/137）；yuluo688/clash-hot-countries（净增 24，http/socks5 为主）；
     #     m1305 以外的 fresh 仓多为已收源镜像或 README 导流站（净增 0~24）。
     "maker1305":   "https://raw.githubusercontent.com/1305156874-maker/clash-sub/main/clash.yaml",
+    # 2026-12-30 手机扩源（面向 HK/TW/JP/SG 低延迟）：zzxlove8/1 已优化.yaml（4944 节点 / clean 3442）：
+    #   与现有 113 源 25516 键去重净增 2994，其中 HK 99 + TW 19 共 118 个净增（HK/TW 豁免配额与 4000 索引上限，
+    #   全部入桶）；本机 mihomo 测活这 118 个里 4 个存活（HK 3 http/tls 370~610ms、TW 1 http/tls 1614ms）。
+    #   其余净增多为 http/socks5 明文（2853 个），配额压到 50 只留少量轮换候选，避免明文污染主订阅。
+    #   同日试过的地区专用源（redeyehare JP/SG/TW、hezhanleiok JP/SG、chengaopan JP、peasoft JP、
+    #   Au1rxx/krisxu23/such757 各国文件）去重净增 0~156，但本机测活 0/245（8s 超时），未收。
+    "zzxlove8":    "https://raw.githubusercontent.com/zzxlove8/1/main/%E5%B7%B2%E4%BC%98%E5%8C%96.yaml",
 }
 # 单源入池配额：高质小源不设限，低质大源截断，避免挤掉后面的好源
 QUOTA = {
@@ -333,7 +340,7 @@ QUOTA = {
     "wzm_nodetoolbox": 80, "mfuu_sub": 200, "latifangren_all": 600,
     "itxve_nodeshare": 300, "itxve_clashnode": 100, "itxve_merge": 80,
     "zyqqai_subout": 250, "xifan001": 160, "shifeiquan": 220, "nostalume_merged": 200,
-    "maker1305": 600,
+    "maker1305": 600, "zzxlove8": 50,
 }
 DEFAULT_QUOTA = 400
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
@@ -363,11 +370,13 @@ HK_TW_CAP = 200
 # 地区保送进产物的地区/正则/上限（2026-12-29 从 HK/TW 扩到全部地区）：
 # Actions runner 在海外，很多节点只对大陆网络开放；保送节点由 aiproxy 本机测活筛选。
 # HK 提到 500（原 200 会截掉 sakha_clash 之后源里的 HK 节点，实测被截的 188 个里 9 个本机存活）。
+# 2026-12-30 手机扩源：HK 500→650（容纳 zzxlove8 新增 99 个 HK 净增），JP/SG 60→300（源桶里
+#   JP 229 / SG 169 个候选原被 60 上限截掉 338 个，本机实测被截的里 5 个存活：JP 4 SG 1）。
 REGION_EXTRA_PATS = (
-    ("HK", r"🇭🇰|香港|Hong\s*Kong|\bHK\b", 500),
+    ("HK", r"🇭🇰|香港|Hong\s*Kong|\bHK\b", 650),
     ("TW", r"🇹🇼|台湾|台灣|Taiwan|Taipei|\bTW\b", 200),
-    ("JP", r"🇯🇵|日本|Japan|\bJP\b", 60),
-    ("SG", r"🇸🇬|新加坡|Singapore|\bSG\b", 60),
+    ("JP", r"🇯🇵|日本|Japan|\bJP\b", 300),
+    ("SG", r"🇸🇬|新加坡|Singapore|\bSG\b", 300),
     ("KR", r"🇰🇷|韩国|韓國|Korea|\bKR\b", 60),
     ("DE", r"🇩🇪|德国|德國|Germany|\bDE\b", 60),
     ("GB", r"🇬🇧|英国|英國|United Kingdom|\bGB\b|\bUK\b", 60),
