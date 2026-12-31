@@ -179,6 +179,31 @@ def region_of(name):
     return ""
 
 
+def merge_hk_extra(chosen, extras, limit, hk_quota):
+    """把 HK 兜底节点补进 chosen，直到 HK 数量达到 hk_quota（总数不超过 limit，从末尾非 HK 节点腾位置）。
+    返回实际补入的个数。"""
+    hk_have = sum(1 for p in chosen if region_of(p["name"]) == "HK")
+    seen = {p["name"] for p in chosen}
+    added = 0
+    for p in extras:
+        if not isinstance(p, dict) or not p.get("name") or not p.get("server") or not p.get("type"):
+            continue
+        if region_of(p["name"]) != "HK" or p["name"] in seen:
+            continue
+        if hk_have + added >= hk_quota:
+            break
+        if len(chosen) >= limit:
+            drop = next((i for i in range(len(chosen) - 1, -1, -1)
+                         if region_of(chosen[i]["name"]) != "HK"), None)
+            if drop is None:
+                break
+            chosen.pop(drop)
+        seen.add(p["name"])
+        chosen.append(dict(p))
+        added += 1
+    return added
+
+
 def build_doc(proxies):
     names = [p["name"] for p in proxies]
     by_region = {}
@@ -306,6 +331,9 @@ def main():
     ap.add_argument("--min", type=int, default=5)
     ap.add_argument("--timeout", type=int, default=5000)
     ap.add_argument("--workers", type=int, default=24)
+    ap.add_argument("--hk-extra", default=os.path.join(REPO, "phone-hk-extra.yaml"),
+                    help="本机实测的 HK 兜底节点清单（yaml 列表），海外 runner 测不到 HK 时用来补名额")
+    ap.add_argument("--hk-quota", type=int, default=20, help="phone.yaml 里至少保留的 HK 节点数（0=不留兜底）")
     args = ap.parse_args()
 
     mihomo = find_mihomo()
@@ -407,6 +435,21 @@ def main():
         chosen.append(p)
         if len(chosen) >= args.limit:
             break
+    # 2026-12-31：GitHub Actions 海外 runner 测不到 HK（HK 存活恒为 0），但手机用户在国内 HK 可用。
+    # 这里用 Duan 本机实测后提交的 phone-hk-extra.yaml 给 HK 留兜底名额：测到的 HK 不足 hk_quota 时，
+    # 用 extras 里的 HK 节点补到名额上限（总数仍不超过 limit，从末尾非 HK 节点腾位置）。
+    hk_quota = max(0, int(args.hk_quota))
+    hk_have = sum(1 for p in chosen if region_of(p["name"]) == "HK")
+    hk_added = 0
+    if hk_quota and hk_have < hk_quota and os.path.isfile(args.hk_extra):
+        try:
+            extra_doc = yaml.safe_load(open(args.hk_extra, encoding="utf-8")) or []
+        except Exception as e:
+            print(f"⚠️ 读取 HK 兜底清单失败（忽略）：{e}")
+            extra_doc = []
+        hk_added = merge_hk_extra(chosen, extra_doc, args.limit, hk_quota)
+        if hk_added:
+            print(f"➕ HK 兜底：实测 {hk_have} + 兜底清单 {hk_added}（名额 {hk_quota}）")
     doc = build_doc(chosen)
     tmp = args.output + ".tmp"
     with open(tmp, "w", encoding="utf-8", newline="\n") as f:
