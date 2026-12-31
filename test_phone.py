@@ -76,6 +76,20 @@ check("Telegram 裸 IP 走手机代理",
 check(".cn 直连",
       "DOMAIN-SUFFIX,cn,DIRECT" in rules)
 
+# 2026-12-31 HK 兜底：海外 runner 测不到 HK，用本机实测清单补名额
+base = [dict(p) for p in cands if "US" in p["name"] or "SG" in p["name"] or "DE" in p["name"]]
+extra = [{"name": "🇭🇰 HK 保送 313", "type": "ss", "server": "9.9.9.9", "port": 443},
+         {"name": "🇭🇰 HK 保送 314", "type": "ss", "server": "9.9.9.8", "port": 443},
+         {"name": "🇺🇸 US 不该补", "type": "ss", "server": "9.9.9.7", "port": 443}]
+merged = [dict(p) for p in base]
+added = phone.merge_hk_extra(merged, extra, limit=len(base), hk_quota=2)
+check("HK 兜底补到名额且只补 HK、总数不超限",
+      added == 2 and sum(1 for p in merged if "HK" in p["name"]) == 2
+      and len(merged) == len(base) and not any("不该补" in p["name"] for p in merged))
+merged2 = [dict(p) for p in base] + [{"name": "🇭🇰 HK 已有", "type": "ss", "server": "8.8.8.8", "port": 443}]
+added2 = phone.merge_hk_extra(merged2, extra, limit=len(base) + 1, hk_quota=2)
+check("已有 HK 时只补差额", added2 == 1 and sum(1 for p in merged2 if "HK" in p["name"]) == 2)
+
 n_bad = sum(1 for _, ok in PASS if not ok)
 print(f"\n{len(PASS) - n_bad}/{len(PASS)} OK")
 sys.exit(1 if n_bad else 0)

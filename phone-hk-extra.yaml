@@ -1,0 +1,161 @@
+# 本机实测存活的 HK 节点（tools/phone_hk_refresh.py 生成，2026-12-31 16:31 UTC）
+# Actions 生成 phone.yaml 时用来补 HK 兜底名额；来源：本机 2026-12-31 实测 phone.yaml
+- type: ss
+  name: 🇭🇰 HK 保送 313
+  server: 34.92.102.222
+  port: 30354
+  password: '429057462395'
+  cipher: chacha20-ietf-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇭🇰 HK 保送 531
+  server: 83.229.127.126
+  port: 7890
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: false
+  udp: true
+- name: 🇭🇰 HK 保送 555
+  server: 43.99.100.108
+  port: 3128
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: false
+  udp: true
+- name: 🇭🇰 HK 保送 559
+  server: wn16889.pujingyuce.com
+  port: 7890
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: false
+  udp: true
+- name: 🇭🇰 HK 保送 556
+  server: 47.240.174.176
+  port: 8999
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇭🇰 HK 保送 331
+  type: socks5
+  server: 47.76.186.28
+  port: 11408
+  username: '111'
+  password: '111'
+- name: 🇭🇰 HK 保送 349
+  type: socks5
+  server: 47.76.229.132
+  port: 11310
+  username: '111'
+  password: '111'
+- name: 🇭🇰 HK 保送 518
+  server: 8.210.41.200
+  port: 10088
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇭🇰 HK 保送 369
+  server: synctech.129890981988.top
+  port: 50001
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
+- name: 🇭🇰 HK 保送 319
+  type: socks5
+  server: 47.239.71.70
+  port: 11601
+  username: '123'
+  password: '123'
+- name: 🇭🇰 HK 保送 339
+  type: socks5
+  server: 8.217.208.190
+  port: 3060
+  username: '123'
+  password: '123'
+- name: '🇭🇰 HK ChaiWanKok 534ms #802'
+  server: synctech.129890981988.top
+  port: 50006
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
+- name: 🇭🇰 HK 保送 547
+  server: 8.218.225.75
+  port: 1080
+  type: socks5
+  password: '1111'
+  skip-cert-verify: true
+  udp: true
+  username: '1111'
+- name: '🇭🇰 HK HongKong 498ms #793'
+  server: synctech.129890981988.top
+  port: 50003
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
+- name: 🇭🇰 HK 保送 525
+  server: fan.240104.xyz
+  port: 443
+  type: http
+  password: 'null'
+  skip-cert-verify: true
+  tls: true
+  username: 'null'
+  udp: true
+- name: 🇭🇰 HK 保送 506
+  server: 202.85.53.25
+  port: 443
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇭🇰 HK 保送 549
+  server: 103.146.158.174
+  port: 443
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇭🇰 HK 保送 368
+  server: synctech.129890981988.top
+  port: 50002
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
+- name: 🇭🇰 HK 保送 586
+  server: 149.88.72.174
+  port: 5555
+  type: socks5
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  udp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇭🇰 HK 保送 590
+  network: ws
+  port: 443
+  server: fbi.gov
+  servername: 1007365815.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: b82777cd-13e8-456c-8e0e-5dd2bb5d3d5c
+  ws-opts:
+    headers:
+      Host: 1007365815.ccwu.cc
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: /clips/proxyip=172.236.140.241,206.189.151.133,172.105.121.230,18.140.62.169,185.194.54.137,77.93.90.231,18.140.50.92,54.169.214.154
+  xudp: true
