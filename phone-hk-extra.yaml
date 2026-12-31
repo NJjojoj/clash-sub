@@ -1,229 +1,5 @@
-# 本机实测存活的 HK 节点（tools/phone_hk_refresh.py 生成，2026-12-31 17:35 UTC）
-# Actions 生成 phone.yaml 时用来补 HK 兜底名额；实测存活 85/908
-- name: 🇭🇰 HK 保送 383
-  server: 46b61821-tki800-tlwmty-1gevg.pccw3.hyhuawei.com
-  port: 443
-  udp: true
-  type: tuic
-  uuid: f02ee2b4-d760-11ec-bd7c-f23c913c8d2b
-  password: f02ee2b4-d760-11ec-bd7c-f23c913c8d2b
-  sni: 46b61821-tki800-tlwmty-1gevg.pccw3.hyhuawei.com
-  skip-cert-verify: false
-  congestion-controller: bbr
-  udp-relay-mode: native
-  alpn:
-  - h3
-- name: 🇭🇰 HK 保送 483
-  server: be86eb84-tmm5c0-tt2yf5-1j61y.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: f13f964e-f06c-11ec-a858-f23c91cfbbc9
-  sni: be86eb84-tmm5c0-tt2yf5-1j61y.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 468
-  server: 971746e8-tmm5c0-trpvht-1ey07.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 203d1d64-3313-11ed-bb74-f23c9164ca5d
-  sni: 971746e8-tmm5c0-trpvht-1ey07.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 654
-  server: 83.229.127.126
-  port: 7890
-  type: http
-  client-fingerprint: chrome
-  skip-cert-verify: true
-  tls: false
-  udp: true
-- name: 🇭🇰 HK 保送 420
-  server: a4c15874-tmm5c0-tvvhcz-tl32.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b
-  sni: a4c15874-tmm5c0-tvvhcz-tl32.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 444
-  server: 8a24f231-tmm5c0-tujecz-1qkeg.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: a305ac08-d136-11ee-b6db-f23c91cfbbc9
-  sni: 8a24f231-tmm5c0-tujecz-1qkeg.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 451
-  server: 3ccb74ed-tmm5c0-ttyjoe-ieln.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: f5c0eda2-4b97-11ed-bd7c-f23c913c8d2b
-  sni: 3ccb74ed-tmm5c0-ttyjoe-ieln.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: '🇭🇰 HK Central 453ms #793'
-  server: dc5d989c-tmm5c0-tzxeoy-hns7.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 6857f1bc-f27b-11ea-87ad-f23c913c8d2b
-  sni: dc5d989c-tmm5c0-tzxeoy-hns7.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: '🇭🇰 HK Central 460ms #800'
-  server: 8c09515a-tk7400-tlvq5w-1jcwu.pccw3.hyhuawei.com
-  port: 443
-  udp: true
-  type: tuic
-  uuid: f93486ce-cc84-11ed-9e98-f23c913c8d2b
-  password: f93486ce-cc84-11ed-9e98-f23c913c8d2b
-  sni: 8c09515a-tk7400-tlvq5w-1jcwu.pccw3.hyhuawei.com
-  skip-cert-verify: false
-  congestion-controller: bbr
-  udp-relay-mode: native
-  alpn:
-  - h3
-- name: 🇭🇰 HK 保送 443
-  server: 71db9f3f-tmm5c0-tyn7s3-1q3dm.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: c1785de0-212f-11ef-92aa-f23c9164ca5d
-  sni: 71db9f3f-tmm5c0-tyn7s3-1q3dm.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 408
-  server: 8175bce5-tmm5c0-tzzpok-1sllg.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: d6e1207c-f41a-11ef-9495-f23c91cfbbc9
-  sni: 8175bce5-tmm5c0-tzzpok-1sllg.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 398
-  server: e4e8e68f-tmm5c0-tny186-4lg6.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: a4c9b7cc-a816-11ed-9f65-f23c9164ca5d
-  sni: e4e8e68f-tmm5c0-tny186-4lg6.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 456
-  server: 59c70bb8-tmm5c0-txfm0f-1qxa1.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: f609abb4-ed17-11ee-9fa2-f23c9164ca5d
-  sni: 59c70bb8-tmm5c0-txfm0f-1qxa1.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 430
-  server: b349b298-tmm5c0-tpda83-1lkbs.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 5a4c13ae-6673-11ee-a149-f23c9164ca5d
-  sni: b349b298-tmm5c0-tpda83-1lkbs.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 414
-  server: 19a7f8ba-tmm5c0-tqgocx-1plv4.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 28213b50-7ed5-11ee-add6-f23c91369f2d
-  sni: 19a7f8ba-tmm5c0-tqgocx-1plv4.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 487
-  server: ca9daafc-tmm5c0-u5ip77-duku.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9
-  sni: ca9daafc-tmm5c0-u5ip77-duku.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 482
-  server: 2219f493-tmm5c0-tpftcp-13x18.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: e4499a62-0cfe-11eb-ad8c-f23c9164ca5d
-  sni: 2219f493-tmm5c0-tpftcp-13x18.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 460
-  server: 6d889de6-tly2o0-tn28ki-mv7m.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 94d40708-8273-11ea-8fc9-f23c913c8d2b
-  sni: 6d889de6-tly2o0-tn28ki-mv7m.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 425
-  server: b3dfb3ed-tmm5c0-trg4wh-z65w.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: a2313fba-74a6-11ed-a8bf-f23c91cfbbc9
-  sni: b3dfb3ed-tmm5c0-trg4wh-z65w.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 396
-  server: 2d6326d2-tmm5c0-u2e9xs-2b2n.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: fcd39788-ca23-11ed-86e2-f23c913c8d2b
-  sni: 2d6326d2-tmm5c0-u2e9xs-2b2n.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 427
-  server: 11158b9a-tmm5c0-u3xqxa-1q91p.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: c11ff50c-f582-11ee-94df-f23c9164ca5d
-  sni: 11158b9a-tmm5c0-u3xqxa-1q91p.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 473
-  server: 85715c75-tmm5c0-tncdxq-m0b9.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: bb85e074-b0c2-11ea-ad28-f23c913c8d2b
-  sni: 85715c75-tmm5c0-tncdxq-m0b9.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
+# 本机实测存活的 HK 节点（tools/phone_hk_refresh.py 生成，2026-12-31 18:03 UTC）
+# Actions 生成 phone.yaml 时用来补 HK 兜底名额；实测存活 87/908
 - name: 🇭🇰 HK 保送 382
   server: 1fd0c4d5-tk7400-tlbcwm-1rfon.pccw3.hyhuawei.com
   port: 443
@@ -237,6 +13,172 @@
   udp-relay-mode: native
   alpn:
   - h3
+- name: 🇭🇰 HK 保送 482
+  server: 2219f493-tmm5c0-tpftcp-13x18.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: e4499a62-0cfe-11eb-ad8c-f23c9164ca5d
+  sni: 2219f493-tmm5c0-tpftcp-13x18.nw4.hyhuawei.com
+  skip-cert-verify: true
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 457
+  server: ca150a01-tmm5c0-twjnjx-1q9g2.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
+  sni: ca150a01-tmm5c0-twjnjx-1q9g2.nw4.hyhuawei.com
+  skip-cert-verify: true
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 441
+  server: 818667a4-tmm5c0-tpsg94-1jbj0.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9
+  sni: 818667a4-tmm5c0-tpsg94-1jbj0.nw4.hyhuawei.com
+  skip-cert-verify: true
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 487
+  server: ca9daafc-tmm5c0-u5ip77-duku.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9
+  sni: ca9daafc-tmm5c0-u5ip77-duku.nw4.hyhuawei.com
+  skip-cert-verify: true
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 494
+  server: f7f87486-tmm5c0-ts3rye-mrtr.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 28a8a4d0-3e02-11eb-a8bf-f23c91cfbbc9
+  sni: f7f87486-tmm5c0-ts3rye-mrtr.nw4.hyhuawei.com
+  skip-cert-verify: true
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 03
+  server: 38861941-tmm5c0-tvb36r-1qwom.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 8d0ec7cc-eefa-11ee-9b59-f23c91cfbbc9
+  sni: 38861941-tmm5c0-tvb36r-1qwom.nw4.hyhuawei.com
+  skip-cert-verify: false
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 398
+  server: e4e8e68f-tmm5c0-tny186-4lg6.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: a4c9b7cc-a816-11ed-9f65-f23c9164ca5d
+  sni: e4e8e68f-tmm5c0-tny186-4lg6.nw4.hyhuawei.com
+  skip-cert-verify: true
+  up: 50
+  down: 100
+- name: '🇭🇰 HK Central 444ms #771'
+  server: bfe4e87e-tmm5c0-twj07b-fm2v.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 3fed19ea-1671-11f0-bd2e-f23c9164ca5d
+  sni: bfe4e87e-tmm5c0-twj07b-fm2v.nw4.hyhuawei.com
+  skip-cert-verify: true
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 461
+  server: 75a08777-tmm5c0-ttxkqc-e06r.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 861726bb-c61a-b0e0-99fa-5ddfdcf21902
+  sni: 75a08777-tmm5c0-ttxkqc-e06r.nw4.hyhuawei.com
+  skip-cert-verify: true
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 444
+  server: 8a24f231-tmm5c0-tujecz-1qkeg.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: a305ac08-d136-11ee-b6db-f23c91cfbbc9
+  sni: 8a24f231-tmm5c0-tujecz-1qkeg.nw4.hyhuawei.com
+  skip-cert-verify: true
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 385
+  server: 0d6ed79d-tlsio0-u4ai7k-z7a1.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 3bd247a8-993e-11ec-a8bf-f23c91cfbbc9
+  sni: 0d6ed79d-tlsio0-u4ai7k-z7a1.nw4.hyhuawei.com
+  skip-cert-verify: false
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 369
+  type: socks5
+  server: 47.242.19.215
+  port: 8899
+  username: admin
+  password: admin
+- name: 🇭🇰 HK 保送 449
+  server: d0f180c2-tmm5c0-tphvvu-gacy.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
+  sni: d0f180c2-tmm5c0-tphvvu-gacy.nw4.hyhuawei.com
+  skip-cert-verify: true
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 455
+  server: 7108fdc9-tmm5c0-tnkuks-wujn.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 51362ab6-b5e6-11ea-ad28-f23c913c8d2b
+  sni: 7108fdc9-tmm5c0-tnkuks-wujn.nw4.hyhuawei.com
+  skip-cert-verify: true
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 437
+  server: fc0786a4-tmm5c0-tw2fdz-1s824.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 6d4abac0-86e6-11ef-83cc-f23c913c8d2b
+  sni: fc0786a4-tmm5c0-tw2fdz-1s824.nw4.hyhuawei.com
+  skip-cert-verify: true
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 430
+  server: b349b298-tmm5c0-tpda83-1lkbs.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 5a4c13ae-6673-11ee-a149-f23c9164ca5d
+  sni: b349b298-tmm5c0-tpda83-1lkbs.nw4.hyhuawei.com
+  skip-cert-verify: true
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 435
+  server: a30d91ee-tmm5c0-ttx5yr-1j0y6.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 1cce7df2-251c-11ee-9409-f23c9164ca5d
+  sni: a30d91ee-tmm5c0-ttx5yr-1j0y6.nw4.hyhuawei.com
+  skip-cert-verify: true
+  up: 50
+  down: 100
 - name: 🇭🇰 HK 保送 442
   server: 8783f44d-tmm5c0-tphxte-1h5u7.nw4.hyhuawei.com
   port: 443
@@ -244,6 +186,54 @@
   type: hysteria2
   password: e3fdbd22-8c17-11ee-ace4-f23c913c8d2b
   sni: 8783f44d-tmm5c0-tphxte-1h5u7.nw4.hyhuawei.com
+  skip-cert-verify: true
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 454
+  server: 10839548-tmm5c0-ttyyk7-1h0r9.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9
+  sni: 10839548-tmm5c0-ttyyk7-1h0r9.nw4.hyhuawei.com
+  skip-cert-verify: true
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 460
+  server: 6d889de6-tly2o0-tn28ki-mv7m.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 94d40708-8273-11ea-8fc9-f23c913c8d2b
+  sni: 6d889de6-tly2o0-tn28ki-mv7m.nw4.hyhuawei.com
+  skip-cert-verify: true
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 641
+  server: 8.210.41.200
+  port: 10088
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇭🇰 HK 保送 417
+  server: c39e9624-tmm5c0-twnp5a-ahsb.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d
+  sni: c39e9624-tmm5c0-twnp5a-ahsb.nw4.hyhuawei.com
+  skip-cert-verify: true
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 396
+  server: 2d6326d2-tmm5c0-u2e9xs-2b2n.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: fcd39788-ca23-11ed-86e2-f23c913c8d2b
+  sni: 2d6326d2-tmm5c0-u2e9xs-2b2n.nw4.hyhuawei.com
   skip-cert-verify: true
   up: 50
   down: 100
