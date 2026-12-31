@@ -60,6 +60,8 @@ proxies:
   server: 173.232.201.27
   sub_tag: A004-260618
   type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - alterId: 0
   cipher: auto
@@ -235,10 +237,14 @@ proxies:
   alterId: 0
   cipher: auto
   network: tcp
-  port: 1270
-  server: 15.204.106.167
-  servername: xmfhlpy.com
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.201.7
+  sub_tag: A004-260618
   tls: true
+  type: vless
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
@@ -515,7 +521,11 @@ proxies:
   type: http
   client-fingerprint: chrome
   skip-cert-verify: true
-  tls: false
+  up: 50
+  down: 100
+- name: 🇭🇰 HK 保送 455
+  server: 7108fdc9-tmm5c0-tnkuks-wujn.nw4.hyhuawei.com
+  port: 443
   udp: true
 - name: 🇭🇰 HK 保送 451
   server: 3ccb74ed-tmm5c0-ttyjoe-ieln.nw4.hyhuawei.com

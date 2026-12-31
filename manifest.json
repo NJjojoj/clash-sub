@@ -66,7 +66,7 @@
     "xrayfree": 0,
     "vxiaov": 0,
     "free18": 2,
-    "au1rxx": 27,
+    "au1rxx": 28,
     "anaer": 50,
     "tssfly": 50,
     "autoproxy": 57,
@@ -127,8 +127,8 @@
     },
     "such757_hk": {
       "kept": 15,
-      "verified": 4,
-      "rate": 26.7,
+      "verified": 7,
+      "rate": 46.7,
       "zero_streak": 0,
       "demoted": false,
       "disabled": false
@@ -270,7 +270,7 @@
       "disabled": false
     },
     "au1rxx": {
-      "kept": 27,
+      "kept": 28,
       "verified": 0,
       "rate": 0.0,
       "zero_streak": 16,

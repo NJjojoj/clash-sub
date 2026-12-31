@@ -140,7 +140,7 @@
    "name": "xrayfree",
    "status": 200,
    "bytes": 8170,
-   "secs": 0.18,
+   "secs": 0.21,
    "nodes": 17
   },
   {
@@ -224,7 +224,7 @@
    "name": "peasoft",
    "status": 200,
    "bytes": 503790,
-   "secs": 0.09,
+   "secs": 0.18,
    "nodes": 470
   },
   {
@@ -364,7 +364,7 @@
    "name": "elvisl8",
    "status": 200,
    "bytes": 91135,
-   "secs": 0.1,
+   "secs": 0.12,
    "nodes": 200
   },
   {
@@ -441,7 +441,7 @@
    "name": "hulibuld",
    "status": 200,
    "bytes": 100559,
-   "secs": 0.1,
+   "secs": 0.15,
    "nodes": 300
   },
   {
@@ -490,7 +490,7 @@
    "name": "vpntop",
    "status": 200,
    "bytes": 1489744,
-   "secs": 0.11,
+   "secs": 0.14,
    "nodes": 2468
   },
   {
@@ -525,7 +525,7 @@
    "name": "crawler",
    "status": 200,
    "bytes": 237312,
-   "secs": 0.15,
+   "secs": 0.2,
    "nodes": 600
   },
   {
@@ -553,7 +553,7 @@
    "name": "leidahub",
    "status": 200,
    "bytes": 124856,
-   "secs": 0.1,
+   "secs": 0.11,
    "nodes": 500
   },
   {
@@ -644,7 +644,7 @@
    "name": "wzm_freesub",
    "status": 200,
    "bytes": 173860,
-   "secs": 0.11,
+   "secs": 0.13,
    "nodes": 441
   },
   {
@@ -721,7 +721,7 @@
    "name": "maker1305",
    "status": 200,
    "bytes": 1532896,
-   "secs": 0.22,
+   "secs": 0.15,
    "nodes": 4532
   },
   {
