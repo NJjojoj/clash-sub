@@ -143,8 +143,8 @@ check("HK 专用源排在源表最前（保送优先占坑）",
       list(refresh.SOURCES)[:7] == ["kris_res_hk", "redeyehare_hk", "such757_hk",
                                     "hezhanlei_hk", "mqgg_hk", "chenze_hk", "sumber_hk"])
 _extra = {c: cap for c, _pat, cap in refresh.REGION_EXTRA_PATS}
-check("地区保送覆盖全部地区且 HK 上限提到 650、JP/SG 提到 300",
-      _extra.get("HK") == 650 and _extra.get("TW") == 200
+check("地区保送覆盖全部地区且 HK 上限提到 900、JP/SG 提到 300",
+      _extra.get("HK") == 900 and _extra.get("TW") == 200
       and _extra.get("JP") == 300 and _extra.get("SG") == 300
       and all(_extra.get(c) == 60 for c in ("KR", "DE", "GB", "NL", "FR", "CA", "AU", "IN")))
 _pat = {c: p for c, p, _cap in refresh.REGION_EXTRA_PATS}
@@ -171,10 +171,19 @@ for _k, _q in (("maker1305", 600),):
 # 15b) 2026-12-30 手机扩源（zzxlove8：HK/TW 净增 118 个、本机存活 4 个）
 for _k, _q in (("zzxlove8", 50),):
     check(f"{_k} 已入源表（配额 {_q}）", _k in refresh.SOURCES and q[_k] == _q)
-check("2026-12-30 手机扩源后源表 114 个且 HK 专用源仍排最前",
-      len(refresh.SOURCES) == 114
-      and list(refresh.SOURCES)[:7] == ["kris_res_hk", "redeyehare_hk", "such757_hk",
-                                        "hezhanlei_hk", "mqgg_hk", "chenze_hk", "sumber_hk"])
+check("2026-12-31 HK 扩源后源表 118 个且 HK 专用源仍排最前、新增 4 个 HK 源紧随其后",
+      len(refresh.SOURCES) == 118
+      and list(refresh.SOURCES)[:11] == ["kris_res_hk", "redeyehare_hk", "such757_hk",
+                                         "hezhanlei_hk", "mqgg_hk", "chenze_hk", "sumber_hk",
+                                         "xjins_hk", "money_hk", "fansiphone_hk", "txmiao_hk"])
+
+# 15c) 2026-12-31 HK 扩源（xjins_hk/money_hk/fansiphone_hk/txmiao_hk）+ HK 保送/单源上限放宽
+for _k, _q in (("xjins_hk", 200), ("money_hk", 120), ("fansiphone_hk", 50), ("txmiao_hk", 50)):
+    check(f"{_k} 已入源表（配额 {_q}）", _k in refresh.SOURCES and q[_k] == _q)
+check("HK 源标签识别：xjins_hk/money_hk/fansiphone_hk/txmiao_hk 都判为 HK",
+      all(refresh.src_region(k) == "HK" for k in ("xjins_hk", "money_hk", "fansiphone_hk", "txmiao_hk")))
+check("HK/TW 单源豁免上限 HK_TW_CAP=250（容纳 xjins_hk 的 154 个 HK）",
+      refresh.HK_TW_CAP == 250)
 
 # 16) vmess 空 cipher 归一化为 auto（2026-12-29 itxve_merge/nilvox 空 cipher 触发内核 fatal）
 _v = refresh.clean({"name": "v", "type": "vmess", "server": "1.2.3.4", "port": 443,
