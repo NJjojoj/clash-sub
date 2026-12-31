@@ -37,6 +37,18 @@ dns:
   - https://doh.pub/dns-query
   respect-rules: true
 proxies:
+- name: 🇭🇰 HK 保送 148
+  type: http
+  server: 43.99.60.244
+  port: 8089
+- name: 🇭🇰 HK 保送 298
+  server: 83.229.127.126
+  port: 7890
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: false
+  udp: true
 - name: 🇭🇰 HK 保送 323
   server: 47.240.174.176
   port: 8999
@@ -45,6 +57,105 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
+- name: '🇨🇳台 TW NeihuDistrict 1058ms #830'
+  server: 47.243.181.85
+  port: 42535
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- password: '6666'
+  port: 6666
+  server: 8.210.157.145
+  type: socks5
+  username: '6666'
+  name: 🇭🇰 HK 保送 444
+- name: 🇭🇰 HK 保送 314
+  server: 8.218.225.75
+  port: 1080
+  type: socks5
+  password: '1111'
+  skip-cert-verify: true
+  udp: true
+  username: '1111'
+- name: 🇭🇰 HK 保送 316
+  server: 103.146.158.174
+  port: 443
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: '🇭🇰 HK TsingYi 872ms #829'
+  type: http
+  port: 443
+  server: fan.240104.xyz
+  skip-cert-verify: false
+  tls: true
+- name: 🇭🇰 HK 保送 127
+  type: socks5
+  server: 8.217.208.190
+  port: 3060
+  username: '123'
+  password: '123'
+- name: 🇨🇳台 TW 保送 22
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: 🇭🇰 HK 保送 326
+  server: wn16889.pujingyuce.com
+  port: 7890
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: false
+  udp: true
+- name: 🇳🇱 NL 保送 06
+  server: a-3f5364904830.cuivert.ir
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+  udp: true
+- name: 🇭🇰 HK 保送 135
+  type: socks5
+  server: 47.76.229.132
+  port: 11310
+  username: '111'
+  password: '111'
+- name: 🇯🇵 JP 保送 194
+  type: http
+  server: 14.137.237.91
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 🇭🇰 HK 保送 152
+  type: http
+  server: 151.242.183.28
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: 🇭🇰 HK 保送 243
+  password: null
+  port: 443
+  server: fan.240104.xyz
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
+- name: 🇭🇰 HK 保送 102
+  password: 'null'
+  port: 443
+  server: fan.240104.xyz
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
 - client-fingerprint: chrome
   encryption: none
   name: 🇭🇰 HK 保送 356
@@ -63,179 +174,50 @@ proxies:
         like Gecko) Chrome/69.0.3497.100 Safari/537.36
     path: /clips/proxyip=172.236.140.241,206.189.151.133,172.105.121.230,18.140.62.169,185.194.54.137,77.93.90.231,18.140.50.92,54.169.214.154
   xudp: true
-- name: 🇫🇷 FR 保送 03
-  server: 62.210.70.191
-  port: 24667
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: 🇺🇸 US UDP 02
-  server: 204.202.24.21
-  port: 35678
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 20
-  down: 20
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸 US UDP 42
-  port: 35678
-  server: 204.202.24.22
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '100'
-  name: 🇺🇸 US UDP 44
-  password: dongtaiwang.com
-  port: 35678
-  server: 204.202.24.20
-  servername: www.bing.com
-  skip-cert-verify: true
-  sni: www.bing.com
+- password: freeuser1
+  port: 9251
+  server: fr007.freeconnect.link
   tls: true
-  type: hysteria
-  up: '100'
-  x-toolall-mihomo: true
-- type: hysteria
-  server: 204.202.24.21
-  port: 35678
-  password: dongtaiwang.com
-  tls: true
-  servername: www.bing.com
-  sni: www.bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '20'
-  down: '20'
-  auth-str: dongtaiwang.com
-  name: 🇺🇸 US UDP 30
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸 US UDP 43
-  password: dongtaiwang.com
-  port: 35678
-  server: 204.202.24.22
-  servername: www.bing.com
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 100
-  name: 🇺🇸 US UDP 27
-  port: 35678
-  protocol: udp
-  server: 204.202.24.20
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 100
-- name: 🇺🇸 US UDP 03
-  server: 137.175.82.41
-  port: 25673
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 10
-  down: 50
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: '🇩🇪 DE FrankfurtamMain 273ms #716'
-  server: 178.214.109.32
-  port: 443
+  type: http
+  username: freeuser1
+  name: 🇫🇷 FR 保送 57
+- name: 🇩🇪 DE 保送 04
+  server: 84.21.189.167
+  port: 8443
   type: vless
-  uuid: 76e47424-5ecc-49ec-a257-b9ded7d6b214
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: B-JchlqvX3kQ-08nQYXIaoeWogVWeKY_QGKFkigChBA
-    short-id: 0ed870f4132c246b
-  servername: s4z21lap4a.mail.ru
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '55'
-  name: 🇺🇸 US UDP 46
-  port: 22335
-  server: 198.200.57.142
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: 🇺🇸 US UDP 07
-  server: 38.6.222.131
-  port: 11008
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: 🇳🇱 NL 保送 02
-  server: 13.141.36.33
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-    short-id: f72d4a2c7cbbacb1
-  servername: 80cb66x.nl13.h1clayd.click
+  servername: de3.relaysurf.icu
   client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
-    path: /d610f026b146
-    host: 80cb66x.nl13.h1clayd.click
-    mode: auto
+    path: /connect
+    mode: packet-up
   udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸 US UDP 40
-  port: 25671
-  server: 137.175.82.42
+- name: '🇭🇰 HK HongKong 804ms #827'
+  server: 8.210.41.200
+  port: 10088
+  type: http
+  client-fingerprint: chrome
   skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
+  tls: true
+  udp: true
+- name: 🇭🇰 HK 保送 263
+  server: cdn.667891.xyz
+  port: 2083
+  type: vless
+  client-fingerprint: chrome
+  network: ws
+  packet-encoding: xudp
+  servername: 1007365815.ccwu.cc
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: b82777cd-13e8-456c-8e0e-5dd2bb5d3d5c
+  ws-opts:
+    headers:
+      Host: 1007365815.ccwu.cc
+    path: /photos/tv/proxyip=172.236.140.241,206.189.151.133,172.105.121.230,18.140.62.169,185.194.54.137,77.93.90.231,18.140.50.92,54.169.214.154
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -251,81 +233,21 @@ proxies:
   type: hysteria
   up: '11'
   x-toolall-mihomo: true
-- name: 新西兰 001
-  type: vmess
-  network: tcp
-  server: 202.50.253.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  delay: 1991
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 US UDP 29
-  port: 25673
-  protocol: udp
-  server: 137.175.82.44
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
-- type: hysteria
-  name: 🇺🇸 US UDP 31
-  server: 137.175.82.41
-  port: 25673
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸 US UDP 38
-  password: dongtaiwang.com
-  port: 25672
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: 🇩🇪 DE 保送 08
-  server: 47.87.184.200
+- name: '🇺🇸 US Boydton 27ms #303'
+  type: http
+  server: 20.42.108.114
   port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
   udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸 US UDP 37
-  password: dongtaiwang.com
-  port: 25671
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
   tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
+  skip-cert-verify: true
+- name: 🇭🇰 HK 保送 267
+  server: 134.122.129.254
+  port: 8443
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: true
+  udp: true
 - type: hysteria
   name: 🇺🇸 US UDP 32
   server: 137.175.82.42
@@ -340,214 +262,18 @@ proxies:
   up: '11'
   down: '55'
   auth-str: dongtaiwang.com
-- name: 🇺🇸 US UDP 08
+- name: 🇺🇸 US UDP 03
   server: 137.175.82.41
-  port: 25672
+  port: 25673
   type: hysteria
   auth_str: dongtaiwang.com
   auth-str: dongtaiwang.com
-  up: 11
-  down: 55
+  up: 10
+  down: 50
   protocol: udp
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
-- name: '🇩🇪 DE FrankfurtamMain 193ms #678'
-  server: 47.87.181.176
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-- name: 🇺🇸 US UDP 09
-  server: 137.175.82.44
-  port: 20022
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- type: hysteria
-  name: 🇺🇸 US UDP 59
-  server: 38.6.222.132
-  port: 11008
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- name: 🇺🇸 US UDP 11
-  server: 137.175.82.41
-  port: 25671
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸 US UDP 41
-  password: dongtaiwang.com
-  port: 45678
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: 🇺🇸 US UDP 10
-  server: 137.175.82.41
-  port: 25674
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 20
-  down: 20
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸 US UDP 49
-  port: 20022
-  server: 137.175.82.41
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: 🇺🇸 US UDP 01
-  server: 137.175.82.41
-  port: 45678
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: 🇺🇸 US UDP 05
-  server: 38.174.184.195
-  port: 25674
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 20
-  down: 20
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸 US UDP 45
-  port: 20022
-  server: 137.175.82.42
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- type: hysteria
-  name: 🇺🇸 US UDP 60
-  server: 38.6.222.131
-  port: 11008
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- name: 🇺🇸 US UDP 06
-  server: 137.175.82.43
-  port: 25672
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸 US UDP 39
-  password: dongtaiwang.com
-  port: 25674
-  server: 38.174.184.195
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- type: hysteria
-  name: 🇺🇸 US UDP 35
-  server: 137.175.82.41
-  port: 25674
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '20'
-  down: '20'
-  auth-str: dongtaiwang.com
-- name: 🇳🇱 NL 保送 04
-  server: 79.182.39.16
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
-    short-id: 2d2598d60447a967
-  servername: e60833x.nl7.h1clayd.click
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /d20896a4ce30
-    host: e60833x.nl7.h1clayd.click
-    mode: auto
   udp: true
 - type: hysteria
   name: 🇺🇸 US UDP 33
@@ -566,22 +292,51 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸 US UDP 50
+  down: '55'
+  name: 🇺🇸 US UDP 37
   password: dongtaiwang.com
-  port: 20022
-  server: 38.174.184.194
+  port: 25671
+  server: 137.175.82.41
   servername: bing.com
   skip-cert-verify: true
   sni: bing.com
   tls: true
   type: hysteria
-  up: '20'
+  up: '11'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸 US UDP 38
+  password: dongtaiwang.com
+  port: 25672
+  server: 137.175.82.41
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '11'
   x-toolall-mihomo: true
 - type: hysteria
-  name: 🇺🇸 US UDP 58
-  server: 137.175.82.42
-  port: 20022
+  server: 204.202.24.21
+  port: 35678
+  password: dongtaiwang.com
+  tls: true
+  servername: www.bing.com
+  sni: www.bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '20'
+  down: '20'
+  auth-str: dongtaiwang.com
+  name: 🇺🇸 US UDP 30
+- type: hysteria
+  name: 🇺🇸 US UDP 35
+  server: 137.175.82.41
+  port: 25674
   password: dongtaiwang.com
   tls: true
   servername: bing.com
@@ -595,41 +350,26 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: 20
-  name: 🇺🇸 US UDP 36
-  port: 20022
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 US UDP 29
+  port: 25673
   protocol: udp
-  server: 137.175.82.43
+  server: 137.175.82.44
   skip-cert-verify: true
   type: hysteria
   udp: true
-  up: 20
-- name: '🇭🇰 HK HongKong 804ms #827'
-  server: 8.210.41.200
-  port: 10088
-  type: http
-  client-fingerprint: chrome
-  skip-cert-verify: true
-  tls: true
-  udp: true
-- name: 🇭🇰 HK 保送 326
-  server: wn16889.pujingyuce.com
-  port: 7890
-  type: http
-  client-fingerprint: chrome
-  skip-cert-verify: true
-  tls: false
-  udp: true
+  up: 11
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸 US UDP 48
-  port: 11008
-  server: 38.6.222.132
+  down: '20'
+  name: 🇺🇸 US UDP 42
+  port: 35678
+  server: 204.202.24.22
   skip-cert-verify: true
   type: hysteria
-  up: '11'
+  up: '20'
   x-toolall-mihomo: true
 - name: 🇺🇸 US UDP 04
   server: 38.174.184.194
@@ -644,48 +384,94 @@ proxies:
   alpn:
   - h3
   udp: true
-- name: 🇳🇱 NL 保送 01
-  server: 50.7.41.108
-  port: 443
+- name: 🇩🇪 DE 保送 12
+  server: grs2.camellora1.ir
+  port: 80
   type: vless
-  uuid: 4299cd99-9d22-4b24-a94a-70029f6e2922
-  tls: true
-  reality-opts:
-    public-key: VhHFaxj11zH_Rvuj75R-OVyPsovv3X0e0cYTraA1Pk0
-    short-id: ddcc74501e00b522
-  servername: github.com
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /sitemap/main
-    host: github.com
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  tls: false
+  encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /api/v1/stream
+    headers:
+      Host:
+      - tgju.org
   udp: true
-- name: '🇨🇦 CA Montreal 54ms #614'
-  obfs: salamander
-  obfs-password: KCxd7iT2uwrrWvLM
-  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
-  port: 8444
-  server: 66.70.179.198
-  servername: vpn.local
-  skip-cert-verify: true
-  sni: vpn.local
-  tls: true
-  type: hysteria2
-  x-toolall-mihomo: true
-  up: 50
-  down: 100
-- name: 🇸🇬 SG 保送 24
-  server: zaobasg.890718.xyz
-  port: 16435
-  type: hysteria2
-  password: dca14e9f-0501-4b65-b740-b801c09fd80c
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- type: hysteria
-  name: 🇺🇸 US UDP 34
+- name: 🇺🇸 US UDP 11
   server: 137.175.82.41
-  port: 20022
+  port: 25671
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: 🇩🇪 DE 保送 17
+  server: grs3.camellora1.ir
+  port: 80
+  type: vless
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  tls: false
+  encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /api/v1/stream
+    headers:
+      Host:
+      - tgju.org
+  udp: true
+- name: 🇰🇷 KR 保送 11
+  port: 1080
+  server: 183.106.215.208
+  type: socks5
+  udp: true
+- name: 🇺🇸 US UDP 02
+  server: 204.202.24.21
+  port: 35678
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 20
+  down: 20
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: 🇭🇰 HK 保送 121
+  type: socks5
+  server: 47.243.173.50
+  port: 11211
+  username: '111'
+  password: '111'
+- name: '🇺🇸 US Ashburn 20ms #219'
+  password: None
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: noCache
+  tls: true
+  type: http
+  udp: true
+- port: 443
+  server: 141.94.16.250
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 🇫🇷 FR 保送 56
+- type: hysteria
+  name: 🇺🇸 US UDP 31
+  server: 137.175.82.41
+  port: 25673
   password: dongtaiwang.com
   tls: true
   servername: bing.com
@@ -696,103 +482,254 @@ proxies:
   up: '11'
   down: '55'
   auth-str: dongtaiwang.com
-- name: 🇩🇪 DE 保送 11
-  server: 31.77.248.237
-  port: 8443
-  type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  tls: true
+- name: 🇺🇸 US UDP 10
+  server: 137.175.82.41
+  port: 25674
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 20
+  down: 20
+  protocol: udp
+  skip-cert-verify: true
   alpn:
-  - h2
-  - http/1.1
-  servername: fi1.relaysurf.icu
+  - h3
+  udp: true
+- name: 🇺🇸 US UDP 09
+  server: 137.175.82.44
+  port: 20022
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: '🇺🇸 US NewYork 15ms #96'
+  server: 169.197.141.84
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: TyWIy6paiFUX
+- name: '🇩🇪 DE FrankfurtamMain 193ms #678'
+  server: 47.87.181.176
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
+  name: 🇺🇸 US UDP 39
+  password: dongtaiwang.com
+  port: 25674
+  server: 38.174.184.195
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- name: 🇭🇰 HK 保送 146
+  type: socks5
+  server: 47.243.225.10
+  port: 8888
+  username: '123'
+  password: '123'
+- name: 🇭🇰 HK 保送 101
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  type: socks5
+  username: socks
+- name: 🇳🇱 NL 保送 07
+  server: 50.7.41.78
+  port: 443
+  type: vless
+  uuid: b8268b48-dc57-44b7-9c27-c1baa65329af
+  tls: true
+  reality-opts:
+    public-key: 7eBcYafWQgihIs2N94IwsLESV3GKZvS-ODPduBx5mAM
+    short-id: b89bbfb5ea84da89
+  servername: cloudflarestatus.com
   client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
-    path: /connect
-    mode: packet-up
+    path: /account/verify
+    host: cloudflarestatus.com
   udp: true
-- name: 🇸🇬 SG 保送 23
-  server: 168.138.161.153
-  port: 16435
-  type: hysteria2
-  password: dca14e9f-0501-4b65-b740-b801c09fd80c
-  sni: zaobasg.890718.xyz
-  up: 50
-  down: 100
-- name: 🇬🇧 GB 保送 02
-  server: 144.31.150.19
-  port: 443
+- name: 🇺🇸 US UDP 08
+  server: 137.175.82.41
+  port: 25672
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '100'
+  name: 🇺🇸 US UDP 44
+  password: dongtaiwang.com
+  port: 35678
+  server: 204.202.24.20
+  servername: www.bing.com
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: hysteria
+  up: '100'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
+  name: 🇺🇸 US UDP 43
+  password: dongtaiwang.com
+  port: 35678
+  server: 204.202.24.22
+  servername: www.bing.com
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- name: 🇺🇸 US UDP 06
+  server: 137.175.82.43
+  port: 25672
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: 🇺🇸 US UDP 01
+  server: 137.175.82.41
+  port: 45678
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: 🇯🇵 JP 保送 70
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.66
+  type: socks5
+  username: paZFN3JA
+- name: 🇳🇱 NL 保送 05
+  server: 95.155.131.160
+  port: 52014
   type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
-    short-id: 56cf3d9448b626bf
-  servername: fi-outgress.cdn.msemse.ru
-  client-fingerprint: chrome
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
   network: tcp
   udp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸 US UDP 40
+  port: 25671
+  server: 137.175.82.42
+  skip-cert-verify: true
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
 proxy-groups:
 - name: 🚀 手机代理
   type: select
   proxies:
   - ♻️ 自动选择
+  - 🇭🇰 HK 保送 148
+  - 🇭🇰 HK 保送 298
   - 🇭🇰 HK 保送 323
-  - 🇭🇰 HK 保送 356
-  - 🇫🇷 FR 保送 03
-  - 🇺🇸 US UDP 02
-  - 🇺🇸 US UDP 42
-  - 🇺🇸 US UDP 44
-  - 🇺🇸 US UDP 30
-  - 🇺🇸 US UDP 43
-  - 🇺🇸 US UDP 27
-  - 🇺🇸 US UDP 03
-  - '🇩🇪 DE FrankfurtamMain 273ms #716'
-  - 🇺🇸 US UDP 46
-  - 🇺🇸 US UDP 07
-  - 🇳🇱 NL 保送 02
-  - 🇺🇸 US UDP 40
-  - 🇺🇸 US UDP 47
-  - 新西兰 001
-  - 🇺🇸 US UDP 29
-  - 🇺🇸 US UDP 31
-  - 🇺🇸 US UDP 38
-  - 🇩🇪 DE 保送 08
-  - 🇺🇸 US UDP 37
-  - 🇺🇸 US UDP 32
-  - 🇺🇸 US UDP 08
-  - '🇩🇪 DE FrankfurtamMain 193ms #678'
-  - 🇺🇸 US UDP 09
-  - 🇺🇸 US UDP 59
-  - 🇺🇸 US UDP 11
-  - 🇺🇸 US UDP 41
-  - 🇺🇸 US UDP 10
-  - 🇺🇸 US UDP 49
-  - 🇺🇸 US UDP 01
-  - 🇺🇸 US UDP 05
-  - 🇺🇸 US UDP 45
-  - 🇺🇸 US UDP 60
-  - 🇺🇸 US UDP 06
-  - 🇺🇸 US UDP 39
-  - 🇺🇸 US UDP 35
-  - 🇳🇱 NL 保送 04
-  - 🇺🇸 US UDP 33
-  - 🇺🇸 US UDP 50
-  - 🇺🇸 US UDP 58
-  - 🇺🇸 US UDP 36
-  - '🇭🇰 HK HongKong 804ms #827'
+  - '🇨🇳台 TW NeihuDistrict 1058ms #830'
+  - 🇭🇰 HK 保送 444
+  - 🇭🇰 HK 保送 314
+  - 🇭🇰 HK 保送 316
+  - '🇭🇰 HK TsingYi 872ms #829'
+  - 🇭🇰 HK 保送 127
+  - 🇨🇳台 TW 保送 22
   - 🇭🇰 HK 保送 326
-  - 🇺🇸 US UDP 48
+  - 🇳🇱 NL 保送 06
+  - 🇭🇰 HK 保送 135
+  - 🇯🇵 JP 保送 194
+  - 🇭🇰 HK 保送 152
+  - 🇭🇰 HK 保送 243
+  - 🇭🇰 HK 保送 102
+  - 🇭🇰 HK 保送 356
+  - 🇫🇷 FR 保送 57
+  - 🇩🇪 DE 保送 04
+  - '🇭🇰 HK HongKong 804ms #827'
+  - 🇭🇰 HK 保送 263
+  - 🇺🇸 US UDP 47
+  - '🇺🇸 US Boydton 27ms #303'
+  - 🇭🇰 HK 保送 267
+  - 🇺🇸 US UDP 32
+  - 🇺🇸 US UDP 03
+  - 🇺🇸 US UDP 33
+  - 🇺🇸 US UDP 37
+  - 🇺🇸 US UDP 38
+  - 🇺🇸 US UDP 30
+  - 🇺🇸 US UDP 35
+  - 🇺🇸 US UDP 29
+  - 🇺🇸 US UDP 42
   - 🇺🇸 US UDP 04
-  - 🇳🇱 NL 保送 01
-  - '🇨🇦 CA Montreal 54ms #614'
-  - 🇸🇬 SG 保送 24
-  - 🇺🇸 US UDP 34
-  - 🇩🇪 DE 保送 11
-  - 🇸🇬 SG 保送 23
-  - 🇬🇧 GB 保送 02
+  - 🇩🇪 DE 保送 12
+  - 🇺🇸 US UDP 11
+  - 🇩🇪 DE 保送 17
+  - 🇰🇷 KR 保送 11
+  - 🇺🇸 US UDP 02
+  - 🇭🇰 HK 保送 121
+  - '🇺🇸 US Ashburn 20ms #219'
+  - 🇫🇷 FR 保送 56
+  - 🇺🇸 US UDP 31
+  - 🇺🇸 US UDP 10
+  - 🇺🇸 US UDP 09
+  - '🇺🇸 US NewYork 15ms #96'
+  - '🇩🇪 DE FrankfurtamMain 193ms #678'
+  - 🇺🇸 US UDP 39
+  - 🇭🇰 HK 保送 146
+  - 🇭🇰 HK 保送 101
+  - 🇳🇱 NL 保送 07
+  - 🇺🇸 US UDP 08
+  - 🇺🇸 US UDP 44
+  - 🇺🇸 US UDP 43
+  - 🇺🇸 US UDP 06
+  - 🇺🇸 US UDP 01
+  - 🇯🇵 JP 保送 70
+  - 🇳🇱 NL 保送 05
+  - 🇺🇸 US UDP 40
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -800,60 +737,66 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
+  - 🇭🇰 HK 保送 148
+  - 🇭🇰 HK 保送 298
   - 🇭🇰 HK 保送 323
-  - 🇭🇰 HK 保送 356
-  - 🇫🇷 FR 保送 03
-  - 🇺🇸 US UDP 02
-  - 🇺🇸 US UDP 42
-  - 🇺🇸 US UDP 44
-  - 🇺🇸 US UDP 30
-  - 🇺🇸 US UDP 43
-  - 🇺🇸 US UDP 27
-  - 🇺🇸 US UDP 03
-  - '🇩🇪 DE FrankfurtamMain 273ms #716'
-  - 🇺🇸 US UDP 46
-  - 🇺🇸 US UDP 07
-  - 🇳🇱 NL 保送 02
-  - 🇺🇸 US UDP 40
-  - 🇺🇸 US UDP 47
-  - 新西兰 001
-  - 🇺🇸 US UDP 29
-  - 🇺🇸 US UDP 31
-  - 🇺🇸 US UDP 38
-  - 🇩🇪 DE 保送 08
-  - 🇺🇸 US UDP 37
-  - 🇺🇸 US UDP 32
-  - 🇺🇸 US UDP 08
-  - '🇩🇪 DE FrankfurtamMain 193ms #678'
-  - 🇺🇸 US UDP 09
-  - 🇺🇸 US UDP 59
-  - 🇺🇸 US UDP 11
-  - 🇺🇸 US UDP 41
-  - 🇺🇸 US UDP 10
-  - 🇺🇸 US UDP 49
-  - 🇺🇸 US UDP 01
-  - 🇺🇸 US UDP 05
-  - 🇺🇸 US UDP 45
-  - 🇺🇸 US UDP 60
-  - 🇺🇸 US UDP 06
-  - 🇺🇸 US UDP 39
-  - 🇺🇸 US UDP 35
-  - 🇳🇱 NL 保送 04
-  - 🇺🇸 US UDP 33
-  - 🇺🇸 US UDP 50
-  - 🇺🇸 US UDP 58
-  - 🇺🇸 US UDP 36
-  - '🇭🇰 HK HongKong 804ms #827'
+  - '🇨🇳台 TW NeihuDistrict 1058ms #830'
+  - 🇭🇰 HK 保送 444
+  - 🇭🇰 HK 保送 314
+  - 🇭🇰 HK 保送 316
+  - '🇭🇰 HK TsingYi 872ms #829'
+  - 🇭🇰 HK 保送 127
+  - 🇨🇳台 TW 保送 22
   - 🇭🇰 HK 保送 326
-  - 🇺🇸 US UDP 48
+  - 🇳🇱 NL 保送 06
+  - 🇭🇰 HK 保送 135
+  - 🇯🇵 JP 保送 194
+  - 🇭🇰 HK 保送 152
+  - 🇭🇰 HK 保送 243
+  - 🇭🇰 HK 保送 102
+  - 🇭🇰 HK 保送 356
+  - 🇫🇷 FR 保送 57
+  - 🇩🇪 DE 保送 04
+  - '🇭🇰 HK HongKong 804ms #827'
+  - 🇭🇰 HK 保送 263
+  - 🇺🇸 US UDP 47
+  - '🇺🇸 US Boydton 27ms #303'
+  - 🇭🇰 HK 保送 267
+  - 🇺🇸 US UDP 32
+  - 🇺🇸 US UDP 03
+  - 🇺🇸 US UDP 33
+  - 🇺🇸 US UDP 37
+  - 🇺🇸 US UDP 38
+  - 🇺🇸 US UDP 30
+  - 🇺🇸 US UDP 35
+  - 🇺🇸 US UDP 29
+  - 🇺🇸 US UDP 42
   - 🇺🇸 US UDP 04
-  - 🇳🇱 NL 保送 01
-  - '🇨🇦 CA Montreal 54ms #614'
-  - 🇸🇬 SG 保送 24
-  - 🇺🇸 US UDP 34
-  - 🇩🇪 DE 保送 11
-  - 🇸🇬 SG 保送 23
-  - 🇬🇧 GB 保送 02
+  - 🇩🇪 DE 保送 12
+  - 🇺🇸 US UDP 11
+  - 🇩🇪 DE 保送 17
+  - 🇰🇷 KR 保送 11
+  - 🇺🇸 US UDP 02
+  - 🇭🇰 HK 保送 121
+  - '🇺🇸 US Ashburn 20ms #219'
+  - 🇫🇷 FR 保送 56
+  - 🇺🇸 US UDP 31
+  - 🇺🇸 US UDP 10
+  - 🇺🇸 US UDP 09
+  - '🇺🇸 US NewYork 15ms #96'
+  - '🇩🇪 DE FrankfurtamMain 193ms #678'
+  - 🇺🇸 US UDP 39
+  - 🇭🇰 HK 保送 146
+  - 🇭🇰 HK 保送 101
+  - 🇳🇱 NL 保送 07
+  - 🇺🇸 US UDP 08
+  - 🇺🇸 US UDP 44
+  - 🇺🇸 US UDP 43
+  - 🇺🇸 US UDP 06
+  - 🇺🇸 US UDP 01
+  - 🇯🇵 JP 保送 70
+  - 🇳🇱 NL 保送 05
+  - 🇺🇸 US UDP 40
 rules:
 - GEOSITE,private,DIRECT
 - GEOIP,private,DIRECT,no-resolve

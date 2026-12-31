@@ -36,6 +36,8 @@ https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-verified.yaml
 2. **测活**：临时 mihomo 实例并发探测延迟，超时即淘汰。
 3. **复验**：对外网目标发 204 / 可达性探测，确认真实可用。
 4. **输出**：单一订阅 `clash-verified.yaml`（加密 + 明文代理），配套 `manifest.json` 记录更新时间、各源存留与各国节点数。
+5. **手机配置**：`tools/phone.py` 从 `clash-verified.yaml` 按地区筛选候选，实测存活与延迟后按延迟升序取最多 60 个，生成 `phone.yaml`（失败时保留旧版，不影响主流程）。
+6. **源体检**：每轮刷新同时落盘 `source-health.json`（各源 HTTP 状态 / 体积 / 耗时 / 解析节点数 / 失败原因），失效源在 `refresh.py` 的 `DISABLED_SOURCES` 中停用留档。
 
 ## 订阅产物文件
 
@@ -44,6 +46,9 @@ https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-verified.yaml
 | `clash-verified.yaml` | 唯一订阅：全量复验通过节点（加密 + 明文代理） |
 | `manifest.json` | 元数据：更新时间、各源存留、每源存活率与健康度、各国节点数 |
 | `source-history.json` | 每源健康度历史：最近若干轮 去重保留 / 复验存活 / 存活率，连续 3 轮 0 存活的源自动降权（配额压缩 + 排到取样最末，重新测出存活即复位） |
+| `source-health.json` | 每轮刷新的源抓取体检：各源 HTTP 状态 / 体积 / 耗时 / 解析节点数 / 失败原因，附已停用源名单 |
+| `phone.yaml` | 手机专用小配置（mixed-port 7890、fake-ip DNS、国内直连、🚀 手机代理 select + ♻️ 自动选择 url-test），由 `tools/phone.py` 每小时随刷新自动生成 |
+| `tools/phone.py` | 手机配置生成脚本：按地区筛候选 → 临时 mihomo 实测延迟 → 最多 60 个按延迟升序写入 `phone.yaml` |
 | `geoip.metadb` | mihomo 测活使用的 GeoIP 数据库 |
 | `refresh.py` | 刷新脚本：本机（Windows，复用 Verge 内核）与 Actions（Linux 内核）双模式 |
 | `.github/workflows/refresh.yml` | CI：定时 cron + 手动 dispatch |
@@ -53,6 +58,7 @@ https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-verified.yaml
 - **本机全量刷新订阅**：`python refresh.py`（跑完自动 push；需代理访问 GitHub）。
 - **刷新脚本双模式**：`python refresh.py`（本机 Windows，复用 Verge 内核）；`python refresh.py --github`（Actions 模式，不自行 push，由 workflow 提交）。
 - **改分流规则**：AI 域名规则源在 `refresh.py` 的规则列表。
+- **本机单独生成手机配置**：`python tools/phone.py`（失败不改旧 `phone.yaml`；`--limit` 可调节点上限）。
 - **单源健康度**：`manifest.json` 的 `source_health` 给出每源本轮 去重保留 / 复验存活 / 存活率 / 连续 0 存活轮数 / 是否已降权；`source-history.json` 保留最近 12 轮明细，跨轮累计。
 
 > 免费节点寿命以小时计，订阅里标注的延迟是抓取那刻的值，导入后以客户端实测为准。

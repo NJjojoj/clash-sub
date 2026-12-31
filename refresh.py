@@ -343,6 +343,14 @@ QUOTA = {
     "maker1305": 600, "zzxlove8": 50,
 }
 DEFAULT_QUOTA = 400
+# 已停用源（2026-12-31 体检：保留在 SOURCES 里留档，不再抓取/占配额）。
+# 判据：manifest 本轮 kept=0 + source-history 连续 >=10 轮复验存活为 0 + 实测抓取
+# 返回 0 个可解析节点（pawdroid/xyfqzy 返回 200 但解析不出节点，kris_tw_byc 已 404）。
+DISABLED_SOURCES = {
+    "pawdroid", "passcro", "kooker", "dabao", "haiwanai", "v2raydog", "xyfqzy",
+    "wangzihao_eu", "freehub", "au_hk_byc", "au_tw_byc", "kris_hk", "kris_tw_byc",
+    "such757_tw", "such757_au", "such757_in", "wzm_nodetoolbox",
+}
 MIRRORS = ["", "https://hk.gh-proxy.com/", "https://gh-proxy.com/"]
 # clean() 的类型白名单：mihomo 支持但字段复杂的生僻协议不收，防止单颗畸形节点测死全池
 SAFE_TYPES = {"ss", "ssr", "vmess", "vless", "trojan", "hysteria", "hysteria2",
@@ -398,6 +406,7 @@ def src_region(src):
 # 跨轮累计）；连续 ZERO_DEMOTE 轮复验存活为 0 的源自动降权：配额压到 DEMOTE_QUOTA、
 # 排到去重与轮询取样的最末位。任一轮重新测出存活节点即复位。
 HEALTH_FILE = "source-history.json"
+SOURCE_HEALTH_FILE = "source-health.json"
 ZERO_DEMOTE = 3
 DEMOTE_QUOTA = 50
 HISTORY_KEEP = 12
@@ -459,6 +468,8 @@ def update_health(health, kept, verified_by_src):
     """
     demoted_now = []
     for k in SOURCES:
+        if k in DISABLED_SOURCES:
+            continue
         h = health.setdefault(k, {"recent": [], "zero_streak": 0, "demoted": False})
         kp, v = kept.get(k, 0), verified_by_src.get(k, 0)
         h["recent"].append({"date": time.strftime("%Y-%m-%d %H:%M"),
@@ -478,7 +489,10 @@ def update_health(health, kept, verified_by_src):
     return demoted_now
 
 
-def fetch(url, tries=3):
+def fetch_stats(url, tries=3):
+    """抓取单个源，返回 (bytes|None, 统计信息)。统计信息供 source-health.json 使用。"""
+    t0 = time.time()
+    status, size, err = 0, 0, ""
     for attempt in range(tries):
         for m in MIRRORS:
             u = m + url if m else url
@@ -486,12 +500,48 @@ def fetch(url, tries=3):
                 req = urllib.request.Request(u, headers={"User-Agent": UA})
                 with urllib.request.urlopen(req, timeout=40, context=ctx) as r:
                     d = r.read()
+                    status = getattr(r, "status", 200) or 200
+                size = len(d)
                 if len(d) > 500:
-                    return d
-            except Exception:
-                continue
+                    return d, {"status": status, "bytes": size,
+                               "secs": round(time.time() - t0, 2), "error": ""}
+                err = f"too small ({len(d)} bytes)"
+            except urllib.error.HTTPError as e:
+                status, err = e.code, f"HTTP {e.code}"
+            except Exception as e:
+                status, err = 0, f"{type(e).__name__}: {str(e)[:80]}"
+            continue
         time.sleep(2)
-    return None
+    return None, {"status": status, "bytes": size, "secs": round(time.time() - t0, 2),
+                  "error": err}
+
+
+def fetch(url, tries=3):
+    return fetch_stats(url, tries)[0]
+
+
+def save_source_health(fetch_info, node_counts):
+    """每轮刷新落盘 source-health.json（替代已停更的 sg-source-health 外部脚本）。"""
+    rows = []
+    for k in SOURCES:
+        if k in DISABLED_SOURCES:
+            continue
+        info = fetch_info.get(k, {})
+        rows.append({"name": k, "status": info.get("status", 0),
+                     "bytes": info.get("bytes", 0), "secs": info.get("secs", 0),
+                     "nodes": node_counts.get(k, 0),
+                     **({"error": info["error"]} if info.get("error") else {})})
+    ok = sum(1 for r in rows if r["status"] == 200)
+    doc = {"time": time.strftime("%a %b %d %H:%M:%S %Y"),
+           "updated_at": time.strftime("%Y-%m-%d %H:%M:%S"),
+           "total": len(rows), "ok": ok, "bad": len(rows) - ok,
+           "disabled": sorted(DISABLED_SOURCES),
+           "sources": rows}
+    with open(os.path.join(REPO, SOURCE_HEALTH_FILE), "w", encoding="utf-8") as f:
+        json.dump(doc, f, ensure_ascii=False, indent=1)
+    print(f"  🩺 source-health.json：{ok}/{len(rows)} 源 HTTP 200，失败 {len(rows) - ok}，"
+          f"已停用 {len(DISABLED_SOURCES)}")
+    return doc
 
 
 def parse_proxies(raw):
@@ -985,21 +1035,31 @@ def main():
     if demoted:
         print(f"  ⚠️ 降权源（配额压到 {DEMOTE_QUOTA}，排最末）：{', '.join(sorted(demoted))}")
 
+    active = {k: u for k, u in SOURCES.items() if k not in DISABLED_SOURCES}
+
     def grab(item):
         k, u = item
-        return k, fetch(u)
+        raw, meta = fetch_stats(u)
+        return k, raw, meta
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
-        raws = dict(ex.map(grab, SOURCES.items()))
+        grabbed = {k: (raw, meta) for k, raw, meta in ex.map(grab, active.items())}
+    raws = {k: v[0] for k, v in grabbed.items()}
+    fetch_info = {k: v[1] for k, v in grabbed.items()}
+    node_counts = {}
     # 每个源封顶，防止 rad_all 一家 8000+ 拖垮测试（按源优先级排序，降权源排最末）
     CAP = 1500
     by_src = {}
     for k in ordered_sources(demoted):
+        if k in DISABLED_SOURCES:
+            continue
         u = SOURCES[k]
         raw = raws.get(k)
         if not raw:
-            print(f"  ❌ {k} 取不到"); stat[k] = 0; continue
+            print(f"  ❌ {k} 取不到（{fetch_info.get(k, {}).get('error', 'unknown')}）")
+            stat[k] = 0; node_counts[k] = 0; continue
         ps = parse_proxies(raw)
+        node_counts[k] = len(ps)
         cap = effective_quota(k, demoted)
         kept = 0
         hktw_kept = 0
@@ -1104,6 +1164,7 @@ def main():
                     if len(allp) >= POOL:
                         break
         idx += 1
+    save_source_health(fetch_info, node_counts)
     total_cand = sum(len(b) for b in buckets)
     us_in_pool = sum(1 for p in allp if is_us_name(orig_names.get(p["name"], p["name"])))
     print(f"  🎯 探测池 {len(allp)}（US {us_in_pool} / 总候选 {total_cand}）")
@@ -1402,7 +1463,8 @@ def main():
                 "rate": (round(verified_by_src.get(k, 0) / stat[k] * 100, 1)
                          if stat.get(k) else 0.0),
                 "zero_streak": health.get(k, {}).get("zero_streak", 0),
-                "demoted": bool(health.get(k, {}).get("demoted"))}
+                "demoted": bool(health.get(k, {}).get("demoted")),
+                "disabled": k in DISABLED_SOURCES}
             for k in SOURCES},
         "by_country": {k: len(v) for k, v in sorted(cc_names.items(), key=lambda x: -len(x[1]))},
         "files": {"main": "clash-verified.yaml"},
@@ -1430,7 +1492,8 @@ def push_to_github(fn):
     try:
         env = dict(os.environ, https_proxy=proxy, http_proxy=proxy)
         # 只提交订阅产物与元数据，避免把 geo 空壳库 / 临时内核目录带进仓库
-        subprocess.run(["git", "add", "clash-verified.yaml", "manifest.json", HEALTH_FILE],
+        subprocess.run(["git", "add", "clash-verified.yaml", "manifest.json", HEALTH_FILE,
+                        SOURCE_HEALTH_FILE],
                        cwd=REPO, check=True, env=env, capture_output=True, timeout=60)
         subprocess.run(["git", "-c", "user.name=NJjojoj", "-c",
                         "user.email=njjojoj@users.noreply.github.com", "commit", "-m",

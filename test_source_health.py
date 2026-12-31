@@ -184,6 +184,27 @@ _v2 = refresh.clean({"name": "v", "type": "vmess", "server": "1.2.3.4", "port": 
                      "uuid": "u", "cipher": "aes-128-gcm"})
 check("vmess 已有 cipher 保持不变", bool(_v2) and _v2.get("cipher") == "aes-128-gcm")
 
+# 17) 2026-12-31 源体检：停用失效源 + source-health.json 每轮落盘
+check("停用源都在源表内且不再参与健康度轮转",
+      set(refresh.DISABLED_SOURCES) <= set(refresh.SOURCES) and len(refresh.DISABLED_SOURCES) == 17
+      and "pawdroid" in refresh.DISABLED_SOURCES and "kris_tw_byc" in refresh.DISABLED_SOURCES)
+h3 = {}
+run_round(h3, {"pawdroid": 0}, {"pawdroid": 0}, now="2026-12-31 00:00")
+check("停用源不写入 source-history", "pawdroid" not in h3)
+refresh.REPO = _TMP
+refresh.save_source_health(
+    {"snakem982": {"status": 200, "bytes": 1000, "secs": 0.5, "error": ""},
+     "kris_tw_byc": {"status": 404, "bytes": 0, "secs": 0.1, "error": "HTTP 404"}},
+    {"snakem982": 62})
+_sh = json.load(open(os.path.join(_TMP, "source-health.json"), encoding="utf-8"))
+check("source-health.json 字段与失败源统计正确",
+      _sh["ok"] + _sh["bad"] == _sh["total"]
+      and _sh["total"] == len(refresh.SOURCES) - len(refresh.DISABLED_SOURCES)
+      and _sh["ok"] == 1 and _sh["bad"] == _sh["total"] - 1
+      and "kris_tw_byc" not in {r["name"] for r in _sh["sources"]}
+      and any(r["name"] == "snakem982" and r["nodes"] == 62 and r["status"] == 200
+              for r in _sh["sources"]))
+
 n_bad = sum(1 for _, ok in PASS if not ok)
 print(f"\n{len(PASS) - n_bad}/{len(PASS)} OK")
 sys.exit(1 if n_bad else 0)
