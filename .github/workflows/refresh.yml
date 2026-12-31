@@ -40,6 +40,15 @@ jobs:
           CLASH_SUB_REPO: ${{ github.workspace }}
         run: python refresh.py --github
 
+      - name: Generate phone config
+        # 手机配置生成失败（0 存活 / 校验不过）不拖垮整个 workflow，保留上一次 phone.yaml。
+        # 放在 Validate 之前：这样 Validate 校验的是本轮新生成的 phone.yaml，而不是仓库里上一次的
+        # （2026-12-31 事故后，仓库里旧的 phone.yaml 本身可能是坏的，先校验旧文件会卡死整条流水线）。
+        continue-on-error: true
+        env:
+          MIHOMO_BIN: ${{ github.workspace }}/bin/mihomo
+        run: python tools/phone.py
+
       - name: Validate output
         run: |
           test -s clash-verified.yaml
@@ -96,13 +105,6 @@ jobs:
                 f"{m['encrypted']} encrypted, {len(m['by_country'])} countries, "
                 f"updated {m['updated_at']}")
           PY
-
-      - name: Generate phone config
-        # 手机配置生成失败（0 存活 / 校验不过）不拖垮整个 workflow，保留上一次 phone.yaml
-        continue-on-error: true
-        env:
-          MIHOMO_BIN: ${{ github.workspace }}/bin/mihomo
-        run: python tools/phone.py
 
       - name: Commit output
         run: |
