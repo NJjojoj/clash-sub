@@ -453,6 +453,39 @@ def dump_yaml(obj, stream):
     yaml.dump(obj, stream, Dumper=QuotedDumper, allow_unicode=True, sort_keys=False)
 
 
+class _DupKeyError(ValueError):
+    """同一 YAML 映射里出现重复键。PyYAML 默认后者覆盖前者，会悄悄吃掉坏文件，mihomo 则会直接加载失败。"""
+
+
+class _StrictLoader(yaml.SafeLoader):
+    pass
+
+
+def _strict_mapping(loader, node, deep=False):
+    seen = set()
+    for k, _v in node.value:
+        key = loader.construct_object(k, deep=deep)
+        if key in seen:
+            raise _DupKeyError(f"YAML 重复键 {key!r}（第 {k.start_mark.line + 1} 行）")
+        seen.add(key)
+    return yaml.SafeLoader.construct_mapping(loader, node, deep)
+
+
+_StrictLoader.add_constructor(yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, _strict_mapping)
+
+
+def find_dup_keys(path):
+    """检查 YAML 文件有无重复键/解析错误：没问题返回 None，有问题返回错误描述。"""
+    try:
+        with open(path, encoding="utf-8") as f:
+            yaml.load(f, Loader=_StrictLoader)
+        return None
+    except _DupKeyError as e:
+        return str(e)
+    except Exception as e:  # 语法错误等
+        return f"{type(e).__name__}: {e}"
+
+
 def load_health():
     """读取每源健康度历史（文件缺失/损坏按空历史起算，不影响本轮刷新）。"""
     try:
@@ -1459,9 +1492,19 @@ def main():
         doc["proxies"] = proxies
         doc["proxy-groups"] = build_groups(enc_n, plain_n, cc_map)
         doc["rules"] = rules
-        with open(fn, "w", encoding="utf-8") as f:
+        tmp = fn + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
             f.write(header + "\n\n")
             dump_yaml(doc, f)
+        # 落盘前自校验：重复键 / 语法错误直接中止，不覆盖线上订阅（mihomo 严格解析，坏一行整个 provider 变 0 节点）
+        bad = find_dup_keys(tmp)
+        if bad:
+            try:
+                os.remove(tmp)
+            except OSError:
+                pass
+            raise SystemExit(f"❌ 生成文件自校验失败（{os.path.basename(fn)}）：{bad}")
+        os.replace(tmp, fn)
 
     # 单一订阅：全量复验通过节点写入 clash-verified.yaml（不做精选取样，保留平时在用节点；
     # 香港节点保留在节点池与香港池，不在生成阶段剔除）。
