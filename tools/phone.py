@@ -124,16 +124,25 @@ TELEGRAM_CIDRS = (
 )
 
 
-def build_rules(ai_group=GROUP_AI):
-    """手机端规则：私网直连 → AI 服务走 AI 优选 → Telegram 裸 IP 走代理 → 国内直连 → 兜底走手机代理。"""
+GROUP_US = "🇺🇸 美国"
+# Telegram 域名（走美国组；Master 2027-01-01：「手机的节点 tele 你帮我改美国的」）
+TELEGRAM_DOMAINS = ("telegram.org", "t.me", "telegram.me", "telegra.ph", "telesco.pe", "tdesktop.com")
+
+
+def build_rules(ai_group=GROUP_AI, tele_group=None):
+    """手机端规则：私网直连 → AI 服务走 AI 优选 → Telegram（域名+裸 IP）走美国组（没有美国节点时退回手机代理）
+    → 国内直连 → 兜底走手机代理。"""
+    tele_group = tele_group or GROUP_PHONE
     rules = [
         "GEOSITE,private,DIRECT",
         "GEOIP,private,DIRECT,no-resolve",
     ]
     for d in AI_DOMAINS:
         rules.append("DOMAIN-SUFFIX,%s,%s" % (d, ai_group))
+    for d in TELEGRAM_DOMAINS:
+        rules.append("DOMAIN-SUFFIX,%s,%s" % (d, tele_group))
     for cidr in TELEGRAM_CIDRS:
-        rules.append("IP-CIDR,%s,%s,no-resolve" % (cidr, GROUP_PHONE))
+        rules.append("IP-CIDR,%s,%s,no-resolve" % (cidr, tele_group))
     rules += [
         "GEOSITE,cn,DIRECT",
         "DOMAIN-SUFFIX,cn,DIRECT",
@@ -245,7 +254,7 @@ def build_doc(proxies):
         "dns": DNS_BLOCK,
         "proxies": proxies,
         "proxy-groups": groups,
-        "rules": build_rules(),
+        "rules": build_rules(tele_group=GROUP_US if by_region.get("US") else GROUP_PHONE),
     }
 
 
@@ -315,10 +324,12 @@ def validate(mihomo, cfg_path):
         for p in g.get("proxies", []):
             if p not in known:
                 return False, f"group {gname} references unknown proxy: {p}"
-    # AI 规则引用的组必须存在
+    # 规则引用的组必须存在（AI 域名、Telegram 域名与 IP 段）
     for r in data["rules"]:
         parts = r.split(",")
-        if parts[0] == "DOMAIN-SUFFIX" and parts[1] in AI_DOMAINS and parts[2] not in groups:
+        if parts[0] == "DOMAIN-SUFFIX" and (parts[1] in AI_DOMAINS or parts[1] in TELEGRAM_DOMAINS) and parts[2] not in groups:
+            return False, f"rule references missing group: {parts[2]}"
+        if parts[0] in ("IP-CIDR", "IP-CIDR6") and parts[2] not in groups:
             return False, f"rule references missing group: {parts[2]}"
     return True, ""
 

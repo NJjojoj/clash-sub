@@ -71,8 +71,10 @@ check("AI 域名走 AI 优选（chatgpt/claude/gemini）",
       and "DOMAIN-SUFFIX,gemini.google.com,🤖 AI 优选" in rules)
 check("AI 规则排在 cn 直连之前",
       rules.index("DOMAIN-SUFFIX,chatgpt.com,🤖 AI 优选") < rules.index("GEOSITE,cn,DIRECT"))
-check("Telegram 裸 IP 走手机代理",
-      any(r.startswith("IP-CIDR,149.154.160.0/20,🚀 手机代理") for r in rules))
+check("Telegram 裸 IP 和域名走美国组",
+      any(r.startswith("IP-CIDR,149.154.160.0/20,🇺🇸 美国") for r in rules)
+      and "DOMAIN-SUFFIX,telegram.org,🇺🇸 美国" in rules
+      and "DOMAIN-SUFFIX,t.me,🇺🇸 美国" in rules)
 check(".cn 直连",
       "DOMAIN-SUFFIX,cn,DIRECT" in rules)
 
