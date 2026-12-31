@@ -38,33 +38,446 @@ dns:
   - https://doh.pub/dns-query
   respect-rules: true
 proxies:
-- type: ss
-  name: 🇭🇰 HK 保送 313
-  server: 34.92.102.222
-  port: 30354
-  password: '429057462395'
-  cipher: chacha20-ietf-poly1305
+- cipher: aes-256-gcm
+  name: '🇺🇸 US Seattle 12ms #01'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 173.232.201.27
+  sub_tag: A004-260618
+  type: ss
   udp: true
-  tls: false
+- cipher: aes-256-gcm
+  name: '🇺🇸 US Seattle 14ms #02'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 173.232.201.63
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇺🇸 US Seattle 15ms #03'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 173.232.201.36
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 US Boston 44ms #28'
+  network: tcp
+  port: 11371
+  server: 45.86.50.6
   skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- type: vmess
+  name: '🇺🇸 US Seattle 24ms #04'
+  server: 173.232.201.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 US Seattle 33ms #11'
+  network: tcp
+  port: 11371
+  server: 173.232.201.24
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇺🇸 US Boston 42ms #27'
+  server: 45.86.50.15
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+  udp: true
+- name: '🇺🇸 US Seattle 37ms #17'
+  server: 173.232.201.33
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 US Boston 34ms #12'
+  network: tcp
+  port: 1270
+  server: 45.86.50.8
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 US Seattle 37ms #16'
+  network: tcp
+  port: 11371
+  server: 173.232.201.15
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '🇺🇸 US Hillsboro 40ms #25'
+  server: 15.204.108.116
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: '🇺🇸 US Hillsboro 29ms #09'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 15.204.109.149
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- name: '🇺🇸 US Hillsboro 40ms #24'
+  server: 15.204.108.107
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 DE 保送 31
+  password: 'null'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 US Seattle 36ms #14'
+  network: tcp
+  port: 1270
+  server: 173.232.201.8
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: '🇺🇸 US Hillsboro 37ms #15'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 15.204.106.167
+  type: ss
+  udp: true
+- name: '🇺🇸 US Hillsboro 35ms #13'
+  server: 15.204.106.176
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 US Seattle 25ms #06'
+  network: tcp
+  port: 1270
+  server: 173.232.201.62
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '🇺🇸 US Seattle 26ms #08'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.201.7
+  sub_tag: A004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  packet-encoding: xudp
+  servername: cloudflare.com
+- name: '🇺🇸 US Seattle 31ms #10'
+  password: None
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: noCache
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '🇺🇸 US Boston 48ms #30'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 45.86.50.16
+  sub_tag: A004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  packet-encoding: xudp
+  servername: cloudflare.com
+- name: '🇺🇸 US Hillsboro 41ms #26'
+  type: vless
+  server: 15.204.97.219
+  port: 23576
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+- name: '🇺🇸 US Hillsboro 52ms #37'
+  server: 15.204.109.149
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 US Boston 25ms #07'
+  network: tcp
+  port: 1270
+  server: 45.86.50.17
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '🇺🇸 US Hillsboro 39ms #21'
+  server: 15.204.108.134
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 DE 保送 30
+  password: 'null'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: '🇺🇸 US Hillsboro 39ms #23'
+  type: vmess
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 15.204.106.167
+  servername: xmfhlpy.com
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇺🇸 US Hillsboro 37ms #18'
+  server: 15.204.106.185
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 US Hillsboro 39ms #22'
+  network: tcp
+  port: 1270
+  server: 15.204.107.31
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇺🇸 US Seattle 24ms #05'
+  type: vmess
+  server: 173.232.201.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  network: tcp
+  udp: true
+- name: '🇺🇸 US Hillsboro 38ms #19'
+  server: 15.204.106.100
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: '🇺🇸 US Hillsboro 39ms #20'
+  server: 15.204.106.176
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: '🇺🇸 US Hillsboro 56ms #45'
+  server: 15.204.106.185
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '🇺🇸 US Hillsboro 48ms #32'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 15.204.108.107
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: '🇺🇸 US Hillsboro 48ms #31'
+  server: 15.204.106.176
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: '🇺🇸 US RedwoodCity 54ms #43'
+  server: 172.252.128.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇺🇸 US SantaClara 53ms #39'
+  type: ss
+  server: 169.197.142.196
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇺🇸 US SantaClara 58ms #47'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.142.122
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇺🇸 US SantaClara 65ms #53'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.88.61.111
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇺🇸 US RedwoodCity 52ms #36'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.252.128.9
+  sub_tag: A004-260618
+  type: ss
+  udp: true
 - name: 🇭🇰 HK 保送 531
   server: 83.229.127.126
-  port: 7890
-  type: http
-  client-fingerprint: chrome
-  skip-cert-verify: true
-  tls: false
-  udp: true
-- name: 🇭🇰 HK 保送 555
-  server: 43.99.100.108
-  port: 3128
-  type: http
-  client-fingerprint: chrome
-  skip-cert-verify: true
-  tls: false
-  udp: true
-- name: 🇭🇰 HK 保送 559
-  server: wn16889.pujingyuce.com
   port: 7890
   type: http
   client-fingerprint: chrome
@@ -79,50 +492,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: '🇨🇳台 TW NeihuDistrict 871ms #829'
-  server: 47.243.181.85
-  port: 42535
-  type: http
-  client-fingerprint: chrome
-  skip-cert-verify: true
-  tls: true
-  udp: true
-- name: 🇰🇷 KR 保送 15
-  type: socks5
-  server: 183.106.215.208
-  port: 1080
-- name: '🇨🇳台 TW Chang-hua 714ms #827'
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 🇭🇰 HK 保送 331
-  type: socks5
-  server: 47.76.186.28
-  port: 11408
-  username: '111'
-  password: '111'
-- name: '🇳🇱 NL Eygelshoven 302ms #714'
-  server: 130.78.27.172
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-- name: '🇯🇵 JP Shinagawa 186ms #630'
-  server: synctech.129890981988.top
-  port: 50010
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-128-gcm
-  password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
-- name: 🇭🇰 HK 保送 349
-  type: socks5
-  server: 47.76.229.132
-  port: 11310
-  username: '111'
-  password: '111'
 - name: 🇭🇰 HK 保送 518
   server: 8.210.41.200
   port: 10088
@@ -131,86 +500,32 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- type: ss
-  name: '🇨🇳台 TW Taipei 318ms #717'
-  server: 35.236.163.56
-  port: 30354
-  password: '429057462395'
-  cipher: chacha20-ietf-poly1305
+- name: 🇭🇰 HK 保送 331
+  type: socks5
+  server: 47.76.186.28
+  port: 11408
+  username: '111'
+  password: '111'
+- name: 🇭🇰 HK 保送 578
+  server: 151.242.183.28
+  port: 443
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: true
   udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇭🇰 HK 保送 369
-  server: synctech.129890981988.top
-  port: 50001
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-128-gcm
-  password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
+- name: 🇭🇰 HK 保送 333
+  type: socks5
+  server: 47.243.173.50
+  port: 11211
+  username: '111'
+  password: '111'
 - name: 🇭🇰 HK 保送 319
   type: socks5
   server: 47.239.71.70
   port: 11601
   username: '123'
   password: '123'
-- name: 🇭🇰 HK 保送 339
-  type: socks5
-  server: 8.217.208.190
-  port: 3060
-  username: '123'
-  password: '123'
-- name: '🇭🇰 HK ChaiWanKok 534ms #802'
-  server: synctech.129890981988.top
-  port: 50006
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-128-gcm
-  password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
-- name: 🇭🇰 HK 保送 547
-  server: 8.218.225.75
-  port: 1080
-  type: socks5
-  password: '1111'
-  skip-cert-verify: true
-  udp: true
-  username: '1111'
-- name: '🇭🇰 HK HongKong 498ms #793'
-  server: synctech.129890981988.top
-  port: 50003
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-128-gcm
-  password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
-- name: '🇨🇳台 TW Taipei 309ms #715'
-  server: synctech.129890981988.top
-  port: 50008
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-128-gcm
-  password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
-- name: 🇩🇪 DE 保送 14
-  server: grs2.camellora1.ir
-  port: 80
-  type: vless
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-  tls: false
-  encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /api/v1/stream
-    headers:
-      Host:
-      - tgju.org
-  udp: true
-- name: 🇸🇬 SG 保送 47
-  server: synctech.129890981988.top
-  port: 50018
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-128-gcm
-  password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
 - name: 🇭🇰 HK 保送 525
   server: fan.240104.xyz
   port: 443
@@ -220,24 +535,25 @@ proxies:
   tls: true
   username: 'null'
   udp: true
-- name: 🇩🇪 DE 保送 31
-  password: 'null'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
+- name: 🇭🇰 HK 保送 343
   type: http
+  server: 34.96.238.40
+  port: 8080
+- name: 🇭🇰 HK 保送 349
+  type: socks5
+  server: 47.76.229.132
+  port: 11310
+  username: '111'
+  password: '111'
+- type: ss
+  name: 🇭🇰 HK 保送 313
+  server: 34.92.102.222
+  port: 30354
+  password: '429057462395'
+  cipher: chacha20-ietf-poly1305
   udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: 🇭🇰 HK 保送 506
-  server: 202.85.53.25
-  port: 443
-  type: http
-  client-fingerprint: chrome
-  skip-cert-verify: true
-  tls: true
-  udp: true
+  tls: false
+  skip-cert-verify: false
 - name: 🇭🇰 HK 保送 549
   server: 103.146.158.174
   port: 443
@@ -246,209 +562,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇳🇱 NL 保送 07
-  server: 50.7.41.78
-  port: 443
-  type: vless
-  uuid: b8268b48-dc57-44b7-9c27-c1baa65329af
-  tls: true
-  reality-opts:
-    public-key: 7eBcYafWQgihIs2N94IwsLESV3GKZvS-ODPduBx5mAM
-    short-id: b89bbfb5ea84da89
-  servername: cloudflarestatus.com
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /account/verify
-    host: cloudflarestatus.com
-  udp: true
-- name: 🇸🇬 SG 保送 45
-  server: synctech.129890981988.top
-  port: 50017
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-128-gcm
-  password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
-- name: '🇨🇳台 TW Taipei 449ms #775'
-  server: synctech.129890981988.top
-  port: 50009
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-128-gcm
-  password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
-- name: '🇺🇸 US Dallas 93ms #448'
-  password: None
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: noCache
-  tls: true
-  type: http
-  udp: true
-- name: 🇳🇱 NL 保送 06
-  server: a-3f5364904830.cuivert.ir
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  udp: true
-- name: 🇩🇪 DE 保送 32
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: 🇳🇱 NL 保送 16
-  port: 443
-  server: 5.255.118.82
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: '🇺🇸 US LosAngeles 96ms #480'
-  type: http
-  server: 138.199.35.212
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  password: None
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸 US UDP 36
-  password: dongtaiwang.com
-  port: 25673
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: 🇨🇳台 TW 保送 49
-  server: tw4-cdn-route.couldflare-cdn.com
-  port: 443
-  type: http
-  password: exaxgqkKkd0TAMrCxeonWg==
-  sni: tw4-cdn-route.couldflare-cdn.com
-  tls: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  udp: true
-- name: 🇳🇱 NL 保送 17
-  port: 9443
-  server: 149.36.51.161
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇯🇵 JP 保送 66
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.66
-  type: socks5
-  username: paZFN3JA
-- name: 🇺🇸 US UDP 01
-  server: 137.175.82.41
-  port: 45678
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: 🇺🇸 US UDP 06
-  server: 137.175.82.43
-  port: 25672
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- type: vless
-  name: 🇳🇱 NL 保送 55
-  server: 84.75.64.238
-  port: 443
-  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
-  udp: true
-  tls: true
-  servername: 3642abt.pl4.fernpath.top
-  sni: 3642abt.pl4.fernpath.top
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
-    short-id: 1fd40b10222db7e5
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸 US UDP 45
-  password: dongtaiwang.com
-  port: 20022
-  server: 38.174.184.194
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸 US UDP 42
-  password: dongtaiwang.com
-  port: 25671
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: 🇺🇸 US UDP 04
-  server: 38.174.184.194
-  port: 20022
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 20
-  down: 20
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: 🇺🇸 US UDP 10
-  server: 137.175.82.41
-  port: 25674
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 20
-  down: 20
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
 - name: 🇭🇰 HK 保送 368
   server: synctech.129890981988.top
   port: 50002
@@ -456,124 +569,6 @@ proxies:
   type: ss
   cipher: 2022-blake3-aes-128-gcm
   password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
-- name: 🇭🇰 HK 保送 586
-  server: 149.88.72.174
-  port: 5555
-  type: socks5
-  client-fingerprint: chrome
-  skip-cert-verify: true
-  udp: true
-- type: hysteria
-  server: 137.175.82.42
-  port: 25671
-  name: 🇺🇸 US UDP 63
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 11
-  down: 55
-  auth-str: dongtaiwang.com
-- name: 🇺🇸 US UDP 03
-  server: 137.175.82.41
-  port: 25673
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 10
-  down: 50
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸 US UDP 41
-  password: dongtaiwang.com
-  port: 25674
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸 US UDP 35
-  password: dongtaiwang.com
-  port: 25674
-  server: 38.174.184.195
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- type: hysteria
-  name: 🇺🇸 US UDP 59
-  server: 137.175.82.41
-  port: 20022
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸 US UDP 43
-  password: dongtaiwang.com
-  port: 45678
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸 US UDP 47
-  port: 20022
-  server: 137.175.82.42
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-  udp: true
-- name: '🇸🇬 SG Singapore 611ms #825'
-  server: 67.159.52.208
-  port: 443
-  type: vless
-  uuid: 85f65934-a817-4736-b9a2-9c6559733136
-  tls: true
-  reality-opts:
-    public-key: DQIMu5Brv4-8ZdF8YLlrLjTk9Tjf-V04fdJrttCafxg
-    short-id: ab8756ef42869f9a
-  servername: github.com
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /sitemap/main
-    host: github.com
-  udp: true
 - client-fingerprint: chrome
   encryption: none
   name: 🇭🇰 HK 保送 590
@@ -592,38 +587,45 @@ proxies:
         like Gecko) Chrome/69.0.3497.100 Safari/537.36
     path: /clips/proxyip=172.236.140.241,206.189.151.133,172.105.121.230,18.140.62.169,185.194.54.137,77.93.90.231,18.140.50.92,54.169.214.154
   xudp: true
-- port: 443
-  server: 51.158.243.91
-  skip-cert-verify: true
-  tls: true
+- name: 🇭🇰 HK 保送 363
+  type: socks5
+  server: 47.243.225.10
+  port: 8888
+  username: '123'
+  password: '123'
+- name: 🇭🇰 HK 保送 314
   type: http
-  name: 🇳🇱 NL 保送 59
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸 US UDP 40
-  password: dongtaiwang.com
-  port: 25672
-  server: 137.175.82.43
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
+  port: 443
+  server: fan.240104.xyz
+  skip-cert-verify: false
   tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: '🇺🇸 US LosAngeles 94ms #453'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.202
-  skip-cert-verify: true
-  sni: 138.199.35.202
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  username: 'null'
+- name: 🇭🇰 HK 保送 369
+  server: synctech.129890981988.top
+  port: 50001
   udp: true
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
+- name: 🇭🇰 HK 保送 559
+  server: wn16889.pujingyuce.com
+  port: 7890
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: false
+  udp: true
+- name: 🇭🇰 HK 保送 372
+  type: socks5
+  server: 8.210.157.145
+  port: 6666
+  username: '6666'
+  password: '6666'
+- name: 🇭🇰 HK 保送 339
+  type: socks5
+  server: 8.217.208.190
+  port: 3060
+  username: '123'
+  password: '123'
 proxy-groups:
 - name: 🚀 手机代理
   type: select
@@ -632,72 +634,67 @@ proxy-groups:
   - 🤖 AI 优选
   - 🇺🇸 美国
   - 🇭🇰 香港
-  - 🇹🇼 台湾
-  - 🇯🇵 日本
-  - 🇸🇬 新加坡
-  - 🇰🇷 韩国
   - 🇩🇪 德国
-  - 🇳🇱 荷兰
-  - 🇭🇰 HK 保送 313
-  - 🇭🇰 HK 保送 531
-  - 🇭🇰 HK 保送 555
-  - 🇭🇰 HK 保送 559
-  - 🇭🇰 HK 保送 556
-  - '🇨🇳台 TW NeihuDistrict 871ms #829'
-  - 🇰🇷 KR 保送 15
-  - '🇨🇳台 TW Chang-hua 714ms #827'
-  - 🇭🇰 HK 保送 331
-  - '🇳🇱 NL Eygelshoven 302ms #714'
-  - '🇯🇵 JP Shinagawa 186ms #630'
-  - 🇭🇰 HK 保送 349
-  - 🇭🇰 HK 保送 518
-  - '🇨🇳台 TW Taipei 318ms #717'
-  - 🇭🇰 HK 保送 369
-  - 🇭🇰 HK 保送 319
-  - 🇭🇰 HK 保送 339
-  - '🇭🇰 HK ChaiWanKok 534ms #802'
-  - 🇭🇰 HK 保送 547
-  - '🇭🇰 HK HongKong 498ms #793'
-  - '🇨🇳台 TW Taipei 309ms #715'
-  - 🇩🇪 DE 保送 14
-  - 🇸🇬 SG 保送 47
-  - 🇭🇰 HK 保送 525
+  - '🇺🇸 US Seattle 12ms #01'
+  - '🇺🇸 US Seattle 14ms #02'
+  - '🇺🇸 US Seattle 15ms #03'
+  - '🇺🇸 US Boston 44ms #28'
+  - '🇺🇸 US Seattle 24ms #04'
+  - '🇺🇸 US Seattle 33ms #11'
+  - '🇺🇸 US Boston 42ms #27'
+  - '🇺🇸 US Seattle 37ms #17'
+  - '🇺🇸 US Boston 34ms #12'
+  - '🇺🇸 US Seattle 37ms #16'
+  - '🇺🇸 US Hillsboro 40ms #25'
+  - '🇺🇸 US Hillsboro 29ms #09'
+  - '🇺🇸 US Hillsboro 40ms #24'
   - 🇩🇪 DE 保送 31
-  - 🇭🇰 HK 保送 506
+  - '🇺🇸 US Seattle 36ms #14'
+  - '🇺🇸 US Hillsboro 37ms #15'
+  - '🇺🇸 US Hillsboro 35ms #13'
+  - '🇺🇸 US Seattle 25ms #06'
+  - '🇺🇸 US Seattle 26ms #08'
+  - '🇺🇸 US Seattle 31ms #10'
+  - '🇺🇸 US Boston 48ms #30'
+  - '🇺🇸 US Hillsboro 41ms #26'
+  - '🇺🇸 US Hillsboro 52ms #37'
+  - '🇺🇸 US Boston 25ms #07'
+  - '🇺🇸 US Hillsboro 39ms #21'
+  - 🇩🇪 DE 保送 30
+  - '🇺🇸 US Hillsboro 39ms #23'
+  - '🇺🇸 US Hillsboro 37ms #18'
+  - '🇺🇸 US Hillsboro 39ms #22'
+  - '🇺🇸 US Seattle 24ms #05'
+  - '🇺🇸 US Hillsboro 38ms #19'
+  - '🇺🇸 US Hillsboro 39ms #20'
+  - '🇺🇸 US Hillsboro 56ms #45'
+  - '🇺🇸 US Hillsboro 48ms #32'
+  - '🇺🇸 US Hillsboro 48ms #31'
+  - '🇺🇸 US RedwoodCity 54ms #43'
+  - '🇺🇸 US SantaClara 53ms #39'
+  - '🇺🇸 US SantaClara 58ms #47'
+  - '🇺🇸 US SantaClara 65ms #53'
+  - '🇺🇸 US RedwoodCity 52ms #36'
+  - 🇭🇰 HK 保送 531
+  - 🇭🇰 HK 保送 556
+  - 🇭🇰 HK 保送 518
+  - 🇭🇰 HK 保送 331
+  - 🇭🇰 HK 保送 578
+  - 🇭🇰 HK 保送 333
+  - 🇭🇰 HK 保送 319
+  - 🇭🇰 HK 保送 525
+  - 🇭🇰 HK 保送 343
+  - 🇭🇰 HK 保送 349
+  - 🇭🇰 HK 保送 313
   - 🇭🇰 HK 保送 549
-  - 🇳🇱 NL 保送 07
-  - 🇸🇬 SG 保送 45
-  - '🇨🇳台 TW Taipei 449ms #775'
-  - '🇺🇸 US Dallas 93ms #448'
-  - 🇳🇱 NL 保送 06
-  - 🇩🇪 DE 保送 32
-  - 🇳🇱 NL 保送 16
-  - '🇺🇸 US LosAngeles 96ms #480'
-  - 🇺🇸 US UDP 36
-  - 🇨🇳台 TW 保送 49
-  - 🇳🇱 NL 保送 17
-  - 🇯🇵 JP 保送 66
-  - 🇺🇸 US UDP 01
-  - 🇺🇸 US UDP 06
-  - 🇳🇱 NL 保送 55
-  - 🇺🇸 US UDP 45
-  - 🇺🇸 US UDP 42
-  - 🇺🇸 US UDP 04
-  - 🇺🇸 US UDP 10
   - 🇭🇰 HK 保送 368
-  - 🇭🇰 HK 保送 586
-  - 🇺🇸 US UDP 63
-  - 🇺🇸 US UDP 03
-  - 🇺🇸 US UDP 41
-  - 🇺🇸 US UDP 35
-  - 🇺🇸 US UDP 59
-  - 🇺🇸 US UDP 43
-  - 🇺🇸 US UDP 47
-  - '🇸🇬 SG Singapore 611ms #825'
   - 🇭🇰 HK 保送 590
-  - 🇳🇱 NL 保送 59
-  - 🇺🇸 US UDP 40
-  - '🇺🇸 US LosAngeles 94ms #453'
+  - 🇭🇰 HK 保送 363
+  - 🇭🇰 HK 保送 314
+  - 🇭🇰 HK 保送 369
+  - 🇭🇰 HK 保送 559
+  - 🇭🇰 HK 保送 372
+  - 🇭🇰 HK 保送 339
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -705,66 +702,66 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - 🇭🇰 HK 保送 313
-  - 🇭🇰 HK 保送 531
-  - 🇭🇰 HK 保送 555
-  - 🇭🇰 HK 保送 559
-  - 🇭🇰 HK 保送 556
-  - '🇨🇳台 TW NeihuDistrict 871ms #829'
-  - 🇰🇷 KR 保送 15
-  - '🇨🇳台 TW Chang-hua 714ms #827'
-  - 🇭🇰 HK 保送 331
-  - '🇳🇱 NL Eygelshoven 302ms #714'
-  - '🇯🇵 JP Shinagawa 186ms #630'
-  - 🇭🇰 HK 保送 349
-  - 🇭🇰 HK 保送 518
-  - '🇨🇳台 TW Taipei 318ms #717'
-  - 🇭🇰 HK 保送 369
-  - 🇭🇰 HK 保送 319
-  - 🇭🇰 HK 保送 339
-  - '🇭🇰 HK ChaiWanKok 534ms #802'
-  - 🇭🇰 HK 保送 547
-  - '🇭🇰 HK HongKong 498ms #793'
-  - '🇨🇳台 TW Taipei 309ms #715'
-  - 🇩🇪 DE 保送 14
-  - 🇸🇬 SG 保送 47
-  - 🇭🇰 HK 保送 525
+  - '🇺🇸 US Seattle 12ms #01'
+  - '🇺🇸 US Seattle 14ms #02'
+  - '🇺🇸 US Seattle 15ms #03'
+  - '🇺🇸 US Boston 44ms #28'
+  - '🇺🇸 US Seattle 24ms #04'
+  - '🇺🇸 US Seattle 33ms #11'
+  - '🇺🇸 US Boston 42ms #27'
+  - '🇺🇸 US Seattle 37ms #17'
+  - '🇺🇸 US Boston 34ms #12'
+  - '🇺🇸 US Seattle 37ms #16'
+  - '🇺🇸 US Hillsboro 40ms #25'
+  - '🇺🇸 US Hillsboro 29ms #09'
+  - '🇺🇸 US Hillsboro 40ms #24'
   - 🇩🇪 DE 保送 31
-  - 🇭🇰 HK 保送 506
+  - '🇺🇸 US Seattle 36ms #14'
+  - '🇺🇸 US Hillsboro 37ms #15'
+  - '🇺🇸 US Hillsboro 35ms #13'
+  - '🇺🇸 US Seattle 25ms #06'
+  - '🇺🇸 US Seattle 26ms #08'
+  - '🇺🇸 US Seattle 31ms #10'
+  - '🇺🇸 US Boston 48ms #30'
+  - '🇺🇸 US Hillsboro 41ms #26'
+  - '🇺🇸 US Hillsboro 52ms #37'
+  - '🇺🇸 US Boston 25ms #07'
+  - '🇺🇸 US Hillsboro 39ms #21'
+  - 🇩🇪 DE 保送 30
+  - '🇺🇸 US Hillsboro 39ms #23'
+  - '🇺🇸 US Hillsboro 37ms #18'
+  - '🇺🇸 US Hillsboro 39ms #22'
+  - '🇺🇸 US Seattle 24ms #05'
+  - '🇺🇸 US Hillsboro 38ms #19'
+  - '🇺🇸 US Hillsboro 39ms #20'
+  - '🇺🇸 US Hillsboro 56ms #45'
+  - '🇺🇸 US Hillsboro 48ms #32'
+  - '🇺🇸 US Hillsboro 48ms #31'
+  - '🇺🇸 US RedwoodCity 54ms #43'
+  - '🇺🇸 US SantaClara 53ms #39'
+  - '🇺🇸 US SantaClara 58ms #47'
+  - '🇺🇸 US SantaClara 65ms #53'
+  - '🇺🇸 US RedwoodCity 52ms #36'
+  - 🇭🇰 HK 保送 531
+  - 🇭🇰 HK 保送 556
+  - 🇭🇰 HK 保送 518
+  - 🇭🇰 HK 保送 331
+  - 🇭🇰 HK 保送 578
+  - 🇭🇰 HK 保送 333
+  - 🇭🇰 HK 保送 319
+  - 🇭🇰 HK 保送 525
+  - 🇭🇰 HK 保送 343
+  - 🇭🇰 HK 保送 349
+  - 🇭🇰 HK 保送 313
   - 🇭🇰 HK 保送 549
-  - 🇳🇱 NL 保送 07
-  - 🇸🇬 SG 保送 45
-  - '🇨🇳台 TW Taipei 449ms #775'
-  - '🇺🇸 US Dallas 93ms #448'
-  - 🇳🇱 NL 保送 06
-  - 🇩🇪 DE 保送 32
-  - 🇳🇱 NL 保送 16
-  - '🇺🇸 US LosAngeles 96ms #480'
-  - 🇺🇸 US UDP 36
-  - 🇨🇳台 TW 保送 49
-  - 🇳🇱 NL 保送 17
-  - 🇯🇵 JP 保送 66
-  - 🇺🇸 US UDP 01
-  - 🇺🇸 US UDP 06
-  - 🇳🇱 NL 保送 55
-  - 🇺🇸 US UDP 45
-  - 🇺🇸 US UDP 42
-  - 🇺🇸 US UDP 04
-  - 🇺🇸 US UDP 10
   - 🇭🇰 HK 保送 368
-  - 🇭🇰 HK 保送 586
-  - 🇺🇸 US UDP 63
-  - 🇺🇸 US UDP 03
-  - 🇺🇸 US UDP 41
-  - 🇺🇸 US UDP 35
-  - 🇺🇸 US UDP 59
-  - 🇺🇸 US UDP 43
-  - 🇺🇸 US UDP 47
-  - '🇸🇬 SG Singapore 611ms #825'
   - 🇭🇰 HK 保送 590
-  - 🇳🇱 NL 保送 59
-  - 🇺🇸 US UDP 40
-  - '🇺🇸 US LosAngeles 94ms #453'
+  - 🇭🇰 HK 保送 363
+  - 🇭🇰 HK 保送 314
+  - 🇭🇰 HK 保送 369
+  - 🇭🇰 HK 保送 559
+  - 🇭🇰 HK 保送 372
+  - 🇭🇰 HK 保送 339
 - name: 🤖 AI 优选
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -772,46 +769,46 @@ proxy-groups:
   tolerance: 80
   lazy: true
   proxies:
-  - '🇺🇸 US Dallas 93ms #448'
-  - '🇺🇸 US LosAngeles 96ms #480'
-  - 🇺🇸 US UDP 36
-  - 🇺🇸 US UDP 01
-  - 🇺🇸 US UDP 06
-  - 🇺🇸 US UDP 45
-  - 🇺🇸 US UDP 42
-  - 🇺🇸 US UDP 04
-  - 🇺🇸 US UDP 10
-  - 🇺🇸 US UDP 63
-  - 🇺🇸 US UDP 03
-  - 🇺🇸 US UDP 41
-  - 🇺🇸 US UDP 35
-  - 🇺🇸 US UDP 59
-  - 🇺🇸 US UDP 43
-  - 🇺🇸 US UDP 47
-  - 🇺🇸 US UDP 40
-  - '🇺🇸 US LosAngeles 94ms #453'
-  - '🇯🇵 JP Shinagawa 186ms #630'
-  - 🇯🇵 JP 保送 66
-  - 🇸🇬 SG 保送 47
-  - 🇸🇬 SG 保送 45
-  - '🇸🇬 SG Singapore 611ms #825'
-  - '🇨🇳台 TW NeihuDistrict 871ms #829'
-  - '🇨🇳台 TW Chang-hua 714ms #827'
-  - '🇨🇳台 TW Taipei 318ms #717'
-  - '🇨🇳台 TW Taipei 309ms #715'
-  - '🇨🇳台 TW Taipei 449ms #775'
-  - 🇨🇳台 TW 保送 49
-  - 🇰🇷 KR 保送 15
-  - 🇩🇪 DE 保送 14
+  - '🇺🇸 US Seattle 12ms #01'
+  - '🇺🇸 US Seattle 14ms #02'
+  - '🇺🇸 US Seattle 15ms #03'
+  - '🇺🇸 US Boston 44ms #28'
+  - '🇺🇸 US Seattle 24ms #04'
+  - '🇺🇸 US Seattle 33ms #11'
+  - '🇺🇸 US Boston 42ms #27'
+  - '🇺🇸 US Seattle 37ms #17'
+  - '🇺🇸 US Boston 34ms #12'
+  - '🇺🇸 US Seattle 37ms #16'
+  - '🇺🇸 US Hillsboro 40ms #25'
+  - '🇺🇸 US Hillsboro 29ms #09'
+  - '🇺🇸 US Hillsboro 40ms #24'
+  - '🇺🇸 US Seattle 36ms #14'
+  - '🇺🇸 US Hillsboro 37ms #15'
+  - '🇺🇸 US Hillsboro 35ms #13'
+  - '🇺🇸 US Seattle 25ms #06'
+  - '🇺🇸 US Seattle 26ms #08'
+  - '🇺🇸 US Seattle 31ms #10'
+  - '🇺🇸 US Boston 48ms #30'
+  - '🇺🇸 US Hillsboro 41ms #26'
+  - '🇺🇸 US Hillsboro 52ms #37'
+  - '🇺🇸 US Boston 25ms #07'
+  - '🇺🇸 US Hillsboro 39ms #21'
+  - '🇺🇸 US Hillsboro 39ms #23'
+  - '🇺🇸 US Hillsboro 37ms #18'
+  - '🇺🇸 US Hillsboro 39ms #22'
+  - '🇺🇸 US Seattle 24ms #05'
+  - '🇺🇸 US Hillsboro 38ms #19'
+  - '🇺🇸 US Hillsboro 39ms #20'
+  - '🇺🇸 US Hillsboro 56ms #45'
+  - '🇺🇸 US Hillsboro 48ms #32'
+  - '🇺🇸 US Hillsboro 48ms #31'
+  - '🇺🇸 US RedwoodCity 54ms #43'
+  - '🇺🇸 US SantaClara 53ms #39'
+  - '🇺🇸 US SantaClara 58ms #47'
+  - '🇺🇸 US SantaClara 65ms #53'
+  - '🇺🇸 US RedwoodCity 52ms #36'
   - 🇩🇪 DE 保送 31
-  - 🇩🇪 DE 保送 32
-  - '🇳🇱 NL Eygelshoven 302ms #714'
-  - 🇳🇱 NL 保送 07
-  - 🇳🇱 NL 保送 06
-  - 🇳🇱 NL 保送 16
-  - 🇳🇱 NL 保送 17
-  - 🇳🇱 NL 保送 55
-  - 🇳🇱 NL 保送 59
+  - 🇩🇪 DE 保送 30
 - name: 🇺🇸 美国
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -819,24 +816,44 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - '🇺🇸 US Dallas 93ms #448'
-  - '🇺🇸 US LosAngeles 96ms #480'
-  - 🇺🇸 US UDP 36
-  - 🇺🇸 US UDP 01
-  - 🇺🇸 US UDP 06
-  - 🇺🇸 US UDP 45
-  - 🇺🇸 US UDP 42
-  - 🇺🇸 US UDP 04
-  - 🇺🇸 US UDP 10
-  - 🇺🇸 US UDP 63
-  - 🇺🇸 US UDP 03
-  - 🇺🇸 US UDP 41
-  - 🇺🇸 US UDP 35
-  - 🇺🇸 US UDP 59
-  - 🇺🇸 US UDP 43
-  - 🇺🇸 US UDP 47
-  - 🇺🇸 US UDP 40
-  - '🇺🇸 US LosAngeles 94ms #453'
+  - '🇺🇸 US Seattle 12ms #01'
+  - '🇺🇸 US Seattle 14ms #02'
+  - '🇺🇸 US Seattle 15ms #03'
+  - '🇺🇸 US Boston 44ms #28'
+  - '🇺🇸 US Seattle 24ms #04'
+  - '🇺🇸 US Seattle 33ms #11'
+  - '🇺🇸 US Boston 42ms #27'
+  - '🇺🇸 US Seattle 37ms #17'
+  - '🇺🇸 US Boston 34ms #12'
+  - '🇺🇸 US Seattle 37ms #16'
+  - '🇺🇸 US Hillsboro 40ms #25'
+  - '🇺🇸 US Hillsboro 29ms #09'
+  - '🇺🇸 US Hillsboro 40ms #24'
+  - '🇺🇸 US Seattle 36ms #14'
+  - '🇺🇸 US Hillsboro 37ms #15'
+  - '🇺🇸 US Hillsboro 35ms #13'
+  - '🇺🇸 US Seattle 25ms #06'
+  - '🇺🇸 US Seattle 26ms #08'
+  - '🇺🇸 US Seattle 31ms #10'
+  - '🇺🇸 US Boston 48ms #30'
+  - '🇺🇸 US Hillsboro 41ms #26'
+  - '🇺🇸 US Hillsboro 52ms #37'
+  - '🇺🇸 US Boston 25ms #07'
+  - '🇺🇸 US Hillsboro 39ms #21'
+  - '🇺🇸 US Hillsboro 39ms #23'
+  - '🇺🇸 US Hillsboro 37ms #18'
+  - '🇺🇸 US Hillsboro 39ms #22'
+  - '🇺🇸 US Seattle 24ms #05'
+  - '🇺🇸 US Hillsboro 38ms #19'
+  - '🇺🇸 US Hillsboro 39ms #20'
+  - '🇺🇸 US Hillsboro 56ms #45'
+  - '🇺🇸 US Hillsboro 48ms #32'
+  - '🇺🇸 US Hillsboro 48ms #31'
+  - '🇺🇸 US RedwoodCity 54ms #43'
+  - '🇺🇸 US SantaClara 53ms #39'
+  - '🇺🇸 US SantaClara 58ms #47'
+  - '🇺🇸 US SantaClara 65ms #53'
+  - '🇺🇸 US RedwoodCity 52ms #36'
 - name: 🇭🇰 香港
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -844,66 +861,26 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - 🇭🇰 HK 保送 313
   - 🇭🇰 HK 保送 531
-  - 🇭🇰 HK 保送 555
-  - 🇭🇰 HK 保送 559
   - 🇭🇰 HK 保送 556
-  - 🇭🇰 HK 保送 331
-  - 🇭🇰 HK 保送 349
   - 🇭🇰 HK 保送 518
-  - 🇭🇰 HK 保送 369
+  - 🇭🇰 HK 保送 331
+  - 🇭🇰 HK 保送 578
+  - 🇭🇰 HK 保送 333
   - 🇭🇰 HK 保送 319
-  - 🇭🇰 HK 保送 339
-  - '🇭🇰 HK ChaiWanKok 534ms #802'
-  - 🇭🇰 HK 保送 547
-  - '🇭🇰 HK HongKong 498ms #793'
   - 🇭🇰 HK 保送 525
-  - 🇭🇰 HK 保送 506
+  - 🇭🇰 HK 保送 343
+  - 🇭🇰 HK 保送 349
+  - 🇭🇰 HK 保送 313
   - 🇭🇰 HK 保送 549
   - 🇭🇰 HK 保送 368
-  - 🇭🇰 HK 保送 586
   - 🇭🇰 HK 保送 590
-- name: 🇹🇼 台湾
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 120
-  tolerance: 50
-  lazy: true
-  proxies:
-  - '🇨🇳台 TW NeihuDistrict 871ms #829'
-  - '🇨🇳台 TW Chang-hua 714ms #827'
-  - '🇨🇳台 TW Taipei 318ms #717'
-  - '🇨🇳台 TW Taipei 309ms #715'
-  - '🇨🇳台 TW Taipei 449ms #775'
-  - 🇨🇳台 TW 保送 49
-- name: 🇯🇵 日本
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 120
-  tolerance: 50
-  lazy: true
-  proxies:
-  - '🇯🇵 JP Shinagawa 186ms #630'
-  - 🇯🇵 JP 保送 66
-- name: 🇸🇬 新加坡
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 120
-  tolerance: 50
-  lazy: true
-  proxies:
-  - 🇸🇬 SG 保送 47
-  - 🇸🇬 SG 保送 45
-  - '🇸🇬 SG Singapore 611ms #825'
-- name: 🇰🇷 韩国
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 120
-  tolerance: 50
-  lazy: true
-  proxies:
-  - 🇰🇷 KR 保送 15
+  - 🇭🇰 HK 保送 363
+  - 🇭🇰 HK 保送 314
+  - 🇭🇰 HK 保送 369
+  - 🇭🇰 HK 保送 559
+  - 🇭🇰 HK 保送 372
+  - 🇭🇰 HK 保送 339
 - name: 🇩🇪 德国
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -911,23 +888,8 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - 🇩🇪 DE 保送 14
   - 🇩🇪 DE 保送 31
-  - 🇩🇪 DE 保送 32
-- name: 🇳🇱 荷兰
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 120
-  tolerance: 50
-  lazy: true
-  proxies:
-  - '🇳🇱 NL Eygelshoven 302ms #714'
-  - 🇳🇱 NL 保送 07
-  - 🇳🇱 NL 保送 06
-  - 🇳🇱 NL 保送 16
-  - 🇳🇱 NL 保送 17
-  - 🇳🇱 NL 保送 55
-  - 🇳🇱 NL 保送 59
+  - 🇩🇪 DE 保送 30
 rules:
 - GEOSITE,private,DIRECT
 - GEOIP,private,DIRECT,no-resolve
