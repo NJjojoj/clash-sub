@@ -29,6 +29,12 @@ jobs:
       - name: Install dependencies
         run: python -m pip install --upgrade pyyaml
 
+      - name: Unit tests
+        run: |
+          python test_yaml_guard.py
+          python test_phone.py
+          python test_source_health.py
+
       - name: Generate subscription
         env:
           CLASH_SUB_REPO: ${{ github.workspace }}
@@ -39,6 +45,32 @@ jobs:
           test -s clash-verified.yaml
           python - <<'PY'
           import yaml, json, subprocess
+
+          class DupKey(ValueError):
+              pass
+
+          class Strict(yaml.SafeLoader):
+              pass
+
+          def _mapping(loader, node, deep=False):
+              seen = set()
+              for k, _v in node.value:
+                  key = loader.construct_object(k, deep=deep)
+                  if key in seen:
+                      raise DupKey(f"duplicate YAML key {key!r} at line {k.start_mark.line + 1}")
+                  seen.add(key)
+              return yaml.SafeLoader.construct_mapping(loader, node, deep)
+
+          Strict.add_constructor(yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, _mapping)
+          for fn in ("clash-verified.yaml", "phone.yaml"):
+              try:
+                  with open(fn, encoding="utf-8") as f:
+                      yaml.load(f, Loader=Strict)
+              except FileNotFoundError:
+                  continue
+              except Exception as e:
+                  raise SystemExit(f"{fn} YAML 校验失败（mihomo 会加载不了）: {e}")
+
           data = yaml.safe_load(open("clash-verified.yaml", encoding="utf-8"))
           for key in ("proxies", "proxy-groups", "rules"):
               if not data.get(key):
@@ -81,10 +113,17 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "auto refresh $(date -u '+%Y-%m-%d %H:%M UTC')"
-            # 并发跑的两轮会撞车（后提交的 push 被 reject）：先合并远端最新再推，仍失败重试一次。
-            # 1) mihomo -t 校验会在仓库目录改动 geoip.metadb 等文件，合并前先清掉未暂存改动；
-            # 2) sg-tcp-check 也会改 clash-verified.yaml，用 -X ours 让本轮新生成的订阅优先。
+            # 并发跑的两轮会撞车（后提交的 push 被 reject）：用 rebase 把本轮提交重放到远端最新之上。
+            # 不要用 `git pull --no-rebase -X ours`：那是在「合并两份生成的 YAML」——行级合并会把两个节点的
+            # 字段混进同一条目，产生重复键（2026-12-31 事故：mihomo 严格解析失败 → provider 变 0 节点）。
+            # rebase 里 -X theirs = 本轮提交，冲突时整段采用本轮新生成的订阅，远端其它改动照常保留。
+            # 1) mihomo -t 校验会在仓库目录改动 geoip.metadb 等文件，合并前先清掉未暂存改动。
             git checkout -- . 2>/dev/null || true
-            git pull --no-rebase -X ours -q origin main || true
-            git push || (sleep 15 && git checkout -- . 2>/dev/null || true; git pull --no-rebase -X ours -q origin main && git push)
+            git fetch -q origin main
+            if ! git rebase -X theirs -q origin/main; then
+              git rebase --abort || true
+              git fetch -q origin main
+              git rebase -X theirs -q origin/main
+            fi
+            git push || (sleep 15 && git checkout -- . 2>/dev/null || true; git fetch -q origin main && git rebase -X theirs -q origin/main && git push)
           fi
