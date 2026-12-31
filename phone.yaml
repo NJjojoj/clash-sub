@@ -38,7 +38,14 @@ dns:
   - https://doh.pub/dns-query
   respect-rules: true
 proxies:
-- name: '🇺🇸 US Seattle 12ms #01'
+- name: '🇺🇸 US Seattle 16ms #03'
+  server: 173.232.201.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇺🇸 US Seattle 28ms #08'
   server: 173.232.201.36
   port: 19999
   type: ss
@@ -46,29 +53,19 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - cipher: aes-256-gcm
-  name: '🇺🇸 US Seattle 27ms #13'
+  name: '🇺🇸 US Boston 13ms #01'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 173.232.201.63
-  sub_tag: A004-260618
+  server: 45.86.50.9
+  sub_tag: F003-260618
   type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇺🇸 US Seattle 25ms #11'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 173.232.201.27
-  sub_tag: A004-260618
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - alterId: 0
   cipher: auto
-  name: '🇺🇸 US Seattle 24ms #07'
+  name: '🇺🇸 US Boston 32ms #13'
   network: tcp
   port: 1270
-  server: 173.232.201.62
+  server: 45.86.50.8
   skip-cert-verify: false
   sub_tag: A004-260618
   tls: true
@@ -78,12 +75,46 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
+- name: '🇺🇸 US Seattle 16ms #04'
+  server: 173.232.201.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇺🇸 US Boston 14ms #02'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.86.50.18
+  sub_tag: F003-260618
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: '🇺🇸 US Boston 22ms #03'
+  name: '🇺🇸 US Seattle 30ms #12'
   network: tcp
-  port: 1270
-  server: 45.86.50.17
+  port: 11371
+  server: 173.232.201.24
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇺🇸 US Seattle 26ms #05'
+  server: 173.232.201.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 US Boston 33ms #14'
+  network: tcp
+  port: 11371
+  server: 45.86.50.6
   skip-cert-verify: false
   sub_tag: A004-260618
   tls: true
@@ -95,7 +126,7 @@ proxies:
   servername: xmfhlpy.com
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '🇺🇸 US Boston 23ms #05'
+  name: '🇺🇸 US Boston 33ms #15'
   network: tcp
   port: 52014
   reality-opts:
@@ -110,24 +141,12 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: cloudflare.com
-- type: vmess
-  name: '🇺🇸 US Seattle 24ms #09'
-  server: 173.232.201.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
 - alterId: 0
   cipher: auto
-  name: '🇺🇸 US Boston 23ms #04'
+  name: '🇺🇸 US Seattle 39ms #22'
   network: tcp
-  port: 11371
-  server: 45.86.50.6
+  port: 1270
+  server: 173.232.201.62
   skip-cert-verify: false
   sub_tag: A004-260618
   tls: true
@@ -138,30 +157,16 @@ proxies:
   packet-encoding: xudp
   servername: xmfhlpy.com
 - cipher: aes-256-gcm
-  name: '🇺🇸 US Hillsboro 24ms #06'
+  name: '🇺🇸 US Hillsboro 29ms #09'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 15.204.106.167
+  server: 15.204.106.165
+  sub_tag: A001-260618
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 US Seattle 26ms #12'
-  network: tcp
-  port: 11371
-  server: 173.232.201.15
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '🇺🇸 US Seattle 39ms #21'
+  name: '🇺🇸 US Seattle 40ms #23'
   network: tcp
   port: 52014
   reality-opts:
@@ -176,83 +181,31 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: cloudflare.com
-- name: '🇺🇸 US Hillsboro 39ms #22'
+- name: '🇺🇸 US Hillsboro 36ms #17'
   server: 15.204.108.107
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '🇺🇸 US Hillsboro 40ms #23'
-  server: 15.204.108.116
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 US Boston 22ms #02'
-  network: tcp
+- type: vmess
+  name: '🇺🇸 US Seattle 36ms #19'
+  server: 173.232.201.35
   port: 1270
-  server: 45.86.50.8
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
   servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
 - alterId: 0
   cipher: auto
-  name: '🇺🇸 US Seattle 24ms #08'
+  name: '🇺🇸 US Seattle 29ms #10'
   network: tcp
   port: 11371
-  server: 173.232.201.24
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '🇺🇸 US Hillsboro 36ms #16'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 15.204.109.149
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- name: '🇺🇸 US Hillsboro 35ms #15'
-  server: 15.204.106.176
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸 US Hillsboro 48ms #28'
-  type: vmess
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.201.7
-  sub_tag: A004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 US Seattle 33ms #14'
-  network: tcp
-  port: 1270
-  server: 173.232.201.8
+  server: 173.232.201.15
   skip-cert-verify: false
   sub_tag: A004-260618
   tls: true
@@ -262,7 +215,40 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
-- name: '🇺🇸 US Seattle 24ms #10'
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 US Boston 27ms #07'
+  network: tcp
+  port: 1270
+  server: 45.86.50.17
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: '🇺🇸 US Hillsboro 41ms #24'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 15.204.106.167
+  type: ss
+  udp: true
+- name: '🇺🇸 US Hillsboro 42ms #27'
+  server: 15.204.108.116
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+  udp: true
+- name: '🇺🇸 US Seattle 36ms #20'
   type: vmess
   server: 173.232.201.53
   port: 1270
@@ -274,42 +260,9 @@ proxies:
   skip-cert-verify: false
   network: tcp
   udp: true
-- name: '🇺🇸 US Hillsboro 38ms #20'
-  server: 15.204.108.134
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: '🇺🇸 US Hillsboro 36ms #18'
-  server: 15.204.106.185
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: '🇺🇸 US Hillsboro 38ms #19'
-  server: 15.204.109.149
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '🇺🇸 US Hillsboro 50ms #31'
+  name: '🇺🇸 US Hillsboro 50ms #35'
   network: tcp
   port: 23576
   reality-opts:
@@ -324,7 +277,67 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: fuck.rkn
-- name: '🇺🇸 US Hillsboro 36ms #17'
+- name: '🇺🇸 US Seattle 34ms #16'
+  server: 173.232.201.33
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+  udp: true
+- name: '🇺🇸 US Hillsboro 41ms #25'
+  server: 15.204.108.116
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 US Hillsboro 41ms #26'
+  network: tcp
+  port: 1270
+  server: 15.204.109.149
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇺🇸 US Boston 43ms #28'
+  server: 45.86.50.15
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+  udp: true
+- name: '🇺🇸 US Hillsboro 30ms #11'
+  server: 15.204.106.176
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 US Hillsboro 38ms #21'
+  network: tcp
+  port: 1270
+  server: 15.204.107.31
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇺🇸 US Hillsboro 47ms #31'
   server: 15.204.106.176
   port: 1270
   udp: true
@@ -335,33 +348,80 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- cipher: aes-256-gcm
+  name: '🇺🇸 US Hillsboro 27ms #06'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 15.204.109.149
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- name: '🇺🇸 US Hillsboro 49ms #34'
+  type: vless
+  server: 15.204.108.107
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: false
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '🇺🇸 US Hillsboro 49ms #33'
+  server: 15.204.106.176
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - alterId: 0
   cipher: auto
-  name: '🇺🇸 US Hillsboro 40ms #24'
+  name: '🇺🇸 US Hillsboro 36ms #18'
   network: tcp
   port: 1270
-  server: 15.204.107.31
+  server: 15.204.106.185
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '🇺🇸 US Hillsboro 54ms #42'
-  network: tcp
+- name: '🇺🇸 US Hillsboro 43ms #29'
+  server: 15.204.108.134
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: '🇺🇸 US Hillsboro 57ms #47'
+  server: 15.204.106.185
   port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 15.204.108.107
-  servername: cloudflare.com
-  tls: true
-  type: vless
+  client-fingerprint: random
+  network: tcp
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: '🇺🇸 US Hillsboro 41ms #26'
+- name: '🇺🇸 US Hillsboro 43ms #30'
   server: 15.204.106.100
   port: 1270
   udp: true
@@ -372,117 +432,45 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: '🇺🇸 US Hillsboro 56ms #45'
-  server: 15.204.106.176
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: '🇺🇸 US Hillsboro 45ms #27'
-  server: 15.204.106.185
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- tls: true
-  sni: xmfhlpy.com
-  name: '🇺🇸 US Hillsboro 41ms #25'
+- name: '🇺🇸 US Hillsboro 52ms #41'
   type: vmess
-  server: 15.204.108.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   network: tcp
+  port: 1270
+  server: 15.204.106.167
   servername: xmfhlpy.com
-- name: '🇺🇸 US Kent 57ms #47'
-  server: 94.247.142.1
-  port: 443
-  udp: true
-  type: vless
-  uuid: 528dbfe8-d8bc-4fc6-b043-7f8997cffbfe
   tls: true
-  servername: fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV
-  skip-cert-verify: false
-  client-fingerprint: unsafe
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV
-- name: '🇺🇸 US RedwoodCity 51ms #37'
-  type: ss
-  server: 172.252.128.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- cipher: aes-256-gcm
-  name: '🇺🇸 US RedwoodCity 66ms #75'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.252.128.9
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇺🇸 US SantaClara 60ms #48'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.157.40.85
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇺🇸 US RedwoodCity 49ms #29'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.252.128.27
-  type: ss
-  udp: true
-- name: '🇺🇸 US RedwoodCity 50ms #33'
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇺🇸 US RedwoodCity 51ms #36'
   server: 172.252.128.36
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '🇺🇸 US RedwoodCity 50ms #34'
-  server: 172.252.128.45
+- name: '🇺🇸 US RedwoodCity 52ms #40'
+  server: 172.252.128.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇺🇸 US SantaClara 55ms #44'
+  type: ss
+  server: 167.88.61.232
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
   udp: true
 - cipher: aes-256-gcm
-  name: '🇺🇸 US SantaClara 53ms #40'
+  name: '🇺🇸 US SantaClara 60ms #50'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 169.197.142.68
-  sub_tag: B007-260618
+  server: 167.88.61.111
   type: ss
   udp: true
-- name: '🇺🇸 US SantaClara 52ms #39'
-  server: 169.197.142.196
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇭🇰 HK 保送 654
   server: 83.229.127.126
   port: 7890
@@ -521,11 +509,7 @@ proxies:
   type: http
   client-fingerprint: chrome
   skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 455
-  server: 7108fdc9-tmm5c0-tnkuks-wujn.nw4.hyhuawei.com
-  port: 443
+  tls: false
   udp: true
 - name: 🇭🇰 HK 保送 451
   server: 3ccb74ed-tmm5c0-ttyjoe-ieln.nw4.hyhuawei.com
@@ -688,46 +672,46 @@ proxy-groups:
   - 🤖 AI 优选
   - 🇺🇸 美国
   - 🇭🇰 香港
-  - '🇺🇸 US Seattle 12ms #01'
-  - '🇺🇸 US Seattle 27ms #13'
-  - '🇺🇸 US Seattle 25ms #11'
-  - '🇺🇸 US Seattle 24ms #07'
-  - '🇺🇸 US Boston 22ms #03'
-  - '🇺🇸 US Boston 23ms #05'
-  - '🇺🇸 US Seattle 24ms #09'
-  - '🇺🇸 US Boston 23ms #04'
-  - '🇺🇸 US Hillsboro 24ms #06'
-  - '🇺🇸 US Seattle 26ms #12'
-  - '🇺🇸 US Seattle 39ms #21'
-  - '🇺🇸 US Hillsboro 39ms #22'
-  - '🇺🇸 US Hillsboro 40ms #23'
-  - '🇺🇸 US Boston 22ms #02'
-  - '🇺🇸 US Seattle 24ms #08'
-  - '🇺🇸 US Hillsboro 36ms #16'
-  - '🇺🇸 US Hillsboro 35ms #15'
-  - '🇺🇸 US Hillsboro 48ms #28'
-  - '🇺🇸 US Seattle 33ms #14'
-  - '🇺🇸 US Seattle 24ms #10'
-  - '🇺🇸 US Hillsboro 38ms #20'
-  - '🇺🇸 US Hillsboro 36ms #18'
-  - '🇺🇸 US Hillsboro 38ms #19'
-  - '🇺🇸 US Hillsboro 50ms #31'
+  - '🇺🇸 US Seattle 16ms #03'
+  - '🇺🇸 US Seattle 28ms #08'
+  - '🇺🇸 US Boston 13ms #01'
+  - '🇺🇸 US Boston 32ms #13'
+  - '🇺🇸 US Seattle 16ms #04'
+  - '🇺🇸 US Boston 14ms #02'
+  - '🇺🇸 US Seattle 30ms #12'
+  - '🇺🇸 US Seattle 26ms #05'
+  - '🇺🇸 US Boston 33ms #14'
+  - '🇺🇸 US Boston 33ms #15'
+  - '🇺🇸 US Seattle 39ms #22'
+  - '🇺🇸 US Hillsboro 29ms #09'
+  - '🇺🇸 US Seattle 40ms #23'
   - '🇺🇸 US Hillsboro 36ms #17'
-  - '🇺🇸 US Hillsboro 40ms #24'
-  - '🇺🇸 US Hillsboro 54ms #42'
-  - '🇺🇸 US Hillsboro 41ms #26'
-  - '🇺🇸 US Hillsboro 56ms #45'
-  - '🇺🇸 US Hillsboro 45ms #27'
+  - '🇺🇸 US Seattle 36ms #19'
+  - '🇺🇸 US Seattle 29ms #10'
+  - '🇺🇸 US Boston 27ms #07'
+  - '🇺🇸 US Hillsboro 41ms #24'
+  - '🇺🇸 US Hillsboro 42ms #27'
+  - '🇺🇸 US Seattle 36ms #20'
+  - '🇺🇸 US Hillsboro 50ms #35'
+  - '🇺🇸 US Seattle 34ms #16'
   - '🇺🇸 US Hillsboro 41ms #25'
-  - '🇺🇸 US Kent 57ms #47'
-  - '🇺🇸 US RedwoodCity 51ms #37'
-  - '🇺🇸 US RedwoodCity 66ms #75'
-  - '🇺🇸 US SantaClara 60ms #48'
-  - '🇺🇸 US RedwoodCity 49ms #29'
-  - '🇺🇸 US RedwoodCity 50ms #33'
-  - '🇺🇸 US RedwoodCity 50ms #34'
-  - '🇺🇸 US SantaClara 53ms #40'
-  - '🇺🇸 US SantaClara 52ms #39'
+  - '🇺🇸 US Hillsboro 41ms #26'
+  - '🇺🇸 US Boston 43ms #28'
+  - '🇺🇸 US Hillsboro 30ms #11'
+  - '🇺🇸 US Hillsboro 38ms #21'
+  - '🇺🇸 US Hillsboro 47ms #31'
+  - '🇺🇸 US Hillsboro 27ms #06'
+  - '🇺🇸 US Hillsboro 49ms #34'
+  - '🇺🇸 US Hillsboro 49ms #33'
+  - '🇺🇸 US Hillsboro 36ms #18'
+  - '🇺🇸 US Hillsboro 43ms #29'
+  - '🇺🇸 US Hillsboro 57ms #47'
+  - '🇺🇸 US Hillsboro 43ms #30'
+  - '🇺🇸 US Hillsboro 52ms #41'
+  - '🇺🇸 US RedwoodCity 51ms #36'
+  - '🇺🇸 US RedwoodCity 52ms #40'
+  - '🇺🇸 US SantaClara 55ms #44'
+  - '🇺🇸 US SantaClara 60ms #50'
   - 🇭🇰 HK 保送 654
   - 🇭🇰 HK 保送 357
   - 🇭🇰 HK 保送 484
@@ -755,46 +739,46 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - '🇺🇸 US Seattle 12ms #01'
-  - '🇺🇸 US Seattle 27ms #13'
-  - '🇺🇸 US Seattle 25ms #11'
-  - '🇺🇸 US Seattle 24ms #07'
-  - '🇺🇸 US Boston 22ms #03'
-  - '🇺🇸 US Boston 23ms #05'
-  - '🇺🇸 US Seattle 24ms #09'
-  - '🇺🇸 US Boston 23ms #04'
-  - '🇺🇸 US Hillsboro 24ms #06'
-  - '🇺🇸 US Seattle 26ms #12'
-  - '🇺🇸 US Seattle 39ms #21'
-  - '🇺🇸 US Hillsboro 39ms #22'
-  - '🇺🇸 US Hillsboro 40ms #23'
-  - '🇺🇸 US Boston 22ms #02'
-  - '🇺🇸 US Seattle 24ms #08'
-  - '🇺🇸 US Hillsboro 36ms #16'
-  - '🇺🇸 US Hillsboro 35ms #15'
-  - '🇺🇸 US Hillsboro 48ms #28'
-  - '🇺🇸 US Seattle 33ms #14'
-  - '🇺🇸 US Seattle 24ms #10'
-  - '🇺🇸 US Hillsboro 38ms #20'
-  - '🇺🇸 US Hillsboro 36ms #18'
-  - '🇺🇸 US Hillsboro 38ms #19'
-  - '🇺🇸 US Hillsboro 50ms #31'
+  - '🇺🇸 US Seattle 16ms #03'
+  - '🇺🇸 US Seattle 28ms #08'
+  - '🇺🇸 US Boston 13ms #01'
+  - '🇺🇸 US Boston 32ms #13'
+  - '🇺🇸 US Seattle 16ms #04'
+  - '🇺🇸 US Boston 14ms #02'
+  - '🇺🇸 US Seattle 30ms #12'
+  - '🇺🇸 US Seattle 26ms #05'
+  - '🇺🇸 US Boston 33ms #14'
+  - '🇺🇸 US Boston 33ms #15'
+  - '🇺🇸 US Seattle 39ms #22'
+  - '🇺🇸 US Hillsboro 29ms #09'
+  - '🇺🇸 US Seattle 40ms #23'
   - '🇺🇸 US Hillsboro 36ms #17'
-  - '🇺🇸 US Hillsboro 40ms #24'
-  - '🇺🇸 US Hillsboro 54ms #42'
-  - '🇺🇸 US Hillsboro 41ms #26'
-  - '🇺🇸 US Hillsboro 56ms #45'
-  - '🇺🇸 US Hillsboro 45ms #27'
+  - '🇺🇸 US Seattle 36ms #19'
+  - '🇺🇸 US Seattle 29ms #10'
+  - '🇺🇸 US Boston 27ms #07'
+  - '🇺🇸 US Hillsboro 41ms #24'
+  - '🇺🇸 US Hillsboro 42ms #27'
+  - '🇺🇸 US Seattle 36ms #20'
+  - '🇺🇸 US Hillsboro 50ms #35'
+  - '🇺🇸 US Seattle 34ms #16'
   - '🇺🇸 US Hillsboro 41ms #25'
-  - '🇺🇸 US Kent 57ms #47'
-  - '🇺🇸 US RedwoodCity 51ms #37'
-  - '🇺🇸 US RedwoodCity 66ms #75'
-  - '🇺🇸 US SantaClara 60ms #48'
-  - '🇺🇸 US RedwoodCity 49ms #29'
-  - '🇺🇸 US RedwoodCity 50ms #33'
-  - '🇺🇸 US RedwoodCity 50ms #34'
-  - '🇺🇸 US SantaClara 53ms #40'
-  - '🇺🇸 US SantaClara 52ms #39'
+  - '🇺🇸 US Hillsboro 41ms #26'
+  - '🇺🇸 US Boston 43ms #28'
+  - '🇺🇸 US Hillsboro 30ms #11'
+  - '🇺🇸 US Hillsboro 38ms #21'
+  - '🇺🇸 US Hillsboro 47ms #31'
+  - '🇺🇸 US Hillsboro 27ms #06'
+  - '🇺🇸 US Hillsboro 49ms #34'
+  - '🇺🇸 US Hillsboro 49ms #33'
+  - '🇺🇸 US Hillsboro 36ms #18'
+  - '🇺🇸 US Hillsboro 43ms #29'
+  - '🇺🇸 US Hillsboro 57ms #47'
+  - '🇺🇸 US Hillsboro 43ms #30'
+  - '🇺🇸 US Hillsboro 52ms #41'
+  - '🇺🇸 US RedwoodCity 51ms #36'
+  - '🇺🇸 US RedwoodCity 52ms #40'
+  - '🇺🇸 US SantaClara 55ms #44'
+  - '🇺🇸 US SantaClara 60ms #50'
   - 🇭🇰 HK 保送 654
   - 🇭🇰 HK 保送 357
   - 🇭🇰 HK 保送 484
@@ -822,46 +806,46 @@ proxy-groups:
   tolerance: 80
   lazy: true
   proxies:
-  - '🇺🇸 US Seattle 12ms #01'
-  - '🇺🇸 US Seattle 27ms #13'
-  - '🇺🇸 US Seattle 25ms #11'
-  - '🇺🇸 US Seattle 24ms #07'
-  - '🇺🇸 US Boston 22ms #03'
-  - '🇺🇸 US Boston 23ms #05'
-  - '🇺🇸 US Seattle 24ms #09'
-  - '🇺🇸 US Boston 23ms #04'
-  - '🇺🇸 US Hillsboro 24ms #06'
-  - '🇺🇸 US Seattle 26ms #12'
-  - '🇺🇸 US Seattle 39ms #21'
-  - '🇺🇸 US Hillsboro 39ms #22'
-  - '🇺🇸 US Hillsboro 40ms #23'
-  - '🇺🇸 US Boston 22ms #02'
-  - '🇺🇸 US Seattle 24ms #08'
-  - '🇺🇸 US Hillsboro 36ms #16'
-  - '🇺🇸 US Hillsboro 35ms #15'
-  - '🇺🇸 US Hillsboro 48ms #28'
-  - '🇺🇸 US Seattle 33ms #14'
-  - '🇺🇸 US Seattle 24ms #10'
-  - '🇺🇸 US Hillsboro 38ms #20'
-  - '🇺🇸 US Hillsboro 36ms #18'
-  - '🇺🇸 US Hillsboro 38ms #19'
-  - '🇺🇸 US Hillsboro 50ms #31'
+  - '🇺🇸 US Seattle 16ms #03'
+  - '🇺🇸 US Seattle 28ms #08'
+  - '🇺🇸 US Boston 13ms #01'
+  - '🇺🇸 US Boston 32ms #13'
+  - '🇺🇸 US Seattle 16ms #04'
+  - '🇺🇸 US Boston 14ms #02'
+  - '🇺🇸 US Seattle 30ms #12'
+  - '🇺🇸 US Seattle 26ms #05'
+  - '🇺🇸 US Boston 33ms #14'
+  - '🇺🇸 US Boston 33ms #15'
+  - '🇺🇸 US Seattle 39ms #22'
+  - '🇺🇸 US Hillsboro 29ms #09'
+  - '🇺🇸 US Seattle 40ms #23'
   - '🇺🇸 US Hillsboro 36ms #17'
-  - '🇺🇸 US Hillsboro 40ms #24'
-  - '🇺🇸 US Hillsboro 54ms #42'
-  - '🇺🇸 US Hillsboro 41ms #26'
-  - '🇺🇸 US Hillsboro 56ms #45'
-  - '🇺🇸 US Hillsboro 45ms #27'
+  - '🇺🇸 US Seattle 36ms #19'
+  - '🇺🇸 US Seattle 29ms #10'
+  - '🇺🇸 US Boston 27ms #07'
+  - '🇺🇸 US Hillsboro 41ms #24'
+  - '🇺🇸 US Hillsboro 42ms #27'
+  - '🇺🇸 US Seattle 36ms #20'
+  - '🇺🇸 US Hillsboro 50ms #35'
+  - '🇺🇸 US Seattle 34ms #16'
   - '🇺🇸 US Hillsboro 41ms #25'
-  - '🇺🇸 US Kent 57ms #47'
-  - '🇺🇸 US RedwoodCity 51ms #37'
-  - '🇺🇸 US RedwoodCity 66ms #75'
-  - '🇺🇸 US SantaClara 60ms #48'
-  - '🇺🇸 US RedwoodCity 49ms #29'
-  - '🇺🇸 US RedwoodCity 50ms #33'
-  - '🇺🇸 US RedwoodCity 50ms #34'
-  - '🇺🇸 US SantaClara 53ms #40'
-  - '🇺🇸 US SantaClara 52ms #39'
+  - '🇺🇸 US Hillsboro 41ms #26'
+  - '🇺🇸 US Boston 43ms #28'
+  - '🇺🇸 US Hillsboro 30ms #11'
+  - '🇺🇸 US Hillsboro 38ms #21'
+  - '🇺🇸 US Hillsboro 47ms #31'
+  - '🇺🇸 US Hillsboro 27ms #06'
+  - '🇺🇸 US Hillsboro 49ms #34'
+  - '🇺🇸 US Hillsboro 49ms #33'
+  - '🇺🇸 US Hillsboro 36ms #18'
+  - '🇺🇸 US Hillsboro 43ms #29'
+  - '🇺🇸 US Hillsboro 57ms #47'
+  - '🇺🇸 US Hillsboro 43ms #30'
+  - '🇺🇸 US Hillsboro 52ms #41'
+  - '🇺🇸 US RedwoodCity 51ms #36'
+  - '🇺🇸 US RedwoodCity 52ms #40'
+  - '🇺🇸 US SantaClara 55ms #44'
+  - '🇺🇸 US SantaClara 60ms #50'
 - name: 🇺🇸 美国
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -869,46 +853,46 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - '🇺🇸 US Seattle 12ms #01'
-  - '🇺🇸 US Seattle 27ms #13'
-  - '🇺🇸 US Seattle 25ms #11'
-  - '🇺🇸 US Seattle 24ms #07'
-  - '🇺🇸 US Boston 22ms #03'
-  - '🇺🇸 US Boston 23ms #05'
-  - '🇺🇸 US Seattle 24ms #09'
-  - '🇺🇸 US Boston 23ms #04'
-  - '🇺🇸 US Hillsboro 24ms #06'
-  - '🇺🇸 US Seattle 26ms #12'
-  - '🇺🇸 US Seattle 39ms #21'
-  - '🇺🇸 US Hillsboro 39ms #22'
-  - '🇺🇸 US Hillsboro 40ms #23'
-  - '🇺🇸 US Boston 22ms #02'
-  - '🇺🇸 US Seattle 24ms #08'
-  - '🇺🇸 US Hillsboro 36ms #16'
-  - '🇺🇸 US Hillsboro 35ms #15'
-  - '🇺🇸 US Hillsboro 48ms #28'
-  - '🇺🇸 US Seattle 33ms #14'
-  - '🇺🇸 US Seattle 24ms #10'
-  - '🇺🇸 US Hillsboro 38ms #20'
-  - '🇺🇸 US Hillsboro 36ms #18'
-  - '🇺🇸 US Hillsboro 38ms #19'
-  - '🇺🇸 US Hillsboro 50ms #31'
+  - '🇺🇸 US Seattle 16ms #03'
+  - '🇺🇸 US Seattle 28ms #08'
+  - '🇺🇸 US Boston 13ms #01'
+  - '🇺🇸 US Boston 32ms #13'
+  - '🇺🇸 US Seattle 16ms #04'
+  - '🇺🇸 US Boston 14ms #02'
+  - '🇺🇸 US Seattle 30ms #12'
+  - '🇺🇸 US Seattle 26ms #05'
+  - '🇺🇸 US Boston 33ms #14'
+  - '🇺🇸 US Boston 33ms #15'
+  - '🇺🇸 US Seattle 39ms #22'
+  - '🇺🇸 US Hillsboro 29ms #09'
+  - '🇺🇸 US Seattle 40ms #23'
   - '🇺🇸 US Hillsboro 36ms #17'
-  - '🇺🇸 US Hillsboro 40ms #24'
-  - '🇺🇸 US Hillsboro 54ms #42'
-  - '🇺🇸 US Hillsboro 41ms #26'
-  - '🇺🇸 US Hillsboro 56ms #45'
-  - '🇺🇸 US Hillsboro 45ms #27'
+  - '🇺🇸 US Seattle 36ms #19'
+  - '🇺🇸 US Seattle 29ms #10'
+  - '🇺🇸 US Boston 27ms #07'
+  - '🇺🇸 US Hillsboro 41ms #24'
+  - '🇺🇸 US Hillsboro 42ms #27'
+  - '🇺🇸 US Seattle 36ms #20'
+  - '🇺🇸 US Hillsboro 50ms #35'
+  - '🇺🇸 US Seattle 34ms #16'
   - '🇺🇸 US Hillsboro 41ms #25'
-  - '🇺🇸 US Kent 57ms #47'
-  - '🇺🇸 US RedwoodCity 51ms #37'
-  - '🇺🇸 US RedwoodCity 66ms #75'
-  - '🇺🇸 US SantaClara 60ms #48'
-  - '🇺🇸 US RedwoodCity 49ms #29'
-  - '🇺🇸 US RedwoodCity 50ms #33'
-  - '🇺🇸 US RedwoodCity 50ms #34'
-  - '🇺🇸 US SantaClara 53ms #40'
-  - '🇺🇸 US SantaClara 52ms #39'
+  - '🇺🇸 US Hillsboro 41ms #26'
+  - '🇺🇸 US Boston 43ms #28'
+  - '🇺🇸 US Hillsboro 30ms #11'
+  - '🇺🇸 US Hillsboro 38ms #21'
+  - '🇺🇸 US Hillsboro 47ms #31'
+  - '🇺🇸 US Hillsboro 27ms #06'
+  - '🇺🇸 US Hillsboro 49ms #34'
+  - '🇺🇸 US Hillsboro 49ms #33'
+  - '🇺🇸 US Hillsboro 36ms #18'
+  - '🇺🇸 US Hillsboro 43ms #29'
+  - '🇺🇸 US Hillsboro 57ms #47'
+  - '🇺🇸 US Hillsboro 43ms #30'
+  - '🇺🇸 US Hillsboro 52ms #41'
+  - '🇺🇸 US RedwoodCity 51ms #36'
+  - '🇺🇸 US RedwoodCity 52ms #40'
+  - '🇺🇸 US SantaClara 55ms #44'
+  - '🇺🇸 US SantaClara 60ms #50'
 - name: 🇭🇰 香港
   type: url-test
   url: https://www.gstatic.com/generate_204
