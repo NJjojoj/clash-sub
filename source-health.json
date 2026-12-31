@@ -1,8 +1,8 @@
 {
- "time": "Thu Dec 31 10:31:18 2026",
- "updated_at": "2026-12-31 10:31:18",
- "total": 97,
- "ok": 97,
+ "time": "Thu Dec 31 15:51:30 2026",
+ "updated_at": "2026-12-31 15:51:30",
+ "total": 101,
+ "ok": 101,
  "bad": 0,
  "disabled": [
   "au_hk_byc",
@@ -27,37 +27,37 @@
   {
    "name": "kris_res_hk",
    "status": 200,
-   "bytes": 14782,
-   "secs": 0.14,
-   "nodes": 3
+   "bytes": 18396,
+   "secs": 0.18,
+   "nodes": 8
   },
   {
    "name": "redeyehare_hk",
    "status": 200,
    "bytes": 19096,
-   "secs": 0.21,
+   "secs": 0.14,
    "nodes": 68
   },
   {
    "name": "such757_hk",
    "status": 200,
-   "bytes": 12217,
-   "secs": 0.12,
-   "nodes": 34
+   "bytes": 11005,
+   "secs": 0.13,
+   "nodes": 31
   },
   {
    "name": "hezhanlei_hk",
    "status": 200,
    "bytes": 4409,
-   "secs": 0.15,
+   "secs": 0.14,
    "nodes": 10
   },
   {
    "name": "mqgg_hk",
    "status": 200,
-   "bytes": 19068,
-   "secs": 0.14,
-   "nodes": 46
+   "bytes": 17388,
+   "secs": 0.16,
+   "nodes": 42
   },
   {
    "name": "chenze_hk",
@@ -74,262 +74,291 @@
    "nodes": 2
   },
   {
+   "name": "xjins_hk",
+   "status": 200,
+   "bytes": 42666,
+   "secs": 0.18,
+   "nodes": 158
+  },
+  {
+   "name": "money_hk",
+   "status": 200,
+   "bytes": 9572,
+   "secs": 0.18,
+   "nodes": 78
+  },
+  {
+   "name": "fansiphone_hk",
+   "status": 200,
+   "bytes": 3677,
+   "secs": 0.3,
+   "nodes": 17
+  },
+  {
+   "name": "txmiao_hk",
+   "status": 200,
+   "bytes": 3731,
+   "secs": 0.18,
+   "nodes": 14
+  },
+  {
    "name": "snakem982",
    "status": 200,
    "bytes": 520344,
-   "secs": 0.11,
+   "secs": 0.21,
    "nodes": 63
   },
   {
    "name": "ripaojiedian",
    "status": 200,
    "bytes": 197846,
-   "secs": 0.08,
+   "secs": 0.2,
    "nodes": 22
   },
   {
    "name": "au1rxx_all",
    "status": 200,
    "bytes": 515005,
-   "secs": 0.13,
+   "secs": 0.28,
    "nodes": 1690
   },
   {
    "name": "zhuhaiuk",
    "status": 200,
-   "bytes": 6113,
-   "secs": 0.05,
-   "nodes": 30
+   "bytes": 6075,
+   "secs": 0.1,
+   "nodes": 33
   },
   {
    "name": "datiya",
    "status": 200,
    "bytes": 193062,
-   "secs": 0.46,
+   "secs": 0.42,
    "nodes": 20
   },
   {
    "name": "xrayfree",
    "status": 200,
    "bytes": 8170,
-   "secs": 0.2,
+   "secs": 0.23,
    "nodes": 17
   },
   {
    "name": "vxiaov",
    "status": 200,
    "bytes": 8701,
-   "secs": 0.04,
+   "secs": 0.13,
    "nodes": 28
   },
   {
    "name": "ermaozi",
    "status": 200,
-   "bytes": 730169,
-   "secs": 0.11,
-   "nodes": 527
+   "bytes": 728360,
+   "secs": 0.31,
+   "nodes": 525
   },
   {
    "name": "free18",
    "status": 200,
    "bytes": 7934,
-   "secs": 0.05,
+   "secs": 0.09,
    "nodes": 4
   },
   {
    "name": "au1rxx",
    "status": 200,
    "bytes": 740671,
-   "secs": 0.15,
+   "secs": 0.16,
    "nodes": 1995
   },
   {
    "name": "barabama",
    "status": 200,
-   "bytes": 1248880,
-   "secs": 0.18,
-   "nodes": 4047
+   "bytes": 1372224,
+   "secs": 0.26,
+   "nodes": 4279
   },
   {
    "name": "anaer",
    "status": 200,
    "bytes": 532306,
-   "secs": 0.08,
+   "secs": 0.18,
    "nodes": 1901
   },
   {
    "name": "rad_all",
    "status": 200,
-   "bytes": 3932132,
-   "secs": 0.23,
-   "nodes": 9365
+   "bytes": 3944591,
+   "secs": 0.37,
+   "nodes": 9413
   },
   {
    "name": "myfree",
    "status": 200,
-   "bytes": 71164,
-   "secs": 0.13,
-   "nodes": 89
+   "bytes": 62444,
+   "secs": 0.15,
+   "nodes": 75
   },
   {
    "name": "subspeed",
    "status": 200,
    "bytes": 35575,
-   "secs": 0.11,
+   "secs": 0.14,
    "nodes": 188
   },
   {
    "name": "tssfly",
    "status": 200,
    "bytes": 248769,
-   "secs": 0.13,
+   "secs": 0.21,
    "nodes": 200
   },
   {
    "name": "autoproxy",
    "status": 200,
    "bytes": 170740,
-   "secs": 0.15,
+   "secs": 0.17,
    "nodes": 364
   },
   {
    "name": "peasoft",
    "status": 200,
-   "bytes": 510898,
-   "secs": 0.14,
-   "nodes": 496
+   "bytes": 503790,
+   "secs": 0.18,
+   "nodes": 470
   },
   {
    "name": "eternity",
    "status": 200,
    "bytes": 45634,
-   "secs": 0.1,
+   "secs": 0.12,
    "nodes": 201
   },
   {
    "name": "lemonnova",
    "status": 200,
-   "bytes": 204709,
-   "secs": 0.16,
-   "nodes": 55
+   "bytes": 210830,
+   "secs": 0.46,
+   "nodes": 71
   },
   {
    "name": "freefq",
    "status": 200,
    "bytes": 6708,
-   "secs": 0.05,
+   "secs": 0.12,
    "nodes": 12
   },
   {
    "name": "ermaozi01",
    "status": 200,
    "bytes": 21917,
-   "secs": 0.09,
+   "secs": 0.1,
    "nodes": 30
   },
   {
    "name": "komeiji6",
    "status": 200,
-   "bytes": 9626,
+   "bytes": 7034,
    "secs": 0.14,
-   "nodes": 35
+   "nodes": 25
   },
   {
    "name": "oversizexl",
    "status": 200,
    "bytes": 48602,
-   "secs": 0.11,
+   "secs": 0.15,
    "nodes": 90
   },
   {
    "name": "jostar",
    "status": 200,
    "bytes": 199994,
-   "secs": 0.24,
+   "secs": 0.2,
    "nodes": 759
   },
   {
    "name": "ches2010",
    "status": 200,
    "bytes": 105384,
-   "secs": 0.22,
+   "secs": 0.18,
    "nodes": 387
   },
   {
    "name": "looomix",
    "status": 200,
    "bytes": 39004,
-   "secs": 0.15,
+   "secs": 0.12,
    "nodes": 200
   },
   {
    "name": "rekt0ro",
    "status": 200,
-   "bytes": 44669,
-   "secs": 0.13,
-   "nodes": 141
+   "bytes": 37891,
+   "secs": 0.14,
+   "nodes": 116
   },
   {
    "name": "sunmiao4458",
    "status": 200,
-   "bytes": 19883,
-   "secs": 0.08,
+   "bytes": 20081,
+   "secs": 0.09,
    "nodes": 58
   },
   {
    "name": "shaoyouvip",
    "status": 200,
-   "bytes": 5124,
-   "secs": 0.12,
-   "nodes": 18
+   "bytes": 230,
+   "secs": 7.7,
+   "nodes": 0,
+   "error": "too small (230 bytes)"
   },
   {
    "name": "awesomevpn",
    "status": 200,
    "bytes": 10918,
-   "secs": 0.12,
+   "secs": 0.09,
    "nodes": 26
   },
   {
    "name": "dongchengjie",
    "status": 200,
    "bytes": 733856,
-   "secs": 0.12,
+   "secs": 0.25,
    "nodes": 1614
   },
   {
    "name": "au1rxx_us",
    "status": 200,
    "bytes": 474082,
-   "secs": 0.28,
+   "secs": 0.16,
    "nodes": 1257
   },
   {
    "name": "au1rxx_gb",
    "status": 200,
    "bytes": 532530,
-   "secs": 0.22,
+   "secs": 0.37,
    "nodes": 1420
   },
   {
    "name": "au1rxx_ca",
    "status": 200,
    "bytes": 516198,
-   "secs": 0.22,
+   "secs": 0.34,
    "nodes": 1455
   },
   {
    "name": "au1rxx_au",
    "status": 200,
    "bytes": 43993,
-   "secs": 0.13,
+   "secs": 0.17,
    "nodes": 128
   },
   {
    "name": "zixf",
    "status": 200,
    "bytes": 419381,
-   "secs": 0.25,
+   "secs": 0.3,
    "nodes": 1021
   },
   {
@@ -342,197 +371,197 @@
   {
    "name": "cbusifabcap_meta",
    "status": 200,
-   "bytes": 1561898,
-   "secs": 0.26,
-   "nodes": 4710
+   "bytes": 1176362,
+   "secs": 0.39,
+   "nodes": 3948
   },
   {
    "name": "ruk1ng",
    "status": 200,
    "bytes": 190340,
-   "secs": 0.08,
+   "secs": 0.17,
    "nodes": 436
   },
   {
    "name": "barabama_cfmem",
    "status": 200,
    "bytes": 16859,
-   "secs": 0.1,
+   "secs": 0.14,
    "nodes": 60
   },
   {
    "name": "ssrsub",
    "status": 200,
    "bytes": 60052,
-   "secs": 0.12,
+   "secs": 0.15,
    "nodes": 201
   },
   {
    "name": "sakha_clash",
    "status": 200,
    "bytes": 3478542,
-   "secs": 0.33,
+   "secs": 0.34,
    "nodes": 7527
   },
   {
    "name": "chengaopan_us",
    "status": 200,
    "bytes": 18222,
-   "secs": 0.11,
+   "secs": 0.13,
    "nodes": 109
   },
   {
    "name": "krisxu23",
    "status": 200,
-   "bytes": 500133,
-   "secs": 0.2,
-   "nodes": 1111
+   "bytes": 226353,
+   "secs": 0.18,
+   "nodes": 462
   },
   {
    "name": "guhaoxin",
    "status": 200,
-   "bytes": 916949,
-   "secs": 0.15,
-   "nodes": 3238
+   "bytes": 898642,
+   "secs": 0.27,
+   "nodes": 3189
   },
   {
    "name": "mingzzzz",
    "status": 200,
-   "bytes": 362979,
-   "secs": 0.18,
-   "nodes": 972
+   "bytes": 343540,
+   "secs": 0.32,
+   "nodes": 977
   },
   {
    "name": "farshid78",
    "status": 200,
-   "bytes": 770289,
-   "secs": 0.28,
-   "nodes": 1978
+   "bytes": 192436,
+   "secs": 0.18,
+   "nodes": 490
   },
   {
    "name": "hulibuld",
    "status": 200,
-   "bytes": 100826,
-   "secs": 0.17,
+   "bytes": 100559,
+   "secs": 0.16,
    "nodes": 300
   },
   {
    "name": "kaneki",
    "status": 200,
-   "bytes": 13771,
-   "secs": 0.1,
-   "nodes": 45
+   "bytes": 13590,
+   "secs": 0.31,
+   "nodes": 46
   },
   {
    "name": "bors6656",
    "status": 200,
    "bytes": 34825,
-   "secs": 0.14,
+   "secs": 0.2,
    "nodes": 150
   },
   {
    "name": "kzeng",
    "status": 200,
    "bytes": 24404,
-   "secs": 0.1,
+   "secs": 0.13,
    "nodes": 63
   },
   {
    "name": "jessie_pool",
    "status": 200,
    "bytes": 12850,
-   "secs": 0.12,
+   "secs": 0.13,
    "nodes": 32
   },
   {
    "name": "au_hk_c",
    "status": 200,
    "bytes": 152074,
-   "secs": 0.18,
+   "secs": 0.17,
    "nodes": 438
   },
   {
    "name": "au_tw_c",
    "status": 200,
    "bytes": 18405,
-   "secs": 0.14,
+   "secs": 0.13,
    "nodes": 57
   },
   {
    "name": "vpntop",
    "status": 200,
    "bytes": 1496675,
-   "secs": 0.21,
+   "secs": 0.19,
    "nodes": 2481
   },
   {
    "name": "metafetch",
    "status": 200,
-   "bytes": 101328,
-   "secs": 0.05,
-   "nodes": 230
+   "bytes": 99352,
+   "secs": 0.12,
+   "nodes": 225
   },
   {
    "name": "sharedaily",
    "status": 200,
-   "bytes": 126461,
-   "secs": 0.15,
-   "nodes": 881
+   "bytes": 126505,
+   "secs": 0.16,
+   "nodes": 882
   },
   {
    "name": "freeharbor",
    "status": 200,
-   "bytes": 12127,
-   "secs": 0.12,
-   "nodes": 33
+   "bytes": 14194,
+   "secs": 0.13,
+   "nodes": 40
   },
   {
    "name": "nilvox",
    "status": 200,
-   "bytes": 3214351,
-   "secs": 0.24,
-   "nodes": 11118
+   "bytes": 3132876,
+   "secs": 0.44,
+   "nodes": 10853
   },
   {
    "name": "crawler",
    "status": 200,
    "bytes": 237312,
-   "secs": 0.15,
+   "secs": 0.17,
    "nodes": 600
   },
   {
    "name": "zhiweide",
    "status": 200,
    "bytes": 1787028,
-   "secs": 0.32,
+   "secs": 0.36,
    "nodes": 5348
   },
   {
    "name": "awwy1222",
    "status": 200,
-   "bytes": 22877,
-   "secs": 0.13,
-   "nodes": 61
+   "bytes": 20337,
+   "secs": 0.19,
+   "nodes": 52
   },
   {
    "name": "clashnodefree",
    "status": 200,
    "bytes": 1210700,
-   "secs": 0.24,
+   "secs": 0.34,
    "nodes": 3693
   },
   {
    "name": "leidahub",
    "status": 200,
-   "bytes": 126323,
-   "secs": 0.13,
+   "bytes": 125024,
+   "secs": 0.18,
    "nodes": 500
   },
   {
    "name": "sun9426",
    "status": 200,
    "bytes": 385362,
-   "secs": 0.18,
+   "secs": 0.22,
    "nodes": 449
   },
   {
@@ -546,161 +575,161 @@
    "name": "clashfree",
    "status": 200,
    "bytes": 25642,
-   "secs": 0.83,
+   "secs": 0.75,
    "nodes": 60
   },
   {
    "name": "such757_jp",
    "status": 200,
-   "bytes": 28758,
-   "secs": 0.11,
-   "nodes": 89
+   "bytes": 24632,
+   "secs": 0.12,
+   "nodes": 83
   },
   {
    "name": "such757_sg",
    "status": 200,
-   "bytes": 44835,
-   "secs": 0.18,
-   "nodes": 134
+   "bytes": 46101,
+   "secs": 0.23,
+   "nodes": 138
   },
   {
    "name": "such757_de",
    "status": 200,
-   "bytes": 39879,
-   "secs": 0.11,
-   "nodes": 119
+   "bytes": 52317,
+   "secs": 0.15,
+   "nodes": 160
   },
   {
    "name": "such757_gb",
    "status": 200,
-   "bytes": 27158,
-   "secs": 0.12,
+   "bytes": 27172,
+   "secs": 0.14,
    "nodes": 83
   },
   {
    "name": "such757_kr",
    "status": 200,
-   "bytes": 13129,
-   "secs": 0.11,
-   "nodes": 38
+   "bytes": 14244,
+   "secs": 0.13,
+   "nodes": 41
   },
   {
    "name": "such757_fr",
    "status": 200,
-   "bytes": 24965,
+   "bytes": 23376,
    "secs": 0.15,
-   "nodes": 82
+   "nodes": 78
   },
   {
    "name": "such757_nl",
    "status": 200,
-   "bytes": 36959,
-   "secs": 0.1,
-   "nodes": 123
+   "bytes": 37194,
+   "secs": 0.13,
+   "nodes": 125
   },
   {
    "name": "such757_ca",
    "status": 200,
-   "bytes": 30623,
-   "secs": 0.14,
-   "nodes": 95
+   "bytes": 33505,
+   "secs": 0.15,
+   "nodes": 104
   },
   {
    "name": "snapdragon_extra",
    "status": 200,
    "bytes": 189016,
-   "secs": 0.15,
+   "secs": 0.22,
    "nodes": 790
   },
   {
    "name": "wzm_freesub",
    "status": 200,
    "bytes": 173860,
-   "secs": 0.19,
+   "secs": 0.24,
    "nodes": 441
   },
   {
    "name": "wzm_yoyapai",
    "status": 200,
    "bytes": 291188,
-   "secs": 0.13,
+   "secs": 0.21,
    "nodes": 384
   },
   {
    "name": "mfuu_sub",
    "status": 200,
-   "bytes": 29304,
-   "secs": 0.1,
+   "bytes": 29207,
+   "secs": 0.19,
    "nodes": 157
   },
   {
    "name": "latifangren_all",
    "status": 200,
-   "bytes": 239577,
-   "secs": 0.17,
-   "nodes": 600
+   "bytes": 228861,
+   "secs": 0.2,
+   "nodes": 571
   },
   {
    "name": "itxve_nodeshare",
    "status": 200,
    "bytes": 362360,
-   "secs": 0.2,
+   "secs": 0.27,
    "nodes": 298
   },
   {
    "name": "itxve_clashnode",
    "status": 200,
    "bytes": 220660,
-   "secs": 0.17,
+   "secs": 0.2,
    "nodes": 125
   },
   {
    "name": "itxve_merge",
    "status": 200,
    "bytes": 552407,
-   "secs": 0.47,
+   "secs": 0.21,
    "nodes": 83
   },
   {
    "name": "zyqqai_subout",
    "status": 200,
    "bytes": 53593,
-   "secs": 0.14,
+   "secs": 0.16,
    "nodes": 212
   },
   {
    "name": "xifan001",
    "status": 200,
    "bytes": 78160,
-   "secs": 0.13,
+   "secs": 0.17,
    "nodes": 150
   },
   {
    "name": "shifeiquan",
    "status": 200,
-   "bytes": 72632,
-   "secs": 0.15,
+   "bytes": 72738,
+   "secs": 0.16,
    "nodes": 200
   },
   {
    "name": "nostalume_merged",
    "status": 200,
    "bytes": 143999,
-   "secs": 0.21,
+   "secs": 0.17,
    "nodes": 412
   },
   {
    "name": "maker1305",
    "status": 200,
    "bytes": 1538596,
-   "secs": 0.33,
+   "secs": 0.28,
    "nodes": 4538
   },
   {
    "name": "zzxlove8",
    "status": 200,
    "bytes": 1220223,
-   "secs": 0.25,
+   "secs": 0.55,
    "nodes": 4944
   }
  ]
