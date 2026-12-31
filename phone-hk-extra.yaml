@@ -1,5 +1,5 @@
-# 本机实测存活的 HK 节点（tools/phone_hk_refresh.py 生成，2026-12-31 21:33 UTC）
-# Actions 生成 phone.yaml 时用来补 HK 兜底名额；实测存活 84/832
+# 本机实测存活的 HK 节点（tools/phone_hk_refresh.py 生成，2026-12-31 22:03 UTC）
+# Actions 生成 phone.yaml 时用来补 HK 兜底名额；实测存活 37/832
 - name: 🇭🇰 HK 保送 151
   server: 34.92.90.33
   port: 80
@@ -7,30 +7,6 @@
   type: ss
   cipher: 2022-blake3-aes-256-gcm
   password: Z1M3CBIV2wB1HMh+1w3WIPCBhRdMkhWCjUjxQIpRbZw=
-- name: 🇭🇰 HK 保送 138
-  server: 91.110.234.25
-  port: 8443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-128-gcm
-  password: bKIHb0CgTGgMgRsBOqI02w==
-- name: 🇭🇰 HK 保送 143
-  server: 34.92.24.42
-  port: 20000
-  udp: true
-  type: vless
-  uuid: bb0e22f6-a0b2-4ae7-84fe-99ae256e5dbe
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: OSb-jo5x2NiSi019B2Y5ciM8hvQSTfeWkJeycC9E8XI
-    short-id: 0ed91ee678e60f8b
-  servername: www.intel.com
-  client-fingerprint: chrome
-- name: 🇭🇰 HK 保送 121
-  type: http
-  server: 34.96.238.40
-  port: 8080
 - name: 🇭🇰 HK 保送 148
   server: 8.134.134.200
   port: 443
@@ -45,6 +21,13 @@
   type: ss
   cipher: 2022-blake3-aes-128-gcm
   password: +H4crhFNvNrUlu03F+giEA==:nK2r8fJlheJu6SbXLRxznw==
+- name: 🇭🇰 HK 保送 138
+  server: 91.110.234.25
+  port: 8443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: bKIHb0CgTGgMgRsBOqI02w==
 - name: 🇭🇰 HK 保送 141
   server: 5.x.w.g.y.m.d.3.b.hk05-ae5.entry.v51124-1.qpon
   port: 1812
@@ -52,19 +35,6 @@
   type: ss
   cipher: aes-256-gcm
   password: c34c21b6-e9b4-3780-8f30-2c8308877b41
-- name: 🇭🇰 HK 保送 145
-  server: 39.109.101.59
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 938463b7-7a71-4d2a-872b-9db71009f440
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: gHy2BRFzbZlrW8568goKqlCQ-YpsG64iJuGMP_wtVTg
-    short-id: b23efa60
-  servername: www.microsoft.com
-  client-fingerprint: chrome
 - name: 🇭🇰 HK 保送 140
   server: h.v.n.h.o.t.x.8.d.hk04-ae5.entry.v51124-4.qpon
   port: 806
@@ -72,13 +42,40 @@
   type: ss
   cipher: aes-256-gcm
   password: 6875cf42-7263-35b5-b96f-8323d14cd85f
-- name: 🇭🇰 HK 保送 358
-  server: 83.229.127.126
-  port: 7890
+- name: 🇭🇰 HK 保送 143
+  server: 34.92.24.42
+  port: 20000
+  udp: true
+  type: vless
+  uuid: bb0e22f6-a0b2-4ae7-84fe-99ae256e5dbe
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: OSb-jo5x2NiSi019B2Y5ciM8hvQSTfeWkJeycC9E8XI
+    short-id: 0ed91ee678e60f8b
+  servername: www.intel.com
+  client-fingerprint: chrome
+- name: 🇭🇰 HK 保送 199
+  type: socks5
+  server: 8.210.157.145
+  port: 6666
+  username: '6666'
+  password: '6666'
+- name: 🇭🇰 HK 保送 374
+  server: 8.218.225.75
+  port: 1080
+  type: socks5
+  password: '1111'
+  skip-cert-verify: true
+  udp: true
+  username: '1111'
+- name: 🇭🇰 HK 保送 376
+  server: 103.146.158.174
+  port: 443
   type: http
   client-fingerprint: chrome
   skip-cert-verify: true
-  tls: false
+  tls: true
   udp: true
 - name: 🇭🇰 HK 保送 386
   server: wn16889.pujingyuce.com
@@ -88,131 +85,105 @@
   skip-cert-verify: true
   tls: false
   udp: true
-- name: '🇭🇰 HK Central 362ms #745'
-  server: 46b61821-tki800-tlwmty-1gevg.pccw3.hyhuawei.com
-  port: 443
-  udp: true
-  type: tuic
-  uuid: f02ee2b4-d760-11ec-bd7c-f23c913c8d2b
-  password: f02ee2b4-d760-11ec-bd7c-f23c913c8d2b
-  sni: 46b61821-tki800-tlwmty-1gevg.pccw3.hyhuawei.com
-  skip-cert-verify: false
-  congestion-controller: bbr
-  udp-relay-mode: native
-  alpn:
-  - h3
-- name: 🇭🇰 HK 保送 376
-  server: 103.146.158.174
-  port: 443
+- name: 🇭🇰 HK 保送 358
+  server: 83.229.127.126
+  port: 7890
   type: http
   client-fingerprint: chrome
   skip-cert-verify: true
-  tls: true
+  tls: false
   udp: true
-- name: 🇭🇰 HK 保送 163
-  server: f7f87486-tmm5c0-ts3rye-mrtr.nw4.hyhuawei.com
+- name: 🇭🇰 HK 保送 100
+  type: http
   port: 443
-  udp: true
-  type: hysteria2
-  password: 28a8a4d0-3e02-11eb-a8bf-f23c91cfbbc9
-  sni: f7f87486-tmm5c0-ts3rye-mrtr.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: '🇭🇰 HK Central 387ms #747'
-  server: 8c09515a-tk7400-tlvq5w-1jcwu.pccw3.hyhuawei.com
-  port: 443
-  udp: true
-  type: tuic
-  uuid: f93486ce-cc84-11ed-9e98-f23c913c8d2b
-  password: f93486ce-cc84-11ed-9e98-f23c913c8d2b
-  sni: 8c09515a-tk7400-tlvq5w-1jcwu.pccw3.hyhuawei.com
+  server: fan.240104.xyz
   skip-cert-verify: false
-  congestion-controller: bbr
-  udp-relay-mode: native
-  alpn:
-  - h3
-- name: 🇭🇰 HK 保送 168
-  server: 71db9f3f-tmm5c0-tyn7s3-1q3dm.nw4.hyhuawei.com
+  tls: true
+- name: 🇭🇰 HK 保送 303
+  type: http
+  server: 202.85.53.25
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: '🇭🇰 HK KwaiChung 293ms #647'
+  server: synctech.129890981988.top
+  port: 50004
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
+- name: 🇭🇰 HK 保送 139
+  server: synctech.129890981988.top
+  port: 50002
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
+- name: 🇭🇰 HK 保送 02
+  server: synctech.129890981988.top
+  port: 50003
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
+- name: 🇭🇰 HK 保送 137
+  server: synctech.129890981988.top
+  port: 50001
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
+- name: 🇭🇰 HK 保送 142
+  server: 16.106.48.199
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 8ab86707-6dc1-43bc-8a90-39000f8ee7c0
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IUwuvwwZB62A-Due0C3vUEWXNmZD1oizU4LjWBA_rkI
+    short-id: 855e3367
+  servername: aws.amazon.com
+  client-fingerprint: chrome
+- name: 🇭🇰 HK 保送 144
+  server: 108.165.255.247
   port: 443
   udp: true
-  type: hysteria2
-  password: c1785de0-212f-11ef-92aa-f23c9164ca5d
-  sni: 71db9f3f-tmm5c0-tyn7s3-1q3dm.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 171
-  server: 75a08777-tmm5c0-ttxkqc-e06r.nw4.hyhuawei.com
-  port: 443
+  type: vless
+  uuid: 788e3dcd-678d-4f3b-9d05-21bba808d0a3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: mqhLngU5Ca_Hl55BBlHU1QhNtMuac176HZhMpDY1vgA
+    short-id: 4937bba3910cddd1
+  servername: www.microsoft.com
+  client-fingerprint: firefox
+- name: 🇭🇰 HK 保送 01
+  server: synctech.129890981988.top
+  port: 50006
   udp: true
-  type: hysteria2
-  password: 861726bb-c61a-b0e0-99fa-5ddfdcf21902
-  sni: 75a08777-tmm5c0-ttxkqc-e06r.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 119
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
+- name: 🇭🇰 HK 保送 03
+  server: hypecvyatnfdqcqvky.ffssslsonline.buzz
+  port: 13021
+  udp: true
+  type: anytls
+  password: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+  sni: yydsxgjkhkbscwl.jiedddym.com
+  skip-cert-verify: false
+- name: 🇭🇰 HK 保送 133
   type: socks5
-  server: 8.217.208.190
-  port: 3060
+  server: 47.243.225.10
+  port: 8888
   username: '123'
   password: '123'
-- name: 🇭🇰 HK 保送 159
-  server: 8175bce5-tmm5c0-tzzpok-1sllg.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: d6e1207c-f41a-11ef-9495-f23c91cfbbc9
-  sni: 8175bce5-tmm5c0-tzzpok-1sllg.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: '🇭🇰 HK Central 486ms #807'
-  server: 38861941-tmm5c0-tvb36r-1qwom.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 8d0ec7cc-eefa-11ee-9b59-f23c91cfbbc9
-  sni: 38861941-tmm5c0-tvb36r-1qwom.nw4.hyhuawei.com
-  skip-cert-verify: false
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 182
-  server: 964114bc-tmm5c0-tntd4s-yjq0.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 25b2699a-e18e-11ec-8e69-f23c91cfbbc9
-  sni: 964114bc-tmm5c0-tntd4s-yjq0.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 193
-  server: 4e3ff39f-tmm5c0-tr9h64-1f1f1.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 61c4be90-6235-11ec-a8bf-f23c91cfbbc9
-  sni: 4e3ff39f-tmm5c0-tr9h64-1f1f1.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 196
-  server: f7afb605-tmm5c0-tvh2gy-1qzi1.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 8f99107c-f091-11ee-9935-f23c9164ca5d
-  sni: f7afb605-tmm5c0-tvh2gy-1qzi1.nw4.hyhuawei.com
-  skip-cert-verify: true
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 374
-  server: 8.218.225.75
-  port: 1080
+- name: 🇭🇰 HK 保送 104
   type: socks5
-  password: '1111'
-  skip-cert-verify: true
-  udp: true
-  username: '1111'
+  server: 47.239.71.70
+  port: 11601
+  username: '123'
+  password: '123'
