@@ -65,11 +65,18 @@ jobs:
                 f"updated {m['updated_at']}")
           PY
 
+      - name: Generate phone config
+        # 手机配置生成失败（0 存活 / 校验不过）不拖垮整个 workflow，保留上一次 phone.yaml
+        continue-on-error: true
+        env:
+          MIHOMO_BIN: ${{ github.workspace }}/bin/mihomo
+        run: python tools/phone.py
+
       - name: Commit output
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add clash-verified.yaml manifest.json source-history.json
+          git add clash-verified.yaml manifest.json source-history.json source-health.json phone.yaml
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else

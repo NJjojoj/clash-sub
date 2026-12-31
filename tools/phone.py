@@ -1,0 +1,333 @@
+# -*- coding: utf-8 -*-
+"""从 clash-verified.yaml 按地区筛候选，起临时 mihomo 实测存活与延迟，
+按延迟升序取最多 60 个生成手机配置 phone.yaml。
+
+用法：python tools/phone.py
+环境变量：MIHOMO_BIN 可指定 mihomo 路径；默认找仓库 bin/mihomo、本机 aiproxy / Verge 内核。
+失败（0 存活 / 校验不过）时直接退出且不覆盖旧 phone.yaml，由调用方忽略退出码即可保留旧版。
+"""
+import argparse
+import concurrent.futures
+import json
+import os
+import re
+import shutil
+import socket
+import subprocess
+import sys
+import time
+import urllib.parse
+import urllib.request
+import yaml
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.dirname(HERE)
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
+TEST_URL = "https://www.gstatic.com/generate_204"
+HEADER = (
+    "# 手机专用配置（国内实测存活节点，按延迟升序，最多 60 个）\n"
+    "# 国内流量直连（GEOSITE/GEOIP cn），其余走 🚀 手机代理（默认 ♻️ 自动选择，可手动切节点）\n"
+)
+
+REGION_PATS = (
+    ("US", r"🇺🇸|美国|美國|united states|\bUSA?\b|洛杉矶|圣何塞|纽约|西雅图|达拉斯|芝加哥|迈阿密|"
+           r"硅谷|凤凰城|亚特兰大|波特兰|拉斯维加斯|华盛顿|休斯顿|丹佛|波士顿|弗吉尼亚|俄亥俄|"
+           r"俄勒冈|加州|得州|德州|los angeles|san jose|new york|seattle|dallas|chicago|miami|"
+           r"silicon valley|phoenix|atlanta|portland|las vegas|washington|houston|denver|boston|"
+           r"virginia|ohio|oregon|california|texas"),
+    ("HK", r"🇭🇰|香港|Hong\s*Kong|\bHK\b"),
+    ("TW", r"🇹🇼|台湾|台灣|Taiwan|Taipei|\bTW\b"),
+    ("JP", r"🇯🇵|日本|Japan|\bJP\b"),
+    ("SG", r"🇸🇬|新加坡|Singapore|\bSG\b"),
+    ("KR", r"🇰🇷|韩国|韓國|Korea|\bKR\b"),
+    ("DE", r"🇩🇪|德国|德國|Germany|\bDE\b"),
+    ("GB", r"🇬🇧|英国|英國|United Kingdom|\bGB\b|\bUK\b"),
+    ("NL", r"🇳🇱|荷兰|荷蘭|Netherlands|\bNL\b"),
+    ("FR", r"🇫🇷|法国|法國|France|\bFR\b"),
+    ("CA", r"🇨🇦|加拿大|Canada|\bCA\b"),
+    ("NZ", r"🇳🇿|新西兰|紐西蘭|New\s*Zealand|\bNZ\b"),
+    ("AU", r"🇦🇺|澳大利亚|澳洲|Australia|\bAU\b"),
+    ("IN", r"🇮🇳|印度|India|\bIN\b"),
+)
+REGION_RES = [(code, re.compile(pat, re.I)) for code, pat in REGION_PATS]
+
+DNS_BLOCK = {
+    "enable": True,
+    "ipv6": False,
+    "enhanced-mode": "fake-ip",
+    "fake-ip-range": "198.18.0.1/16",
+    "fake-ip-filter": [
+        "*.lan", "*.local", "localhost.ptlogin2.qq.com", "+.msftconnecttest.com",
+        "+.msftncsi.com", "time.*.com", "ntp.*.com", "*.ntp.org.cn",
+        "+.stun.*.*", "+.stun.*.*.*", "*.market.xiaomi.com", "*.wifi.com",
+    ],
+    "default-nameserver": ["223.5.5.5", "119.29.29.29"],
+    "nameserver": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"],
+    "proxy-server-nameserver": ["https://dns.alidns.com/dns-query", "https://doh.pub/dns-query"],
+    "respect-rules": True,
+}
+RULES = [
+    "GEOSITE,private,DIRECT",
+    "GEOIP,private,DIRECT,no-resolve",
+    "GEOSITE,cn,DIRECT",
+    "GEOIP,cn,DIRECT,no-resolve",
+    "MATCH,🚀 手机代理",
+]
+
+
+def find_mihomo():
+    cands = [os.environ.get("MIHOMO_BIN"), os.path.join(REPO, "bin", "mihomo"),
+             r"D:\Apps\aiproxy\bin\mihomo.exe",
+             r"C:\Program Files\Clash Verge\verge-mihomo.exe"]
+    for c in cands:
+        if c and os.path.isfile(c):
+            return c
+    return None
+
+
+def free_port():
+    s = socket.socket()
+    s.bind(("127.0.0.1", 0))
+    port = s.getsockname()[1]
+    s.close()
+    return port
+
+
+def pick_candidates(proxies):
+    picked = []
+    for p in proxies:
+        name = str(p.get("name", ""))
+        for _code, rx in REGION_RES:
+            if rx.search(name):
+                picked.append(p)
+                break
+    return picked
+
+
+def build_doc(proxies):
+    names = [p["name"] for p in proxies]
+    return {
+        "mixed-port": 7890,
+        "allow-lan": False,
+        "mode": "rule",
+        "log-level": "warning",
+        "ipv6": False,
+        "unified-delay": True,
+        "tcp-concurrent": True,
+        "keep-alive-interval": 30,
+        "dns": DNS_BLOCK,
+        "proxies": proxies,
+        "proxy-groups": [
+            {"name": "🚀 手机代理", "type": "select", "proxies": ["♻️ 自动选择"] + names},
+            {"name": "♻️ 自动选择", "type": "url-test", "url": TEST_URL, "interval": 120,
+             "tolerance": 50, "lazy": True, "proxies": names},
+        ],
+        "rules": RULES,
+    }
+
+
+def geo_data_dir():
+    """mihomo -t 需要 GeoSite/GeoIP 数据库；本机从已有目录拷贝到临时目录，
+    Actions 上仓库自带 geoip.metadb 且可联网下载 GeoSite，直接用仓库根目录。"""
+    dirs = [os.path.join(os.path.expanduser("~"), ".config", "mihomo"),
+            os.path.join(os.environ.get("APPDATA", ""),
+                         "io.github.clash-verge-rev.clash-verge-rev"),
+            "D:/Apps/aiproxy/run", REPO]
+    src_gs = src_gi = None
+    for d in dirs:
+        if not d or not os.path.isdir(d):
+            continue
+        for gs in ("GeoSite.dat", "geosite.dat"):
+            p = os.path.join(d, gs)
+            if os.path.isfile(p) and os.path.getsize(p) > 1000000:
+                src_gs = p
+                break
+        for gi in ("geoip.metadb", "Country.mmdb"):
+            p = os.path.join(d, gi)
+            if os.path.isfile(p) and os.path.getsize(p) > 1000000:
+                src_gi = p
+                break
+        if src_gs and src_gi:
+            break
+    if not (src_gs and src_gi):
+        return REPO
+    out = os.path.join(REPO, "_work", "phone_geo")
+    os.makedirs(out, exist_ok=True)
+    for src, name in ((src_gs, "GeoSite.dat"), (src_gi, "geoip.metadb")):
+        dst = os.path.join(out, name)
+        if not os.path.exists(dst) or os.path.getsize(dst) != os.path.getsize(src):
+            shutil.copyfile(src, dst)
+    return out
+
+
+def validate(mihomo, cfg_path):
+    data_dir = geo_data_dir()
+    r = subprocess.run([mihomo, "-t", "-d", data_dir, "-f", cfg_path],
+                       capture_output=True, text=True, encoding="utf-8",
+                       errors="replace", timeout=180)
+    if r.returncode != 0:
+        return False, (r.stderr or r.stdout or "")[-800:]
+    try:
+        data = yaml.safe_load(open(cfg_path, encoding="utf-8"))
+    except Exception as e:
+        return False, f"yaml parse: {e}"
+    for key in ("proxies", "proxy-groups", "rules"):
+        if not data.get(key):
+            return False, f"missing key: {key}"
+    names = [p["name"] for p in data["proxies"]]
+    if len(names) != len(set(names)):
+        return False, "duplicate proxy names"
+    groups = {g["name"]: g for g in data["proxy-groups"]}
+    for gname in ("🚀 手机代理", "♻️ 自动选择"):
+        g = groups.get(gname)
+        if not g:
+            return False, f"missing group: {gname}"
+        if set(names) - set(g.get("proxies", [])):
+            return False, f"group {gname} missing proxies"
+    if "♻️ 自动选择" not in groups["🚀 手机代理"]["proxies"]:
+        return False, "🚀 手机代理 missing ♻️ 自动选择"
+    return True, ""
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--input", default=os.path.join(REPO, "clash-verified.yaml"))
+    ap.add_argument("--output", default=os.path.join(REPO, "phone.yaml"))
+    ap.add_argument("--limit", type=int, default=60)
+    ap.add_argument("--min", type=int, default=5)
+    ap.add_argument("--timeout", type=int, default=5000)
+    ap.add_argument("--workers", type=int, default=24)
+    args = ap.parse_args()
+
+    mihomo = find_mihomo()
+    if not mihomo:
+        print("❌ 找不到 mihomo 内核（可设 MIHOMO_BIN）")
+        return 1
+    if not os.path.isfile(args.input):
+        print(f"❌ 输入不存在：{args.input}")
+        return 1
+    try:
+        src = yaml.safe_load(open(args.input, encoding="utf-8"))
+    except Exception as e:
+        print(f"❌ 读取订阅失败：{e}")
+        return 1
+    all_proxies = [p for p in (src.get("proxies") or [])
+                   if isinstance(p, dict) and p.get("name") and p.get("type") and p.get("server")]
+    cands = pick_candidates(all_proxies)
+    print(f"候选节点 {len(cands)}/{len(all_proxies)}（按地区标记筛选）")
+    if not cands:
+        print("❌ 没有匹配地区的候选节点")
+        return 1
+
+    work = os.path.join(REPO, "_work", "phone")
+    shutil.rmtree(work, ignore_errors=True)
+    os.makedirs(work, exist_ok=True)
+    api_port, mixed_port = free_port(), free_port()
+    api = f"http://127.0.0.1:{api_port}"
+    test_cfg = {"mixed-port": mixed_port, "allow-lan": False, "mode": "global",
+                "log-level": "warning", "external-controller": f"127.0.0.1:{api_port}",
+                "proxies": cands}
+    cfg_path = os.path.join(work, "config.yaml")
+    with open(cfg_path, "w", encoding="utf-8") as f:
+        yaml.safe_dump(test_cfg, f, allow_unicode=True, sort_keys=False)
+
+    logf = open(os.path.join(work, "kernel.log"), "wb")
+    proc = subprocess.Popen([mihomo, "-d", work, "-f", cfg_path],
+                            stdout=logf, stderr=subprocess.STDOUT)
+    try:
+        started = False
+        for _ in range(45):
+            if proc.poll() is not None:
+                break
+            try:
+                urllib.request.urlopen(api + "/version", timeout=2).read()
+                started = True
+                break
+            except urllib.error.HTTPError:
+                started = True
+                break
+            except Exception:
+                time.sleep(1)
+        if not started:
+            logf.flush()
+            tail = open(os.path.join(work, "kernel.log"), encoding="utf-8", errors="ignore").read()[-600:]
+            print(f"❌ mihomo 启动失败（退出码 {proc.poll()}）\n{tail}")
+            return 1
+
+        names = [p["name"] for p in cands]
+
+        def probe(n):
+            q = urllib.parse.urlencode({"url": TEST_URL, "timeout": args.timeout})
+            try:
+                with urllib.request.urlopen(
+                        f"{api}/proxies/{urllib.parse.quote(n, safe='')}/delay?{q}",
+                        timeout=max(10, args.timeout // 1000 + 5)) as f:
+                    return n, json.load(f).get("delay", -1)
+            except Exception:
+                return n, -1
+
+        alive = []
+        with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as ex:
+            for i, (n, d) in enumerate(ex.map(probe, names), 1):
+                if d and d > 0:
+                    alive.append((d, n))
+                if i % 300 == 0:
+                    print(f"  {i}/{len(names)} 存活 {len(alive)}", flush=True)
+        alive.sort(key=lambda x: (x[0], x[1]))
+        print(f"实测存活 {len(alive)}/{len(names)}")
+        if len(alive) < args.min:
+            print(f"❌ 存活节点不足 {args.min}（{len(alive)}），保留旧 {os.path.basename(args.output)}")
+            return 1
+    finally:
+        proc.terminate()
+        try:
+            proc.wait(timeout=8)
+        except Exception:
+            proc.kill()
+        logf.close()
+
+    by_name = {p["name"]: p for p in cands}
+    delay_of = {n: ms for ms, n in alive}
+    chosen = []
+    seen = set()
+    for ms, n in alive:
+        if n in seen:
+            continue
+        seen.add(n)
+        p = dict(by_name[n])
+        chosen.append(p)
+        if len(chosen) >= args.limit:
+            break
+    doc = build_doc(chosen)
+    tmp = args.output + ".tmp"
+    with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+        f.write(HEADER)
+        yaml.safe_dump(doc, f, allow_unicode=True, sort_keys=False)
+    ok, err = validate(mihomo, tmp)
+    if not ok:
+        try:
+            os.remove(tmp)
+        except OSError:
+            pass
+        print(f"❌ phone.yaml 自校验失败：{err}")
+        return 1
+    os.replace(tmp, args.output)
+    regions = {}
+    for p in chosen:
+        nm = str(p.get("name", ""))
+        code = "??"
+        for c, rx in REGION_RES:
+            if rx.search(nm):
+                code = c
+                break
+        regions[code] = regions.get(code, 0) + 1
+    print(f"✅ 写入 {args.output}：{len(chosen)} 节点，"
+          f"延迟 {delay_of[chosen[0]['name']]}~{delay_of[chosen[-1]['name']]}ms，"
+          f"地区 {regions}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
