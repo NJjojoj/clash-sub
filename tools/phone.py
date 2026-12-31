@@ -28,7 +28,8 @@ if hasattr(sys.stdout, "reconfigure"):
 TEST_URL = "https://www.gstatic.com/generate_204"
 HEADER = (
     "# 手机专用配置（国内实测存活节点，按延迟升序，最多 60 个）\n"
-    "# 国内流量直连（GEOSITE/GEOIP cn），其余走 🚀 手机代理（默认 ♻️ 自动选择，可手动切节点）\n"
+    "# 分流：私网直连 → AI 服务走 🤖 AI 优选（US/JP/SG/TW/KR/GB…，避开香港）→ Telegram 裸 IP 走代理\n"
+    "#       → 国内直连（GEOSITE/GEOIP cn）→ 其余走 🚀 手机代理（默认 ♻️ 自动选择，可手动切地区/节点）\n"
 )
 
 REGION_PATS = (
@@ -76,6 +77,71 @@ RULES = [
     "MATCH,🚀 手机代理",
 ]
 
+# ---- 2026-12-31 手机规则升级（Master：手机也要做，规则自己思考）----
+# AI 服务单独走「🤖 AI 优选」组（只挑 ChatGPT/Gemini 不封地区的节点：US/JP/SG/TW/KR/GB/DE…，
+# 排除 HK —— OpenAI/Claude 对香港是地区封锁，走 HK 反而打不开），其余外网走「🚀 手机代理」。
+GROUP_PHONE = "🚀 手机代理"
+GROUP_AUTO = "♻️ 自动选择"
+GROUP_AI = "🤖 AI 优选"
+# AI 优选候选地区（按优先顺序展示，url-test 只按延迟选）
+AI_OK_REGIONS = ("US", "JP", "SG", "TW", "KR", "GB", "DE", "NL", "FR", "CA", "AU", "NZ")
+# 地区分组名（手机端手动切换用）
+REGION_GROUPS = (
+    ("US", "🇺🇸 美国"), ("HK", "🇭🇰 香港"), ("TW", "🇹🇼 台湾"), ("JP", "🇯🇵 日本"),
+    ("SG", "🇸🇬 新加坡"), ("KR", "🇰🇷 韩国"), ("DE", "🇩🇪 德国"), ("GB", "🇬🇧 英国"),
+    ("NL", "🇳🇱 荷兰"), ("FR", "🇫🇷 法国"), ("CA", "🇨🇦 加拿大"), ("NZ", "🇳🇿 新西兰"),
+    ("AU", "🇦🇺 澳大利亚"), ("IN", "🇮🇳 印度"),
+)
+# AI 域名（对齐 aiproxy 的 AI 分流域名核心清单；手机端不锁 US，但要避开被封锁地区）
+AI_DOMAINS = (
+    # OpenAI / ChatGPT
+    "openai.com", "chatgpt.com", "oaistatic.com", "oaiusercontent.com", "sora.com",
+    # Anthropic / Claude
+    "anthropic.com", "claude.ai", "claudeusercontent.com",
+    # Google / Gemini
+    "gemini.google.com", "aistudio.google.com", "generativelanguage.googleapis.com",
+    "generativeai.google", "aiplatform.googleapis.com", "ai.google.dev", "makersuite.google.com",
+    "bard.google.com", "deepmind.com", "deepmind.google", "google.ai",
+    "notebooklm.google", "notebooklm-pa.googleapis.com", "cloudcode-pa.googleapis.com",
+    "alkalimakersuite-pa.googleapis.com", "alkalimakersuite-pa.sandbox.google.com",
+    "geller-pa.googleapis.com", "proactivebackend-pa.googleapis.com",
+    "geminiweb-pa.clients6.google.com", "geminiweb-pa.clients.google.com",
+    # Google 登录/静态（Gemini 网页整站同出口）
+    "accounts.google.com", "apis.google.com", "clients6.google.com", "clients.google.com",
+    "gstatic.com", "googleusercontent.com", "googleapis.com", "ggpht.com", "gvt1.com",
+    "recaptcha.net", "accounts.youtube.com", "g.co",
+    # xAI / Grok / X
+    "x.ai", "grok.com",
+    # Perplexity / Mistral / Meta AI / 其他
+    "perplexity.ai", "mistral.ai", "poe.com", "copilot.microsoft.com", "copilot.github.com",
+    "openrouter.ai", "huggingface.co", "meta.ai", "cursor.com", "cursor.sh", "windsurf.com",
+    "codeium.com", "v0.dev", "vercel.ai",
+)
+# Telegram 官方 IP 段（与 aiproxy 同源：core.telegram.org/resources/cidr.txt）
+TELEGRAM_CIDRS = (
+    "91.108.56.0/22", "91.108.4.0/22", "91.108.8.0/22", "91.108.16.0/22", "91.108.12.0/22",
+    "149.154.160.0/20", "91.105.192.0/23", "91.108.20.0/22", "185.76.151.0/24",
+)
+
+
+def build_rules(ai_group=GROUP_AI):
+    """手机端规则：私网直连 → AI 服务走 AI 优选 → Telegram 裸 IP 走代理 → 国内直连 → 兜底走手机代理。"""
+    rules = [
+        "GEOSITE,private,DIRECT",
+        "GEOIP,private,DIRECT,no-resolve",
+    ]
+    for d in AI_DOMAINS:
+        rules.append("DOMAIN-SUFFIX,%s,%s" % (d, ai_group))
+    for cidr in TELEGRAM_CIDRS:
+        rules.append("IP-CIDR,%s,%s,no-resolve" % (cidr, GROUP_PHONE))
+    rules += [
+        "GEOSITE,cn,DIRECT",
+        "DOMAIN-SUFFIX,cn,DIRECT",
+        "GEOIP,cn,DIRECT,no-resolve",
+        "MATCH,%s" % GROUP_PHONE,
+    ]
+    return rules
+
 
 def find_mihomo():
     cands = [os.environ.get("MIHOMO_BIN"), os.path.join(REPO, "bin", "mihomo"),
@@ -106,8 +172,42 @@ def pick_candidates(proxies):
     return picked
 
 
+def region_of(name):
+    for code, rx in REGION_RES:
+        if rx.search(str(name)):
+            return code
+    return ""
+
+
 def build_doc(proxies):
     names = [p["name"] for p in proxies]
+    by_region = {}
+    for p in proxies:
+        code = region_of(p["name"])
+        if code:
+            by_region.setdefault(code, []).append(p["name"])
+    # 地区分组：只对真有节点的地区建组，顺序按 REGION_GROUPS
+    region_groups = []
+    region_names = []
+    for code, label in REGION_GROUPS:
+        ns = by_region.get(code) or []
+        if not ns:
+            continue
+        region_groups.append({"name": label, "type": "url-test", "url": TEST_URL, "interval": 120,
+                              "tolerance": 50, "lazy": True, "proxies": ns})
+        region_names.append(label)
+    # AI 优选：只含不被 OpenAI/Claude 地区封锁的地区节点
+    ai_names = [n for code in AI_OK_REGIONS for n in (by_region.get(code) or [])]
+    groups = [
+        {"name": GROUP_PHONE, "type": "select",
+         "proxies": [GROUP_AUTO] + ([GROUP_AI] if ai_names else []) + region_names + names},
+        {"name": GROUP_AUTO, "type": "url-test", "url": TEST_URL, "interval": 120,
+         "tolerance": 50, "lazy": True, "proxies": names},
+    ]
+    if ai_names:
+        groups.append({"name": GROUP_AI, "type": "url-test", "url": TEST_URL, "interval": 120,
+                       "tolerance": 80, "lazy": True, "proxies": ai_names})
+    groups += region_groups
     return {
         "mixed-port": 7890,
         "allow-lan": False,
@@ -119,12 +219,8 @@ def build_doc(proxies):
         "keep-alive-interval": 30,
         "dns": DNS_BLOCK,
         "proxies": proxies,
-        "proxy-groups": [
-            {"name": "🚀 手机代理", "type": "select", "proxies": ["♻️ 自动选择"] + names},
-            {"name": "♻️ 自动选择", "type": "url-test", "url": TEST_URL, "interval": 120,
-             "tolerance": 50, "lazy": True, "proxies": names},
-        ],
-        "rules": RULES,
+        "proxy-groups": groups,
+        "rules": build_rules(),
     }
 
 
@@ -180,14 +276,25 @@ def validate(mihomo, cfg_path):
     if len(names) != len(set(names)):
         return False, "duplicate proxy names"
     groups = {g["name"]: g for g in data["proxy-groups"]}
-    for gname in ("🚀 手机代理", "♻️ 自动选择"):
+    for gname in (GROUP_PHONE, GROUP_AUTO):
         g = groups.get(gname)
         if not g:
             return False, f"missing group: {gname}"
         if set(names) - set(g.get("proxies", [])):
             return False, f"group {gname} missing proxies"
-    if "♻️ 自动选择" not in groups["🚀 手机代理"]["proxies"]:
+    if GROUP_AUTO not in groups[GROUP_PHONE]["proxies"]:
         return False, "🚀 手机代理 missing ♻️ 自动选择"
+    # 所有组里引用的名字都必须存在（节点名或已定义的组名）
+    known = set(names) | set(groups)
+    for gname, g in groups.items():
+        for p in g.get("proxies", []):
+            if p not in known:
+                return False, f"group {gname} references unknown proxy: {p}"
+    # AI 规则引用的组必须存在
+    for r in data["rules"]:
+        parts = r.split(",")
+        if parts[0] == "DOMAIN-SUFFIX" and parts[1] in AI_DOMAINS and parts[2] not in groups:
+            return False, f"rule references missing group: {parts[2]}"
     return True, ""
 
 

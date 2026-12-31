@@ -48,11 +48,33 @@ check("cn 直连规则与兜底手机代理",
 groups = {g["name"]: g for g in doc["proxy-groups"]}
 check("select 组含自动选择且排在首位",
       groups["🚀 手机代理"]["type"] == "select"
-      and groups["🚀 手机代理"]["proxies"][0] == "♻️ 自动选择"
-      and groups["🚀 手机代理"]["proxies"][1:] == names)
+      and groups["🚀 手机代理"]["proxies"][0] == "♻️ 自动选择")
+check("select 组末尾保留全部节点可手动选",
+      groups["🚀 手机代理"]["proxies"][-len(names):] == names)
 check("自动选择 url-test 含全部节点",
       groups["♻️ 自动选择"]["type"] == "url-test"
       and groups["♻️ 自动选择"]["proxies"] == names)
+# 2026-12-31 手机规则升级：AI 优选组 / 地区组 / AI 与 Telegram 规则
+ai = groups.get("🤖 AI 优选")
+check("AI 优选组存在且只含非封锁地区节点",
+      ai is not None and ai["type"] == "url-test"
+      and any("US" in n for n in ai["proxies"]) and any("SG" in n for n in ai["proxies"])
+      and not any("HK" in n or "RU" in n for n in ai["proxies"]))
+check("AI 优选组排在 select 组里",
+      "🤖 AI 优选" in groups["🚀 手机代理"]["proxies"])
+check("地区分组存在（美国/香港/德国等）",
+      all(any(k in g for g in groups) for k in ("美国", "香港", "德国", "新加坡")))
+rules = doc["rules"]
+check("AI 域名走 AI 优选（chatgpt/claude/gemini）",
+      "DOMAIN-SUFFIX,chatgpt.com,🤖 AI 优选" in rules
+      and "DOMAIN-SUFFIX,claude.ai,🤖 AI 优选" in rules
+      and "DOMAIN-SUFFIX,gemini.google.com,🤖 AI 优选" in rules)
+check("AI 规则排在 cn 直连之前",
+      rules.index("DOMAIN-SUFFIX,chatgpt.com,🤖 AI 优选") < rules.index("GEOSITE,cn,DIRECT"))
+check("Telegram 裸 IP 走手机代理",
+      any(r.startswith("IP-CIDR,149.154.160.0/20,🚀 手机代理") for r in rules))
+check(".cn 直连",
+      "DOMAIN-SUFFIX,cn,DIRECT" in rules)
 
 n_bad = sum(1 for _, ok in PASS if not ok)
 print(f"\n{len(PASS) - n_bad}/{len(PASS)} OK")
