@@ -80,6 +80,20 @@ SOURCES = {
     "mqgg_hk":     "https://raw.githubusercontent.com/mqgg5630-cyber/freesub/main/output/by-country/clash-HK.yaml",
     "chenze_hk":   "https://raw.githubusercontent.com/chenzezho/freeISP-sub/main/output/by-country/clash-HK.yaml",
     "sumber_hk":   "https://raw.githubusercontent.com/adiorany3/SumberYAML/main/output/Country/OpenClash/HK.yaml",
+    # 2026-12-31 HK 扩源（本机经 7898 实测拉取 + 与 clash-verified.yaml 2308 节点按 type/server/port/凭证去重）：
+    #   xjins_hk=0xJins/x.sub trials_providers/HK.yaml：158 个 HK（全部带香港标记）/ 净增 154；
+    #     本机 mihomo 测活 154 个里 0 存活（节点域名 gaierror，时点性死亡，留作每小时轮换候选）
+    #   money_hk=moneyfly1/jichangnodes trials_providers/HK.yaml：78 个 HK / 净增 36 / 本机测活 0（TCP 超时）
+    #   fansiphone_hk=fansiphone/pachong-tom snippets/nodes_HK.meta.yml：17 个 HK / 净增 17 / 本机测活 0
+    #   txmiao_hk=txmiaomiaowu/openitr snippets/nodes_HK.yml：14 节点（10 个带 HK 标记）/ 净增 14 / 本机测活 0
+    #   同日筛除：freeCM/AntoninusRothschild/Butterfiy810906/keke-eu/laoxinwu/w66361441/xiewan123/aaadddww/baidu169msn
+    #     的 by-country/clash-HK.yaml 与现有源 100% 重合（净增 0~1）；SevBlog/petter-design/meroseem 净增 0~1；
+    #     SoliSpirit/SolVPN ProxyList/Countries/Hong_Kong.txt（http/socks5 纯 IP:端口清单）本机测活 0/525；
+    #     Diversan313/apex-parser、lorenzo 的 HK 文件 ≤8 节点；peasoft/NoMoreWalls snippets/nodes_HK 净增 0。
+    "xjins_hk":    "https://raw.githubusercontent.com/0xJins/x.sub/main/trials_providers/HK.yaml",
+    "money_hk":    "https://raw.githubusercontent.com/moneyfly1/jichangnodes/main/trials_providers/HK.yaml",
+    "fansiphone_hk": "https://raw.githubusercontent.com/fansiphone/pachong-tom/main/snippets/nodes_HK.meta.yml",
+    "txmiao_hk":   "https://raw.githubusercontent.com/txmiaomiaowu/openitr/main/snippets/nodes_HK.yml",
     "snakem982":   "https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml",
     "ripaojiedian":"https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash",
     "au1rxx_all":  "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0001.yaml",
@@ -333,6 +347,7 @@ QUOTA = {
     "au_hk_byc": 100, "au_tw_byc": 50, "clashfree": 100, "kris_hk": 50, "kris_tw_byc": 50,
     "kris_res_hk": 50, "redeyehare_hk": 100, "such757_hk": 50, "hezhanlei_hk": 50,
     "mqgg_hk": 50, "chenze_hk": 50, "sumber_hk": 20,
+    "xjins_hk": 200, "money_hk": 120, "fansiphone_hk": 50, "txmiao_hk": 50,
     "such757_tw": 50, "such757_jp": 120, "such757_sg": 200, "such757_de": 150,
     "such757_gb": 100, "such757_kr": 50, "such757_fr": 100, "such757_nl": 150,
     "such757_ca": 100, "such757_au": 30, "such757_in": 30,
@@ -374,14 +389,18 @@ SRC_REGION_TOKENS = {"hk": "HK", "tw": "TW", "jp": "JP", "sg": "SG", "kr": "KR",
                      "de": "DE", "fr": "FR", "gb": "GB", "ca": "CA", "nl": "NL",
                      "au": "AU", "in": "IN"}
 # 每个源最多额外保留的 HK/TW 节点数（不受 QUOTA 截断，2026-12-28 加）
-HK_TW_CAP = 200
+HK_TW_CAP = 250
 # 地区保送进产物的地区/正则/上限（2026-12-29 从 HK/TW 扩到全部地区）：
 # Actions runner 在海外，很多节点只对大陆网络开放；保送节点由 aiproxy 本机测活筛选。
 # HK 提到 500（原 200 会截掉 sakha_clash 之后源里的 HK 节点，实测被截的 188 个里 9 个本机存活）。
 # 2026-12-30 手机扩源：HK 500→650（容纳 zzxlove8 新增 99 个 HK 净增），JP/SG 60→300（源桶里
 #   JP 229 / SG 169 个候选原被 60 上限截掉 338 个，本机实测被截的里 5 个存活：JP 4 SG 1）。
+# 2026-12-31 HK 扩源：HK 650→900 / HK_TW_CAP 200→250 —— 本机复核实测：当前 114 源去重后 HK 候选
+#   697 个，650 上限在 clashnodefree 之后就把 sun9426/psu_hk/itxve/xifan001/shifeiquan 的 HK 截掉
+#   了（xifan001 有本机存活 HK）；本轮再加 xjins_hk/money_hk/fansiphone_hk/txmiao_hk 净增 ~220 个，
+#   HK 候选约 920，上限同步提到 900 让 HK 不再被保送上限挤掉（US 走 US 优先取样 + 保送，不受影响）。
 REGION_EXTRA_PATS = (
-    ("HK", r"🇭🇰|香港|Hong\s*Kong|\bHK\b", 650),
+    ("HK", r"🇭🇰|香港|Hong\s*Kong|\bHK\b", 900),
     ("TW", r"🇹🇼|台湾|台灣|Taiwan|Taipei|\bTW\b", 200),
     ("JP", r"🇯🇵|日本|Japan|\bJP\b", 300),
     ("SG", r"🇸🇬|新加坡|Singapore|\bSG\b", 300),
