@@ -1,5 +1,11 @@
-# 本机实测存活的 HK 节点（tools/phone_hk_refresh.py 生成，2027-01-01 05:33 UTC）
-# Actions 生成 phone.yaml 时用来补 HK 兜底名额；实测存活 24/793
+# 本机实测存活的 HK 节点（tools/phone_hk_refresh.py 生成，2027-01-01 06:03 UTC）
+# Actions 生成 phone.yaml 时用来补 HK 兜底名额；实测存活 26/793
+- name: 🇭🇰 HK 保送 131
+  type: socks5
+  server: 47.243.173.50
+  port: 11211
+  username: '111'
+  password: '111'
 - name: 🇭🇰 HK 保送 153
   server: 34.92.90.33
   port: 80
@@ -7,14 +13,26 @@
   type: ss
   cipher: 2022-blake3-aes-256-gcm
   password: Z1M3CBIV2wB1HMh+1w3WIPCBhRdMkhWCjUjxQIpRbZw=
-- name: 🇭🇰 HK 保送 332
-  server: 83.229.127.126
-  port: 7890
+- name: 🇭🇰 HK 保送 113
   type: http
-  client-fingerprint: chrome
+  port: 443
+  server: fan.240104.xyz
+  skip-cert-verify: false
+  tls: true
+- name: 🇭🇰 HK 保送 348
+  server: 8.218.225.75
+  port: 1080
+  type: socks5
+  password: '1111'
   skip-cert-verify: true
-  tls: false
   udp: true
+  username: '1111'
+- name: 🇭🇰 HK 保送 139
+  type: socks5
+  server: 47.76.229.132
+  port: 11310
+  username: '111'
+  password: '111'
 - name: 🇭🇰 HK 保送 350
   server: 103.146.158.174
   port: 443
@@ -23,22 +41,13 @@
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇭🇰 HK 保送 360
-  server: wn16889.pujingyuce.com
-  port: 7890
-  type: http
-  client-fingerprint: chrome
-  skip-cert-verify: true
-  tls: false
+- name: '🇭🇰 HK ChaiWan 341ms #733'
+  server: 202.81.230.109
+  port: 8388
   udp: true
-- name: 🇭🇰 HK 保送 319
-  server: 8.210.41.200
-  port: 10088
-  type: http
-  client-fingerprint: chrome
-  skip-cert-verify: true
-  tls: true
-  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: O4YwsBZpivojUY8c
 - name: 🇭🇰 HK 保送 326
   server: fan.240104.xyz
   port: 443
@@ -48,26 +57,18 @@
   tls: true
   username: 'null'
   udp: true
-- name: 🇭🇰 HK 保送 348
-  server: 8.218.225.75
-  port: 1080
+- password: '6666'
+  port: 6666
+  server: 8.210.157.145
   type: socks5
-  password: '1111'
-  skip-cert-verify: true
-  udp: true
-  username: '1111'
-- name: 🇭🇰 HK 保送 147
+  username: '6666'
+  name: 🇭🇰 HK 保送 209
+- name: 🇭🇰 HK 保送 141
   type: socks5
-  server: 47.243.225.10
-  port: 8888
-  username: '123'
-  password: '123'
-- name: 🇭🇰 HK 保送 118
-  type: socks5
-  server: 47.239.71.70
-  port: 11601
-  username: '123'
-  password: '123'
+  server: 47.242.19.215
+  port: 8899
+  username: admin
+  password: admin
 - client-fingerprint: chrome
   encryption: none
   name: 🇭🇰 HK 保送 390
@@ -86,46 +87,20 @@
         like Gecko) Chrome/69.0.3497.100 Safari/537.36
     path: /clips/proxyip=172.236.140.241,206.189.151.133,172.105.121.230,18.140.62.169,185.194.54.137,77.93.90.231,18.140.50.92,54.169.214.154
   xudp: true
-- name: 🇭🇰 HK 保送 133
+- name: 🇭🇰 HK 保送 332
+  server: 83.229.127.126
+  port: 7890
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: false
+  udp: true
+- name: 🇭🇰 HK 保送 118
   type: socks5
-  server: 8.217.208.190
-  port: 3060
+  server: 47.239.71.70
+  port: 11601
   username: '123'
   password: '123'
-- name: '🇭🇰 HK ChaiWan 341ms #733'
-  server: 202.81.230.109
-  port: 8388
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: O4YwsBZpivojUY8c
-- password: '6666'
-  port: 6666
-  server: 8.210.157.145
-  type: socks5
-  username: '6666'
-  name: 🇭🇰 HK 保送 209
-- name: 🇭🇰 HK 保送 61
-  server: 47.76.35.29
-  port: 443
-  type: vless
-  uuid: 3ff82dc0-cc0f-40d8-a894-35d5af3f80f4
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: addons.mozilla.org
-  reality-opts:
-    public-key: 11__wTKnD4rSMRHrbFvIErtieuTr0RibXTGrmAwCZS8
-    short-id: ad55e530c6a16e9f
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-- name: 🇭🇰 HK 保送 131
-  type: socks5
-  server: 47.243.173.50
-  port: 11211
-  username: '111'
-  password: '111'
 - name: 🇭🇰 HK 保送 05
   server: hypecvyatnfdqcqvky.ffssslsonline.buzz
   port: 13021
@@ -134,38 +109,49 @@
   password: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
   sni: yydsxgjkhkbscwl.jiedddym.com
   skip-cert-verify: false
-- name: 🇭🇰 HK 保送 23
-  type: http
-  server: 151.242.183.28
-  port: 443
-  tls: true
-  sni: 151.242.183.28
-  skip-cert-verify: true
-- name: 🇭🇰 HK 保送 113
-  type: http
-  port: 443
-  server: fan.240104.xyz
-  skip-cert-verify: false
-  tls: true
-- name: 🇭🇰 HK 保送 279
-  type: http
-  server: 202.85.53.25
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 🇭🇰 HK 保送 139
-  type: socks5
-  server: 47.76.229.132
-  port: 11310
-  username: '111'
-  password: '111'
 - name: 🇭🇰 HK 保送 25
   password: pLBgZ2mOWDopvTI6CUWu5ZkI
   port: 31003
   server: 2.26.204.46
   type: socks5
   username: socks
+- name: 🇭🇰 HK 保送 213
+  type: http
+  server: 146.70.9.242
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇭🇰 HK 保送 301
+  server: 146.70.9.242
+  port: 9443
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇭🇰 HK 保送 300
+  server: 146.70.9.226
+  port: 9443
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇭🇰 HK 保送 235
+  server: 45.129.8.204
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: 🇭🇰 HK 保送 299
   server: 134.122.129.254
   port: 8443
@@ -174,15 +160,31 @@
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇭🇰 HK 保送 129
+- name: 🇭🇰 HK 保送 23
+  type: http
+  server: 151.242.183.28
+  port: 443
+  tls: true
+  sni: 151.242.183.28
+  skip-cert-verify: true
+- name: 🇭🇰 HK 保送 319
+  server: 8.210.41.200
+  port: 10088
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇭🇰 HK 保送 386
+  server: 149.88.72.174
+  port: 5555
   type: socks5
-  server: 47.76.186.28
-  port: 11408
-  username: '111'
-  password: '111'
-- name: 🇭🇰 HK 保送 141
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  udp: true
+- name: 🇭🇰 HK 保送 133
   type: socks5
-  server: 47.242.19.215
-  port: 8899
-  username: admin
-  password: admin
+  server: 8.217.208.190
+  port: 3060
+  username: '123'
+  password: '123'
