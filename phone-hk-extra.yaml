@@ -1,5 +1,12 @@
-# 本机实测存活的 HK 节点（tools/phone_hk_refresh.py 生成，2027-01-01 01:03 UTC）
-# Actions 生成 phone.yaml 时用来补 HK 兜底名额；实测存活 28/793
+# 本机实测存活的 HK 节点（tools/phone_hk_refresh.py 生成，2027-01-01 01:33 UTC）
+# Actions 生成 phone.yaml 时用来补 HK 兜底名额；实测存活 32/793
+- name: 🇭🇰 HK 保送 152
+  server: 91.110.234.25
+  port: 8443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: bKIHb0CgTGgMgRsBOqI02w==
 - name: 🇭🇰 HK 保送 154
   server: 8.138.8.97
   port: 80
@@ -7,14 +14,6 @@
   type: ss
   cipher: 2022-blake3-aes-128-gcm
   password: +H4crhFNvNrUlu03F+giEA==:nK2r8fJlheJu6SbXLRxznw==
-- name: 🇭🇰 HK 保送 348
-  server: 8.218.225.75
-  port: 1080
-  type: socks5
-  password: '1111'
-  skip-cert-verify: true
-  udp: true
-  username: '1111'
 - name: 🇭🇰 HK 保送 153
   server: 34.92.90.33
   port: 80
@@ -22,12 +21,48 @@
   type: ss
   cipher: 2022-blake3-aes-256-gcm
   password: Z1M3CBIV2wB1HMh+1w3WIPCBhRdMkhWCjUjxQIpRbZw=
+- password: '6666'
+  port: 6666
+  server: 8.210.157.145
+  type: socks5
+  username: '6666'
+  name: 🇭🇰 HK 保送 209
 - name: 🇭🇰 HK 保送 133
   type: socks5
   server: 8.217.208.190
   port: 3060
   username: '123'
   password: '123'
+- name: 🇭🇰 HK 保送 350
+  server: 103.146.158.174
+  port: 443
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: true
+  udp: true
+- name: 🇭🇰 HK 保送 360
+  server: wn16889.pujingyuce.com
+  port: 7890
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: false
+  udp: true
+- name: 🇭🇰 HK 保送 147
+  type: socks5
+  server: 47.243.225.10
+  port: 8888
+  username: '123'
+  password: '123'
+- name: 🇭🇰 HK 保送 332
+  server: 83.229.127.126
+  port: 7890
+  type: http
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  tls: false
+  udp: true
 - name: 🇭🇰 HK 保送 23
   type: http
   server: 151.242.183.28
@@ -35,6 +70,12 @@
   tls: true
   sni: 151.242.183.28
   skip-cert-verify: true
+- name: 🇭🇰 HK 保送 113
+  type: http
+  port: 443
+  server: fan.240104.xyz
+  skip-cert-verify: false
+  tls: true
 - name: 🇭🇰 HK 保送 279
   type: http
   server: 202.85.53.25
@@ -42,24 +83,16 @@
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 🇭🇰 HK 保送 113
+- name: 🇭🇰 HK 保送 135
   type: http
-  port: 443
-  server: fan.240104.xyz
-  skip-cert-verify: false
-  tls: true
+  server: 34.96.238.40
+  port: 8080
 - name: 🇭🇰 HK 保送 118
   type: socks5
   server: 47.239.71.70
   port: 11601
   username: '123'
   password: '123'
-- name: 🇭🇰 HK 保送 139
-  type: socks5
-  server: 47.76.229.132
-  port: 11310
-  username: '111'
-  password: '111'
 - name: 🇭🇰 HK 保送 326
   server: fan.240104.xyz
   port: 443
@@ -69,24 +102,46 @@
   tls: true
   username: 'null'
   udp: true
-- name: 🇭🇰 HK 保送 260
-  type: hysteria2
-  server: 273d1420-tmm5c0-tug19l-1go3q.nw4.hyhuawei.com
-  port: 443
-  password: 19dd9c70-e4a5-11ed-8347-f23c9164ca5d
+- name: 🇭🇰 HK 保送 139
+  type: socks5
+  server: 47.76.229.132
+  port: 11310
+  username: '111'
+  password: '111'
+- name: 🇭🇰 HK 保送 348
+  server: 8.218.225.75
+  port: 1080
+  type: socks5
+  password: '1111'
   skip-cert-verify: true
   udp: true
-  sni: 273d1420-tmm5c0-tug19l-1go3q.nw4.hyhuawei.com
-  up: 50
-  down: 100
-- name: 🇭🇰 HK 保送 350
-  server: 103.146.158.174
+  username: '1111'
+- name: 🇭🇰 HK 保送 129
+  type: socks5
+  server: 47.76.186.28
+  port: 11408
+  username: '111'
+  password: '111'
+- name: '🇭🇰 HK ChaiWan 341ms #733'
+  server: 202.81.230.109
+  port: 8388
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: O4YwsBZpivojUY8c
+- name: 🇭🇰 HK 保送 03
+  server: 17856d7bbb53-5a7b-96bb-8c32-d87b197983d6.2745918063.top
   port: 443
-  type: http
-  client-fingerprint: chrome
-  skip-cert-verify: true
+  udp: true
+  type: vless
+  uuid: 7dc278be-437f-4688-8a7b-09a487f13a54
+  flow: xtls-rprx-vision
   tls: true
-  udp: true
+  reality-opts:
+    public-key: 7HEOnBMZ4GPK6qXvMeyDpIdqcnjQhSpOIZhtGhCNjjc
+    short-id: fcbdc94e
+  servername: www.hkt.com
+  client-fingerprint: edge
 - name: 🇭🇰 HK 保送 155
   server: synctech.129890981988.top
   port: 50001
@@ -102,39 +157,6 @@
   skip-cert-verify: true
   tls: true
   udp: true
-- name: 🇭🇰 HK 保送 61
-  server: 47.76.35.29
-  port: 443
-  type: vless
-  uuid: 3ff82dc0-cc0f-40d8-a894-35d5af3f80f4
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: addons.mozilla.org
-  reality-opts:
-    public-key: 11__wTKnD4rSMRHrbFvIErtieuTr0RibXTGrmAwCZS8
-    short-id: ad55e530c6a16e9f
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇭🇰 HK 保送 390
-  network: ws
-  port: 443
-  server: fbi.gov
-  servername: 1007365815.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: b82777cd-13e8-456c-8e0e-5dd2bb5d3d5c
-  ws-opts:
-    headers:
-      Host: 1007365815.ccwu.cc
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/69.0.3497.100 Safari/537.36
-    path: /clips/proxyip=172.236.140.241,206.189.151.133,172.105.121.230,18.140.62.169,185.194.54.137,77.93.90.231,18.140.50.92,54.169.214.154
-  xudp: true
 - name: 🇭🇰 HK 保送 02
   server: synctech.129890981988.top
   port: 50003
@@ -142,33 +164,6 @@
   type: ss
   cipher: 2022-blake3-aes-128-gcm
   password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
-- name: 🇭🇰 HK 保送 129
-  type: socks5
-  server: 47.76.186.28
-  port: 11408
-  username: '111'
-  password: '111'
-- name: 🇭🇰 HK 保送 131
-  type: socks5
-  server: 47.243.173.50
-  port: 11211
-  username: '111'
-  password: '111'
-- name: 🇭🇰 HK 保送 152
-  server: 91.110.234.25
-  port: 8443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-128-gcm
-  password: bKIHb0CgTGgMgRsBOqI02w==
-- name: 🇭🇰 HK 保送 307
-  server: 183.178.50.58
-  port: 8080
-  type: http
-  client-fingerprint: chrome
-  skip-cert-verify: true
-  tls: false
-  udp: true
 - name: 🇭🇰 HK 保送 01
   server: synctech.129890981988.top
   port: 50006
@@ -176,17 +171,3 @@
   type: ss
   cipher: 2022-blake3-aes-128-gcm
   password: YTIxN2Y2YjU0YTQ2NWM2OQ==:N2RjMjc4YmUtNDM3Zi00Ng==
-- name: 🇭🇰 HK 保送 05
-  server: hypecvyatnfdqcqvky.ffssslsonline.buzz
-  port: 13021
-  udp: true
-  type: anytls
-  password: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
-  sni: yydsxgjkhkbscwl.jiedddym.com
-  skip-cert-verify: false
-- name: 🇭🇰 HK 保送 25
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
-  type: socks5
-  username: socks
