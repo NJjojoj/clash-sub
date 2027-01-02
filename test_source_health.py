@@ -171,8 +171,8 @@ for _k, _q in (("maker1305", 600),):
 # 15b) 2026-12-30 手机扩源（zzxlove8：HK/TW 净增 118 个、本机存活 4 个）
 for _k, _q in (("zzxlove8", 50),):
     check(f"{_k} 已入源表（配额 {_q}）", _k in refresh.SOURCES and q[_k] == _q)
-check("2026-12-31 HK 扩源后源表 118 个且 HK 专用源仍排最前、新增 4 个 HK 源紧随其后",
-      len(refresh.SOURCES) == 118
+check("2026-12-31 HK 扩源后源表 119 个且 HK 专用源仍排最前、新增 4 个 HK 源紧随其后",
+      len(refresh.SOURCES) == 119
       and list(refresh.SOURCES)[:11] == ["kris_res_hk", "redeyehare_hk", "such757_hk",
                                          "hezhanlei_hk", "mqgg_hk", "chenze_hk", "sumber_hk",
                                          "xjins_hk", "money_hk", "fansiphone_hk", "txmiao_hk"])
