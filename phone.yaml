@@ -38,111 +38,194 @@ dns:
   - https://doh.pub/dns-query
   respect-rules: true
 proxies:
-- name: '🇺🇸 US Ashburn 29ms #153'
+- name: '🇺🇸 US Ashburn 18ms #39'
   type: ss
-  server: 67.220.95.246
+  server: 67.220.95.205
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: '🇺🇸 US Ashburn 21ms #66'
+  server: 67.220.95.27
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸 US Washington 18ms #38'
+  type: ss
+  server: 172.111.38.47
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
 - cipher: aes-256-gcm
-  name: '🇺🇸 US Washington 25ms #81'
+  name: '🇺🇸 US Ashburn 16ms #06'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.154.136.86
-  sub_tag: A001-260618
+  server: 142.202.49.109
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇺🇸 US Ashburn 19ms #47'
+  name: '🇺🇸 US Washington 20ms #54'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 45.86.51.18
-  sub_tag: B007-260618
+  server: 38.107.226.37
+  sub_tag: A004-260618
   type: ss
   udp: true
-- name: '🇺🇸 US Washington 19ms #52'
-  server: 38.86.135.116
-  port: 19999
+- name: '🇺🇸 US Washington 26ms #93'
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '🇺🇸 US Ashburn 17ms #28'
-  server: 45.86.51.9
   port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '🇺🇸 US Ashburn 22ms #68'
-  server: 216.106.176.197
+  server: 38.86.135.39
+- name: '🇺🇸 US Ashburn 18ms #37'
+  server: 67.220.95.127
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸 US Ashburn 24ms #77'
-  server: 67.220.95.152
-  port: 19999
-  udp: true
+- name: '🇺🇸 US Ashburn 25ms #83'
   type: ss
-  cipher: aes-256-gcm
+  server: 67.220.95.182
+  port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: '🇺🇸 US Ashburn 26ms #94'
+  type: ss
+  server: 67.220.95.238
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
 - cipher: aes-256-gcm
-  name: '🇺🇸 US Ashburn 25ms #82'
+  name: '🇺🇸 US Washington 17ms #15'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.154.136.113
+  sub_tag: P002-260618
+  type: ss
+  udp: true
+- name: '🇺🇸 US Washington 18ms #34'
+  server: 38.86.135.168
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸 US Washington 18ms #40'
+  type: ss
+  server: 172.111.38.71
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇺🇸 US Ashburn 25ms #80'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 216.106.176.109
   sub_tag: A004-260618
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: '🇺🇸 US Washington 17ms #17'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.69
-  sub_tag: A001-260618
+- name: '🇺🇸 US Ashburn 33ms #217'
   type: ss
-  udp: true
-- name: '🇺🇸 US Washington 36ms #234'
-  type: ss
-  server: 172.111.38.112
+  server: 67.220.95.43
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-  udp: true
-- name: '🇺🇸 US Ashburn 21ms #60'
-  server: 67.220.95.208
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸 US Washington 16ms #09'
-  server: 38.107.226.5
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - cipher: aes-256-gcm
-  name: '🇺🇸 US Washington 18ms #35'
+  name: '🇺🇸 US Washington 17ms #14'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.86.135.125
+  server: 38.107.226.111
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇺🇸 US Washington 18ms #25'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.38.151
   sub_tag: A004-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇺🇸 US Washington 25ms #86'
+  name: '🇺🇸 US Washington 18ms #27'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.111.38.246
+  server: 172.111.38.48
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- name: '🇺🇸 US Washington 18ms #29'
+  server: 38.107.226.140
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇺🇸 US Washington 19ms #46'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.38.93
   sub_tag: A004-260618
   type: ss
   udp: true
-- name: '🇺🇸 US Washington 17ms #29'
+- name: '🇺🇸 US Ashburn 17ms #18'
+  server: 67.220.95.38
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇺🇸 US Ashburn 20ms #60'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.202.49.74
+  type: ss
+  udp: true
+- name: '🇺🇸 US Ashburn 20ms #61'
+  type: ss
+  server: 216.106.176.28
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸 US Ashburn 25ms #81'
+  server: 67.220.95.130
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇺🇸 US Reston 20ms #59'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.160.12.168
+  type: ss
+  udp: true
+- name: '🇺🇸 US Washington 18ms #32'
+  server: 172.111.38.232
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸 US Washington 19ms #52'
+  type: ss
+  server: 172.111.38.61
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: '🇺🇸 US Washington 20ms #56'
   server: 23.154.136.104
   port: 19999
   udp: true
@@ -150,145 +233,74 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: '🇺🇸 US Washington 18ms #32'
+  name: '🇺🇸 US Washington 24ms #76'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.154.136.167
+  server: 172.111.38.241
   sub_tag: F003-260618
   type: ss
   udp: true
-- name: '🇺🇸 US Ashburn 19ms #54'
+- name: 🇰🇷 KR 保送 21
   type: ss
-  server: 142.202.49.78
+  server: 38.107.226.173
   port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇺🇸 US Ashburn 22ms #64'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 66.163.122.94
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: '🇺🇸 US Ashburn 23ms #72'
-  server: 216.106.176.248
-  port: 19999
-  type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - cipher: aes-256-gcm
-  name: '🇺🇸 US Warrenton 18ms #31'
-  password: itzvpn@321
-  port: 8388
-  server: 40.160.86.43
-  sub_tag: B006-260618
+  name: '🇺🇸 US Ashburn 14ms #01'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.86.51.18
+  sub_tag: B007-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇺🇸 US Washington 15ms #02'
+  name: '🇺🇸 US Ashburn 17ms #19'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.154.136.45
+  server: 142.202.49.106
+  type: ss
+  udp: true
+- name: '🇺🇸 US Ashburn 21ms #67'
+  server: 67.220.95.152
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸 US Ashburn 21ms #68'
+  server: 67.220.95.208
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: '🇺🇸 US Ashburn 40ms #257'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.95.70
   sub_tag: F003-260618
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: '🇺🇸 US Washington 16ms #04'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.154.136.130
-  sub_tag: A004-260618
+- name: '🇺🇸 US Washington 17ms #22'
   type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇺🇸 US Washington 16ms #07'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.151
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: '🇺🇸 US Washington 18ms #43'
-  server: 38.86.135.243
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇺🇸 US Washington 22ms #65'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.86.135.183
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: '🇺🇸 US Ashburn 15ms #03'
-  server: 67.220.95.27
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇺🇸 US Ashburn 21ms #61'
-  server: 67.220.95.68
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: '🇺🇸 US Ashburn 22ms #66'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 142.202.49.105
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: '🇺🇸 US Washington 16ms #11'
-  server: 172.111.38.232
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: '🇺🇸 US Washington 17ms #24'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.103
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇺🇸 US Washington 17ms #25'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.133
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇺🇸 US Washington 18ms #34'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.206
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇺🇸 US Washington 18ms #41'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 38.107.226.242
-  sub_tag: A004-260618
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇺🇸 US Washington 21ms #63'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.38.143
+  sub_tag: F003-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇺🇸 US Washington 19ms #48'
+  name: '🇺🇸 US Washington 21ms #64'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.154.136.42
@@ -296,50 +308,26 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇺🇸 US Washington 23ms #70'
+  name: '🇺🇸 US Washington 34ms #220'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.107.226.88
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: '🇺🇸 US Washington 24ms #79'
-  type: ss
   server: 172.111.38.68
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇺🇸 US Washington 26ms #94'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.86.135.22
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: '🇺🇸 US Ashburn 16ms #12'
-  server: 142.202.49.79
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: '🇺🇸 US Ashburn 17ms #23'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 67.220.95.43
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇺🇸 US Ashburn 18ms #36'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 142.202.49.69
   sub_tag: A004-260618
   type: ss
+  udp: true
+- name: '🇺🇸 US Ashburn 16ms #07'
+  server: 67.220.95.197
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇺🇸 US Ashburn 17ms #23'
+  type: ss
+  server: 142.202.49.108
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
   udp: true
 - name: 🇭🇰 HK 保送 360
   server: wn16889.pujingyuce.com
@@ -510,46 +498,47 @@ proxy-groups:
   - 🤖 AI 优选
   - 🇺🇸 美国
   - 🇭🇰 香港
-  - '🇺🇸 US Ashburn 29ms #153'
-  - '🇺🇸 US Washington 25ms #81'
-  - '🇺🇸 US Ashburn 19ms #47'
-  - '🇺🇸 US Washington 19ms #52'
-  - '🇺🇸 US Ashburn 17ms #28'
-  - '🇺🇸 US Ashburn 22ms #68'
-  - '🇺🇸 US Ashburn 24ms #77'
-  - '🇺🇸 US Ashburn 25ms #82'
-  - '🇺🇸 US Washington 17ms #17'
-  - '🇺🇸 US Washington 36ms #234'
-  - '🇺🇸 US Ashburn 21ms #60'
-  - '🇺🇸 US Washington 16ms #09'
-  - '🇺🇸 US Washington 18ms #35'
-  - '🇺🇸 US Washington 25ms #86'
-  - '🇺🇸 US Washington 17ms #29'
-  - '🇺🇸 US Washington 18ms #32'
-  - '🇺🇸 US Ashburn 19ms #54'
-  - '🇺🇸 US Ashburn 22ms #64'
-  - '🇺🇸 US Ashburn 23ms #72'
-  - '🇺🇸 US Warrenton 18ms #31'
-  - '🇺🇸 US Washington 15ms #02'
-  - '🇺🇸 US Washington 16ms #04'
-  - '🇺🇸 US Washington 16ms #07'
-  - '🇺🇸 US Washington 18ms #43'
-  - '🇺🇸 US Washington 22ms #65'
-  - '🇺🇸 US Ashburn 15ms #03'
-  - '🇺🇸 US Ashburn 21ms #61'
-  - '🇺🇸 US Ashburn 22ms #66'
-  - '🇺🇸 US Washington 16ms #11'
-  - '🇺🇸 US Washington 17ms #24'
-  - '🇺🇸 US Washington 17ms #25'
+  - 🇰🇷 韩国
+  - '🇺🇸 US Ashburn 18ms #39'
+  - '🇺🇸 US Ashburn 21ms #66'
+  - '🇺🇸 US Washington 18ms #38'
+  - '🇺🇸 US Ashburn 16ms #06'
+  - '🇺🇸 US Washington 20ms #54'
+  - '🇺🇸 US Washington 26ms #93'
+  - '🇺🇸 US Ashburn 18ms #37'
+  - '🇺🇸 US Ashburn 25ms #83'
+  - '🇺🇸 US Ashburn 26ms #94'
+  - '🇺🇸 US Washington 17ms #15'
   - '🇺🇸 US Washington 18ms #34'
-  - '🇺🇸 US Washington 18ms #41'
-  - '🇺🇸 US Washington 19ms #48'
-  - '🇺🇸 US Washington 23ms #70'
-  - '🇺🇸 US Washington 24ms #79'
-  - '🇺🇸 US Washington 26ms #94'
-  - '🇺🇸 US Ashburn 16ms #12'
+  - '🇺🇸 US Washington 18ms #40'
+  - '🇺🇸 US Ashburn 25ms #80'
+  - '🇺🇸 US Ashburn 33ms #217'
+  - '🇺🇸 US Washington 17ms #14'
+  - '🇺🇸 US Washington 18ms #25'
+  - '🇺🇸 US Washington 18ms #27'
+  - '🇺🇸 US Washington 18ms #29'
+  - '🇺🇸 US Washington 19ms #46'
+  - '🇺🇸 US Ashburn 17ms #18'
+  - '🇺🇸 US Ashburn 20ms #60'
+  - '🇺🇸 US Ashburn 20ms #61'
+  - '🇺🇸 US Ashburn 25ms #81'
+  - '🇺🇸 US Reston 20ms #59'
+  - '🇺🇸 US Washington 18ms #32'
+  - '🇺🇸 US Washington 19ms #52'
+  - '🇺🇸 US Washington 20ms #56'
+  - '🇺🇸 US Washington 24ms #76'
+  - 🇰🇷 KR 保送 21
+  - '🇺🇸 US Ashburn 14ms #01'
+  - '🇺🇸 US Ashburn 17ms #19'
+  - '🇺🇸 US Ashburn 21ms #67'
+  - '🇺🇸 US Ashburn 21ms #68'
+  - '🇺🇸 US Ashburn 40ms #257'
+  - '🇺🇸 US Washington 17ms #22'
+  - '🇺🇸 US Washington 21ms #63'
+  - '🇺🇸 US Washington 21ms #64'
+  - '🇺🇸 US Washington 34ms #220'
+  - '🇺🇸 US Ashburn 16ms #07'
   - '🇺🇸 US Ashburn 17ms #23'
-  - '🇺🇸 US Ashburn 18ms #36'
   - 🇭🇰 HK 保送 360
   - 🇭🇰 HK 保送 153
   - 🇭🇰 HK 保送 350
@@ -577,46 +566,46 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - '🇺🇸 US Ashburn 29ms #153'
-  - '🇺🇸 US Washington 25ms #81'
-  - '🇺🇸 US Ashburn 19ms #47'
-  - '🇺🇸 US Washington 19ms #52'
-  - '🇺🇸 US Ashburn 17ms #28'
-  - '🇺🇸 US Ashburn 22ms #68'
-  - '🇺🇸 US Ashburn 24ms #77'
-  - '🇺🇸 US Ashburn 25ms #82'
-  - '🇺🇸 US Washington 17ms #17'
-  - '🇺🇸 US Washington 36ms #234'
-  - '🇺🇸 US Ashburn 21ms #60'
-  - '🇺🇸 US Washington 16ms #09'
-  - '🇺🇸 US Washington 18ms #35'
-  - '🇺🇸 US Washington 25ms #86'
-  - '🇺🇸 US Washington 17ms #29'
-  - '🇺🇸 US Washington 18ms #32'
-  - '🇺🇸 US Ashburn 19ms #54'
-  - '🇺🇸 US Ashburn 22ms #64'
-  - '🇺🇸 US Ashburn 23ms #72'
-  - '🇺🇸 US Warrenton 18ms #31'
-  - '🇺🇸 US Washington 15ms #02'
-  - '🇺🇸 US Washington 16ms #04'
-  - '🇺🇸 US Washington 16ms #07'
-  - '🇺🇸 US Washington 18ms #43'
-  - '🇺🇸 US Washington 22ms #65'
-  - '🇺🇸 US Ashburn 15ms #03'
-  - '🇺🇸 US Ashburn 21ms #61'
-  - '🇺🇸 US Ashburn 22ms #66'
-  - '🇺🇸 US Washington 16ms #11'
-  - '🇺🇸 US Washington 17ms #24'
-  - '🇺🇸 US Washington 17ms #25'
+  - '🇺🇸 US Ashburn 18ms #39'
+  - '🇺🇸 US Ashburn 21ms #66'
+  - '🇺🇸 US Washington 18ms #38'
+  - '🇺🇸 US Ashburn 16ms #06'
+  - '🇺🇸 US Washington 20ms #54'
+  - '🇺🇸 US Washington 26ms #93'
+  - '🇺🇸 US Ashburn 18ms #37'
+  - '🇺🇸 US Ashburn 25ms #83'
+  - '🇺🇸 US Ashburn 26ms #94'
+  - '🇺🇸 US Washington 17ms #15'
   - '🇺🇸 US Washington 18ms #34'
-  - '🇺🇸 US Washington 18ms #41'
-  - '🇺🇸 US Washington 19ms #48'
-  - '🇺🇸 US Washington 23ms #70'
-  - '🇺🇸 US Washington 24ms #79'
-  - '🇺🇸 US Washington 26ms #94'
-  - '🇺🇸 US Ashburn 16ms #12'
+  - '🇺🇸 US Washington 18ms #40'
+  - '🇺🇸 US Ashburn 25ms #80'
+  - '🇺🇸 US Ashburn 33ms #217'
+  - '🇺🇸 US Washington 17ms #14'
+  - '🇺🇸 US Washington 18ms #25'
+  - '🇺🇸 US Washington 18ms #27'
+  - '🇺🇸 US Washington 18ms #29'
+  - '🇺🇸 US Washington 19ms #46'
+  - '🇺🇸 US Ashburn 17ms #18'
+  - '🇺🇸 US Ashburn 20ms #60'
+  - '🇺🇸 US Ashburn 20ms #61'
+  - '🇺🇸 US Ashburn 25ms #81'
+  - '🇺🇸 US Reston 20ms #59'
+  - '🇺🇸 US Washington 18ms #32'
+  - '🇺🇸 US Washington 19ms #52'
+  - '🇺🇸 US Washington 20ms #56'
+  - '🇺🇸 US Washington 24ms #76'
+  - 🇰🇷 KR 保送 21
+  - '🇺🇸 US Ashburn 14ms #01'
+  - '🇺🇸 US Ashburn 17ms #19'
+  - '🇺🇸 US Ashburn 21ms #67'
+  - '🇺🇸 US Ashburn 21ms #68'
+  - '🇺🇸 US Ashburn 40ms #257'
+  - '🇺🇸 US Washington 17ms #22'
+  - '🇺🇸 US Washington 21ms #63'
+  - '🇺🇸 US Washington 21ms #64'
+  - '🇺🇸 US Washington 34ms #220'
+  - '🇺🇸 US Ashburn 16ms #07'
   - '🇺🇸 US Ashburn 17ms #23'
-  - '🇺🇸 US Ashburn 18ms #36'
   - 🇭🇰 HK 保送 360
   - 🇭🇰 HK 保送 153
   - 🇭🇰 HK 保送 350
@@ -644,46 +633,46 @@ proxy-groups:
   tolerance: 80
   lazy: true
   proxies:
-  - '🇺🇸 US Ashburn 29ms #153'
-  - '🇺🇸 US Washington 25ms #81'
-  - '🇺🇸 US Ashburn 19ms #47'
-  - '🇺🇸 US Washington 19ms #52'
-  - '🇺🇸 US Ashburn 17ms #28'
-  - '🇺🇸 US Ashburn 22ms #68'
-  - '🇺🇸 US Ashburn 24ms #77'
-  - '🇺🇸 US Ashburn 25ms #82'
-  - '🇺🇸 US Washington 17ms #17'
-  - '🇺🇸 US Washington 36ms #234'
-  - '🇺🇸 US Ashburn 21ms #60'
-  - '🇺🇸 US Washington 16ms #09'
-  - '🇺🇸 US Washington 18ms #35'
-  - '🇺🇸 US Washington 25ms #86'
-  - '🇺🇸 US Washington 17ms #29'
-  - '🇺🇸 US Washington 18ms #32'
-  - '🇺🇸 US Ashburn 19ms #54'
-  - '🇺🇸 US Ashburn 22ms #64'
-  - '🇺🇸 US Ashburn 23ms #72'
-  - '🇺🇸 US Warrenton 18ms #31'
-  - '🇺🇸 US Washington 15ms #02'
-  - '🇺🇸 US Washington 16ms #04'
-  - '🇺🇸 US Washington 16ms #07'
-  - '🇺🇸 US Washington 18ms #43'
-  - '🇺🇸 US Washington 22ms #65'
-  - '🇺🇸 US Ashburn 15ms #03'
-  - '🇺🇸 US Ashburn 21ms #61'
-  - '🇺🇸 US Ashburn 22ms #66'
-  - '🇺🇸 US Washington 16ms #11'
-  - '🇺🇸 US Washington 17ms #24'
-  - '🇺🇸 US Washington 17ms #25'
+  - '🇺🇸 US Ashburn 18ms #39'
+  - '🇺🇸 US Ashburn 21ms #66'
+  - '🇺🇸 US Washington 18ms #38'
+  - '🇺🇸 US Ashburn 16ms #06'
+  - '🇺🇸 US Washington 20ms #54'
+  - '🇺🇸 US Washington 26ms #93'
+  - '🇺🇸 US Ashburn 18ms #37'
+  - '🇺🇸 US Ashburn 25ms #83'
+  - '🇺🇸 US Ashburn 26ms #94'
+  - '🇺🇸 US Washington 17ms #15'
   - '🇺🇸 US Washington 18ms #34'
-  - '🇺🇸 US Washington 18ms #41'
-  - '🇺🇸 US Washington 19ms #48'
-  - '🇺🇸 US Washington 23ms #70'
-  - '🇺🇸 US Washington 24ms #79'
-  - '🇺🇸 US Washington 26ms #94'
-  - '🇺🇸 US Ashburn 16ms #12'
+  - '🇺🇸 US Washington 18ms #40'
+  - '🇺🇸 US Ashburn 25ms #80'
+  - '🇺🇸 US Ashburn 33ms #217'
+  - '🇺🇸 US Washington 17ms #14'
+  - '🇺🇸 US Washington 18ms #25'
+  - '🇺🇸 US Washington 18ms #27'
+  - '🇺🇸 US Washington 18ms #29'
+  - '🇺🇸 US Washington 19ms #46'
+  - '🇺🇸 US Ashburn 17ms #18'
+  - '🇺🇸 US Ashburn 20ms #60'
+  - '🇺🇸 US Ashburn 20ms #61'
+  - '🇺🇸 US Ashburn 25ms #81'
+  - '🇺🇸 US Reston 20ms #59'
+  - '🇺🇸 US Washington 18ms #32'
+  - '🇺🇸 US Washington 19ms #52'
+  - '🇺🇸 US Washington 20ms #56'
+  - '🇺🇸 US Washington 24ms #76'
+  - '🇺🇸 US Ashburn 14ms #01'
+  - '🇺🇸 US Ashburn 17ms #19'
+  - '🇺🇸 US Ashburn 21ms #67'
+  - '🇺🇸 US Ashburn 21ms #68'
+  - '🇺🇸 US Ashburn 40ms #257'
+  - '🇺🇸 US Washington 17ms #22'
+  - '🇺🇸 US Washington 21ms #63'
+  - '🇺🇸 US Washington 21ms #64'
+  - '🇺🇸 US Washington 34ms #220'
+  - '🇺🇸 US Ashburn 16ms #07'
   - '🇺🇸 US Ashburn 17ms #23'
-  - '🇺🇸 US Ashburn 18ms #36'
+  - 🇰🇷 KR 保送 21
 - name: 🇺🇸 美国
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -691,46 +680,45 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - '🇺🇸 US Ashburn 29ms #153'
-  - '🇺🇸 US Washington 25ms #81'
-  - '🇺🇸 US Ashburn 19ms #47'
-  - '🇺🇸 US Washington 19ms #52'
-  - '🇺🇸 US Ashburn 17ms #28'
-  - '🇺🇸 US Ashburn 22ms #68'
-  - '🇺🇸 US Ashburn 24ms #77'
-  - '🇺🇸 US Ashburn 25ms #82'
-  - '🇺🇸 US Washington 17ms #17'
-  - '🇺🇸 US Washington 36ms #234'
-  - '🇺🇸 US Ashburn 21ms #60'
-  - '🇺🇸 US Washington 16ms #09'
-  - '🇺🇸 US Washington 18ms #35'
-  - '🇺🇸 US Washington 25ms #86'
-  - '🇺🇸 US Washington 17ms #29'
-  - '🇺🇸 US Washington 18ms #32'
-  - '🇺🇸 US Ashburn 19ms #54'
-  - '🇺🇸 US Ashburn 22ms #64'
-  - '🇺🇸 US Ashburn 23ms #72'
-  - '🇺🇸 US Warrenton 18ms #31'
-  - '🇺🇸 US Washington 15ms #02'
-  - '🇺🇸 US Washington 16ms #04'
-  - '🇺🇸 US Washington 16ms #07'
-  - '🇺🇸 US Washington 18ms #43'
-  - '🇺🇸 US Washington 22ms #65'
-  - '🇺🇸 US Ashburn 15ms #03'
-  - '🇺🇸 US Ashburn 21ms #61'
-  - '🇺🇸 US Ashburn 22ms #66'
-  - '🇺🇸 US Washington 16ms #11'
-  - '🇺🇸 US Washington 17ms #24'
-  - '🇺🇸 US Washington 17ms #25'
+  - '🇺🇸 US Ashburn 18ms #39'
+  - '🇺🇸 US Ashburn 21ms #66'
+  - '🇺🇸 US Washington 18ms #38'
+  - '🇺🇸 US Ashburn 16ms #06'
+  - '🇺🇸 US Washington 20ms #54'
+  - '🇺🇸 US Washington 26ms #93'
+  - '🇺🇸 US Ashburn 18ms #37'
+  - '🇺🇸 US Ashburn 25ms #83'
+  - '🇺🇸 US Ashburn 26ms #94'
+  - '🇺🇸 US Washington 17ms #15'
   - '🇺🇸 US Washington 18ms #34'
-  - '🇺🇸 US Washington 18ms #41'
-  - '🇺🇸 US Washington 19ms #48'
-  - '🇺🇸 US Washington 23ms #70'
-  - '🇺🇸 US Washington 24ms #79'
-  - '🇺🇸 US Washington 26ms #94'
-  - '🇺🇸 US Ashburn 16ms #12'
+  - '🇺🇸 US Washington 18ms #40'
+  - '🇺🇸 US Ashburn 25ms #80'
+  - '🇺🇸 US Ashburn 33ms #217'
+  - '🇺🇸 US Washington 17ms #14'
+  - '🇺🇸 US Washington 18ms #25'
+  - '🇺🇸 US Washington 18ms #27'
+  - '🇺🇸 US Washington 18ms #29'
+  - '🇺🇸 US Washington 19ms #46'
+  - '🇺🇸 US Ashburn 17ms #18'
+  - '🇺🇸 US Ashburn 20ms #60'
+  - '🇺🇸 US Ashburn 20ms #61'
+  - '🇺🇸 US Ashburn 25ms #81'
+  - '🇺🇸 US Reston 20ms #59'
+  - '🇺🇸 US Washington 18ms #32'
+  - '🇺🇸 US Washington 19ms #52'
+  - '🇺🇸 US Washington 20ms #56'
+  - '🇺🇸 US Washington 24ms #76'
+  - '🇺🇸 US Ashburn 14ms #01'
+  - '🇺🇸 US Ashburn 17ms #19'
+  - '🇺🇸 US Ashburn 21ms #67'
+  - '🇺🇸 US Ashburn 21ms #68'
+  - '🇺🇸 US Ashburn 40ms #257'
+  - '🇺🇸 US Washington 17ms #22'
+  - '🇺🇸 US Washington 21ms #63'
+  - '🇺🇸 US Washington 21ms #64'
+  - '🇺🇸 US Washington 34ms #220'
+  - '🇺🇸 US Ashburn 16ms #07'
   - '🇺🇸 US Ashburn 17ms #23'
-  - '🇺🇸 US Ashburn 18ms #36'
 - name: 🇭🇰 香港
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -758,6 +746,14 @@ proxy-groups:
   - 🇭🇰 HK 保送 299
   - 🇭🇰 HK 保送 295
   - 🇭🇰 HK 保送 326
+- name: 🇰🇷 韩国
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 120
+  tolerance: 50
+  lazy: true
+  proxies:
+  - 🇰🇷 KR 保送 21
 rules:
 - GEOSITE,private,DIRECT
 - GEOIP,private,DIRECT,no-resolve
